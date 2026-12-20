@@ -43,9 +43,9 @@ th{font-size:.8rem}td:first-child,th:first-child{text-align:left}.note{border-le
 </section>
 <section>
 <h2>Welches Modell liegt näher?</h2>
-<p id="truth"></p><div class="wrap"><table id="model"></table></div>
+<p id="truth"></p><div class="wrap" id="model"></div>
 <p>Die erste Spalte mit Eurobeträgen zeigt das Monatsbrutto mit Reform. Die Wirkung ergibt sich aus der Differenz zum jeweils passenden Verlauf ohne Reform. Beide Fehler sind als Beträge angegeben.</p>
-<details><summary>Beschäftigung und Verteilung im ersten Lauf</summary><div class="wrap"><table id="social"></table></div>
+<details><summary>Beschäftigung und Verteilung im ersten Lauf</summary><div class="wrap" id="social"></div>
 <p>Alle Angaben beziehen sich auf die ursprüngliche Gruppe. Der Betriebsvergleich betrifft den Hauptjob im Zielmonat gegenüber dem Ausgangsmonat. Lebenszufriedenheit und Arbeitsdruck bleiben offen.</p></details>
 <div id="repeat"></div></section>
 <section>
@@ -79,7 +79,7 @@ const num=(n,k=2)=>n.toLocaleString("de-DE",{minimumFractionDigits:k,maximumFrac
 const eur=c=>c==null?"offen":num(c/100)+" €";
 const cards=items=>items.map(([a,b])=>"<div><small>"+a+"</small><strong>"+b+"</strong></div>").join("");
 const names={R1:"Feste Jobs & Stunden",ohne:"Ohne Reform",boden:"Nur Lohnanhebung",reaktion:"Kürzere Zeit & Austritte",stress:"Stärkere Reaktionen"};
-const table=(cols,rows)=>"<thead><tr>"+cols.map(x=>"<th>"+x+"</th>").join("")+"</tr></thead><tbody>"+rows.map(row=>"<tr>"+row.map(x=>"<td>"+x+"</td>").join("")+"</tr>").join("")+"</tbody>";
+const table=(cols,rows)=>"<table><thead><tr>"+cols.map(x=>"<th>"+x+"</th>").join("")+"</tr></thead><tbody>"+rows.map(row=>"<tr>"+row.map(x=>"<td>"+x+"</td>").join("")+"</tr>").join("")+"</tbody></table>";
 const a=d.abgleich_cent;
 cases.forEach((v,i)=>$("who").add(new Option(v.titel+" · "+v.id,i)));
 $("population").textContent="Januar 2016 · Erster Lauf · "+d.betroffen+" ursprünglich Betroffene unter "+num(d.n,0)+" Personen in "+d.regionen+" erfundenen Regionen. Alle abhängigen Jobs zählen.";
