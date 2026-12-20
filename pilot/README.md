@@ -8,6 +8,8 @@ Die [Entscheidung über den Pilotversuch](../forschung/p12/README.md) steht aus.
 
 **[Unabhängige Designprüfung](designpruefung/README.md)** · Kurzauftrag für das Erstgespräch und getrennte Arbeitsbögen für die verdeckte Prüfung der Auslegung. Eine Zusage oder ein Votum liegt noch nicht vor.
 
+**[Wahlprogramme unabhängig prüfen](programmpruefung/README.md)** · Zuerst 14 Bewertungen zu Lohn und Betreuung, später sieben weitere zum Wohngeld. Abweichende Lesarten und die Entscheidung einer dritten Person bleiben getrennt dokumentiert.
+
 **[Nachrechnungen mit veröffentlichten Daten](pruefungen/README.md)** · Die Vergleichsgruppe für 2015, getrennte Lohnfenster 2022, zwölf Quartalsberichte zu Minijobs und die Vergleichbarkeit von Befragungen. Die zusätzlichen Belege dienen der rückblickenden Prüfung.
 
 | Arbeitsauftrag | Was sich prüfen lässt | Was noch fehlt |
