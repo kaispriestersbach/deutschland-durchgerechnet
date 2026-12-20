@@ -2,7 +2,7 @@
 
 [Auftrag #31](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/31) · [Besetzung und Interessen](register.json) · [Zwei Streitfälle](streitfaelle.md) · [Entscheidungen und Korrekturen](protokoll.md)
 
-**Arbeitsfassung 1 vom 20.12.2026.** Dieser Entwurf regelt, wie eine Aussage in den Vergleich gelangen kann. Die Forschungsleitung hat ihn noch nicht abgezeichnet. Die Rollen sind vakant, die Finanzierung ist ungeklärt und es gibt noch keine unabhängige Prüfung. Mit öffentlichen Quellen und künstlichen Fällen lässt sich weiterarbeiten. Eine Freigabe lässt sich daraus nicht ableiten.
+**Arbeitsfassung 1 vom 20.12.2026.** Dieser Entwurf regelt, wie eine Aussage in den Vergleich gelangen kann. Die Forschungsleitung hat ihn noch nicht abgezeichnet. Die formalen Prüfrollen sind noch unbesetzt, die Finanzierung ist ungeklärt und es gibt noch keine unabhängige Prüfung. Mit öffentlichen Quellen und künstlichen Fällen lässt sich weiterarbeiten. Eine Freigabe lässt sich daraus nicht ableiten.
 
 ## Was wir wissen wollen
 
@@ -53,7 +53,7 @@ Im [Register](register.json) stehen Besetzung und Vertretung je Rolle. Ein Rolle
 
 ### Interessen und Einflussnahme
 
-Vor Mitwirkung und bei jeder Änderung dokumentiert die jeweilige Person Auftraggeber, finanzielle und sachliche Förderung, politische Mandate, Beteiligungen und Beratungsverhältnisse mit Zeitraum, Bezug zum Vorgang und etwaigen Einflussrechten. Eine ausdrückliche Fehlanzeige braucht ebenfalls ein Datum. Fehlende Angaben gelten als ungeklärt. Die Leitung dokumentiert Projektmittel samt Bedingungen getrennt von Kostenschätzungen. Fördernde erhalten kein Recht zur Unterdrückung einzelner Ergebnisse.
+Vor Mitwirkung und bei jeder Änderung dokumentiert die jeweilige Person Auftraggeber, finanzielle und sachliche Förderung, politische Mandate, Beteiligungen und Beratungsverhältnisse mit Zeitraum, Bezug zum Vorgang und etwaigen Einflussrechten. Eine ausdrückliche Fehlanzeige braucht ebenfalls ein Datum. Fehlende Angaben gelten als ungeklärt. Personenbezogene Angaben und Originalerklärungen gehören in eine geschützte Ablage. Das Git-Register enthält nur veröffentlichungsfähige Zusammenfassungen. Die Leitung dokumentiert Projektmittel samt Bedingungen getrennt von Kostenschätzungen. Fördernde erhalten kein Recht zur Unterdrückung einzelner Ergebnisse.
 
 Die unbeteiligte Leitung prüft Erklärungen mit U. Wenn L oder U betroffen ist, übernimmt die unbefangene Vertretung die jeweilige Rolle. Wer befangen ist, tritt bei Sichtung, Schlichtung, Prüfung und Entscheidung im betroffenen Vorgang zurück. Die Vertretung wiederholt den betreffenden Schritt. Die Akte bewahrt abweichende Voten, Gründe und Konsequenzen mit der Entscheidung auf. Für eine Veröffentlichung werden Finanzierung, relevante Bindungen und Umgang damit offengelegt. Vertrauliche Belege und private Kontaktdaten bleiben außerhalb des Repos.
 
@@ -66,7 +66,7 @@ Die unbeteiligte Leitung prüft Erklärungen mit U. Wenn L oder U betroffen ist,
 | Wochen 4–7 | A und B vergleichen die unabhängigen Sichtungen. D behandelt Dissens. T und Z benennen belegbare Modelle, Daten und verbotene Verknüpfungen. |
 | Wochen 8–9 | P10 fixiert Prüfmatrix, Fehlergrenzen, einfache Vergleichsmodelle und noch unbenutzte Prüfdaten. |
 | Woche 10 | P11 übergibt U die eingefrorene Fassung zur externen Prüfung des Designs. Kritische Befunde mit Betroffenen, Abhilfe und Frist eintragen. |
-| Wochen 11–12 | P12 dokumentiert Ls Entscheidung je Aussage mit Umfang, Votum von U, Restunsicherheit und nächstem Prüftermin. Eine spätere Softwareabnahme erfolgt gesondert. |
+| Wochen 11–12 | P12 dokumentiert die Entscheidung der Leitung je Aussage mit Umfang, Votum von U, Restunsicherheit und nächstem Prüftermin. Eine spätere Softwareabnahme erfolgt gesondert. |
 | Bei jeder Änderung | Betroffene Aussagen sperren, Abhängigkeiten prüfen und [Korrekturverfahren](protokoll.md) durchlaufen. |
 
 Die Trennung von Erstellung und Prüfung orientiert sich am [AQuA Book, Abschnitte 4, 5 und 9](https://www.gov.uk/guidance/the-aqua-book). Die Kürzel, Zuständigkeiten und Frist sind Vorschläge dieses Projekts. Das Schließen eines Arbeitspakets dokumentiert die Abgabe der Unterlagen. Wissenschaftliche Entscheidungen werden separat protokolliert.

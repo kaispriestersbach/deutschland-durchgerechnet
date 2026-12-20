@@ -4,6 +4,26 @@
 
 Stand 0.2 ist ein Ausgangsentwurf. Die Pfeile sind zu prüfende Hypothesen. Die Quellenkennungen beziehen sich auf die Reihenfolge im Literaturverzeichnis, beginnend mit Q01. Eine Quelle kann die Messung beschreiben oder die Suche anstoßen, ohne die Wirkung zu belegen. Kein Parameter ist zur Simulation freigegeben.
 
+## Arbeitsstand der drei Startpakete
+
+| Unterlagen | Befund | Nächster Schritt |
+|---|---|---|
+| [P01 · Auftrag und Unabhängigkeit](p01/README.md) · [zwei Streitfälle](p01/streitfaelle.md) | Programmauswahl und damaliger Informationsstand sind getrennt. Ein Nullbefund kann zu ungenau sein, um einen relevanten Effekt auszuschließen. | Vor einer Entscheidung Besetzung, Interessen und unabhängige Prüfung nachweisen. Für P04 und P08 die Annahmen im Auftrag verwenden. |
+| [P02 · Modellwahl](p02/README.md) · [sieben Steckbriefe](p02/modelle.json) | Sechs künstliche Jobs treffen die erwarteten Minijobgrenzen. Ein rückwirkend aktualisierter Steuerparameter scheidet für den Wissensstand Juli 2024 aus. | P09 und P10 müssen bei jeder Regel Geltungszeitraum und Datum der Bekanntgabe prüfen. |
+| [P03 · Daten und Lücken](p03/README.md) · [Katalog](p03/katalog.json) | Die Quellen decken verschiedene Einheiten und Zeiträume ab. Hauptjob und alle Jobs einer Person sind ebenso zu unterscheiden wie Betreuungsdauer und nutzbares Zeitfenster. | Für P07 die Varianten pro Kennzahl prüfen. Ohne gemeinsamen Nachweis und erlaubten Zugang nur getrennte Szenarien rechnen. |
+
+### Arbeitsunterlagen prüfen
+
+Im Projektstamm mit Python ab 3.9 ausführen. Die ersten beiden Befehle prüfen die Unterlagen offline und testen das Verhalten bei absichtlich fehlerhaften Eingaben. Der dritte zeigt die Quellen und Messlücken für die Betreuungslücke K1. Für andere Kennzahlen K1 durch die Kennung aus dem Register ersetzen.
+
+```sh
+python3 forschung/pruefen.py
+python3 -m unittest discover -s forschung
+python3 forschung/p03/pruefen.py --indikator K1
+```
+
+Die [GETTSIM-Probe mit Python 3.12](p02/README.md#probe-wiederholen) hat eine eigene Umgebung. Die Strukturprüfung installiert keine Pakete und führt die Probe nicht aus. Eine unabhängige Fachprüfung und ein genehmigter Zugang zu Mikrodaten stehen aus.
+
 ## Mindestlohn
 
 ```mermaid

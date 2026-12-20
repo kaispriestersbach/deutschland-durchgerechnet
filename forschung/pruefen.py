@@ -1,7 +1,10 @@
 """Prüft die internen Verweise und Sperren des Forschungsentwurfs mit Python 3.9+."""
 import json
 import re
+import subprocess
+import sys
 from pathlib import Path
+from urllib.parse import urlparse
 
 HERE = Path(__file__).resolve().parent
 DOCS = HERE.parent / "konzept"
@@ -10,6 +13,24 @@ DOCS = HERE.parent / "konzept"
 def check(ok, message):
     if not ok:
         raise ValueError(message)
+
+
+def check_models(registry):
+    models = json.loads((HERE / "p02" / "modelle.json").read_text(encoding="utf-8"))
+    names = {m["name"] for m in registry["modelle"]}
+    check({m["name"] for m in models} == names and len(names) == len(models)
+          == len(registry["modelle"]), "P02 · Kandidaten mit dem Register abgleichen")
+    fields = ("anbieter version lizenz zugang daten rechtsstand aufloesung annahmen "
+              "pruefung aufwand anschluss grenze").split()
+    for model in models:
+        for field in fields:
+            value = model.get(field)
+            check(isinstance(value, str) and value.strip(), f"{model['name']} ohne {field}")
+        links = model["quellen"]
+        check(isinstance(links, list) and links and
+              all(urlparse(url).scheme == "https" and urlparse(url).hostname for url in links),
+              f"{model['name']} ohne Quellenlink")
+    print(f"P02 · {len(models)} Modellsteckbriefe strukturell geprüft. GETTSIM separat ausführen.")
 
 
 def main():
@@ -50,7 +71,12 @@ def main():
     check([k for k, _, _ in rows] == tasks, "Abweichung Planungstabelle")
     check(sum(int(n) for _, n, typ in rows if typ == "Tage") == 65, "Interner Aufwand")
     check(sum(int(n) for _, n, typ in rows if typ == "extern") == 5, "Externer Aufwand")
-    print(f"{len(tasks)} Aufträge, {len(used)} Quellen und {len(ids)} Indikatoren geprüft.")
+    print(f"{len(tasks)} Aufträge, {len(used)} Konzeptquellen und {len(ids)} Indikatoren geprüft.",
+          flush=True)
+    subprocess.run([sys.executable, HERE / "p01" / "pruefung.py"], check=True)
+    check_models(registry)
+    sys.stdout.flush()
+    subprocess.run([sys.executable, HERE / "p03" / "pruefen.py"], check=True)
 
 
 if __name__ == "__main__":
