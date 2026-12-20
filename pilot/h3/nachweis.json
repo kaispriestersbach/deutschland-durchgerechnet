@@ -1,0 +1,101 @@
+{
+  "abhaengigkeiten": {
+    "ansicht.html": [
+      "differenz.json"
+    ],
+    "basis.json": [
+      "quelle.json"
+    ],
+    "betreuung.json": [],
+    "differenz.json": [
+      "monat.json",
+      "basis.json"
+    ],
+    "export.csv": [
+      "differenz.json"
+    ],
+    "monat.json": [
+      "parameter.json",
+      "quelle.json"
+    ],
+    "parameter.json": [
+      "quelle.json"
+    ],
+    "quelle.json": []
+  },
+  "anlass": "Absichtlich falsch übernommener Stundensatz",
+  "art": "Isolierte Übung",
+  "betroffen": [
+    "ansicht.html",
+    "differenz.json",
+    "export.csv",
+    "monat.json",
+    "parameter.json"
+  ],
+  "dissens": null,
+  "entscheidung": null,
+  "erwartung_delta_cent": -720,
+  "fachvotum": null,
+  "fehler_cent_pro_stunde": 1880,
+  "freigabe": false,
+  "id": "H3-UEBUNG-01",
+  "prueffassung": {
+    "basis_cent": 136000,
+    "delta_cent": -720,
+    "fassung": "V2",
+    "status": "Nur Korrekturprobe. Gesperrt.",
+    "variante_cent": 135280
+  },
+  "schwere": "kritisch",
+  "sha256_nachher": {
+    "V1/ansicht.html": "770fabe7b778e356da7f25a335769d9b6584bf06b1081d4460c443a5af6b78ed",
+    "V1/differenz.json": "da4522d186e691ff525ffbe6006fe2086b60d722ba219690650222cf66551ec8",
+    "V1/export.csv": "e4fd9cce3829b6ae53618e60f59f4d2dfb59ab19ec83ba3318ad0632fc056248",
+    "V1/monat.json": "b8642758ea73cbdb76e4ac2c9bc44e388ad6959c6e8d0c0dfe3111985a904d3b",
+    "V1/parameter.json": "2f73a1a5e20446cdbecc95e70586cdd84f2b564b6104231504d551d382957e72",
+    "V2/ansicht.html": "69c3c09370146e36f434e910e3ea3f5776d28c8aeb356e33f48e1a1ea7032dba",
+    "V2/differenz.json": "6717948f88da32d625f470d9eeae9e68996d28ce67186d785d4a27acdc5f2ada",
+    "V2/export.csv": "95977893828d1647eb0e8319864e0c1e4b983adc1347e0bcc3cfe26fb5bb4bd8",
+    "V2/monat.json": "2b7cdae6775a8e4ccec3bc40660268ed1e8f15599737d6261bf427cc087be178",
+    "V2/parameter.json": "a5b36144b3c91ddaf35b51e8d3986ea8dfc34993bc22d2b8e58a1c1550af111a",
+    "basis.json": "bd701cf9e3b3bd75edddb5ed122ea59155bf92eaaaccbd039e606fe1accb2d76",
+    "betreuung.json": "153e31da4be01ad2fbce59eb31dea0fad6a375d05ef93357ff3f8d84ca206e57",
+    "quelle.json": "d21c83a943623932759bc591bfed4cb3d59f989e2cbad092b911f9ce9ecdd4e2"
+  },
+  "sha256_rueckzug": {
+    "V1/ansicht.html": "7d26f3cbcd02098ce9d6f148f8c499ef38752d5ab19bd33117e0089432a26f63",
+    "V1/differenz.json": "f265408101b9065e28224752a889c389a35821a5b0653d2942417f393d4d84a7",
+    "V1/export.csv": "9047897a57818569e1294eaff645618b9ca6386719ba621fdad3c92ce66490e0",
+    "V1/monat.json": "f265408101b9065e28224752a889c389a35821a5b0653d2942417f393d4d84a7",
+    "V1/parameter.json": "f265408101b9065e28224752a889c389a35821a5b0653d2942417f393d4d84a7",
+    "basis.json": "bd701cf9e3b3bd75edddb5ed122ea59155bf92eaaaccbd039e606fe1accb2d76",
+    "betreuung.json": "153e31da4be01ad2fbce59eb31dea0fad6a375d05ef93357ff3f8d84ca206e57",
+    "quelle.json": "d21c83a943623932759bc591bfed4cb3d59f989e2cbad092b911f9ce9ecdd4e2"
+  },
+  "sha256_vorher": {
+    "V1/ansicht.html": "2680117ec751a33a7147acb7d73bfe48988b69ae8f448fb44ef24e56f46b0941",
+    "V1/differenz.json": "85738fd809de75a8fe11335d314bd10877aa5310df7fcb8b03b7d2cdef671dc1",
+    "V1/export.csv": "3812afdf1ea403f50642982166fd657ea3c950a3056f7fc3a1335e37baeef841",
+    "V1/monat.json": "8ed1bf248f404c17fac6086e1025c1d6db2c3e414e23d8e088dc4cf3282f9cb5",
+    "V1/parameter.json": "7974a932d6ec193bedda2cc507bb3cc416bea510bfad0a712af0a3db0e7ee322",
+    "basis.json": "bd701cf9e3b3bd75edddb5ed122ea59155bf92eaaaccbd039e606fe1accb2d76",
+    "betreuung.json": "153e31da4be01ad2fbce59eb31dea0fad6a375d05ef93357ff3f8d84ca206e57",
+    "quelle.json": "d21c83a943623932759bc591bfed4cb3d59f989e2cbad092b911f9ce9ecdd4e2"
+  },
+  "soll_cent_pro_stunde": 1780,
+  "stand": "2026-12-20",
+  "test": "B1, Handwerte, JSON, HTML und CSV",
+  "unveraendert": [
+    "basis.json",
+    "betreuung.json",
+    "quelle.json"
+  ],
+  "warnung": "Zurückgezogen. Fehler im Stundensatz mit Vorzeichenwechsel. Keine Freigabe.",
+  "zurueckgezogen": {
+    "basis_cent": 136000,
+    "delta_cent": 6880,
+    "fassung": "V1",
+    "status": "Nur Korrekturprobe. Gesperrt.",
+    "variante_cent": 142880
+  }
+}

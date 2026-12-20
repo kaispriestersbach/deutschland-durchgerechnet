@@ -1,0 +1,54 @@
+{
+  "fassung":"H3.1",
+  "stand":"2026-12-20",
+  "status":"Vorlage ohne Leitungsbeschluss",
+  "vorschlag":"Datierte Archivfassung",
+  "begruendung":"Die unabhängige Modellprüfung und die Prüfung an späteren Beobachtungen sind nicht nachgewiesen. Besetzung, Stellvertretung, Mittel und abschließende Lizenzprüfung fehlen. Keine verlässliche Aktualisierung zusagen.",
+  "beschluss":null,
+  "entscheidungsdatum":null,
+  "fachvotum":null,
+  "abweichende_voten":null,
+  "veroeffentlichung":null,
+  "freigabe":false,
+  "archiviert":false,
+  "voraussetzungen":{
+    "H1":{"issue":46,"nachweis":"Unabhängige Referenz und alternative Struktur je Ziel mit Abweichungsanalyse und zulässigem Umfang.","votum":null},
+    "H2":{"issue":47,"nachweis":"Datierte Prognose, ursprüngliche und revidierte Beobachtungen, Fehler, Vergleich und Unsicherheit pro Gruppe.","votum":null}
+  },
+  "optionen":{
+    "betrieb":"Erst nach H1 und H2 im jeweils belegten Umfang. Dauerhaftes Team, Rechte, Budget, Wiederherstellung, laufende Beobachtung und funktionierender Rückzug erforderlich.",
+    "forschung":"Nur für begrenzte Fragen mit benannter Institution, Laufzeit, sicheren Datenwegen, eigenem Budget und unabhängiger Kontrolle. Offene Aussagen bleiben gesperrt.",
+    "archiv":"Datierte, unveränderliche Momentaufnahme der prüfbaren Unterlagen nach Rechteprüfung. Ablaufhinweis, Prüfsummen, Warnungen und Kontaktweg erhalten. Keine automatische Fortschreibung."
+  },
+  "ressourcen":{
+    "institution":null,
+    "kontakt":null,
+    "archivort":null,
+    "personentage_intern":null,
+    "personentage_unabhaengig":null,
+    "betrieb_cent_jahr":null,
+    "archivierung_cent_einmalig":null,
+    "archivpflege_cent_jahr":null,
+    "finanzierung_bis":null,
+    "naechste_quellenpruefung":null,
+    "naechste_fassung":null,
+    "wiedervorlage":null,
+    "wiederherstellungsprobe":null,
+    "ablaufdatum":null
+  },
+  "rechte":{
+    "projekt":"Code, Dokumentation, Gestaltung und Demo. Lizenz und Rechtekette für den vorgesehenen Umfang durch L und Z prüfen.",
+    "software":"Abhängigkeiten und eingebettete Komponenten je Version einschließlich Lizenzhinweisen und Betriebsform durch T und Z prüfen.",
+    "quellen":"Wahlprogramme, Fachartikel und Studien. Fassungen und Fundstellen führen. Volltexte und fremde Grafiken nicht in den vorgeschlagenen Bestand übernehmen.",
+    "tabellen":"Amtliche Zahlen und Auszüge je Produkt, Lizenzstand, Herkunft, Bearbeitungsvermerk und Archivzweck durch Z prüfen.",
+    "zugang":"Mikrodaten, personenbezogene Protokolle und vertrauliche Verträge vom Weitergabebestand ausschließen. Zugriff und Aufbewahrung getrennt nachweisen."
+  },
+  "lizenzfreigabe":null,
+  "aussagen":{
+    "regeltest":"Künstliche Rechenbeispiele dienen der technischen Kontrolle. Empirische Wirkungen bleiben offen.",
+    "quellen":"Historische Fundstellen und Literaturbefunde nur im dokumentierten Kontext prüfen. Keine Parteizuschreibung von Modellannahmen.",
+    "empirisch":"Keine eigene nationale Hochrechnung, Wirkungsprognose, Modellgewichtung oder Rangliste.",
+    "betrieb":"Keine neue Ergebnisfreigabe, keine Zusicherung der Aktualität und kein Beschluss zur öffentlichen Bereitstellung."
+  },
+  "freigegebene_aussagen":[]
+}
