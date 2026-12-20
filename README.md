@@ -1,36 +1,67 @@
-# Deutschland durchgerechnet
+# ![Deutschland durchgerechnet](assets/titel.svg)
 
-Wie verändern politische Maßnahmen das Einkommen, die verfügbare Zeit und die Lebensqualität von Menschen in Deutschland?
+**Was kommt von einer Reform im Alltag an?** Wie viel Geld bleibt einer Familie am Monatsende? Wer gewinnt Zeit, wer gerät unter Druck?
 
-Das Projekt entwickelt einen wissenschaftlich überprüfbaren Szenariorechner. Der aktuelle Stand umfasst das Forschungskonzept, den Entwicklungsplan und eine erste Demo. Eine eigenständige bundesweite Simulation steht noch aus.
+Mit »Deutschland durchgerechnet« wollen wir einen öffentlichen Szenariorechner entwickeln. Er soll zeigen, wie politische Maßnahmen in Deutschland Einkommen, verfügbare Zeit und Lebensqualität verändern und wie sicher sich das jeweils sagen lässt.
 
-## Start mit Phase 0
+[**Konzept**](konzept/Konzept.md) · [**Demo**](#demo-zur-bundestagswahl-2025) · [**PDF (46 S.)**](konzept/Deutschland-durchgerechnet.pdf) · [**Mitforschen**](#mitforschen)
 
-[Die zwölf Forschungsaufträge](konzept/Phase-0.md) beginnen mit dem Forschungsauftrag, dem Modellinventar und der Datenprüfung. Das [Arbeitsregister mit Wirkungsdiagrammen und Prüfmatrix](forschung/README.md) enthält erste Hypothesen. Noch keine davon ist für eine kausale Prognose freigegeben.
+## 35 Stunden Kita. Reicht das?
 
-[Meilensteine auf GitHub](https://github.com/kaispriestersbach/deutschland-durchgerechnet/milestones) · [Offene Aufgaben](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues)
+In unserem Rechenbeispiel braucht eine Mutter von Montag bis Freitag jeweils von 8 bis 15 Uhr Betreuung für ihr Kind. Der Arbeitsweg ist schon eingerechnet. Zwei Kitas bieten ihr je 35 Stunden pro Woche an.
 
-Für die Grundlagen sind zwölf Wochen geplant. Der anschließende Pilot hat eine eigene Wochenzählung und dauert einschließlich unabhängiger Prüfung 17 Wochen. Der Horizont bis Monat 48 beschreibt einen möglichen Ausbau.
+![Öffnet die Kita von 7 bis 14 Uhr, passen 30 der 35 Wochenstunden zum Bedarf. Von 8 bis 15 Uhr passen alle 35.](assets/betreuung.svg)
 
-## Einstieg
+Die erste Kita öffnet schon um 7 Uhr. Das hilft der Mutter wenig, wenn sie erst um 15 Uhr am Tor sein kann. **Wer holt das Kind um 14 Uhr ab und überbrückt die fünf Stunden pro Woche?** Bei der zweiten Kita entfällt diese Frage.
 
-- [Forschungskonzept](konzept/Konzept.md) mit den ersten Rechenbeispielen zu Mindestlohn und Kinderbetreuung
-- [Entwicklungsplan](konzept/Entwicklungsplan.md) mit Arbeitspaketen, Prüfkriterien und Aufwandsschätzung
-- [Druckfassung](konzept/Deutschland-durchgerechnet.pdf) und [interaktive Lesefassung](konzept/Deutschland-durchgerechnet.html)
-- [Quellenverzeichnis](konzept/quellen.json)
+Die Lücke lässt sich auf die Minute berechnen. Ob die Mutter mehr arbeitet, eine Verwandte seltener einspringt oder die Familie weniger Stress hat, müssen wir gesondert untersuchen.
 
-## Demo lokal ausprobieren
+[Betreuungszeiten nachrechnen](konzept/Konzept.md#wann-hilft-ein-zusätzlicher-kitaplatz) · [Was bringt derselben Familie ein höherer Stundenlohn?](konzept/Konzept.md#was-kommt-vom-höheren-stundenlohn-an)
 
-Nach dem Klonen lässt sich [index.html](index.html) direkt im Browser öffnen. Die Demo zeigt Ergebnisse der [ZEW-Studie zur Bundestagswahl 2025](https://www.zew.de/publikationen/reformvorschlaege-der-parteien-zur-bundestagswahl-2025-finanzielle-auswirkungen) und ergänzt eigene Rechenvarianten. Der pauschale Ausgleich pro Kopf ist ein Gedankenexperiment.
+## Demo zur Bundestagswahl 2025
 
-Das [Originalgutachten](https://www.zew.de/fileadmin/FTP/gutachten/Bundestagswahlprogramme_ZEW_2025.pdf) ist beim ZEW abrufbar. Für den optionalen lokalen Link in der Demo die PDF unter `quellen/ZEW-2025.pdf` ablegen.
+Wie viel Geld bleibt einem Haushalt, wenn er sich auch an der Finanzierung einer Reform beteiligt? Die Demo vergleicht **sieben Reformpakete für fünf Haushaltstypen** anhand ausgewählter Ergebnisse der [ZEW-Studie zur Bundestagswahl 2025](https://www.zew.de/publikationen/reformvorschlaege-der-parteien-zur-bundestagswahl-2025-finanzielle-auswirkungen).
 
-## Lesefassungen neu erzeugen
+1. [Projekt als ZIP herunterladen](https://github.com/kaispriestersbach/deutschland-durchgerechnet/archive/refs/heads/main.zip), entpacken und `index.html` im Browser öffnen. Die Demo läuft offline.
+2. Einen Haushalt und das jährliche Bruttoeinkommen wählen. Bei **0 % Ausgleich** zeigt die Demo die direkten Haushaltseffekte aus der Studie.
+3. Den Regler auf **100 %** ziehen. Jetzt verteilt die Demo den staatlichen Saldo gleichmäßig auf alle Menschen, Kinder eingeschlossen. Bei welchen Paketen wechselt das Vorzeichen?
 
-Für die HTML-Fassung werden Python 3 und Pandoc benötigt. Der PDF-Export nutzt Node.js, das Paket Playwright und eine lokale Chrome-Installation. Beide Befehle im Projektstamm ausführen.
+Der Pro-Kopf-Ausgleich ist ein eigenes Gedankenexperiment. Er stammt weder aus der Studie noch aus den Wahlprogrammen. Die Beispiele erlauben keine Hochrechnung auf ganz Deutschland.
+
+## Stand der Forschung
+
+**Arbeitsfassung 0.2 · Phase 0** — Das Konzept, die Rechenbeispiele und die historische Demo liegen vor. Die eigene bundesweite Simulation steht noch aus. Für eine kausale Prognose ist bislang keine der Hypothesen freigegeben.
+
+| Etappe | Was wir prüfen wollen |
+| --- | --- |
+| [Grundlagen](konzept/Phase-0.md) · 12 Wochen | Welche Daten und Studien tragen die Aussagen zu Mindestlohn und Betreuung? |
+| [Pilot](konzept/Entwicklungsplan.md#die-ersten-sechs-pilotwochen) · 17 Wochen | Lassen sich die Ergebnisse für 24 Testhaushalte unabhängig nachrechnen? |
+| [Möglicher Ausbau](konzept/Entwicklungsplan.md) · bis Monat 48 | Für welche Bevölkerungsgruppen und Zeiträume halten die Modelle einer Überprüfung stand? |
+
+Die Zeitangaben sind Planwerte. Der Pilot beginnt nach der Freigabe der Grundlagen und schließt die unabhängige Prüfung ein.
+
+## Mitforschen
+
+Eine bessere Datenquelle, eine andere Erklärung oder ein Gegenbeispiel gefunden? Im [Arbeitsregister](forschung/README.md) stehen die vermuteten Zusammenhänge und die Tests, an denen sie scheitern können. Am hilfreichsten ist ein [Issue](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues) mit der betroffenen Aussage, einer Fundstelle und einem Vorschlag, wie sich der Einwand prüfen lässt.
+
+Zum Einstieg wollen wir [den Forschungsauftrag festlegen](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/31), [bestehende Modelle vergleichen](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/32) und [verfügbare Daten prüfen](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/33).
+
+[Alle zwölf Forschungsaufträge](https://github.com/kaispriestersbach/deutschland-durchgerechnet/milestone/8) · [Meilensteine](https://github.com/kaispriestersbach/deutschland-durchgerechnet/milestones) · [48 Quellen](konzept/quellen.json)
+
+<details>
+<summary><strong>Lokale Dateien, Prüfungen und PDF-Export</strong></summary>
+
+Im entpackten Projekt lassen sich beide HTML-Dateien direkt im Browser öffnen.
+
+- [index.html](index.html) enthält die Wahldemo. Für den optionalen lokalen Quellenlink das [Originalgutachten des ZEW](https://www.zew.de/fileadmin/FTP/gutachten/Bundestagswahlprogramme_ZEW_2025.pdf) unter `quellen/ZEW-2025.pdf` ablegen.
+- [konzept/Deutschland-durchgerechnet.html](konzept/Deutschland-durchgerechnet.html) enthält die interaktive Lesefassung. Auf den Seiten 5 und 6 lassen sich Arbeitsstunden und Kita-Öffnungszeiten verändern.
+
+Das Prüfskript kontrolliert die Verweise und die Konsistenz des [Registers](forschung/register.json) mit Python ab 3.9. Die HTML-Erzeugung braucht zusätzlich Pandoc, der PDF-Export Node.js, das Paket Playwright und eine lokale Chrome-Installation. Im Projektstamm ausführen, um die Unterlagen zu prüfen und beide Lesefassungen neu zu erzeugen.
 
 ```sh
 python3 forschung/pruefen.py
 python3 konzept/werkzeuge/bauen.py
 node konzept/werkzeuge/druck.cjs
 ```
+
+</details>

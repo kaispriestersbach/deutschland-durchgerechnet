@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="242" viewBox="0 0 1000 242" role="img" aria-labelledby="title description">
+  <title id="title">Welche Öffnungszeiten passen zum Bedarf von 8 bis 15 Uhr?</title>
+  <desc id="description">Montag bis Freitag. Bei Öffnung von 7 bis 14 Uhr passen sechs Stunden täglich und eine Stunde fehlt. Von 8 bis 15 Uhr sind alle sieben Stunden abgedeckt.</desc>
+  <defs>
+    <pattern id="missing" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <rect width="12" height="12" fill="#ffead6"/>
+      <path d="M1 0v12" stroke="#cd7948" stroke-width="4"/>
+    </pattern>
+  </defs>
+  <rect width="1000" height="242" fill="#f3f6f1"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="33" fill="#12363b">
+    <g text-anchor="middle" fill="#456367" font-size="31">
+      <text x="202" y="46">7</text><text x="298" y="46">8</text>
+      <text x="394" y="46">9</text><text x="490" y="46">10</text>
+      <text x="586" y="46">11</text><text x="682" y="46">12</text>
+      <text x="778" y="46">13</text><text x="874" y="46">14</text>
+      <text x="970" y="46">15</text>
+    </g>
+    <path d="M202 60v152m96 0V60m96 0v152m96 0V60m96 0v152m96 0V60m96 0v152m96 0V60m96 0v152" stroke="#bdcfcb" stroke-width="2"/>
+    <text x="25" y="46" font-weight="bold" font-size="30">Kita</text>
+    <text x="25" y="112">7–14 Uhr</text>
+    <text x="25" y="195">8–15 Uhr</text>
+    <path fill="#d9e3e1" d="M202 72h96v56h-96z"/>
+    <path fill="url(#missing)" stroke="#b65c2b" stroke-width="2" d="M875 73h94v54h-94z"/>
+    <path fill="#08675f" d="M298 72h576v56H298zM298 155h672v56H298z"/>
+    <g fill="#fff" text-anchor="middle" font-weight="bold">
+      <text x="586" y="112">30 von 35 Stunden passen</text>
+      <text x="634" y="195">35 von 35 Stunden passen</text>
+    </g>
+  </g>
+</svg>

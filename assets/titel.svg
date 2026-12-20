@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-labelledby="title desc">
+  <title id="title">Deutschland durchgerechnet</title>
+  <desc id="desc">Forschungsprojekt. Eine stilisierte Ansicht des Reichstags mit seiner gläsernen Kuppel vor der Abendsonne.</desc>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#90d5c1" stroke-opacity=".16"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop offset=".36" stop-color="#102e36"/>
+      <stop offset=".77" stop-color="#102e36" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="0" y2="1">
+      <stop stop-color="#c1efda"/>
+      <stop offset="1" stop-color="#4caa9a"/>
+    </linearGradient>
+    <pattern id="windows" width="32" height="61" patternUnits="userSpaceOnUse">
+      <path fill="#102e36" d="M9 10h14v38H9z"/>
+      <path fill="#609b90" d="M9 20h14v3H9zM5 5h22v3H5z"/>
+    </pattern>
+    <g id="column">
+      <path fill="#f3edda" d="M-15 0h30v6h-3v5h-2v81h3v6h3v5h-32v-5h3v-6h3V11h-2V6h-3z"/>
+      <path fill="#7bbbab" d="M3 11h7v81H3zM-12 6h24v2h-24zM-13 94h26v3h-26z"/>
+    </g>
+    <g id="tree">
+      <path fill="#17726b" d="M0 0C-55 0-44-99 0-99S55 0 0 0"/>
+      <path d="M0 37V-73M0-16l-20-20M0-34l17-17" stroke="#102e36" stroke-width="4" fill="none"/>
+    </g>
+  </defs>
+
+  <path fill="#102e36" d="M0 0h1200v380H0z"/>
+  <path fill="url(#grid)" d="M0 0h1200v380H0z"/>
+  <path fill="url(#fade)" d="M0 0h1200v380H0z"/>
+  <circle cx="1095" cy="127" r="95" fill="#ffb16b"/>
+  <path fill="#20605e" d="M624 380v-88h30v-55h38v20h26v-82h30v19h20v-61h61v97h285v-72h30v57h56v165z"/>
+  <path fill="#407f78" d="M658 380V250h542v130z"/>
+  <path fill="url(#windows)" d="M658 380V250h542v130z"/>
+  <path stroke="#94caba" stroke-width="6" d="M650 250h550M658 299h542M658 360h542"/>
+
+  <!-- Glasrippen und spiralförmige Rampe -->
+  <g transform="translate(949 183)" stroke="#123e42" fill="none" stroke-width="2.5">
+    <path d="M-117 0A117 117 0 0 1 117 0Z" fill="url(#glass)"/>
+    <path d="M-93 0A93 117 0 0 1 93 0M-53 0A53 117 0 0 1 53 0M0-117V0"/>
+    <path d="M-110-39h220M-96-67H96M-73-91H73M-115-16h230"/>
+    <path d="M-113-21Q0-34 95-67M-98-60Q0-66 70-93" stroke="#f8f3df" stroke-width="6"/>
+    <path d="M-117 0A117 117 0 0 1 117 0" stroke="#bce9d5" stroke-width="5"/>
+  </g>
+  <path d="M748 218v-42h402v42" fill="#8fc8b6"/>
+  <path fill="#102e36" d="M748 186h402v7H748zM777 246h344v134H777z"/>
+  <path fill="url(#windows)" d="M793 245h312v122H793z"/>
+  <path fill="#f3edda" d="M739 220l210-67 210 67v9H739z"/>
+  <path fill="#4a9789" d="M785 214l164-51 164 51z"/>
+  <path fill="#1e5e5b" d="M823 214l126-39 126 39z"/>
+  <path fill="#a3d4c2" d="M752 233h394v14H752z"/>
+  <g transform="translate(779 250)">
+    <use xlink:href="#column"/>
+    <use xlink:href="#column" x="68"/>
+    <use xlink:href="#column" x="136"/>
+    <use xlink:href="#column" x="204"/>
+    <use xlink:href="#column" x="272"/>
+    <use xlink:href="#column" x="340"/>
+  </g>
+  <path d="M756 357h386v6H756zM739 367h420v6H739zM723 377h452v3H723z" fill="#a3d4c2"/>
+  <use xlink:href="#tree" transform="translate(698 350) scale(1.17)"/>
+  <use xlink:href="#tree" transform="translate(642 374) scale(.62)"/>
+  <use xlink:href="#tree" transform="translate(1188 344) scale(1.36)"/>
+
+  <g transform="translate(58 58)">
+    <path fill="#8bd9bd" d="M0 14h8v14H0zM13 0h8v28h-8z"/>
+    <path fill="#ffb16b" d="M26 7h8v21h-8z"/>
+    <text x="54" y="23" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="21" letter-spacing="4" fill="#b9e8d5">FORSCHUNGSPROJEKT</text>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="86" letter-spacing="-3">
+    <text x="52" y="200" fill="#fcf7e9">Deutschland</text>
+    <text x="52" y="290" fill="#9ae2c8">durchgerechnet</text>
+  </g>
+</svg>
