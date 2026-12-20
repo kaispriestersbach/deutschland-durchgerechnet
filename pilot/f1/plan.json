@@ -1,0 +1,38 @@
+{
+  "fassung": "F1.1",
+  "stand": "2026-12-20",
+  "zweck": "Entwicklungsfall 2015",
+  "vorlauf": ["2012-11","2012-12","2013-01","2013-02","2013-03","2013-04","2013-05","2013-06","2013-07","2013-08","2013-09","2013-10"],
+  "b_kandidat": "2013-10",
+  "signal_spaetestens": "2013-11-27",
+  "placebo": "2013-04",
+  "rechtsschluss": "2014-12-31",
+  "t": "2015-01",
+  "ziel": "2016-01",
+  "grenze_cent": 850,
+  "vergleich_prozent_rechts_offen": {"nah":[100,110],"eng":[100,105],"fern":[110,120]},
+  "reichweite": {
+    "regel": "Allgemeine Untergrenze bei abgedeckter Arbeit in Deutschland",
+    "ausgenommen": "Belegte Ausnahme oder keine abhängige Tätigkeit",
+    "sonderpfad": "Abweichende verbindliche Branchenregel, Übergang oder zeitlich befristete Ausnahme",
+    "offen": "Reichweite oder Ausgangssatz ungeklärt"
+  },
+  "recht": "https://www.bgbl.de/xaver/bgbl/start.xav?start=%2F%2F%2A%5B%40attr_id%3D%2527bgbl114s1348.pdf%2527%5D&startbk=Bundesanzeiger_BGBl",
+  "signal": "https://www.bundestag.de/resource/blob/194886/696f36f795961df200fb27fb6803d83e/koalitionsvertrag-data.pdf#page=68",
+  "mikrodatenfassung": null,
+  "freigabe": false,
+  "empirisch": null,
+  "sperren": [
+    "E4 (#20) enthält nur technische Beispiele. Unabhängige Freigaben fehlen.",
+    "Kein bewilligter historischer Datenabzug mit dokumentiertem Verfügbarkeitsdatum und vollständigen Personen-, Job- und Monatsverläufen.",
+    "Frühere Vorwegnahme, Tarife und individuelle Ausnahmezeiten am Ausgangsstand nicht abschließend geklärt.",
+    "Keine belegte unbeeinflusste Gegenwelt. Vortrends, Selektion und Ausstrahlung empirisch offen.",
+    "P04-Präzision, P10-Toleranzen, unabhängige Regionen und Ausfallgrenzen fehlen.",
+    "Keine vergleichbare gemeinsame Messung von Lebenszufriedenheit, Stunden, Brutto und Druck. Kein Transfer aus Q25 oder Q26."
+  ],
+  "kunstfaelle": {
+    "N1":[790,"regel"], "N2":[810,"regel"], "N3":[870,"regel"], "N4":[910,"regel"], "N5":[970,"regel"],
+    "S1":[820,"regel"], "S2":[840,"regel"], "S3":[880,"regel"], "S4":[930,"regel"], "S5":[980,"regel"],
+    "N6":[810,"ausgenommen"], "N7":[820,"sonderpfad"], "S6":[null,"offen"]
+  }
+}
