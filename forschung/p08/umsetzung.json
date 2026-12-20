@@ -1,0 +1,104 @@
+{
+  "stand": "2026-12-20",
+  "historischer_stichtag": "2025-02-22",
+  "status": "Entwurf",
+  "quellen": {
+    "SPD": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf",
+    "UNION": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf",
+    "KOA": "https://www.cdu.de/app/uploads/2025/04/Koalitionsvertrag-%E2%80%93-barrierefreie-Version.pdf",
+    "V4": "https://www.recht.bund.de/bgbl/1/2023/321/regelungstext.pdf?__blob=publicationFile&v=2",
+    "V5": "https://www.gesetze-im-internet.de/milov5/BJNR10C0A0025.html",
+    "MILOG": "https://www.gesetze-im-internet.de/milog/BJNR134810014.html",
+    "SGB8": "https://www.gesetze-im-internet.de/sgb_8/BJNR111630990.html",
+    "KIQUTG": "https://www.gesetze-im-internet.de/kiqutg/BJNR269610018.html",
+    "SPD21": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/SPD-Zukunftsprogramm.pdf",
+    "KOA21": "https://www.bundesregierung.de/resource/blob/974430/1989762/4fe5f73596ec3ca1f41ff5a190ef1337/2021-12-08-koalitionsvertrag-data.pdf?download=1",
+    "BMAS": "https://www.bmas.de/DE/Service/Gesetze-und-Gesetzesvorhaben/mindestlohnerhoehungsgesetz.html",
+    "BT23": "https://www.bundestag.de/dokumente/textarchiv/2023/kw45-de-kindergrundsicherung-975454",
+    "BT25": "https://www.bundestag.de/dokumente/textarchiv/wahlperioden-20-1056264"
+  },
+  "faelle": {
+    "L1": {
+      "horizont_monate": 12,
+      "anker": "Vorgesehener erster vollständiger Wirkungsmonat",
+      "programm": [
+        {"quelle": "SPD", "seite": 23, "art": "Betragsziel", "cent_pro_stunde": 1500, "termin": "spätestens ab 2026"},
+        {"quelle": "UNION", "seite": 33, "art": "Verfahrensziel", "cent_pro_stunde": null, "termin": null}
+      ],
+      "rechtsstand": "V4 ab 01.01.2025 mit 1282 Cent. Historische MiLoG-Fassung für den konkreten Fall offen.",
+      "rechtsquellen": ["V4", "MILOG"],
+      "pruefstatus": "offen",
+      "offene_rechtsfragen": ["Ausnahmen und anrechenbare Lohnbestandteile", "Zustimmungsbedarf bei Gesetzesänderung"],
+      "instrument": "Verordnung zum Kommissionsvorschlag oder gesonderte gesetzliche Festsetzung",
+      "zustaendigkeit": "Kommission, Bundesregierung bzw. Gesetzgeber, Arbeitgeber und Zoll",
+      "zustimmung": "Verordnung nach § 11 MiLoG ohne Zustimmung des Bundesrates, Gesetz gesondert prüfen",
+      "finanzierung": "Lohnaufwand beim Arbeitgeber, öffentliche Mehrkosten und Kontrollbudget prüfen",
+      "personal": "Abrechnung, Prüfkräfte und Bearbeitungsdauer",
+      "zeitplan": ["Ankündigung", "Beschluss", "Verkündung", "Geltung", "Abrechnung", "Zahlung"],
+      "vollzugsnachweis": ["Zeitaufzeichnung", "Abrechnung", "Zahlung und Rückstände je Job"],
+      "beispiel": {"jahr": 2026, "basis_cent_pro_stunde": 1350, "stunden_pro_monat": 100, "angenommener_start": "2026-01-01"},
+      "varianten": {
+        "voll": {"art": "Annahme", "cent_pro_stunde": 1500, "monate_anspruch": 12, "monate_abgerechnet": 12, "mehrbrutto_cent_jahr": 180000, "rueckstand_cent": 0},
+        "verzoegert": {"art": "Annahme", "cent_pro_stunde": 1500, "monate_anspruch": 6, "monate_abgerechnet": 6, "mehrbrutto_cent_jahr": 90000, "rueckstand_cent": 0},
+        "begrenzt": {"art": "Annahme", "cent_pro_stunde": 1500, "monate_anspruch": 12, "monate_abgerechnet": 9, "mehrbrutto_cent_jahr": 135000, "rueckstand_cent": 45000},
+        "einigung": {"art": "Gegenprüfung", "quelle": "KOA", "seite": 20, "unterzeichnet": "2025-05-05", "inhalt": "Kommissionsverfahren, 15 Euro 2026 als erreichbar beschrieben", "cent_pro_stunde": null, "mehrbrutto_cent_jahr": null, "rueckstand_cent": null}
+      },
+      "spaeteres_recht": {"quelle": "V5", "ausgefertigt": "2025-11-05", "cent_pro_stunde_ab": {"2026-01-01": 1390, "2027-01-01": 1460}}
+    },
+    "K1": {
+      "horizont_monate": 6,
+      "anker": "Zugewiesener regionaler Start des Angebots",
+      "programm": [
+        {"quelle": "SPD", "seite": 15, "art": "Fachkräfte, längere Betreuung und weniger Schließzeiten", "fenster": null},
+        {"quelle": "UNION", "seite": 65, "art": "Sprach-Kitas", "fenster": null}
+      ],
+      "rechtsstand": "KiQuTG geändert am 21.11.2024. Historische SGB-VIII-Fassung und Landesrecht ungeprüft.",
+      "rechtsquellen": ["KIQUTG", "SGB8"],
+      "pruefstatus": "offen",
+      "offene_rechtsfragen": ["Lokale Zuständigkeit und Finanzierung", "Konkreter Stundenanspruch", "Anzeige oder Änderung der Erlaubnis"],
+      "instrument": "Bedarfsgerechte Zeitfenster in einer bestehenden Kita",
+      "zustaendigkeit": "Land, öffentlicher Jugendhilfeträger, Erlaubnisbehörde und Einrichtungsträger",
+      "zustimmung": "Landesregelung, Bewilligung und Betriebserlaubnis örtlich prüfen",
+      "finanzierung": "Standortbudget und Auszahlungen für Räume und laufende Schichten getrennt nachweisen",
+      "personal": "Qualifikation, Dienstplan, Ausfallreserve, Abgänge im Nachbarort",
+      "zeitplan": ["Bedarf", "Finanzierung", "Schichtbesetzung", "Angebot", "Annahme", "Öffnung", "Nutzung"],
+      "vollzugsnachweis": ["Zuteilung", "Öffnungsprotokoll mit Ausfällen und Ersatz", "Anwesenheit separat"],
+      "beispiel": {"einheit": "Minuten seit Mitternacht, Montag bis Freitag", "bedarf": [480, 900], "bisher": [420, 840], "luecke_bisher": 300},
+      "varianten": {
+        "voll": {"art": "Annahme", "fenster": [[480,900],[480,900],[480,900],[480,900],[480,900]], "luecke_minuten": 0, "delta_minuten": -300},
+        "verzoegert": {"art": "Annahme", "fenster": [[420,840],[420,840],[420,840],[420,840],[420,840]], "luecke_minuten": 300, "delta_minuten": 0},
+        "begrenzt": {"art": "Annahme", "fenster": [[480,900],[480,900],[480,900],[420,840],[420,840]], "luecke_minuten": 120, "delta_minuten": -180},
+        "einigung": {"art": "Gegenprüfung", "quelle": "KOA", "seite": 100, "unterzeichnet": "2025-05-05", "inhalt": "Sprach- und Startchancen-Kitas, Fachkräfte und Investitionen", "fenster": null, "luecke_minuten": null, "delta_minuten": null}
+      }
+    }
+  },
+  "historischer_test": {
+    "wahlperiode": 20,
+    "beginn": "2021-10-26",
+    "ende": "2025-03-25",
+    "auswahl": "Zwei bekannte Kontrastfälle, keine repräsentative Stichprobe",
+    "faelle": [
+      {
+        "id": "Lohnuntergrenze",
+        "zusage": "Mindestens zwölf Euro",
+        "einigung": "Einmalige Anpassung auf zwölf Euro",
+        "rechtsakt": "in Kraft",
+        "geltung_ab": "2022-10-01",
+        "mittelabfluss": "Öffentliche Zusatzkosten offen",
+        "vollzug": "Tatsächliche Zahlung je Job offen",
+        "quellen": ["SPD21", "KOA21", "BMAS"]
+      },
+      {
+        "id": "Kindergrundsicherung",
+        "zusage": "Geldleistung als Teil eines umfassenderen Konzepts",
+        "einigung": "Bestehende Leistungen bündeln",
+        "rechtsakt": "gescheitert",
+        "geltung_ab": null,
+        "grund": "Keine Einigung zur Finanzierung laut Bundestagsrückblick vom 26.03.2025",
+        "mittelabfluss": "Vorbereitungsaufwand offen",
+        "vollzug": "Auszahlung der neuen gebündelten Leistung entfällt",
+        "quellen": ["SPD21", "KOA21", "BT23", "BT25"]
+      }
+    ]
+  }
+}
