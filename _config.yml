@@ -2,6 +2,7 @@
 exclude:
   - README.md
   - forschung/
+  - pilot/
   - konzept/werkzeuge/
   - konzept/*.md
   - konzept/*.pdf
