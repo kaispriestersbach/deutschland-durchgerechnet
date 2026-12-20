@@ -1,0 +1,927 @@
+{
+  "fassung": "B2.1",
+  "erstellt": "2026-12-20",
+  "modell": "gettsim 1.4.0 / ttsim-backend 1.4.0 / numpy",
+  "unabhaengige_fachpruefung": false,
+  "pilotfreigabe": false,
+  "nettofreigabe": false,
+  "euromod_lauf": false,
+  "gruppen": [
+    {
+      "regel": "Mini",
+      "rechtsdatum": "2024-07-01",
+      "wissensgrenze": "2024-07-01",
+      "grenze": "538 EUR",
+      "eingabeeinheit": "Brutto EUR/Monat",
+      "ausgabeeinheit": "ja/nein",
+      "entscheidung": "Nur Testpunkte bestätigt",
+      "nettofreigabe": false,
+      "faelle": [
+        {
+          "eingabe": "537.99",
+          "soll": true,
+          "ist": true,
+          "abweichung": false,
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "538",
+          "soll": true,
+          "ist": true,
+          "abweichung": false,
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "538.01",
+          "soll": false,
+          "ist": false,
+          "abweichung": false,
+          "entscheidung": "Punkt bestätigt"
+        }
+      ]
+    },
+    {
+      "regel": "Mini",
+      "rechtsdatum": "2025-02-22",
+      "wissensgrenze": "2025-02-22",
+      "grenze": "556 EUR",
+      "eingabeeinheit": "Brutto EUR/Monat",
+      "ausgabeeinheit": "ja/nein",
+      "entscheidung": "Nur Testpunkte bestätigt",
+      "nettofreigabe": false,
+      "faelle": [
+        {
+          "eingabe": "555.99",
+          "soll": true,
+          "ist": true,
+          "abweichung": false,
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "556",
+          "soll": true,
+          "ist": true,
+          "abweichung": false,
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "556.01",
+          "soll": false,
+          "ist": false,
+          "abweichung": false,
+          "entscheidung": "Punkt bestätigt"
+        }
+      ]
+    },
+    {
+      "regel": "Midi",
+      "rechtsdatum": "2025-02-22",
+      "wissensgrenze": "2025-02-22",
+      "grenze": "über 556 bis 2000 EUR",
+      "eingabeeinheit": "Brutto EUR/Monat",
+      "ausgabeeinheit": "ja/nein",
+      "entscheidung": "Nur Testpunkte bestätigt",
+      "nettofreigabe": false,
+      "faelle": [
+        {
+          "eingabe": "555.99",
+          "soll": false,
+          "ist": false,
+          "abweichung": false,
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "556",
+          "soll": false,
+          "ist": false,
+          "abweichung": false,
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "556.01",
+          "soll": true,
+          "ist": true,
+          "abweichung": false,
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "1999.99",
+          "soll": true,
+          "ist": true,
+          "abweichung": false,
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "2000",
+          "soll": true,
+          "ist": true,
+          "abweichung": false,
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "2000.01",
+          "soll": false,
+          "ist": false,
+          "abweichung": false,
+          "entscheidung": "Punkt bestätigt"
+        }
+      ]
+    },
+    {
+      "regel": "RV",
+      "rechtsdatum": "2025-02-22",
+      "wissensgrenze": "2025-02-22",
+      "grenze": "175 EUR Mindestbasis",
+      "eingabeeinheit": "Brutto EUR/Monat",
+      "ausgabeeinheit": "EUR/Monat",
+      "entscheidung": "Nur Test mit Cent-Rundung",
+      "nettofreigabe": false,
+      "faelle": [
+        {
+          "eingabe": "174",
+          "soll": "6.45",
+          "ist": 6.449999999999999,
+          "vergleichswert": "6.45",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "175",
+          "soll": "6.30",
+          "ist": 6.299999999999997,
+          "vergleichswert": "6.30",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "176",
+          "soll": "6.34",
+          "ist": 6.3359999999999985,
+          "vergleichswert": "6.34",
+          "abweichung": "0.00",
+          "entscheidung": "Nur nach Cent-Rundung"
+        },
+        {
+          "eingabe": "556",
+          "soll": "20.02",
+          "ist": 20.016000000000005,
+          "vergleichswert": "20.02",
+          "abweichung": "0.00",
+          "entscheidung": "Nur nach Cent-Rundung"
+        }
+      ]
+    },
+    {
+      "regel": "RV",
+      "rechtsdatum": "2025-02-22",
+      "wissensgrenze": "2025-02-22",
+      "grenze": "Übergangsbereich",
+      "eingabeeinheit": "Brutto EUR/Monat",
+      "ausgabeeinheit": "EUR/Monat",
+      "entscheidung": "Gesperrt wegen Abweichung",
+      "nettofreigabe": false,
+      "faelle": [
+        {
+          "eingabe": "556.01",
+          "soll": "0.00",
+          "ist": 0.0012880886426581083,
+          "vergleichswert": "0.00",
+          "abweichung": "0.00",
+          "entscheidung": "Nur nach Cent-Rundung"
+        },
+        {
+          "eingabe": "1349.15",
+          "soll": "102.17",
+          "ist": 102.16475069252078,
+          "vergleichswert": "102.16",
+          "abweichung": "-0.01",
+          "entscheidung": "Abweichung"
+        },
+        {
+          "eingabe": "1350",
+          "soll": "102.27",
+          "ist": 102.27423822714682,
+          "vergleichswert": "102.27",
+          "abweichung": "0.00",
+          "entscheidung": "Nur nach Cent-Rundung"
+        },
+        {
+          "eingabe": "1350.55",
+          "soll": "102.34",
+          "ist": 102.34508310249308,
+          "vergleichswert": "102.35",
+          "abweichung": "0.01",
+          "entscheidung": "Abweichung"
+        },
+        {
+          "eingabe": "1500",
+          "soll": "121.60",
+          "ist": 121.59556786703602,
+          "vergleichswert": "121.60",
+          "abweichung": "0.00",
+          "entscheidung": "Nur nach Cent-Rundung"
+        },
+        {
+          "eingabe": "1999.99",
+          "soll": "186.00",
+          "ist": 185.99871191135736,
+          "vergleichswert": "186.00",
+          "abweichung": "0.00",
+          "entscheidung": "Nur nach Cent-Rundung"
+        },
+        {
+          "eingabe": "2000",
+          "soll": "186.00",
+          "ist": 186.00000000000003,
+          "vergleichswert": "186.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        }
+      ]
+    },
+    {
+      "regel": "RV",
+      "rechtsdatum": "2025-02-22",
+      "wissensgrenze": "2025-02-22",
+      "grenze": "Regulär bis 8050 EUR",
+      "eingabeeinheit": "Brutto EUR/Monat",
+      "ausgabeeinheit": "EUR/Monat",
+      "entscheidung": "Nur Test mit Cent-Rundung",
+      "nettofreigabe": false,
+      "faelle": [
+        {
+          "eingabe": "2000.01",
+          "soll": "186.00",
+          "ist": 186.00093,
+          "vergleichswert": "186.00",
+          "abweichung": "0.00",
+          "entscheidung": "Nur nach Cent-Rundung"
+        },
+        {
+          "eingabe": "3200",
+          "soll": "297.60",
+          "ist": 297.6,
+          "vergleichswert": "297.60",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "8049.50",
+          "soll": "748.60",
+          "ist": 748.6034999999999,
+          "vergleichswert": "748.60",
+          "abweichung": "0.00",
+          "entscheidung": "Nur nach Cent-Rundung"
+        },
+        {
+          "eingabe": "8050",
+          "soll": "748.65",
+          "ist": 748.65,
+          "vergleichswert": "748.65",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "8050.50",
+          "soll": "748.65",
+          "ist": 748.65,
+          "vergleichswert": "748.65",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        }
+      ]
+    },
+    {
+      "regel": "AV",
+      "rechtsdatum": "2025-02-22",
+      "wissensgrenze": "2025-02-22",
+      "grenze": "Regulär bis 8050 EUR",
+      "eingabeeinheit": "Brutto EUR/Monat",
+      "ausgabeeinheit": "EUR/Monat",
+      "entscheidung": "Nur Test mit Cent-Rundung",
+      "nettofreigabe": false,
+      "faelle": [
+        {
+          "eingabe": "2000.01",
+          "soll": "26.00",
+          "ist": 26.00013,
+          "vergleichswert": "26.00",
+          "abweichung": "0.00",
+          "entscheidung": "Nur nach Cent-Rundung"
+        },
+        {
+          "eingabe": "3200",
+          "soll": "41.60",
+          "ist": 41.6,
+          "vergleichswert": "41.60",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "8049.50",
+          "soll": "104.64",
+          "ist": 104.64349999999999,
+          "vergleichswert": "104.64",
+          "abweichung": "0.00",
+          "entscheidung": "Nur nach Cent-Rundung"
+        },
+        {
+          "eingabe": "8050",
+          "soll": "104.65",
+          "ist": 104.64999999999999,
+          "vergleichswert": "104.65",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "8050.50",
+          "soll": "104.65",
+          "ist": 104.64999999999999,
+          "vergleichswert": "104.65",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        }
+      ]
+    },
+    {
+      "regel": "KV",
+      "rechtsdatum": "2025-02-22",
+      "wissensgrenze": "2025-02-22",
+      "grenze": "Regulär bis 5512,50 EUR",
+      "eingabeeinheit": "Brutto EUR/Monat",
+      "ausgabeeinheit": "EUR/Monat",
+      "entscheidung": "Nur Test mit Cent-Rundung",
+      "nettofreigabe": false,
+      "faelle": [
+        {
+          "eingabe": "3200",
+          "soll": "273.60",
+          "ist": 273.59999999999997,
+          "vergleichswert": "273.60",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "5511.50",
+          "soll": "471.23",
+          "ist": 471.23324999999994,
+          "vergleichswert": "471.23",
+          "abweichung": "0.00",
+          "entscheidung": "Nur nach Cent-Rundung"
+        },
+        {
+          "eingabe": "5512.49",
+          "soll": "471.32",
+          "ist": 471.31789499999996,
+          "vergleichswert": "471.32",
+          "abweichung": "0.00",
+          "entscheidung": "Nur nach Cent-Rundung"
+        },
+        {
+          "eingabe": "5512.50",
+          "soll": "471.32",
+          "ist": 471.31874999999997,
+          "vergleichswert": "471.32",
+          "abweichung": "0.00",
+          "entscheidung": "Nur nach Cent-Rundung"
+        },
+        {
+          "eingabe": "5512.51",
+          "soll": "471.32",
+          "ist": 471.31874999999997,
+          "vergleichswert": "471.32",
+          "abweichung": "0.00",
+          "entscheidung": "Nur nach Cent-Rundung"
+        },
+        {
+          "eingabe": "5513.50",
+          "soll": "471.32",
+          "ist": 471.31874999999997,
+          "vergleichswert": "471.32",
+          "abweichung": "0.00",
+          "entscheidung": "Nur nach Cent-Rundung"
+        }
+      ]
+    },
+    {
+      "regel": "PV",
+      "rechtsdatum": "2025-02-22",
+      "wissensgrenze": "2025-02-22",
+      "grenze": "Kinderzahl bei 3200 EUR",
+      "eingabeeinheit": "Kinder unter 25",
+      "ausgabeeinheit": "EUR/Monat",
+      "entscheidung": "Nur Testpunkte bestätigt",
+      "nettofreigabe": false,
+      "faelle": [
+        {
+          "eingabe": "0",
+          "soll": "76.80",
+          "ist": 76.8,
+          "vergleichswert": "76.80",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "1",
+          "soll": "57.60",
+          "ist": 57.599999999999994,
+          "vergleichswert": "57.60",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "2",
+          "soll": "49.60",
+          "ist": 49.599999999999994,
+          "vergleichswert": "49.60",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "4",
+          "soll": "33.60",
+          "ist": 33.599999999999994,
+          "vergleichswert": "33.60",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "5",
+          "soll": "25.60",
+          "ist": 25.599999999999994,
+          "vergleichswert": "25.60",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "6",
+          "soll": "25.60",
+          "ist": 25.599999999999994,
+          "vergleichswert": "25.60",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        }
+      ]
+    },
+    {
+      "regel": "ESt",
+      "rechtsdatum": "2024-07-01",
+      "wissensgrenze": "2024-07-01",
+      "grenze": "Ursprünglich 11604 EUR",
+      "eingabeeinheit": "zvE EUR/Jahr",
+      "ausgabeeinheit": "EUR/Jahr",
+      "entscheidung": "Gesperrt wegen Abweichung",
+      "nettofreigabe": false,
+      "faelle": [
+        {
+          "eingabe": "11784",
+          "soll": "25.00",
+          "ist": 0.0,
+          "vergleichswert": "0.00",
+          "abweichung": "-25.00",
+          "entscheidung": "Abweichung"
+        },
+        {
+          "eingabe": "15000",
+          "soll": "581.00",
+          "ist": 548.0,
+          "vergleichswert": "548.00",
+          "abweichung": "-33.00",
+          "entscheidung": "Abweichung"
+        }
+      ]
+    },
+    {
+      "regel": "ESt",
+      "rechtsdatum": "2024-07-01",
+      "wissensgrenze": "2025-02-22",
+      "grenze": "Rückwirkend 11784 EUR",
+      "eingabeeinheit": "zvE EUR/Jahr",
+      "ausgabeeinheit": "EUR/Jahr",
+      "entscheidung": "Nur Testpunkte bestätigt",
+      "nettofreigabe": false,
+      "faelle": [
+        {
+          "eingabe": "11784",
+          "soll": "0.00",
+          "ist": 0.0,
+          "vergleichswert": "0.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "15000",
+          "soll": "548.00",
+          "ist": 548.0,
+          "vergleichswert": "548.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        }
+      ]
+    },
+    {
+      "regel": "ESt",
+      "rechtsdatum": "2025-02-22",
+      "wissensgrenze": "2025-02-22",
+      "grenze": "12096 und 17443 EUR",
+      "eingabeeinheit": "zvE EUR/Jahr",
+      "ausgabeeinheit": "EUR/Jahr",
+      "entscheidung": "Nur Testpunkte bestätigt",
+      "nettofreigabe": false,
+      "faelle": [
+        {
+          "eingabe": "12095",
+          "soll": "0.00",
+          "ist": 0.0,
+          "vergleichswert": "0.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "12096",
+          "soll": "0.00",
+          "ist": 0.0,
+          "vergleichswert": "0.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "12097",
+          "soll": "0.00",
+          "ist": 0.0,
+          "vergleichswert": "0.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "12103",
+          "soll": "0.00",
+          "ist": 0.0,
+          "vergleichswert": "0.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "12104",
+          "soll": "1.00",
+          "ist": 1.0,
+          "vergleichswert": "1.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "15000",
+          "soll": "485.00",
+          "ist": 485.0,
+          "vergleichswert": "485.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "17442",
+          "soll": "1014.00",
+          "ist": 1014.0,
+          "vergleichswert": "1014.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "17443",
+          "soll": "1015.00",
+          "ist": 1015.0,
+          "vergleichswert": "1015.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "17444",
+          "soll": "1015.00",
+          "ist": 1015.0,
+          "vergleichswert": "1015.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        }
+      ]
+    },
+    {
+      "regel": "KG",
+      "rechtsdatum": "2024-07-01",
+      "wissensgrenze": "2024-07-01",
+      "grenze": "250 EUR je Kind",
+      "eingabeeinheit": "Ansprüche",
+      "ausgabeeinheit": "EUR/Monat",
+      "entscheidung": "Nur Testpunkte bestätigt",
+      "nettofreigabe": false,
+      "faelle": [
+        {
+          "eingabe": "0",
+          "soll": "0.00",
+          "ist": 0,
+          "vergleichswert": "0.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "1",
+          "soll": "250.00",
+          "ist": 250,
+          "vergleichswert": "250.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "2",
+          "soll": "500.00",
+          "ist": 500,
+          "vergleichswert": "500.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        }
+      ]
+    },
+    {
+      "regel": "KG",
+      "rechtsdatum": "2025-02-22",
+      "wissensgrenze": "2025-02-22",
+      "grenze": "255 EUR je Kind",
+      "eingabeeinheit": "Ansprüche",
+      "ausgabeeinheit": "EUR/Monat",
+      "entscheidung": "Nur Testpunkte bestätigt",
+      "nettofreigabe": false,
+      "faelle": [
+        {
+          "eingabe": "0",
+          "soll": "0.00",
+          "ist": 0,
+          "vergleichswert": "0.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "1",
+          "soll": "255.00",
+          "ist": 255,
+          "vergleichswert": "255.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "2",
+          "soll": "510.00",
+          "ist": 510,
+          "vergleichswert": "510.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        }
+      ]
+    },
+    {
+      "regel": "BG",
+      "rechtsdatum": "2023-06-30",
+      "wissensgrenze": "2023-06-30",
+      "grenze": "Bis 1000 EUR vor Wechsel",
+      "eingabeeinheit": "Brutto EUR/Monat",
+      "ausgabeeinheit": "EUR/Monat",
+      "entscheidung": "Nur Testpunkte bestätigt",
+      "nettofreigabe": false,
+      "faelle": [
+        {
+          "eingabe": "520",
+          "soll": "184.00",
+          "ist": 184.0,
+          "vergleichswert": "184.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "1000",
+          "soll": "280.00",
+          "ist": 280.0,
+          "vergleichswert": "280.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        }
+      ]
+    },
+    {
+      "regel": "BG",
+      "rechtsdatum": "2023-07-01",
+      "wissensgrenze": "2023-07-01",
+      "grenze": "Ab Juli neue Stufe",
+      "eingabeeinheit": "Brutto EUR/Monat",
+      "ausgabeeinheit": "EUR/Monat",
+      "entscheidung": "Nur Testpunkte bestätigt",
+      "nettofreigabe": false,
+      "faelle": [
+        {
+          "eingabe": "520",
+          "soll": "184.00",
+          "ist": 184.0,
+          "vergleichswert": "184.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "1000",
+          "soll": "328.00",
+          "ist": 328.0,
+          "vergleichswert": "328.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        }
+      ]
+    },
+    {
+      "regel": "BG",
+      "rechtsdatum": "2025-02-22",
+      "wissensgrenze": "2025-02-22",
+      "grenze": "100, 520, 1000 und 1200 EUR",
+      "eingabeeinheit": "Brutto EUR/Monat",
+      "ausgabeeinheit": "EUR/Monat",
+      "entscheidung": "Nur Testpunkte bestätigt",
+      "nettofreigabe": false,
+      "faelle": [
+        {
+          "eingabe": "99",
+          "soll": "99.00",
+          "ist": 99.0,
+          "vergleichswert": "99.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "100",
+          "soll": "100.00",
+          "ist": 100.0,
+          "vergleichswert": "100.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "101",
+          "soll": "100.20",
+          "ist": 100.2,
+          "vergleichswert": "100.20",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "519",
+          "soll": "183.80",
+          "ist": 183.8,
+          "vergleichswert": "183.80",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "520",
+          "soll": "184.00",
+          "ist": 184.0,
+          "vergleichswert": "184.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "521",
+          "soll": "184.30",
+          "ist": 184.3,
+          "vergleichswert": "184.30",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "999",
+          "soll": "327.70",
+          "ist": 327.7,
+          "vergleichswert": "327.70",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "1000",
+          "soll": "328.00",
+          "ist": 328.0,
+          "vergleichswert": "328.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "1001",
+          "soll": "328.10",
+          "ist": 328.1,
+          "vergleichswert": "328.10",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "1199",
+          "soll": "347.90",
+          "ist": 347.9,
+          "vergleichswert": "347.90",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "1200",
+          "soll": "348.00",
+          "ist": 348.0,
+          "vergleichswert": "348.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "1201",
+          "soll": "348.00",
+          "ist": 348.0,
+          "vergleichswert": "348.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "1350",
+          "soll": "348.00",
+          "ist": 348.0,
+          "vergleichswert": "348.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "1500",
+          "soll": "348.00",
+          "ist": 348.0,
+          "vergleichswert": "348.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        }
+      ]
+    },
+    {
+      "regel": "WG",
+      "rechtsdatum": "2025-02-22",
+      "wissensgrenze": "2025-02-22",
+      "grenze": "Y ab 396 EUR, M = 500 EUR",
+      "eingabeeinheit": "Y EUR/Monat",
+      "ausgabeeinheit": "EUR/Monat",
+      "entscheidung": "Nur Testpunkte bestätigt",
+      "nettofreigabe": false,
+      "faelle": [
+        {
+          "eingabe": "396",
+          "soll": "440.00",
+          "ist": 440.0,
+          "vergleichswert": "440.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "397",
+          "soll": "440.00",
+          "ist": 440.0,
+          "vergleichswert": "440.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "604",
+          "soll": "363.00",
+          "ist": 363.0,
+          "vergleichswert": "363.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "734",
+          "soll": "314.00",
+          "ist": 314.0,
+          "vergleichswert": "314.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "900",
+          "soll": "247.00",
+          "ist": 247.0,
+          "vergleichswert": "247.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "997",
+          "soll": "207.00",
+          "ist": 207.0,
+          "vergleichswert": "207.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        },
+        {
+          "eingabe": "1204",
+          "soll": "120.00",
+          "ist": 120.0,
+          "vergleichswert": "120.00",
+          "abweichung": "0.00",
+          "entscheidung": "Punkt bestätigt"
+        }
+      ]
+    }
+  ]
+}
