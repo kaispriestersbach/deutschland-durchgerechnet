@@ -1,0 +1,61 @@
+const {chromium}=require('../c3/node_modules/playwright-core')
+const assert=require('node:assert/strict')
+const path=require('node:path')
+const {pathToFileURL}=require('node:url')
+const daten=require('../a2/register.json')
+const ziel=name=>path.resolve(__dirname,'../c3/build',name)
+const urls=daten.felder.flatMap(f=>f.fundstellen.map(s=>new URL(daten.programme[f.programm].url+'#page='+s.seite).href)).sort()
+async function pruefen(){
+ const browser=await chromium.launch({channel:process.env.CHROME_CHANNEL||'chrome',headless:true})
+ try{
+  const page=await browser.newPage({offline:true})
+  const fehler=[]
+  page.on('pageerror',e=>fehler.push(String(e)))
+  page.on('request',r=>{if(!r.url().startsWith('file:'))fehler.push(r.url())})
+  await page.goto(pathToFileURL(path.resolve(__dirname,'programme.html')).href)
+  const felder=page.locator('article:visible')
+  assert.equal(await felder.count(),21)
+  assert.deepEqual(await page.locator('article a[target]').evaluateAll(links=>links.map(a=>a.href).sort()),urls)
+  await page.addScriptTag({path:require.resolve('../c3/node_modules/axe-core/axe.min.js')})
+  const check=async width=>{
+   const bad=await page.evaluate(()=>[...document.querySelectorAll('body, select, article, .teil, .controls')].filter(e=>e.scrollWidth>e.clientWidth+1).map(e=>[e.tagName,e.id,e.clientWidth,e.scrollWidth]))
+   assert.deepEqual(bad,[],'Überbreite '+width+' '+JSON.stringify(bad))
+   const probs=await page.evaluate(async()=> (await window.axe.run({runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa']}})).violations.map(v=>[v.id,v.nodes[0].target]))
+   assert.deepEqual(probs,[])
+  }
+  assert.deepEqual(fehler,[])
+  await page.locator('#thema').focus()
+  await page.keyboard.press('f')
+  assert.equal(await felder.count(),7)
+  await page.keyboard.press('Tab')
+  await page.keyboard.press('s')
+  assert.equal(await felder.count(),1)
+  await page.locator('#reset').click()
+  for(const f of daten.felder){
+   await page.selectOption('#thema',f.thema)
+   await page.selectOption('#programm',f.programm)
+   assert.equal(await felder.count(),1)
+   assert.equal(await felder.getAttribute('aria-labelledby'),'titel-'+f.id)
+  }
+  await page.locator('#reset').click()
+  await page.locator('#mehr').click()
+  assert.equal(await page.locator('article details[open]').count(),42)
+  await page.evaluate(()=>window.scrollTo(0,0))
+  for(const width of [320,390,768,1280]){
+   await page.setViewportSize({width,height:980})
+   await check(width)
+   if(width===1280||width===320)await page.screenshot({path:ziel('programm-'+width+'.png')})
+  }
+  await page.locator('#weniger').click()
+  await page.selectOption('#programm','spd')
+  assert.equal(await felder.count(),3)
+  await page.pdf({path:ziel('programm-auswahl.pdf'),preferCSSPageSize:true,printBackground:true})
+  assert.equal(await page.locator('article details[open]').count(),0)
+  await page.locator('#reset').click()
+  assert.equal(await felder.count(),21)
+  await page.pdf({path:ziel('programme.pdf'),preferCSSPageSize:true,printBackground:true})
+  assert.deepEqual(fehler,[])
+  console.log('21 Felder, 49 Anker, vier Breiten, Tastatur, Druck und axe bestanden')
+ }finally{await browser.close()}
+}
+pruefen().catch(e=>{console.error(e);process.exitCode=1})

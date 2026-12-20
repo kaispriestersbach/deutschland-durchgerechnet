@@ -30,6 +30,9 @@ Die [Entscheidung über den Pilotversuch](../forschung/p12/README.md) steht aus.
 | [F2 · Wohngeld 2023](f2/README.md) | Anspruch, Zahlung und [Fortschreibung für alle Länder](wohnvergleich.md) | Trennung von Reform, Vollzug und parallelen Einflüssen |
 | [F3 · Kitazugang](f3/README.md) | Stichtag, tatsächliche Nutzung und Grenzen der Übertragung | Replikation mit Individualdaten |
 | [F6 · Mindestlohn 2022](f6/README.md) | Stufen, Vergleichsgruppen und [Zusammenhang der Lohnmaße](logwerte.md) | Unabhängig identifizierte empirische Effekte |
+| [F4 · Programmfelder](f4/README.md) | [Lokale Quellenansicht](programmvergleich/README.md) für sieben Programme und drei Fragen | Unabhängige Auslegung und tatsächliche Umsetzung |
+| [F5 · Externe Replikation](f5/README.md) | Übergabe, Quellenkorrektur und künftiger Vorhersagetest | Prüfteam, Prognosedaten und Freigabe |
+| [G1 · Bevölkerung](g1/README.md) | Kohortenbilanz bis 2035 und 2045 mit Wanderungsvarianten | Empirische Basis und Validierung |
 
 **Direkt ausprobieren.** [Lohn und Kita im Vergleich](c3/vergleich.html) herunterladen und lokal öffnen. Wähle für Kita A einen geschlossenen Mittwoch. Wie viele zusätzliche Stunden müsste die Verwandte gegenüber der bisherigen Betreuung übernehmen? Die Ansicht enthält die Antwort und den genauen Rechenweg.
 
