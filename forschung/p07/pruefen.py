@@ -4,6 +4,13 @@ import argparse
 import json
 from pathlib import Path
 
+if __package__:
+    from .planung import STUFEN, beispiel
+    from .diagnose import diagnose
+else:
+    from planung import STUFEN, beispiel
+    from diagnose import diagnose
+
 
 HIER = Path(__file__).resolve().parent
 REIHEN = {"L": 4, "K": 10, "S": 7, "R": 7, "Z": 8, "A": 4,
@@ -40,6 +47,9 @@ def pruefe(katalog, register, p03, p04):
     for profil in ("Beleg", "Zeit", "Item", "Skala"):
         textfelder(katalog["pruefprofile"].get(profil, {}), "gruppe sprache modus ausfall", profil)
 
+    fordere({x["id"] for x in blaetter if x["planung"] == "Verteilung"} == STUFEN.keys(),
+            "Klassierung und Katalog müssen dieselben Verteilungen abdecken")
+
     for x in blaetter:
         key = x["id"]
         textfelder(x, "name bereich profil grundgesamtheit nenner zeitraum messwert formel "
@@ -74,11 +84,14 @@ def main():
     p03 = lade("../p03/katalog.json")
     pruefe(katalog, lade("../register.json"), p03, lade("../p04/versionen.json"))
     blaetter = katalog["messblaetter"]
+    proben = {x["id"]: beispiel(x) for x in blaetter}
+    diagnose(lade("beispiel.json"))
     if args.indikator:
         x = next((b for b in blaetter if b["id"] == args.indikator), None)
         if not x:
             parser.error("Unbekannte Kennung")
         bericht = dict(x, pruefung=katalog["pruefprofile"][x["profil"]],
+                       kuenstliche_rechenprobe=proben[x["id"]],
                        ausfallregel={k: katalog["ausfallcodes"][k] for k in ("A", x["ausfall"])},
                        fallzahlregel=katalog["fallzahlregeln"][x["planung"]],
                        datenluecken=[d["luecke"] for d in p03["felder"] if d["id"] in x["p03"]])
