@@ -1,0 +1,25 @@
+{
+  "jahr": 2022,
+  "rolle": "Nachträgliche Prüfung",
+  "veroeffentlicht": "2026-09-25",
+  "quelle": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Soziales/Wohngeld/Tabellen/01-zv-bl-wohngeld-haush-ab-2005.html",
+  "jahresende": {
+    "Deutschland": 651825,
+    "Baden-Württemberg": 62165,
+    "Bayern": 58230,
+    "Berlin": 27710,
+    "Brandenburg": 25970,
+    "Bremen": 4610,
+    "Hamburg": 13675,
+    "Hessen": 42725,
+    "Mecklenburg-Vorpommern": 24420,
+    "Niedersachsen": 66870,
+    "Nordrhein-Westfalen": 170975,
+    "Rheinland-Pfalz": 24315,
+    "Saarland": 6775,
+    "Sachsen": 49790,
+    "Sachsen-Anhalt": 25175,
+    "Schleswig-Holstein": 25970,
+    "Thüringen": 22450
+  }
+}

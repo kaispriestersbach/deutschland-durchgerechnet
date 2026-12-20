@@ -1,0 +1,25 @@
+{
+  "jahr": 2021,
+  "rolle": "Eingabe",
+  "veroeffentlicht": "2022-12-05",
+  "quelle": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2022/12/PD22_514_22311.html",
+  "jahresende": {
+    "Deutschland": 595290,
+    "Baden-Württemberg": 59880,
+    "Bayern": 54880,
+    "Berlin": 24535,
+    "Brandenburg": 22450,
+    "Bremen": 4635,
+    "Hamburg": 12505,
+    "Hessen": 38430,
+    "Mecklenburg-Vorpommern": 21305,
+    "Niedersachsen": 59455,
+    "Nordrhein-Westfalen": 157850,
+    "Rheinland-Pfalz": 24540,
+    "Saarland": 5450,
+    "Sachsen": 42635,
+    "Sachsen-Anhalt": 22390,
+    "Schleswig-Holstein": 25290,
+    "Thüringen": 19060
+  }
+}

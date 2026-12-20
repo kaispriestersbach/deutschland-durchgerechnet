@@ -1,0 +1,25 @@
+{
+  "jahr": 2023,
+  "rolle": "Nachträgliche Prüfung",
+  "veroeffentlicht": "2024-09-30",
+  "quelle": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2024/09/PD24_373_22311.html",
+  "jahresende": {
+    "Deutschland": 1173550,
+    "Baden-Württemberg": 105485,
+    "Bayern": 102630,
+    "Berlin": 51320,
+    "Brandenburg": 46140,
+    "Bremen": 11555,
+    "Hamburg": 27670,
+    "Hessen": 73010,
+    "Mecklenburg-Vorpommern": 46360,
+    "Niedersachsen": 123725,
+    "Nordrhein-Westfalen": 300380,
+    "Rheinland-Pfalz": 44170,
+    "Saarland": 12320,
+    "Sachsen": 94650,
+    "Sachsen-Anhalt": 46355,
+    "Schleswig-Holstein": 45215,
+    "Thüringen": 42565
+  }
+}
