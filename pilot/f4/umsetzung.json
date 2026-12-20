@@ -1,0 +1,108 @@
+{
+  "fassung": "F4.1",
+  "stand": "2026-12-20",
+  "stichtag": "2025-02-22",
+  "themen": {
+    "arbeit": {
+      "name": "Arbeit",
+      "frage": "Welcher allgemeine Mindestlohn ist vorgesehen und ab wann?",
+      "basis": "Gemeinsamer Bezug sind 12,82 Euro je Stunde ab Januar 2025. Für einen späteren Vergleich fehlen der verbindliche Referenzpfad und die Verläufe aller Jobs bis zum zwölften Folgemonat."
+    },
+    "familie": {
+      "name": "Familie",
+      "frage": "Welche bisher ungedeckten Betreuungszeiten würden tatsächlich angeboten?",
+      "basis": "Ausgangspunkt ist der vorab gemeldete Bedarf je Kind mit Lücke. Sechs Monate nach dem zugewiesenen Angebotsstart zählen passende offene Minuten. Die Nutzung bleibt eine eigene Frage."
+    },
+    "wohnen": {
+      "name": "Wohnen",
+      "frage": "Was ändert sich an Wohngeldanspruch, Zugang oder Auszahlung?",
+      "basis": "Gleicher Haushalt, gleiche Einkommens- und Mietangaben im selben Zeitraum. Erst nach Klärung der geltenden Fortschreibung können Anspruch, Antrag, Bescheid und Zahlung getrennt verglichen werden."
+    }
+  },
+  "felder": {
+    "afd-arbeit": {
+      "kapazitaet": "Für Werkstätten wären Entgeltabrechnung, betroffene Arbeitszeiten und verfügbare Mittel gesondert zu prüfen.",
+      "einigung": "Eine Verständigung allein über Werkstätten ließe den allgemeinen Satz offen."
+    },
+    "bsw-arbeit": {
+      "kapazitaet": "Bei kurzfristigem Start bliebe zu prüfen, wie viele Abrechnungen rechtzeitig umgestellt und Rückstände beglichen werden.",
+      "einigung": "Bei Einigung nur über die erste Stufe blieben Medianbezug und spätere Termine offen."
+    },
+    "union-arbeit": {
+      "kapazitaet": "Ohne Vorschlag und Umstellungstermin bleiben Vorlauf für Lohnabrechnungen und Kontrollaufwand offen.",
+      "einigung": "Eine gemeinsame Zusage zum Kommissionsverfahren ließe das Ergebnis des Verfahrens offen."
+    },
+    "fdp-arbeit": {
+      "kapazitaet": "Bei einfacheren Nachweisen wäre zu prüfen, ob tatsächlich geleistete und bezahlte Zeit noch vergleichbar erfasst werden.",
+      "einigung": "Eine Verständigung über Nachweispflichten würde keinen Stundenlohn festlegen."
+    },
+    "gruene-arbeit": {
+      "kapazitaet": "Für jede Stufe wären Umstellungen, Kontrollzeiten und die Abrechnung neu einbezogener Altersgruppen zu belegen.",
+      "einigung": "Ein gemeinsamer Medianbezug allein ließe Stufenhöhe, Beginn und Altersgrenze offen."
+    },
+    "linke-arbeit": {
+      "kapazitaet": "Für den Wegfall von Ausnahmen wären zusätzliche Fälle und tatsächlich verfügbare Kontrollkräfte zu ermitteln.",
+      "einigung": "Bei Einigung nur auf die zweite Stufe blieben der erste Satz und der Vorrang zwischen Median- und Inflationsregel offen."
+    },
+    "spd-arbeit": {
+      "kapazitaet": "Ohne festen Wirkungsmonat bleiben Umstellungszeit, mögliche Zahlungsrückstände und verfügbare Kontrollstunden offen.",
+      "einigung": "Eine Einigung auf einen Orientierungswert würde weder die tatsächliche Entscheidung noch deren ersten Geltungsmonat festlegen."
+    },
+    "afd-familie": {
+      "kapazitaet": "Bei unveränderten Schichten kann Vorrang Plätze umverteilen. Neu aufgenommene und verdrängte Kinder getrennt zählen.",
+      "einigung": "Ein gemeinsamer Ausbau von Betriebskitas ließe die Vergaberegeln und den Zugang für andere Familien offen."
+    },
+    "bsw-familie": {
+      "kapazitaet": "Mehr Nachfrage durch Beitragsentlastung oder Teilnahmevorgaben müsste mit freien Plätzen und Sprachförderpersonal abgeglichen werden.",
+      "einigung": "Eine Einigung über niedrigere Beiträge ließe die Teilnahmevorgaben und zusätzliche Öffnungszeiten offen."
+    },
+    "union-familie": {
+      "kapazitaet": "Für Sprachförderung innerhalb der bisherigen Öffnung entsteht allein dadurch kein zusätzliches Zeitfenster. Räume und Fachkräfte prüfen.",
+      "einigung": "Ein gemeinsames Sprachförderprogramm ließe Ort, Teilnahmepflicht und zusätzliche Plätze offen."
+    },
+    "fdp-familie": {
+      "kapazitaet": "Verwaltung und Vertretung können Personalstunden binden. Verfügbare Betreuungsstunden je Berufsgruppe getrennt belegen.",
+      "einigung": "Bei Einigung über Qualitätsstandards blieben örtliche Besetzung, Zahl der Plätze und Tageszeiten offen."
+    },
+    "gruene-familie": {
+      "kapazitaet": "Ausbildungsbeginn, Abschluss und tatsächlichen Einsatz unterscheiden. Dieselbe Kraft kann keine Ausfallreserve und zugleich eine neue Schicht abdecken.",
+      "einigung": "Eine gemeinsame Ausbildungsförderung würde keinen Starttermin für längere Öffnung festlegen."
+    },
+    "linke-familie": {
+      "kapazitaet": "Bei gleicher Besetzung kann der engere Schlüssel Plätze begrenzen. Altersmix, Vorbereitungszeit und Vertretung vor jeder Zeitrechnung klären.",
+      "einigung": "Ein gemeinsamer Schlüssel nur für eine Altersgruppe ließe Mischgruppen, Gebühren und Öffnungszeiten offen."
+    },
+    "spd-familie": {
+      "kapazitaet": "Neue Kräfte können Schließtage verhindern oder Randzeiten ermöglichen. Den jeweiligen Dienstplan und Ersatz bei Ausfall prüfen.",
+      "einigung": "Eine gemeinsame Ausbildungsoffensive ließe die zusätzliche Öffnungsdauer je Einrichtung offen."
+    },
+    "afd-wohnen": {
+      "kapazitaet": "Kommunale Mittel, Fallbearbeitung und Zahlungsweg einer örtlichen Aufstockung wären getrennt nachzuweisen.",
+      "einigung": "Eine Verständigung allein über eine lokale Ergänzung ließe Bundesformel und örtliche Leistungshöhe offen."
+    },
+    "bsw-wohnen": {
+      "kapazitaet": "Eine Mietbegrenzung würde nur bei erfassten und tatsächlich betroffenen Mietverhältnissen die Ausgangskosten verändern.",
+      "einigung": "Eine Einigung über Mietbegrenzungen würde keine Änderung oder Aussetzung der Wohngeldfortschreibung festlegen."
+    },
+    "union-wohnen": {
+      "kapazitaet": "Bei einer zusätzlichen Anpassung wären neue Berechnungsläufe, Bearbeitungszeit und Auszahlung zu prüfen.",
+      "einigung": "Ein gemeinsames Bekenntnis zu regelmäßiger Anpassung ließe Index und Mehrbetrag gegenüber der Fortschreibung offen."
+    },
+    "fdp-wohnen": {
+      "kapazitaet": "Datenübergabe und Bearbeitungszeit bei der neuen Stelle prüfen. Beim Wechsel keine doppelte Zahlung ansetzen.",
+      "einigung": "Eine gemeinsame Anlaufstelle ließe die Leistungsformel und das Ablösen alter Ansprüche offen."
+    },
+    "gruene-wohnen": {
+      "kapazitaet": "Für eine geänderte Klimakomponente wären Daten zur anrechenbaren Miete, Umstellungszeit und mögliche Neubescheide nötig.",
+      "einigung": "Eine Einigung über die Klimakomponente würde deren Höhe und eine zusätzliche Mietpreisregel nicht festlegen."
+    },
+    "linke-wohnen": {
+      "kapazitaet": "Antragsbestand und verfügbare Bearbeitungszeit bestimmen mit, ob eine Frist eingehalten werden kann. Einen Bescheid von der Zahlung trennen.",
+      "einigung": "Bei Einigung allein auf eine Bescheidfrist blieben Anspruchshöhe und Folgen einer Fristverletzung offen."
+    },
+    "spd-wohnen": {
+      "kapazitaet": "Datenabgleich, erreichbare Haushalte und Kapazität für zusätzliche Fälle prüfen. Einfacherer Zugang belegt keine Auszahlung.",
+      "einigung": "Eine gemeinsame Ansprechstelle würde weder automatische Auszahlung noch neue Leistungshöhen festlegen."
+    }
+  }
+}
