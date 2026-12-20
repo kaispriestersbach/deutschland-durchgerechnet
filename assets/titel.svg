@@ -71,6 +71,6 @@
   </g>
   <g font-family="Georgia, 'Times New Roman', serif" font-size="86" letter-spacing="-3">
     <text x="52" y="200" fill="#fcf7e9">Deutschland</text>
-    <text x="52" y="290" fill="#9ae2c8">durchgerechnet</text>
+    <text x="52" y="290" textLength="545" lengthAdjust="spacingAndGlyphs" fill="#9ae2c8">durchgerechnet</text>
   </g>
 </svg>

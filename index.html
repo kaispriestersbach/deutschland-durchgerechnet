@@ -1,160 +1,133 @@
 <!doctype html>
 <html lang="de">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Was bleibt übrig? · Bundestagswahl 2025</title>
-<meta name="author" content="Kai Spriestersbach">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23102e36'/%3E%3Cpath fill='%238bd9bd' d='M6 20h7v12H6zM17 7h7v25h-7z'/%3E%3Cpath fill='%23ffb16b' d='M28 13h6v19h-6z'/%3E%3C/svg%3E">
-<style>
-*{box-sizing:border-box}
-:root{--ink:#172e37;--grey:#52646b;--line:#cdd7d5;--teal:#086c66;--rust:#a44624}
-body{margin:0 auto;padding:30px 5% 50px;max-width:1250px;background:#f8f8f4;color:var(--ink);font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
-header,.flex{display:flex;align-items:center;justify-content:space-between;gap:12px}
-header{border-top:4px solid;padding:13px 0 0;text-transform:uppercase;letter-spacing:1.6px;font-size:12px;font-weight:700}
-h1,h2{font:normal clamp(40px,6.2vw,76px)/1.08 Georgia,serif;letter-spacing:-.04em;margin:28px 0 10px}
-h2{font-size:clamp(25px,3vw,34px);margin:0}
-p{margin:8px 0 15px}
-.intro{max-width:780px;font-size:18px;margin-bottom:30px}
-.intro a{display:inline-block;margin-top:10px;font-size:16px;font-weight:650;text-underline-offset:3px}
-main{display:grid;grid-template-columns:30% 1fr;gap:4%;align-items:start}
-aside{background:#e5efeb;padding:22px;border-radius:6px}
-label,summary{font-weight:650;font-size:15px}
-select,button,input,summary{cursor:pointer}
-select,button{font:inherit;color:inherit;background:white;border:1px solid #94aaa7;border-radius:5px;padding:9px}
-select{width:100%;margin:5px 0 14px;font-size:15px}
-button{font-size:13px;padding:6px 11px;background:transparent}
-button:hover{background:#d7e5df}
-hr{border:0;border-bottom:1px solid #b5c8c0;margin:20px 0}
-input{display:block;width:100%;margin:12px 0;accent-color:var(--teal)}
-output{font-weight:bold;white-space:nowrap;color:var(--teal)}
-small,.note,details p{display:block;font-size:14px;color:var(--grey)}
-aside details{border-top:1px solid #b5c8c0;padding:14px 0 0}
-aside details p{font-size:13px}
-aside summary{font-size:14px}
-section{min-width:0}
-table{width:100%;border-collapse:collapse;white-space:nowrap;text-align:right;font-size:15px}
-td,th{height:52px;padding:6px 5px;border-bottom:1px solid var(--line)}
-thead th{font-size:13px;font-weight:500;line-height:1.3;color:var(--grey);border-top:1px solid var(--ink)}
-th:first-child{text-align:left;padding-left:0}
-td:last-child,th:last-child{padding-right:0}
-td:last-child{font-size:17px;font-weight:700}
-.bar{width:32%;padding:0 12px}
-.track{height:16px;position:relative}
-.track:before{content:'';position:absolute;left:var(--zero);top:-9px;bottom:-9px;border-left:1px solid #9faab0}
-i{display:block;position:absolute;top:2px;height:12px;background:currentColor}
-.pos,a{color:var(--teal)}
-.neg{color:var(--rust)}
-#insight{margin:16px 0;border-left:3px solid var(--teal);background:#eef1ec;padding:12px 16px;font-size:15px}
-footer{margin-top:30px}
-footer details{border-top:1px solid var(--line);padding:15px 0}
-footer p{max-width:850px}
-@media(max-width:980px){main{grid-template-columns:280px 1fr;gap:24px}.bar{width:18%}body{padding:24px 3.5%}}
-@media(max-width:840px){main{display:block}aside{margin-bottom:26px;padding:18px}.bar{width:28%}}
-@media(max-width:590px){header{font-size:10px;letter-spacing:1px}h1{margin-top:20px}.intro{font-size:16px;margin-bottom:20px}.bar{display:none}td,th{padding:4px 2px;height:46px}table,td:last-child{font-size:13px}thead th{font-size:11px}body{padding:16px 4%}aside select{font-size:16px}button{font-size:12px}}
-@media(max-width:370px){table,td:last-child{font-size:11px}thead th{font-size:10px}}
-</style>
-<header><span>Bundestagswahl 2025</span><span>Szenariorechner · Demo</span></header>
-<h1>Was bleibt übrig?</h1>
-<p class="intro">Wie verändern ausgewählte Wahlversprechen das verfügbare Einkommen? Vergleiche sieben Reformpakete aus einer ZEW-Studie und probiere aus, was eine pauschale Gegenfinanzierung für denselben Haushalt bedeuten würde.<br>
-<a href="konzept/Deutschland-durchgerechnet.html">Forschungskonzept interaktiv lesen →</a></p>
-<main>
-<aside>
-<label for="family">Beispielhaushalt</label>
-<select id="family"><option>Single</option><option>Alleinerziehend, 1 Kind</option><option>Alleinerziehend, 2 Kinder</option><option>Paar ohne Kinder</option><option>Paar mit 2 Kindern</option></select>
-<label for="income">Haushaltsbrutto pro Jahr</label>
-<select id="income"></select>
-<small id="profile"></small>
-<hr>
-<div class="flex"><label for="share">Ausgleich pro Kopf</label><output id="pct" for="share"></output></div>
-<input type="range" min="0" max="100" step="1" value="0" id="share">
-<p class="note">Bei 0 % siehst Du die direkten Haushaltseffekte des ZEW. Bei 100 % zahlen alle Menschen, auch Kinder, pro Kopf gleich viel zum Ausgleich von Mindereinnahmen. Mehreinnahmen werden ebenso gleich verteilt.</p>
-<p class="note"><b>Gedankenexperiment</b> · Diese Regel habe ich für die Demo gewählt. Sie ist kein Parteivorschlag.</p>
-<details><summary>Zwei Einnahmeschätzungen testen</summary>
-<p>Wie viel der vom ZEW übernommenen Schätzungen fließt tatsächlich? Verändere die Beträge einzeln. Alle anderen Effekte bleiben gleich.</p>
-<label for="wealth">Die Linke · Vermögensteuer</label>
-<input id="wealth" type="range" min="0" max="108" value="108">
-<output for="wealth" id="wOut"></output>
-<p>Die Partei selbst schätzte 108 Mrd. €.</p>
-<label for="billion">Grüne · Globale Milliardärsteuer</label>
-<input id="billion" type="range" min="0" max="6" value="6">
-<output for="billion" id="bOut"></output>
-<p>Das ZEW übernahm 6 Mrd. € aus einem Medienbericht. Beide Regler sind Rechentests ohne Aussage zur Wahrscheinlichkeit.</p>
-</details>
-</aside>
-<section>
-<div class="flex"><h2>Im Jahr mehr oder weniger</h2><button id="reset">Zurücksetzen</button></div>
-<p class="note" id="caption"></p>
-<table aria-label="Jahresänderungen für Staat und Beispielhaushalt">
-<thead><tr><th>Paket</th><th>Staat¹<br>Mrd. €</th><th>Haushalt<br>ZEW · €</th><th>Ausgleich<br>€</th><th class="bar" aria-hidden="true"></th><th>Haushalt<br>gesamt · €</th></tr></thead>
-<tbody id="results"></tbody></table>
-<p id="insight" aria-live="polite"></p>
-<p class="note">¹ Änderung für den Gesamtstaat einschließlich Sozialversicherungen vor dem Pro-Kopf-Ausgleich. Ein Minus bedeutet eine Belastung des Staatshaushalts. Alle Angaben sind gerundet. „–“ steht für einen fehlenden Zahlenwert in der Grafik.</p>
-<p class="note">Der Vergleich erfasst nur einen Teil der Programme. Preisänderungen, Beschäftigungseffekte und der Wert öffentlicher Leistungen fehlen. Die Beispiele zeigen keine Durchschnittswerte für Deutschland.</p>
-</section>
-</main>
-<footer>
-<p class="note"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet#readme">Deutschland durchgerechnet</a> · Forschung und Demo von <a href="https://github.com/kaispriestersbach">Kai Spriestersbach</a></p>
-<details><summary>Wie wird gerechnet?</summary>
-<p>Jahreseffekt für den Haushalt = ZEW-Wert + staatlicher Saldo in Euro × gewählter Anteil × Personen im Haushalt ÷ 83.577.140. Der Saldo bezeichnet hier die Veränderung durch die untersuchten Maßnahmen. Der nicht ausgeglichene Teil bleibt im Staatshaushalt offen. Die Pauschale wird weder besteuert noch auf Transfers angerechnet. Sie belastet niedrige Einkommen relativ stärker als hohe, wenn es etwas zu finanzieren gibt.</p>
-<p>Die beiden optionalen Regler ersetzen jeweils eine übernommene Einnahmeschätzung im Staatssaldo. Bei der Linken rechnen wir mit 46 − 108 + neuer Schätzung, bei den Grünen mit 4 − 6 + neuer Schätzung, jeweils in Milliarden Euro. Die Beispielhaushalte zahlen in diesem Test selbst keine der beiden Vermögensteuern. Bei 0 % Ausgleich verändern die Regler daher nur die Staatsspalte.</p>
-<p>Die Daten für die Beispielhaushalte stammen direkt aus den Grafiken. Es gibt keine Interpolation, keine eigene Neuberechnung der ZEW-Mikrosimulation und keine Schätzung von Eintrittswahrscheinlichkeiten. Kleine Unterschiede sind angesichts der Annahmen wenig aussagekräftig.</p></details>
-<details><summary>Was steckt in den Zahlen?</summary>
-<p>Das ZEW untersucht ausgewählte Änderungen bei Einkommensteuer, Solidaritätszuschlag, Vermögensteuer, Bürgergeld, Mindestlohn und Klimageld. Bei offenen Details ergänzten die Forschenden Annahmen. Die Szenarien beruhen teilweise auf Programmentwürfen und ergänzenden Anträgen. Basis ist der Rechtsstand vom Juli 2024.</p>
-<p>Für die gesamtstaatliche Rechnung verwendet das ZEW unter anderem das Sozio-oekonomische Panel von 2019 mit fortgeschriebenen Einkommen. Die Beispielhaushalte sind davon getrennt modelliert. Sie haben nur Arbeitseinkommen aus abhängiger Beschäftigung, pauschale Abzüge und wohnen in Mietstufe III.</p>
-<p>Holger Stichnoth und Michael Hebsaker, ZEW Mannheim, Januar 2025. <span id="localSource" hidden><a href="quellen/ZEW-2025.pdf">Gutachten lokal öffnen</a> oder </span><a href="https://www.zew.de/fileadmin/FTP/gutachten/Bundestagswahlprogramme_ZEW_2025.pdf">Original beim ZEW abrufen</a>. Die gedruckten Seiten 4–11 dokumentieren die Vorschläge und Schätzungen, S. 12–13 die Methodik, Abb. 33–37 die Haushalte und Abb. 42 die staatlichen Effekte. Bevölkerung laut <a href="https://genesis.destatis.de/datenbank/online/url/12d98bab">Destatis am 31.12.2024</a>.</p></details>
-</footer>
-<script>
-'use strict';
-const el=id=>document.getElementById(id);
-if(location.protocol==='file:')el('localSource').hidden=false;
-const [family,income,share,wealth,billion]=['family','income','share','wealth','billion'].map(el);
-const population=83577140;
-// Columns in ZEW figure order, null means no number printed.
-const names=['Die Linke','BSW','SPD','Grüne','FDP','CDU/CSU','AfD'];
-const data=[
-[[3756,914,410,520,158,48,12],[2379,824,554,316,1729,538,833],[1314,495,650,204,3209,1119,878],[170,6,765,-32,4940,1854,928],[-4335,null,156,79,8378,3999,2710]],
-[[2233,null,272,1131,-2451,120,268],[1934,869,668,465,1507,583,2676],[1723,702,733,412,2925,1128,5613],[441,197,844,233,5134,1877,7214],[-3961,null,582,228,8079,4034,12579]],
-[[3609,null,408,9,-3148,240,254],[4610,870,803,1665,3036,698,3513],[2077,787,874,576,3084,1256,8453],[488,363,949,429,4177,1959,11001],[-3817,null,881,340,7913,4158,17848]],
-[[1928,1288,840,619,786,111,1266],[3222,1789,1027,600,2141,589,1423],[3319,1607,1126,538,3730,1179,1448],[2158,694,1361,199,7348,2623,1503],[-3722,null,1791,-74,13841,5796,2894]],
-[[6147,1005,860,867,-1518,304,-443],[6979,1786,1302,957,4794,846,5395],[7052,1599,1401,807,4050,1437,9626],[5184,1216,1518,667,7893,2765,12309],[-799,null,2203,102,11993,5840,19185]]
-];
-const profiles=['430 € Kaltmiete und 80 € Heizkosten.','Kind 9 Jahre. 530 € Kaltmiete und 100 € Heizkosten.','Kinder 7 und 9 Jahre. Für diesen Fall nennt das ZEW keine separate Miete.','Ein Gehalt. 530 € Kaltmiete und 100 € Heizkosten.','Ein Gehalt, Kinder 7 und 9 Jahre. 730 € Kaltmiete und 140 € Heizkosten.'];
-const fmt=x=>x===null?'–':Math.round(x).toLocaleString('de-DE',{signDisplay:'exceptZero'}).replace('-','−');
-function populate(value){
- const choices=family.selectedIndex<3?[20,40,60,80,120]:[40,60,80,120,180];
- income.replaceChildren(...choices.map(k=>new Option(k+'.000 €',k)));
- income.value=choices.includes(+value)?value:60;
- render();
-}
-function render(){
- const f=family.selectedIndex,n=[1,2,3,2,4][f],fraction=share.value/100;
- const base=data[f][income.selectedIndex];
- const budget=[46-108+Number(wealth.value),4,1,4-6+Number(billion.value),-116,-47,-97];
- const adjustment=budget.map(v=>v*1e9*n*fraction/population);
- const total=base.map((v,i)=>v===null?null:v+adjustment[i]);
- el('pct').value=share.value+' %';
- el('wOut').value=wealth.value+' Mrd. €';
- el('bOut').value=billion.value+' Mrd. €';
- el('profile').textContent=profiles[f];
- el('caption').textContent=family.selectedOptions[0].text+' · '+income.selectedOptions[0].text+' brutto · Vergleich mit Juli 2024';
- const low=Math.min(0,...base,...base.map((v,i)=>v===null?0:v+budget[i]*1e9*n/population));
- const high=Math.max(0,...base,...base.map((v,i)=>v===null?0:v+budget[i]*1e9*n/population));
- const scale=100/(high-low),zero=-low*scale;
- el('results').style.setProperty('--zero',zero+'%');
- el('results').innerHTML=[6,1,5,0,4,3,2].map(i=>{
- const v=total[i],cls=v===null?'':v<0?'neg':'pos';
- const bar=v===null?'':'<i style="left:'+(zero+Math.min(0,v)*scale)+'%;width:'+Math.abs(v)*scale+'%"></i>';
- return '<tr><th scope="row">'+names[i]+'</th><td>'+fmt(budget[i])+'</td><td>'+fmt(base[i])+'</td><td>'+fmt(adjustment[i])+'</td><td aria-hidden="true" class="bar '+cls+'"><div class="track">'+bar+'</div></td><td class="'+cls+'">'+fmt(v)+'</td></tr>';
- }).join('');
- const changed=names.filter((_,i)=>base[i]!==null && Math.round(total[i])*base[i]<0);
- const moved=+wealth.value!==108||+billion.value!==6;
- el('insight').textContent=(moved?'Geänderte Steuerschätzung aktiv. ':'')+(fraction===0?'Zieh den Regler für den Ausgleich nach rechts. Bei diesem Haushalt verändert jede Milliarde Euro im Staatshaushalt das Jahresergebnis bei vollem Ausgleich um rund '+Math.round(n*1e9/population)+' €.':changed.length?'Der Ausgleich kehrt den Effekt für diesen Haushalt um. Das betrifft '+new Intl.ListFormat('de').format(changed)+'.':'Bei den ausgewiesenen Beträgen wechselt der Haushaltseffekt durch diesen Ausgleich bisher kein Vorzeichen.');
-}
-function reset(){family.selectedIndex=0;share.value=0;wealth.value=108;billion.value=6;populate(40)}
-family.onchange=()=>populate(income.value);
-income.onchange=render;
-for(const slider of [share,wealth,billion])slider.oninput=render;
-el('reset').onclick=reset;
-reset();
-</script>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deutschland durchgerechnet · Forschungsprojekt von Kai Spriestersbach</title>
+  <meta name="author" content="Kai Spriestersbach">
+  <meta name="description" content="Was kommt von einer Reform im Alltag an? Vergleiche sieben Reformpakete, teste Kita-Zeiten und lies das interaktive Forschungskonzept von Kai Spriestersbach.">
+  <meta name="theme-color" content="#102e36">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23102e36'/%3E%3Cpath fill='%238bd9bd' d='M6 20h7v12H6zM17 7h7v25h-7z'/%3E%3Cpath fill='%23ffb16b' d='M28 13h6v19h-6z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/start.css">
+</head>
+<body>
+  <header id="oben">
+    <div class="wrap top">
+      <div class="brand">
+        <svg width="32" height="28" viewBox="0 0 34 28" aria-hidden="true">
+          <path fill="#8bd9bd" d="M0 14h8v14H0zM13 0h8v28h-8z"/>
+          <path fill="#ffb16b" d="M26 7h8v21h-8z"/>
+        </svg>
+        Forschungsprojekt <span class="byline">Kai Spriestersbach</span>
+      </div>
+      <nav aria-label="Projekt">
+        <a href="#beispiel">Rechenbeispiel</a>
+        <a href="#forschung">Forschungsstand</a>
+        <a class="repo" href="https://github.com/kaispriestersbach/deutschland-durchgerechnet">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true">
+            <path d="M9 22v-3c-4 1-4-2-6-2.5M9 22v-3c0-1 .2-1.6.8-2.2-4.1-.6-7-2.1-7-7 0-1.6.6-3 1.8-4.2-.3-1-.4-2.4.2-3.6 1.2 0 2.8.8 4 1.7a15 15 0 0 1 6.4 0C16.4 2.8 18 2 19.2 2c.6 1.2.5 2.6.2 3.6a5.8 5.8 0 0 1 1.8 4.2c0 4.9-2.9 6.4-7 7 .6.6.8 1.3.8 2.2v3"/>
+          </svg>
+          GitHub <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="title">
+      <div class="wrap">
+        <div class="lead">
+          <h1 id="title">Deutschland <span>durchgerechnet</span></h1>
+          <p>Was kommt von einer Reform im Alltag an? Wie viel Geld bleibt einer Familie am Monatsende? Wer gewinnt Zeit, wer gerät unter Druck?</p>
+          <div class="actions">
+            <a class="primary" href="demo.html">Demo starten <span aria-hidden="true">→</span></a>
+            <a class="secondary" href="konzept/Deutschland-durchgerechnet.html">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.7" aria-hidden="true">
+                <path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/>
+              </svg>
+              Forschungskonzept lesen
+            </a>
+          </div>
+        </div>
+        <div class="art" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section id="beispiel" class="wrap spread">
+      <div>
+        <p class="label">Rechenbeispiel</p>
+        <h2>35 Stunden Kita.<br>Reicht das?</h2>
+        <p>Eine Mutter braucht montags bis freitags von 8 bis 15 Uhr Betreuung für ihr Kind. Der Arbeitsweg ist schon eingerechnet. Die Kita bietet genau 35 Wochenstunden an.</p>
+        <p>Wie viel Zeit muss die Familie selbst überbrücken, wenn die Kita früher oder später öffnet?</p>
+        <a class="more" href="konzept/Deutschland-durchgerechnet.html#s6">Den Rechenweg ansehen <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="example">
+        <fieldset disabled>
+          <legend>Welche Öffnungszeiten passen?</legend>
+          <div class="choices">
+            <label><input type="radio" name="start" value="7" checked><span>7–14 Uhr</span></label>
+            <label><input type="radio" name="start" value="8"><span>8–15 Uhr</span></label>
+            <label><input type="radio" name="start" value="9"><span>9–16 Uhr</span></label>
+          </div>
+        </fieldset>
+        <div class="chart" aria-hidden="true">
+          <div class="scale"><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span></div>
+          <div class="row"><b>Bedarf</b><div class="need"></div></div>
+          <div class="row"><b>Kita</b><div class="offer"></div></div>
+        </div>
+        <output id="result" aria-live="polite"><strong>5 Stunden fehlen pro Woche.</strong> Von 14 bis 15 Uhr muss jeden Tag jemand einspringen.</output>
+      </div>
+    </section>
+
+    <section id="forschung">
+      <div class="wrap spread">
+        <div>
+          <p class="label">Forschungsstand · Phase 0</p>
+          <h2>Wer profitiert von einer Reform?</h2>
+          <p>Das Forschungsprojekt von <a href="https://github.com/kaispriestersbach">Kai Spriestersbach</a> untersucht, wie sich politische Maßnahmen auf Einkommen, verfügbare Zeit und Lebensqualität auswirken. Ziel ist ein öffentlicher Szenariorechner für Deutschland.</p>
+          <p>Bislang gibt es Fallbeispiele und eine historische Wahldemo. Eine eigene bundesweite Simulation steht noch aus.</p>
+        </div>
+        <div class="paths">
+          <a href="demo.html">
+            <h3>Wahldemo 2025</h3>
+            <p>Vergleiche sieben Reformpakete aus der ZEW-Studie für fünf Haushaltstypen und teste einen eigenen Pro-Kopf-Ausgleich.</p>
+          </a>
+          <a href="konzept/Deutschland-durchgerechnet.html">
+            <h3>Interaktives Forschungskonzept</h3>
+            <p>Rechne Lohn und Betreuungszeit selbst nach. Auf 46 Seiten findest Du die Annahmen, offenen Fragen und Quellen.</p>
+          </a>
+          <a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet">
+            <h3>Projekt auf GitHub</h3>
+            <p>Sieh Dir den Code und die Forschungsaufträge an oder bring eine Datenquelle oder ein Gegenbeispiel ein.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <span>Deutschland durchgerechnet · Kai Spriestersbach</span>
+      <a href="#oben">Nach oben ↑</a>
+    </div>
+  </footer>
+  <script>
+    const example = document.querySelector('.example');
+    const result = document.getElementById('result');
+    function showSchedule() {
+      const start = Number(example.querySelector('input:checked').value);
+      const gap = Math.abs(start - 8);
+      example.style.setProperty('--start', start - 7);
+      example.style.setProperty('--gap', gap);
+      example.style.setProperty('--missing', start < 8 ? 7 : 1);
+      const hours = start < 8 ? '14 bis 15' : '8 bis 9';
+      const headline = document.createElement('strong');
+      headline.textContent = gap ? 5 * gap + ' Stunden fehlen pro Woche.' : 'Alle 35 Stunden passen.';
+      result.replaceChildren(headline, gap
+        ? 'Von ' + hours + ' Uhr muss jeden Tag jemand einspringen.'
+        : 'Die Kita deckt die gesamte benötigte Zeit von 8 bis 15 Uhr ab.');
+    }
+    example.querySelector('fieldset').disabled = false;
+    example.addEventListener('change', showSchedule);
+    window.addEventListener('pageshow', showSchedule);
+  </script>
+</body>
 </html>

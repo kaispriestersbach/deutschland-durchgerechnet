@@ -1,7 +1,6 @@
-# GitHub Pages zeigt die Demo und die interaktive HTML-Lesefassung.
+# GitHub Pages zeigt die Startseite, die Demo und die interaktive HTML-Lesefassung.
 exclude:
   - README.md
-  - assets/
   - forschung/
   - konzept/werkzeuge/
   - konzept/*.md

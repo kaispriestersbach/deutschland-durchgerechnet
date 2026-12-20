@@ -1,4 +1,4 @@
-# ![Deutschland durchgerechnet](assets/titel.svg)
+# [![Deutschland durchgerechnet](assets/titel.svg)](https://kaispriestersbach.github.io/deutschland-durchgerechnet/)
 
 [**Kai Spriestersbach**](https://github.com/kaispriestersbach) · Forscher hinter »Deutschland durchgerechnet«
 
@@ -6,7 +6,7 @@
 
 Mit »Deutschland durchgerechnet« wollen wir einen öffentlichen Szenariorechner entwickeln. Er soll zeigen, wie politische Maßnahmen in Deutschland Einkommen, verfügbare Zeit und Lebensqualität verändern und wie sicher sich das jeweils sagen lässt.
 
-[**Demo starten ↗**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/) · [**Forschungskonzept interaktiv lesen ↗**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/konzept/Deutschland-durchgerechnet.html) · [**PDF (46 S.)**](konzept/Deutschland-durchgerechnet.pdf) · [**Mitforschen**](#mitforschen)
+[**Startseite ↗**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/) · [**Demo starten ↗**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/demo.html) · [**Forschungskonzept interaktiv lesen ↗**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/konzept/Deutschland-durchgerechnet.html) · [**PDF (46 S.)**](konzept/Deutschland-durchgerechnet.pdf) · [**Mitforschen**](#mitforschen)
 
 ## 35 Stunden Kita. Reicht das?
 
@@ -24,7 +24,7 @@ Die Lücke lässt sich auf die Minute berechnen. Ob die Mutter mehr arbeitet, ei
 
 Wie viel Geld bleibt einem Haushalt, wenn er sich auch an der Finanzierung einer Reform beteiligt? Die Demo vergleicht **sieben Reformpakete für fünf Haushaltstypen** anhand ausgewählter Ergebnisse der [ZEW-Studie zur Bundestagswahl 2025](https://www.zew.de/publikationen/reformvorschlaege-der-parteien-zur-bundestagswahl-2025-finanzielle-auswirkungen).
 
-1. [**Demo öffnen**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/) und einen Haushalt mit seinem jährlichen Bruttoeinkommen auswählen.
+1. [**Demo öffnen**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/demo.html) und einen Haushalt mit seinem jährlichen Bruttoeinkommen auswählen.
 2. Bei **0 % Ausgleich** zeigt die Demo die direkten Haushaltseffekte aus der Studie.
 3. Den Regler auf **100 %** ziehen. Jetzt verteilt die Demo den staatlichen Saldo gleichmäßig auf alle Menschen, Kinder eingeschlossen. Bei welchen Paketen wechselt das Vorzeichen?
 
@@ -53,9 +53,9 @@ Zum Einstieg wollen wir [den Forschungsauftrag festlegen](https://github.com/kai
 <details>
 <summary><strong>Lokale Dateien, Prüfungen und PDF-Export</strong></summary>
 
-Für die Offline-Nutzung das [Projekt als ZIP herunterladen](https://github.com/kaispriestersbach/deutschland-durchgerechnet/archive/refs/heads/main.zip) und entpacken. Beide HTML-Dateien lassen sich direkt im Browser öffnen.
+Für die Offline-Nutzung das [Projekt als ZIP herunterladen](https://github.com/kaispriestersbach/deutschland-durchgerechnet/archive/refs/heads/main.zip) und entpacken. Die [Startseite](index.html), die Demo und die Lesefassung lassen sich direkt im Browser öffnen.
 
-- [index.html](index.html) enthält die Wahldemo. Für den optionalen lokalen Quellenlink das [Originalgutachten des ZEW](https://www.zew.de/fileadmin/FTP/gutachten/Bundestagswahlprogramme_ZEW_2025.pdf) unter `quellen/ZEW-2025.pdf` ablegen.
+- [demo.html](demo.html) enthält die Wahldemo. Für den optionalen lokalen Quellenlink das [Originalgutachten des ZEW](https://www.zew.de/fileadmin/FTP/gutachten/Bundestagswahlprogramme_ZEW_2025.pdf) unter `quellen/ZEW-2025.pdf` ablegen.
 - [konzept/Deutschland-durchgerechnet.html](konzept/Deutschland-durchgerechnet.html) enthält die interaktive Lesefassung. Auf den Seiten 5 und 6 lassen sich Arbeitsstunden und Kita-Öffnungszeiten verändern.
 
 Das Prüfskript kontrolliert die Verweise und die Konsistenz des [Registers](forschung/register.json) mit Python ab 3.9. Die HTML-Erzeugung braucht zusätzlich Pandoc, der PDF-Export Node.js, das Paket Playwright und eine lokale Chrome-Installation. Im Projektstamm ausführen, um die Unterlagen zu prüfen und beide Lesefassungen neu zu erzeugen.
