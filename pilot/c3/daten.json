@@ -1,5 +1,5 @@
 {
-  "fassung": "C3.1",
+  "fassung": "C3.2",
   "kontext": {
     "haushalt": "Eine Mutter mit einem Job, ein Kind und eine Verwandte, die unbezahlt hilft.",
     "stichtag": "2025-02-22",
@@ -356,7 +356,7 @@
       "formel": "Stundensatz × bezahlte Monatsstunden.",
       "massnahme": "Beide Pakete setzen 15 € statt 13,50 € je Stunde an. Die bezahlten Stunden sind frei gewählt.",
       "quelle": "Konzept · Modelljob und Mehrstunden",
-      "url": "https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/2a3022cd2d9299780d65b09cf8622dbcdf23c4cd/konzept/Konzept.md#L94-L135"
+      "url": "https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/2a3022cd2d9299780d65b09cf8622dbcdf23c4cd/konzept/Konzept.md?plain=1#L94-L135"
     },
     {
       "id": "differenz_cent",
@@ -366,7 +366,7 @@
       "formel": "Monatsbrutto minus 1.350 € der Basis.",
       "massnahme": "Beide Pakete setzen 15 € statt 13,50 € je Stunde an. Die bezahlten Stunden sind frei gewählt.",
       "quelle": "Konzept · Modelljob und Mehrstunden",
-      "url": "https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/2a3022cd2d9299780d65b09cf8622dbcdf23c4cd/konzept/Konzept.md#L94-L135"
+      "url": "https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/2a3022cd2d9299780d65b09cf8622dbcdf23c4cd/konzept/Konzept.md?plain=1#L94-L135"
     },
     {
       "id": "offen_minuten",
@@ -376,7 +376,7 @@
       "formel": "Öffnungsdauer je Tag × Zahl der Öffnungstage.",
       "massnahme": "Die Kita bietet in A 7–14 Uhr und in B 8–15 Uhr an. Bei Schließung entfällt der Mittwoch ohne Ersatz.",
       "quelle": "Konzept · Öffnung und Bedarf",
-      "url": "https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/2a3022cd2d9299780d65b09cf8622dbcdf23c4cd/konzept/Konzept.md#L118-L134"
+      "url": "https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/2a3022cd2d9299780d65b09cf8622dbcdf23c4cd/konzept/Konzept.md?plain=1#L118-L134"
     },
     {
       "id": "passend_minuten",
@@ -386,7 +386,7 @@
       "formel": "Je Tag die Überschneidung mit 8–15 Uhr zählen und die Woche summieren.",
       "massnahme": "Die Kita bietet in A 7–14 Uhr und in B 8–15 Uhr an. Bei Schließung entfällt der Mittwoch ohne Ersatz.",
       "quelle": "Konzept · Öffnung und Bedarf",
-      "url": "https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/2a3022cd2d9299780d65b09cf8622dbcdf23c4cd/konzept/Konzept.md#L118-L134"
+      "url": "https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/2a3022cd2d9299780d65b09cf8622dbcdf23c4cd/konzept/Konzept.md?plain=1#L118-L134"
     },
     {
       "id": "gewinn_minuten",
@@ -396,7 +396,7 @@
       "formel": "Passende Kitazeit minus 25 Stunden der Basis.",
       "massnahme": "Die Kita bietet in A 7–14 Uhr und in B 8–15 Uhr an. Bei Schließung entfällt der Mittwoch ohne Ersatz.",
       "quelle": "Konzept · Öffnung und Bedarf",
-      "url": "https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/2a3022cd2d9299780d65b09cf8622dbcdf23c4cd/konzept/Konzept.md#L118-L134"
+      "url": "https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/2a3022cd2d9299780d65b09cf8622dbcdf23c4cd/konzept/Konzept.md?plain=1#L118-L134"
     },
     {
       "id": "luecke_minuten",
@@ -406,7 +406,7 @@
       "formel": "35 Stunden Bedarf minus passende Kitazeit.",
       "massnahme": "Die Kita bietet in A 7–14 Uhr und in B 8–15 Uhr an. Bei Schließung entfällt der Mittwoch ohne Ersatz.",
       "quelle": "Konzept · Öffnung und Bedarf",
-      "url": "https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/2a3022cd2d9299780d65b09cf8622dbcdf23c4cd/konzept/Konzept.md#L118-L134"
+      "url": "https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/2a3022cd2d9299780d65b09cf8622dbcdf23c4cd/konzept/Konzept.md?plain=1#L118-L134"
     },
     {
       "id": "hilfe_minuten",
@@ -416,7 +416,7 @@
       "formel": "Alle von der Verwandten übernommenen Zeiten der Woche einmal zählen.",
       "massnahme": "Zusätzliche Modellannahme für beide Pakete. Die Verwandte hilft in jeder Lücke, bei Schließung mittwochs von 8 bis 15 Uhr.",
       "quelle": "Konzept · Hilfe der Verwandten",
-      "url": "https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/2a3022cd2d9299780d65b09cf8622dbcdf23c4cd/konzept/Konzept.md#L120-L129"
+      "url": "https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/2a3022cd2d9299780d65b09cf8622dbcdf23c4cd/konzept/Konzept.md?plain=1#L120-L129"
     },
     {
       "id": "entlastung_minuten",
@@ -426,7 +426,7 @@
       "formel": "10 Stunden bisherige Hilfe minus neue Hilfe. Negative Werte bedeuten Mehrarbeit für die Verwandte.",
       "massnahme": "Zusätzliche Modellannahme für beide Pakete. Die Verwandte hilft in jeder Lücke, bei Schließung mittwochs von 8 bis 15 Uhr.",
       "quelle": "Konzept · Hilfe der Verwandten",
-      "url": "https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/2a3022cd2d9299780d65b09cf8622dbcdf23c4cd/konzept/Konzept.md#L120-L129"
+      "url": "https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/2a3022cd2d9299780d65b09cf8622dbcdf23c4cd/konzept/Konzept.md?plain=1#L120-L129"
     }
   ],
   "luecken": [
@@ -438,7 +438,7 @@
       "grund": "Abzüge und Transfers im Zielmonat sind ungeklärt.",
       "naechster_schritt": "Haushaltsangaben und Regeln für Januar 2027 gemeinsam prüfen.",
       "quelle": "B2 · Fehlende Regeln",
-      "url": "https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/2a3022cd2d9299780d65b09cf8622dbcdf23c4cd/pilot/b2/README.md#L38-L43"
+      "url": "https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/2a3022cd2d9299780d65b09cf8622dbcdf23c4cd/pilot/b2/README.md?plain=1#L38-L43"
     },
     {
       "id": "freizeit",
@@ -448,7 +448,7 @@
       "grund": "Die Verwandte hat die bisherige Lücke abgedeckt.",
       "naechster_schritt": "Tagebücher beider Personen getrennt vergleichen.",
       "quelle": "P07 · Zeit je Person",
-      "url": "https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/2a3022cd2d9299780d65b09cf8622dbcdf23c4cd/forschung/p07/README.md#L7-L16"
+      "url": "https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/2a3022cd2d9299780d65b09cf8622dbcdf23c4cd/forschung/p07/README.md?plain=1#L7-L16"
     },
     {
       "id": "arbeitsdruck",
@@ -458,7 +458,7 @@
       "grund": "Bezahlte Stunden sagen wenig über die Intensität der Arbeit.",
       "naechster_schritt": "Zeitdruck und Unterbrechungen am Arbeitsplatz vor und nach der Änderung erheben.",
       "quelle": "B3 · Arbeitsdruck",
-      "url": "https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/2a3022cd2d9299780d65b09cf8622dbcdf23c4cd/pilot/b3/README.md#L15-L18"
+      "url": "https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/2a3022cd2d9299780d65b09cf8622dbcdf23c4cd/pilot/b3/README.md?plain=1#L15-L18"
     },
     {
       "id": "befinden",
@@ -468,7 +468,7 @@
       "grund": "Es fehlt ihre eigene Einschätzung der Belastung und Lebenszufriedenheit.",
       "naechster_schritt": "Die Mutter zu beiden Themen getrennt befragen und ähnliche Familien vergleichen.",
       "quelle": "B3 · Elternbefragung",
-      "url": "https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/2a3022cd2d9299780d65b09cf8622dbcdf23c4cd/pilot/b3/README.md#L26-L31"
+      "url": "https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/2a3022cd2d9299780d65b09cf8622dbcdf23c4cd/pilot/b3/README.md?plain=1#L26-L31"
     },
     {
       "id": "kindeswohl",
@@ -478,7 +478,7 @@
       "grund": "Öffnungszeiten belegen weder Teilnahme noch Betreuungsqualität.",
       "naechster_schritt": "Anwesenheit und Qualität erfassen und das Wohlbefinden des Kindes altersgerecht prüfen.",
       "quelle": "B3 · Entwicklung des Kindes",
-      "url": "https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/2a3022cd2d9299780d65b09cf8622dbcdf23c4cd/pilot/b3/README.md#L29-L31"
+      "url": "https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/2a3022cd2d9299780d65b09cf8622dbcdf23c4cd/pilot/b3/README.md?plain=1#L29-L31"
     }
   ],
   "studien": [

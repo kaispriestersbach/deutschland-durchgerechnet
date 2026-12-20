@@ -59,7 +59,7 @@ def pruefe(daten):
                 "Doppelte oder fehlende Entlastung")
     for k in daten["kennzahlen"] + daten["luecken"]:
         fordere(k["url"].startswith(REPO), "Fundstelle ohne Versionsbindung")
-        pfad, ort = k["url"][len(REPO):].split("#L")
+        pfad, ort = k["url"][len(REPO):].split("?plain=1#L")
         start, ende = map(int, ort.split("-L"))
         zeilen = (ROOT / pfad).read_text(encoding="utf-8").splitlines()
         fordere(0 < start <= ende <= len(zeilen), "Unbekannte Zeilenangabe")
