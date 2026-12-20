@@ -123,6 +123,7 @@ def auswahl():
     for name in ("Entwicklungsplan.md", "Konzept.md", "Phase-0.md", "quellen.json"):
         yield "konzept/" + name, "L"
     yield "forschung/register.json", "L"
+    yield "forschung/testdaten.py", "T"
     for paket, (rollen, dateien) in UNTERLAGEN.items():
         for name in ["README.md"] + dateien.split():
             yield f"forschung/{paket}/{name}", rollen

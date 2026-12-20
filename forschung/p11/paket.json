@@ -219,7 +219,7 @@
     },
     "forschung/p11/README.md": {
       "rolle": "T",
-      "sha256": "2ed1fc8605b2acd48e7bc6ef6c9c839c55dfe777897fa3d9d777e49298cdd342"
+      "sha256": "c64f70aed09c2a164814411caa36bf43a953094bd8129a977f6f24e1da61d9b9"
     },
     "forschung/p11/export.py": {
       "rolle": "T",
@@ -227,7 +227,7 @@
     },
     "forschung/p11/pruefen.py": {
       "rolle": "T",
-      "sha256": "a5d4a654c7c1fd24c4cfb7e72d9a2d943ea8b3bdaedd7c5dbfbb3391fe5deb8f"
+      "sha256": "9d56a37577b354583359c4cbf42ffb78737ba24c75af28aeba66102a94fb00ee"
     },
     "forschung/p11/votum.md": {
       "rolle": "T",
@@ -239,7 +239,7 @@
     },
     "forschung/test_p04.py": {
       "rolle": "T",
-      "sha256": "391a0aca81ef2314dcb758c003f343989bc2b6c1878618bbd451a24dc8fdf17c"
+      "sha256": "7a2d6658b3ba3f55328c1dfb2e2022e39b6b31e4219c58d7fc539a3b29f92ca7"
     },
     "forschung/test_p05.py": {
       "rolle": "T",
@@ -255,15 +255,15 @@
     },
     "forschung/test_p07.py": {
       "rolle": "T",
-      "sha256": "26da6dede53913e26d071c5cd167cfb38e0beffc7f713c40ca75b802ec2c1abb"
+      "sha256": "00c70ecdf192cc33acc54a411739f30ee7006ebd34ea71c7646090db7e827bdd"
     },
     "forschung/test_p07_planung.py": {
       "rolle": "T",
-      "sha256": "68af3c66e72bdf8bb395ad32f304cab058b5c788fea6713955e40f8c0f47d4d7"
+      "sha256": "1b1be716ce55a1b60e38a1e26116da2509219331b5389ecc14a8d64bad8d28a9"
     },
     "forschung/test_p08.py": {
       "rolle": "T",
-      "sha256": "5c70fb4e90e7fcf538c08fab895b3f1478c1727e93c6f62cdd78295d5a6b3ae2"
+      "sha256": "1769aa432caebe74b1c4655be4e280f982fa2db6fe98e469d4139ceb611a24ae"
     },
     "forschung/test_p09.py": {
       "rolle": "T",
@@ -285,6 +285,10 @@
       "rolle": "T",
       "sha256": "7af1a0d6acaa0b15ff90e4833a5604b748f1e684de8d6985153424defd09d73a"
     },
+    "forschung/testdaten.py": {
+      "rolle": "T",
+      "sha256": "f9044f143f24f44e8aae4630fd8efcc75c4189df7a2b59c85fc7e03d49243a34"
+    },
     "konzept/Entwicklungsplan.md": {
       "rolle": "L",
       "sha256": "d1ffd39b9a239f31f67fd9e0ba379e3221677e2acdd322bbb0698b2472185b02"
@@ -302,5 +306,5 @@
       "sha256": "ea57926e707ab652d3c6badcc0d6cbeb032dd2a868b71c387fb19f62ea629298"
     }
   },
-  "paket_sha256": "3693a346005eab6a31cad5050851ef85d22fd30b5eca83a309ac7832bd063157"
+  "paket_sha256": "b4e8ec780b42e06ddcea424b6405da8fc4b3607e576fb4420ac93919f04febcb"
 }

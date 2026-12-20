@@ -4,7 +4,7 @@ import unittest
 
 from p04.messung import wochenluecke
 from p08.pruefen import pruefe_daten
-from test_pruefungen import lade
+from testdaten import lade
 
 
 class TestUmsetzung(unittest.TestCase):

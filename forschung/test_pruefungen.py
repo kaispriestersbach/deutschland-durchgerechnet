@@ -1,18 +1,11 @@
 """Negativtests für die Arbeitsunterlagen aus P01 bis P03, ohne Netz und Mikrodaten."""
 
-import json
-from pathlib import Path
 import unittest
 
 from p01.pruefung import pruefe_rollen, zeitlich_zulaessig
 from p03.pruefen import pruefe_katalog
 from pruefen import check_models
-
-HERE = Path(__file__).resolve().parent
-
-
-def lade(pfad):
-    return json.loads((HERE / pfad).read_text(encoding="utf-8"))
+from testdaten import lade
 
 
 class TestForschungsauftrag(unittest.TestCase):

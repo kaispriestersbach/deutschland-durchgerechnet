@@ -23,7 +23,7 @@ Im Projektstamm mit Python ab 3.9 und Standardbibliothek ausführen. Für die ei
 ```sh
 python3 forschung/p11/pruefen.py
 python3 forschung/p11/pruefen.py --gegenproben
-python3 -m unittest discover -s forschung -p 'test_p11.py'
+python3 -m unittest discover -s forschung
 ```
 
 Der erste Aufruf vergleicht alle vorgesehenen Dateien und den offenen Prüfstatus. Der zweite zeigt zusätzlich den abzugrenzenden Studienbefund, ohne den Paketstand zu prüfen. Die Tests bauen gezielt Fehler ein. Bei Abweichung die Übergabe anhalten und den ursprünglichen Stand prüfen.

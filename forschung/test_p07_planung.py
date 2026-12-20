@@ -4,7 +4,7 @@ import unittest
 
 from p07.diagnose import ausfall, diagnose
 from p07.planung import beispiel, plan
-from test_pruefungen import lade
+from testdaten import lade
 
 
 class TestPlanung(unittest.TestCase):
