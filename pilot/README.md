@@ -10,6 +10,8 @@ Die [Entscheidung über den Pilotversuch](../forschung/p12/README.md) steht aus.
 
 **[Wahlprogramme unabhängig prüfen](programmpruefung/README.md)** · Zuerst 14 Bewertungen zu Lohn und Betreuung, später sieben weitere zum Wohngeld. Abweichende Lesarten und die Entscheidung einer dritten Person bleiben getrennt dokumentiert.
 
+**[Moderationsbogen für D1](moderation/README.md)** · Gemeinsame Strichlisten offline erfassen und als geprüfte Fragensummen übernehmen. Keine Einzelprofile.
+
 **[Nachrechnungen mit veröffentlichten Daten](pruefungen/README.md)** · Die Vergleichsgruppe für 2015, getrennte Lohnfenster 2022, zwölf Quartalsberichte zu Minijobs und die Vergleichbarkeit von Befragungen. Die zusätzlichen Belege dienen der rückblickenden Prüfung.
 
 | Arbeitsauftrag | Was sich prüfen lässt | Was noch fehlt |
