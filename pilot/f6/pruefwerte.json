@@ -1,0 +1,28 @@
+{
+  "zweck": "Erfundene Verläufe und getrennte, bekannte Literaturbefunde. Keine Kalibrierung.",
+  "kunstpanel": {
+    "2022-07":{"minijob":[32,32,32,32],"teilzeit":[90,90,90,90],"vollzeit":[160,160,160,160]},
+    "2022-10":{"minijob":[30,32,30,32],"teilzeit":[88,90,88,90],"vollzeit":[160,160,160,160]},
+    "2023-07":{"minijob":[30,0,30,32],"teilzeit":[88,90,88,90],"vollzeit":[160,160,160,160]},
+    "2023-10":{"minijob":[30,0,30,32],"teilzeit":[88,90,88,90],"vollzeit":[160,160,160,160]}
+  },
+  "betriebswechsel": {"ab":"2023-07","form":"teilzeit","person":"A"},
+  "Q35": {
+    "fassung":"IZA Discussion Paper 17575, Dezember 2024, Tabelle B1",
+    "quelle":"https://docs.iza.org/dp17575.pdf",
+    "juni_maerz":[0.0020,0.0128,0.0108,-0.0418],
+    "juli_april":[0.0452,0.0248,-0.0205,-0.0219],
+    "september_juni":[0.0068,0.0035,-0.0033,-0.0148],
+    "oktober_juli":[0.0633,0.0489,-0.0144,-0.0281],
+    "reihenfolge":["log_stundenlohn","log_monatslohn","log_stunden","betriebsverbleib_anteil"],
+    "parameter":null
+  },
+  "Q36": {
+    "fassung":"Journal of Public Economics 253, 105540, Tabelle 10",
+    "quelle":"https://ying-liang.com/pdf/Paper_MW_minijobs.pdf",
+    "je_anteilseinheit":[0.228,0.132,-0.087],
+    "standardfehler":[0.042,0.062,0.043],
+    "reihenfolge":["log_stundenlohn","log_monatslohn","log_vertragsstunden"],
+    "parameter":null
+  }
+}

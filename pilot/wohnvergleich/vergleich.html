@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wohngeld 2023 · Deutschland durchgerechnet</title>
+<style>
+:root{--ink:#102e36;--paper:#fcfaf2;--sea:#08675f;--line:#b6cac3;--muted:#415b5f;--mint:#9ae2c8;--orange:#ffb16b;color:var(--ink);background:var(--paper);font:17px/1.53 system-ui,sans-serif}
+*{box-sizing:border-box}
+body,h1,h2,h3,p{margin:0}
+.wrap{width:min(1110px,90%);margin:auto}
+header,footer{background:var(--ink);color:var(--paper)}
+.bar,.mark,.tools{display:flex;align-items:center;gap:12px}
+.bar{min-height:74px;padding:12px 0;justify-content:space-between}
+.mark{font-weight:690;letter-spacing:-.02em}
+.mark span{width:30px;height:26px;flex-shrink:0;background:linear-gradient(to top,var(--mint) 42%,transparent 42%) 0 0/7px 100%,linear-gradient(to top,var(--orange) 100%,transparent 100%) 11px 0/7px 100%,linear-gradient(to top,var(--mint) 70%,transparent 70%) 22px 0/7px 100%;background-repeat:no-repeat}
+a{color:var(--sea);text-underline-offset:.2em}
+:focus-visible{outline:3px solid #ca5e14;outline-offset:3px}
+h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.08;letter-spacing:-.035em}
+h1{font-size:clamp(2rem,4.8vw,3.8rem);margin:.35em 0}
+h2{font-size:clamp(1.65rem,3vw,2.4rem)}
+.intro{padding:42px 0 32px}
+.intro p{max-width:76ch}
+.kicker{font-size:.77rem;letter-spacing:.11em;text-transform:uppercase;font-weight:720;color:var(--sea)}
+button,select{border:1px solid var(--sea);border-radius:5px;font:inherit;padding:.57em .8em;cursor:pointer;background:#fff;color:var(--ink)}
+button{font-weight:650}
+button:hover{background:#e5f4ed}
+footer{padding:24px 0;font-size:.88rem}
+
+.wrap{width:min(920px,94%)}.intro{padding:28px 0 22px}
+h1{font-size:clamp(2rem,4vw,3rem)}h2{font-size:1.75rem;margin:.9em 0 .35em}
+fieldset{border:0;min-width:0;margin:0;padding:0}
+legend{font-weight:bold;padding:0;margin-bottom:8px}
+label{cursor:pointer;display:inline-block;padding:8px 10px 8px 34px;border:1px solid var(--sea);border-radius:4px;margin:2px 6px 5px 0}
+input{position:absolute;margin:17px 0 0 10px;accent-color:var(--ink)}
+input:checked+label{background:var(--mint)}input:focus-visible+label{outline:3px solid #ba5014;outline-offset:2px}
+@media screen{#alt:checked~.spaeter,#neu:checked~.damals{display:none}}
+table{font-variant-numeric:tabular-nums;width:100%;border-collapse:collapse;font-size:.94rem}
+caption{text-align:left;margin:1.3em 0 .7em;color:var(--muted)}
+td,th{padding:.49em .5em;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+th:first-child{text-align:left;white-space:normal;overflow-wrap:anywhere;hyphens:auto}
+tbody th{font-weight:500}thead{background:#dcece6}tbody tr:first-child{background:#fce4c9}
+td:last-child{width:37%}.balken{width:calc(100% - 5.2em);background:#d5e0dc;display:inline-block;vertical-align:middle}
+.balken span{height:.65em;display:block;background:var(--sea)}
+strong{display:inline-block;min-width:5.2em}
+.quelle{margin:12px 0}aside{padding:20px 0 30px;max-width:79ch}
+@media(max-width:630px){table{font-size:clamp(12px,3.8vw,15px)}td,th{padding:7px 3px}
+td:last-child{width:auto}.balken{display:block;width:100%}strong{min-width:0}.bar{font-size:.87rem}
+label{font-size:.9rem;display:block;width:fit-content}}
+@page{size:A4;margin:13mm}
+@media print{body{font-size:11pt}legend,input,label,.bar,footer{display:none}
+section{break-inside:avoid}.spaeter{break-before:page}td,th{padding:.27em}
+h1{font-size:22pt}.intro{padding:0}table{font-size:10pt}.balken{print-color-adjust:exact}}
+</style></head>
+<body><header><div class="wrap bar"><div class="mark"><span></span>Deutschland durchgerechnet</div></div></header>
+<main class="wrap"><div class="intro"><p class="kicker">Wohngeld · Rücktest 2023</p>
+<h1>Wie weit lag die Fortschreibung daneben?</h1>
+<p>Wir nehmen an, dass die Zahl der Haushalte mit Wohngeld gleich bleibt. In allen Ländern unterschätzt das den tatsächlichen Bestand Ende 2023. Wähle das Ausgangsjahr, um den Unterschied zu sehen.</p></div>
+<fieldset><legend>Welcher Bestand wird fortgeschrieben?</legend>
+<input type="radio" name="zeit" id="alt" checked><label for="alt">2021 · damals bekannt</label>
+<input type="radio" name="zeit" id="neu"><label for="neu">2022 · später verfügbar</label>
+<section class="damals"><h2>Stand vor der Reform</h2><p>Die Ländertabelle für 2021 erschien am 5. Dezember 2022.</p>
+<table><caption>Alle Haushalte mit Wohngeld am 31. Dezember. Fehler als Anteil am beobachteten Bestand 2023.</caption>
+<thead><tr><th scope="col">Gebiet</th><th scope="col">2021</th>
+<th scope="col">2023</th><th scope="col">Fehler</th></tr></thead>
+<tbody><tr><th scope="row">Deutschland</th>
+<td>595.290</td><td>1.173.550</td>
+<td><div class="balken"><span style="width:49.27442%"></span></div>
+<strong>49,27 %</strong></td></tr><tr><th scope="row">Baden-Württemberg</th>
+<td>59.880</td><td>105.485</td>
+<td><div class="balken"><span style="width:43.23364%"></span></div>
+<strong>43,23 %</strong></td></tr><tr><th scope="row">Bayern</th>
+<td>54.880</td><td>102.630</td>
+<td><div class="balken"><span style="width:46.52636%"></span></div>
+<strong>46,53 %</strong></td></tr><tr><th scope="row">Berlin</th>
+<td>24.535</td><td>51.320</td>
+<td><div class="balken"><span style="width:52.19213%"></span></div>
+<strong>52,19 %</strong></td></tr><tr><th scope="row">Brandenburg</th>
+<td>22.450</td><td>46.140</td>
+<td><div class="balken"><span style="width:51.34374%"></span></div>
+<strong>51,34 %</strong></td></tr><tr><th scope="row">Bremen</th>
+<td>4.635</td><td>11.555</td>
+<td><div class="balken"><span style="width:59.88749%"></span></div>
+<strong>59,89 %</strong></td></tr><tr><th scope="row">Hamburg</th>
+<td>12.505</td><td>27.670</td>
+<td><div class="balken"><span style="width:54.80665%"></span></div>
+<strong>54,81 %</strong></td></tr><tr><th scope="row">Hessen</th>
+<td>38.430</td><td>73.010</td>
+<td><div class="balken"><span style="width:47.36337%"></span></div>
+<strong>47,36 %</strong></td></tr><tr><th scope="row">Mecklenburg-Vorpommern</th>
+<td>21.305</td><td>46.360</td>
+<td><div class="balken"><span style="width:54.04443%"></span></div>
+<strong>54,04 %</strong></td></tr><tr><th scope="row">Niedersachsen</th>
+<td>59.455</td><td>123.725</td>
+<td><div class="balken"><span style="width:51.94585%"></span></div>
+<strong>51,95 %</strong></td></tr><tr><th scope="row">Nordrhein-Westfalen</th>
+<td>157.850</td><td>300.380</td>
+<td><div class="balken"><span style="width:47.44990%"></span></div>
+<strong>47,45 %</strong></td></tr><tr><th scope="row">Rheinland-Pfalz</th>
+<td>24.540</td><td>44.170</td>
+<td><div class="balken"><span style="width:44.44193%"></span></div>
+<strong>44,44 %</strong></td></tr><tr><th scope="row">Saarland</th>
+<td>5.450</td><td>12.320</td>
+<td><div class="balken"><span style="width:55.76299%"></span></div>
+<strong>55,76 %</strong></td></tr><tr><th scope="row">Sachsen</th>
+<td>42.635</td><td>94.650</td>
+<td><div class="balken"><span style="width:54.95510%"></span></div>
+<strong>54,96 %</strong></td></tr><tr><th scope="row">Sachsen-Anhalt</th>
+<td>22.390</td><td>46.355</td>
+<td><div class="balken"><span style="width:51.69885%"></span></div>
+<strong>51,70 %</strong></td></tr><tr><th scope="row">Schleswig-Holstein</th>
+<td>25.290</td><td>45.215</td>
+<td><div class="balken"><span style="width:44.06723%"></span></div>
+<strong>44,07 %</strong></td></tr><tr><th scope="row">Thüringen</th>
+<td>19.060</td><td>42.565</td>
+<td><div class="balken"><span style="width:55.22143%"></span></div>
+<strong>55,22 %</strong></td></tr></tbody></table>
+<p class="quelle"><a href="https://www.destatis.de/DE/Presse/Pressemitteilungen/2022/12/PD22_514_22311.html">Quelle für 2021</a> ·
+<a href="https://www.destatis.de/DE/Presse/Pressemitteilungen/2024/09/PD24_373_22311.html">Quelle für 2023</a></p></section><section class="spaeter"><h2>Rückblick mit dem Vorjahreswert</h2><p>Die hier verwendete Zeitreihe für 2022 stammt vom 25. September 2026. Sie lag zum Stichtag nicht vor.</p>
+<table><caption>Alle Haushalte mit Wohngeld am 31. Dezember. Fehler als Anteil am beobachteten Bestand 2023.</caption>
+<thead><tr><th scope="col">Gebiet</th><th scope="col">2022</th>
+<th scope="col">2023</th><th scope="col">Fehler</th></tr></thead>
+<tbody><tr><th scope="row">Deutschland</th>
+<td>651.825</td><td>1.173.550</td>
+<td><div class="balken"><span style="width:44.45699%"></span></div>
+<strong>44,46 %</strong></td></tr><tr><th scope="row">Baden-Württemberg</th>
+<td>62.165</td><td>105.485</td>
+<td><div class="balken"><span style="width:41.06745%"></span></div>
+<strong>41,07 %</strong></td></tr><tr><th scope="row">Bayern</th>
+<td>58.230</td><td>102.630</td>
+<td><div class="balken"><span style="width:43.26220%"></span></div>
+<strong>43,26 %</strong></td></tr><tr><th scope="row">Berlin</th>
+<td>27.710</td><td>51.320</td>
+<td><div class="balken"><span style="width:46.00546%"></span></div>
+<strong>46,01 %</strong></td></tr><tr><th scope="row">Brandenburg</th>
+<td>25.970</td><td>46.140</td>
+<td><div class="balken"><span style="width:43.71478%"></span></div>
+<strong>43,71 %</strong></td></tr><tr><th scope="row">Bremen</th>
+<td>4.610</td><td>11.555</td>
+<td><div class="balken"><span style="width:60.10385%"></span></div>
+<strong>60,10 %</strong></td></tr><tr><th scope="row">Hamburg</th>
+<td>13.675</td><td>27.670</td>
+<td><div class="balken"><span style="width:50.57824%"></span></div>
+<strong>50,58 %</strong></td></tr><tr><th scope="row">Hessen</th>
+<td>42.725</td><td>73.010</td>
+<td><div class="balken"><span style="width:41.48062%"></span></div>
+<strong>41,48 %</strong></td></tr><tr><th scope="row">Mecklenburg-Vorpommern</th>
+<td>24.420</td><td>46.360</td>
+<td><div class="balken"><span style="width:47.32528%"></span></div>
+<strong>47,33 %</strong></td></tr><tr><th scope="row">Niedersachsen</th>
+<td>66.870</td><td>123.725</td>
+<td><div class="balken"><span style="width:45.95272%"></span></div>
+<strong>45,95 %</strong></td></tr><tr><th scope="row">Nordrhein-Westfalen</th>
+<td>170.975</td><td>300.380</td>
+<td><div class="balken"><span style="width:43.08043%"></span></div>
+<strong>43,08 %</strong></td></tr><tr><th scope="row">Rheinland-Pfalz</th>
+<td>24.315</td><td>44.170</td>
+<td><div class="balken"><span style="width:44.95132%"></span></div>
+<strong>44,95 %</strong></td></tr><tr><th scope="row">Saarland</th>
+<td>6.775</td><td>12.320</td>
+<td><div class="balken"><span style="width:45.00812%"></span></div>
+<strong>45,01 %</strong></td></tr><tr><th scope="row">Sachsen</th>
+<td>49.790</td><td>94.650</td>
+<td><div class="balken"><span style="width:47.39567%"></span></div>
+<strong>47,40 %</strong></td></tr><tr><th scope="row">Sachsen-Anhalt</th>
+<td>25.175</td><td>46.355</td>
+<td><div class="balken"><span style="width:45.69086%"></span></div>
+<strong>45,69 %</strong></td></tr><tr><th scope="row">Schleswig-Holstein</th>
+<td>25.970</td><td>45.215</td>
+<td><div class="balken"><span style="width:42.56331%"></span></div>
+<strong>42,56 %</strong></td></tr><tr><th scope="row">Thüringen</th>
+<td>22.450</td><td>42.565</td>
+<td><div class="balken"><span style="width:47.25714%"></span></div>
+<strong>47,26 %</strong></td></tr></tbody></table>
+<p class="quelle"><a href="https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Soziales/Wohngeld/Tabellen/01-zv-bl-wohngeld-haush-ab-2005.html">Quelle für 2022</a> ·
+<a href="https://www.destatis.de/DE/Presse/Pressemitteilungen/2024/09/PD24_373_22311.html">Quelle für 2023</a></p></section></fieldset>
+<aside><strong>Rechenweg</strong> · Differenz zwischen den Beständen durch den Wert 2023 teilen und den Betrag in Prozent angeben. Ein voller Balken entspricht 100 Prozent. Fallzahlen sind auf fünf Haushalte gerundet. Der Vergleich misst weder die Jahresausgaben noch den ursächlichen Effekt der Reform.</aside>
+</main><footer><div class="wrap">Forschungsstand · 20. Dezember 2026 · Destatis, Wohngeldstatistik</div></footer></body></html>
