@@ -1,0 +1,42 @@
+{
+  "fassung": "G4.1",
+  "stand": "2026-12-20",
+  "zweck": "Technische Machbarkeitsprüfung an einem erfundenen Eigentümerhaushalt",
+  "preisjahr": 2025,
+  "objekt": {"art":"Einfamilienhaus", "flaeche_m2":100, "gas_kwh_jahr":12000, "gas_nach_sanierung_kwh_jahr":9000, "waermepumpe_strom_kwh_jahr":3000},
+  "mobilitaet": {"pkw_km_jahr":10000, "liter_je_100_km":7, "strom_kwh_je_100_km":20},
+  "preise_cent": {
+    "gas_kwh":{"fest":7,"importabhaengig":5,"direkt_g_co2":200},
+    "benzin_l":{"fest":120,"importabhaengig":50,"direkt_g_co2":2300},
+    "strom_kwh":{"fest":20,"importabhaengig":10,"direkt_g_co2":0}
+  },
+  "umbau": {
+    "huelle":{"fruehestens":2031,"einmalig_cent":1800000},
+    "bus":{"fruehestens":2032,"einmalig_cent":null},
+    "stromnetz":{"fruehestens":2033,"einmalig_cent":null},
+    "waermepumpe":{"fruehestens":2034,"einmalig_cent":1500000},
+    "elektroauto":{"fruehestens":2035,"einmalig_cent":2400000}
+  },
+  "wege": {
+    "arbeit":{"grenze_min":45,"auto_min":25,"bus_alt_min":65,"bus_neu_min":40,"fuss_min":130},
+    "versorgung":{"grenze_min":20,"auto_min":10,"bus_alt_min":null,"bus_neu_min":15,"fuss_min":35}
+  },
+  "q31": {
+    "quelle":"https://www.umweltbundesamt.de/publikationen/instrumente-fuer-die-treibhausgas-projektionen-2025",
+    "annahmenschluss":"2024-11-06",
+    "MMS":["Gebäudeenergiegesetz im damaligen Stand","Deutschlandticket 2025"],
+    "MWMS_zusaetzlich":["Weiterentwicklung der energetischen Standards","Fortsetzung des Deutschlandtickets ab 2026"],
+    "ticket_monat_2025_euro":58,
+    "ticket_monat_ab_2026_mwms_real_euro":58
+  },
+  "empirisch": null,
+  "kopplung": false,
+  "fachvotum": null,
+  "sperren": [
+    "Alle Haushaltswerte, Faktoren, Infrastrukturtermine und Preisanteile sind erfunden.",
+    "Gemeinsame Messung von Gebäude, Tarif, Nutzung, Wegen und Zugang fehlt.",
+    "Öffentliche Netzkosten, Stromerzeugung, Herstellung, Finanzierung und Verhaltensänderungen sind offen.",
+    "Keine geprüfte Preisweitergabe, nationale Hochrechnung oder Importreaktion. Keine Kopplung an G6.",
+    "Unabhängige Prüfung und Entscheidung stehen aus."
+  ]
+}
