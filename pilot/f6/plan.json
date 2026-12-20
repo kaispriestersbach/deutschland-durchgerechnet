@@ -1,0 +1,31 @@
+{
+  "fassung": "F6.1",
+  "stand": "2026-12-20",
+  "zweck": "Historischer Rücktest der Anhebung 2022, technische Vorbereitung mit Kunstfällen",
+  "b_kandidat": "2020-05",
+  "signal_spaetestens": "2020-06-30",
+  "vorlauf": ["2019-06","2019-07","2019-08","2019-09","2019-10","2019-11","2019-12","2020-01","2020-02","2020-03","2020-04","2020-05"],
+  "placebo": "2019-11",
+  "stufen": {
+    "juli": {"id":"L22J","schluss":"2022-06-30","start":"2022-07","ziel":"2023-07","cent":1045},
+    "oktober": {"id":"L22O","schluss":"2022-09-30","start":"2022-10","ziel":"2023-10","cent":1200}
+  },
+  "recht_cent": {
+    "2022-01": {"stunde":982,"mini":45000,"midi":130000},
+    "2022-07": {"stunde":1045,"mini":45000,"midi":130000},
+    "2022-10": {"stunde":1200,"mini":52000,"midi":160000},
+    "2023-01": {"stunde":1200,"mini":52000,"midi":200000}
+  },
+  "basis_stunden": {"minijob":32,"teilzeit":90,"vollzeit":160},
+  "basis_cent_pro_stunde": {"A":1000,"B":1020,"C":1080,"D":1150,"E":1220,"F":1300,"G":1380},
+  "mikrodatenfassung": null,
+  "empirisch": null,
+  "freigabe": false,
+  "sperren": [
+    "E4 enthält nur technische Beispiele. Keine genehmigte Datenfassung mit vollständigen Personen-, Monats- und Jobverläufen.",
+    "Gemeinsamer Ausgangsmonat vor beiden Signalen noch zu bestätigen. Vorwegnahme, Pandemie, Tarifpfade und Ausnahmen offen.",
+    "Juli bei T+12 nicht separat identifiziert. Die nahe Vergleichsgruppe ist unter unverändertem Lohn im Oktober selbst betroffen.",
+    "Keine belegte Gegenwelt mit Juli und ohne Oktober. Minijobgrenze, weitere Beitragsregeln, Selektion und Ausstrahlung ungeklärt.",
+    "Keine validierten Vortrends, Fehlergrenzen, ausreichenden unabhängigen Regionen oder fachlichen Voten. Kein Transfer der veröffentlichten Schätzer."
+  ]
+}
