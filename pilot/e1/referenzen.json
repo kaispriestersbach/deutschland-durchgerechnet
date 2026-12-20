@@ -1,0 +1,61 @@
+{
+  "S2-WG": [
+    {
+      "feld": "haushalte",
+      "wert": 1173550,
+      "einheit": "Haushalte",
+      "bezug": "Deutschland, 31.12.2023, alle Wohngeldhaushalte",
+      "stelle": "Destatis PM 373, Länderübersicht, Deutschland"
+    },
+    {
+      "feld": "anspruch_eur",
+      "wert": 297,
+      "einheit": "Euro je Monat",
+      "bezug": "31.12.2023, durchschnittlicher Anspruch nur reiner Wohngeldhaushalte",
+      "stelle": "Destatis PM 373, Absatz zum monatlichen Anspruch"
+    }
+  ],
+  "S3-GEDA": [
+    {
+      "feld": "symptomatik_anteil",
+      "wert": 9.2,
+      "einheit": "Prozent",
+      "bezug": "04/2019 bis 01/2020, PHQ-8, Erwachsene",
+      "stelle": "RKI, Journal of Health Monitoring 7(4), Tab. 1"
+    },
+    {
+      "feld": "symptomatik_anteil",
+      "wert": 7.6,
+      "einheit": "Prozent",
+      "bezug": "04/2020 bis 01/2021, PHQ-8, Erwachsene",
+      "stelle": "RKI, Journal of Health Monitoring 7(4), Tab. 1"
+    }
+  ],
+  "S4-OECD": [
+    {
+      "feld": "vertrauen_anteil",
+      "wert": 36,
+      "einheit": "Prozent",
+      "bezug": "2023, Deutschland, Vertrauen in die Bundesregierung bei 6–10 von 10",
+      "stelle": "OECD, Germany, Fig. 1"
+    }
+  ],
+  "S6-SILC": [
+    {
+      "feld": "armutsgefaehrdung",
+      "wert": 14.3,
+      "einheit": "Prozent",
+      "bezug": "Deutschland, Erstergebnisse 2023, Einkommensjahr 2022",
+      "stelle": "Destatis PM 147, Armutsgefährdung"
+    }
+  ],
+  "S7-SILC": [
+    {
+      "feld": "entbehrung",
+      "wert": 6.9,
+      "einheit": "Prozent",
+      "bezug": "Deutschland, Erstergebnisse 2023, erhebliche materielle und soziale Entbehrung",
+      "stelle": "Destatis PM 147, Erhebungsjahr 2023"
+    }
+  ]
+}
