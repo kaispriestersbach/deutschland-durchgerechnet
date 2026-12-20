@@ -4,7 +4,7 @@ import unittest
 
 from p07.messung import entbehrung, orientierung, personenzeit, tageskonto
 from p07.pruefen import pruefe
-from test_pruefungen import lade
+from testdaten import lade
 
 
 class TestZeit(unittest.TestCase):

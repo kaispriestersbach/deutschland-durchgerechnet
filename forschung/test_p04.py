@@ -4,7 +4,7 @@ from datetime import date
 import unittest
 
 from p04.pruefen import pruefe
-from test_pruefungen import lade
+from testdaten import lade
 from p04.messung import differenz, monatsbrutto, praezisionsfaktor, wochenluecke, zielmontag
 
 
