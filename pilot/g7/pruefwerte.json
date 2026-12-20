@@ -1,0 +1,12 @@
+{
+  "art": "Bekannter künstlicher Kontrollverlauf, keine Beobachtungen",
+  "zuteilung_t_nach_kennung": [0,0,0,0,4,4,4,4,null,null,0,0,null,0,null,0,null,null,null,null],
+  "ifo": {
+    "quelle": "https://www.ifo.de/DocDL/sd-2026-11-zdg-wedel-etal-fruehkindliche-bildung.pdf#page=4",
+    "stelle": "ifo Schnelldienst 11/2026, Abbildung 2B",
+    "grundgesamtheit": "Befragte Eltern, deren Kind eine Kita besucht. Wunschstart bis tatsächlicher Erstbesuch.",
+    "monate": ["0","1–3","4–6","7–12","über 12"],
+    "prozent": [53,17,15,9,6],
+    "validierung": false
+  }
+}
