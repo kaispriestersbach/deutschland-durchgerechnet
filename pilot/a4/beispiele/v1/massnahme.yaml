@@ -1,0 +1,11 @@
+schema_version: '1'
+kennung: A1-BESTAND
+programmversion: 'A1 v1, keine Parteizuschreibung'
+quelle: pilot/a1/referenzen.json
+fundstelle: L1.basis und K1.varianten[basis]
+beginn: '2026-01-01'
+umfang: 'Eine erwachsene Person, ein Job und ein Kind im selben Modellhaushalt'
+ausnahmen: 'Keine weiteren Jobs oder Betreuungsangebote'
+interpretation: 'Bestand unverändert, Wege im Bedarf, verfügbare Zeit statt Anwesenheit'
+pruefstatus: 'Nur synthetische Rechenprobe'
+wirkungsparameter: null

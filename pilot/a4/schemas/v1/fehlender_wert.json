@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:dd:a4:v1:fehlender_wert",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "kennung": {
+      "const": "S1",
+      "title": "Kennung",
+      "type": "string"
+    },
+    "wert": {
+      "title": "Wert",
+      "type": "null"
+    },
+    "grund": {
+      "const": "Keine geprüfte Übertragung von Geld oder Minuten auf Lebenszufriedenheit",
+      "title": "Grund",
+      "type": "string"
+    },
+    "quelle": {
+      "const": "forschung/p12/entscheidung.json",
+      "title": "Quelle",
+      "type": "string"
+    },
+    "fundstelle": {
+      "const": "sozial",
+      "title": "Fundstelle",
+      "type": "string"
+    },
+    "naechster_schritt": {
+      "const": "Zielgruppe und Vergleich unabhängig prüfen",
+      "title": "Naechster Schritt",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "kennung",
+    "wert",
+    "grund",
+    "quelle",
+    "fundstelle",
+    "naechster_schritt"
+  ],
+  "title": "FehlenderWert",
+  "type": "object"
+}

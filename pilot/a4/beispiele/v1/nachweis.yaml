@@ -1,0 +1,134 @@
+schema_version: '1'
+lauf:
+  schema_version: '1'
+  kennung: A4-LEER-01
+  datenart: synthetisch
+  vertrag: P09-01
+  informationsschluss: '2025-02-22'
+  preisjahr: 2025
+  preisindex: 100
+  aussenpfad: P09 konstant
+  variante: statisch
+  zufallsstart: null
+  haushalte:
+  - H1
+  personen:
+  - id: P1
+    haushalt: H1
+    rolle: erwerbsperson
+  - id: P2
+    haushalt: H1
+    rolle: kind
+  jobs:
+  - id: J1
+    person: P1
+  massnahme:
+    schema_version: '1'
+    kennung: A1-BESTAND
+    programmversion: A1 v1, keine Parteizuschreibung
+    quelle: pilot/a1/referenzen.json
+    fundstelle: L1.basis und K1.varianten[basis]
+    beginn: '2026-01-01'
+    umfang: Eine erwachsene Person, ein Job und ein Kind im selben Modellhaushalt
+    ausnahmen: Keine weiteren Jobs oder Betreuungsangebote
+    interpretation: Bestand unverändert, Wege im Bedarf, verfügbare Zeit statt Anwesenheit
+    pruefstatus: Nur synthetische Rechenprobe
+    wirkungsparameter: null
+  basis:
+    massnahme: A1-BESTAND
+    job: J1
+    kind: P2
+    satz_einheit: Cent/Stunde
+    zeit_einheit: Minuten
+    cent_pro_stunde: 1350
+    bezahlte_minuten: 6000
+    bedarf:
+    - - - 480
+        - 900
+    - - - 480
+        - 900
+    - - - 480
+        - 900
+    - - - 480
+        - 900
+    - - - 480
+        - 900
+    - []
+    - []
+    angebot:
+    - - - 480
+        - 780
+    - - - 480
+        - 780
+    - - - 480
+        - 780
+    - - - 480
+        - 780
+    - - - 480
+        - 780
+    - []
+    - []
+  reform:
+    massnahme: A1-BESTAND
+    job: J1
+    kind: P2
+    satz_einheit: Cent/Stunde
+    zeit_einheit: Minuten
+    cent_pro_stunde: 1350
+    bezahlte_minuten: 6000
+    bedarf:
+    - - - 480
+        - 900
+    - - - 480
+        - 900
+    - - - 480
+        - 900
+    - - - 480
+        - 900
+    - - - 480
+        - 900
+    - []
+    - []
+    angebot:
+    - - - 480
+        - 780
+    - - - 480
+        - 780
+    - - - 480
+        - 780
+    - - - 480
+        - 780
+    - - - 480
+        - 780
+    - []
+    - []
+lauf_sha256: 83507df634a482e717ad412cf2912ed815116757faeaa18a5f7cf7e187fd3f64
+dateien_sha256:
+  pilot/a4/beispiele/v1/lauf.yaml: ac6c0b61056e78aa93a9bcebfa971fb7fb96edb3eeb38ef0bec3635b373d945b
+  pilot/a1/plan.json: e0fc1e9d48c32e8e3fca03bec112eea53481517b758b25a5b2cbd7279300040e
+  pilot/a1/referenzen.json: 5364f5d5a43c5344b49de0f5f4c69615f5e4995050ae834bbf4aa86b0c669875
+  forschung/p09/vertrag.json: e601d58141afb79e4828f06ce0efdf078e3a973be4a469939190f3e9446d923c
+  forschung/p10/matrix.json: 9b2eb53c5819dc4f7f2ed984430e3f0ab22c30489cbcad5dac6c78aea16cb08a
+  forschung/p12/entscheidung.json: 6773e50ee45ad71197c3a4f2f0b50d7fd7bb39f32416266f9b169e3c8fad61b0
+  pilot/a4/uv.lock: dcf9f30e260f7028280cfd0acdeada3193da8d5c7772f9779377e24d15f1c5d0
+  pilot/a4/pyproject.toml: 086759a9062de0db6342e9f19f72e37c6a3917edea79c385d1a4673c5653aba7
+  pilot/a4/dd_a4/__init__.py: 0944183283fae2f66f499ac1b0891fe89d4be93715ff0f62a3f8ee11dce1f28e
+  pilot/a4/dd_a4/__main__.py: ce8cd10ebda7380dadf70297476b85727f7245033f698c8634c845e5bdb92102
+  pilot/a4/dd_a4/kern.py: 0e81f8e6eac750ed6621363ada560db7f6e3d2e6d86a34ffc236d4eee9628b8f
+  pilot/a4/dd_a4/modelle.py: d494d112221b77064c8970ccbaf7541e07f2135f1b0db747504ca33b902de696
+  pilot/a4/dd_a4/schluessel.py: 3411df67c34a57eacfa87cb08fc20192302ca625cd80740f59c33994b3c61236
+  pilot/a4/dd_a4/yaml_io.py: 3b68dca25611b3798df930f0574650cbbe81cbe6ef09accca134747754d0bdab
+codeversion: 0.1.0
+python: 3.12.16
+pakete:
+  pydantic: 2.14.4
+  pydantic-core: 2.50.5
+  pyyaml: 6.0.5
+  annotated-types: 0.8.0
+  typing-extensions: 4.16.0
+  typing-inspection: 0.4.5
+vertragsfassung: 1
+pruefstand: A1 v1 Handsoll und P10 v1 GELD/ZEIT, Abweichung 0
+pilotfreigabe: false
+externes_votum: null
+freigabedatum: null

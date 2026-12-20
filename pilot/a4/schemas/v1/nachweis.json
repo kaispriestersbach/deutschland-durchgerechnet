@@ -1,0 +1,422 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:dd:a4:v1:nachweis",
+  "$defs": {
+    "Arm": {
+      "additionalProperties": false,
+      "properties": {
+        "massnahme": {
+          "const": "A1-BESTAND",
+          "title": "Massnahme",
+          "type": "string"
+        },
+        "job": {
+          "const": "J1",
+          "title": "Job",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "P1",
+            "P2"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "satz_einheit": {
+          "const": "Cent/Stunde",
+          "title": "Satz Einheit",
+          "type": "string"
+        },
+        "zeit_einheit": {
+          "const": "Minuten",
+          "title": "Zeit Einheit",
+          "type": "string"
+        },
+        "cent_pro_stunde": {
+          "minimum": 0,
+          "title": "Cent Pro Stunde",
+          "type": "integer"
+        },
+        "bezahlte_minuten": {
+          "maximum": 44640,
+          "minimum": 0,
+          "title": "Bezahlte Minuten",
+          "type": "integer"
+        },
+        "bedarf": {
+          "items": {
+            "items": {
+              "items": {
+                "maximum": 1440,
+                "minimum": 0,
+                "type": "integer"
+              },
+              "maxItems": 2,
+              "minItems": 2,
+              "type": "array"
+            },
+            "type": "array"
+          },
+          "maxItems": 7,
+          "minItems": 7,
+          "title": "Bedarf",
+          "type": "array"
+        },
+        "angebot": {
+          "items": {
+            "items": {
+              "items": {
+                "maximum": 1440,
+                "minimum": 0,
+                "type": "integer"
+              },
+              "maxItems": 2,
+              "minItems": 2,
+              "type": "array"
+            },
+            "type": "array"
+          },
+          "maxItems": 7,
+          "minItems": 7,
+          "title": "Angebot",
+          "type": "array"
+        }
+      },
+      "required": [
+        "massnahme",
+        "job",
+        "kind",
+        "satz_einheit",
+        "zeit_einheit",
+        "cent_pro_stunde",
+        "bezahlte_minuten",
+        "bedarf",
+        "angebot"
+      ],
+      "title": "Arm",
+      "type": "object"
+    },
+    "Job": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "const": "J1",
+          "title": "Id",
+          "type": "string"
+        },
+        "person": {
+          "enum": [
+            "P1",
+            "P2"
+          ],
+          "title": "Person",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "person"
+      ],
+      "title": "Job",
+      "type": "object"
+    },
+    "Lauf": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "1",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "kennung": {
+          "const": "A4-LEER-01",
+          "title": "Kennung",
+          "type": "string"
+        },
+        "datenart": {
+          "const": "synthetisch",
+          "title": "Datenart",
+          "type": "string"
+        },
+        "vertrag": {
+          "const": "P09-01",
+          "title": "Vertrag",
+          "type": "string"
+        },
+        "informationsschluss": {
+          "const": "2025-02-22",
+          "title": "Informationsschluss",
+          "type": "string"
+        },
+        "preisjahr": {
+          "const": 2025,
+          "title": "Preisjahr",
+          "type": "integer"
+        },
+        "preisindex": {
+          "const": 100,
+          "title": "Preisindex",
+          "type": "integer"
+        },
+        "aussenpfad": {
+          "const": "P09 konstant",
+          "title": "Aussenpfad",
+          "type": "string"
+        },
+        "variante": {
+          "const": "statisch",
+          "title": "Variante",
+          "type": "string"
+        },
+        "zufallsstart": {
+          "title": "Zufallsstart",
+          "type": "null"
+        },
+        "haushalte": {
+          "items": {
+            "const": "H1",
+            "type": "string"
+          },
+          "maxItems": 1,
+          "minItems": 1,
+          "title": "Haushalte",
+          "type": "array"
+        },
+        "personen": {
+          "items": {
+            "$ref": "#/$defs/Person"
+          },
+          "maxItems": 2,
+          "minItems": 2,
+          "title": "Personen",
+          "type": "array"
+        },
+        "jobs": {
+          "items": {
+            "$ref": "#/$defs/Job"
+          },
+          "maxItems": 1,
+          "minItems": 1,
+          "title": "Jobs",
+          "type": "array"
+        },
+        "massnahme": {
+          "$ref": "#/$defs/Massnahme"
+        },
+        "basis": {
+          "$ref": "#/$defs/Arm"
+        },
+        "reform": {
+          "$ref": "#/$defs/Arm"
+        }
+      },
+      "required": [
+        "schema_version",
+        "kennung",
+        "datenart",
+        "vertrag",
+        "informationsschluss",
+        "preisjahr",
+        "preisindex",
+        "aussenpfad",
+        "variante",
+        "zufallsstart",
+        "haushalte",
+        "personen",
+        "jobs",
+        "massnahme",
+        "basis",
+        "reform"
+      ],
+      "title": "Lauf",
+      "type": "object"
+    },
+    "Massnahme": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "1",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "kennung": {
+          "const": "A1-BESTAND",
+          "title": "Kennung",
+          "type": "string"
+        },
+        "programmversion": {
+          "const": "A1 v1, keine Parteizuschreibung",
+          "title": "Programmversion",
+          "type": "string"
+        },
+        "quelle": {
+          "const": "pilot/a1/referenzen.json",
+          "title": "Quelle",
+          "type": "string"
+        },
+        "fundstelle": {
+          "const": "L1.basis und K1.varianten[basis]",
+          "title": "Fundstelle",
+          "type": "string"
+        },
+        "beginn": {
+          "const": "2026-01-01",
+          "title": "Beginn",
+          "type": "string"
+        },
+        "umfang": {
+          "const": "Eine erwachsene Person, ein Job und ein Kind im selben Modellhaushalt",
+          "title": "Umfang",
+          "type": "string"
+        },
+        "ausnahmen": {
+          "const": "Keine weiteren Jobs oder Betreuungsangebote",
+          "title": "Ausnahmen",
+          "type": "string"
+        },
+        "interpretation": {
+          "const": "Bestand unverändert, Wege im Bedarf, verfügbare Zeit statt Anwesenheit",
+          "title": "Interpretation",
+          "type": "string"
+        },
+        "pruefstatus": {
+          "const": "Nur synthetische Rechenprobe",
+          "title": "Pruefstatus",
+          "type": "string"
+        },
+        "wirkungsparameter": {
+          "title": "Wirkungsparameter",
+          "type": "null"
+        }
+      },
+      "required": [
+        "schema_version",
+        "kennung",
+        "programmversion",
+        "quelle",
+        "fundstelle",
+        "beginn",
+        "umfang",
+        "ausnahmen",
+        "interpretation",
+        "pruefstatus",
+        "wirkungsparameter"
+      ],
+      "title": "Massnahme",
+      "type": "object"
+    },
+    "Person": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "enum": [
+            "P1",
+            "P2"
+          ],
+          "title": "Id",
+          "type": "string"
+        },
+        "haushalt": {
+          "const": "H1",
+          "title": "Haushalt",
+          "type": "string"
+        },
+        "rolle": {
+          "enum": [
+            "erwerbsperson",
+            "kind"
+          ],
+          "title": "Rolle",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "haushalt",
+        "rolle"
+      ],
+      "title": "Person",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "lauf": {
+      "$ref": "#/$defs/Lauf"
+    },
+    "lauf_sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Lauf Sha256",
+      "type": "string"
+    },
+    "dateien_sha256": {
+      "additionalProperties": {
+        "pattern": "^[a-f0-9]{64}$",
+        "type": "string"
+      },
+      "title": "Dateien Sha256",
+      "type": "object"
+    },
+    "codeversion": {
+      "const": "0.1.0",
+      "title": "Codeversion",
+      "type": "string"
+    },
+    "python": {
+      "title": "Python",
+      "type": "string"
+    },
+    "pakete": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Pakete",
+      "type": "object"
+    },
+    "vertragsfassung": {
+      "const": 1,
+      "title": "Vertragsfassung",
+      "type": "integer"
+    },
+    "pruefstand": {
+      "const": "A1 v1 Handsoll und P10 v1 GELD/ZEIT, Abweichung 0",
+      "title": "Pruefstand",
+      "type": "string"
+    },
+    "pilotfreigabe": {
+      "const": false,
+      "title": "Pilotfreigabe",
+      "type": "boolean"
+    },
+    "externes_votum": {
+      "title": "Externes Votum",
+      "type": "null"
+    },
+    "freigabedatum": {
+      "title": "Freigabedatum",
+      "type": "null"
+    }
+  },
+  "required": [
+    "schema_version",
+    "lauf",
+    "lauf_sha256",
+    "dateien_sha256",
+    "codeversion",
+    "python",
+    "pakete",
+    "vertragsfassung",
+    "pruefstand",
+    "pilotfreigabe",
+    "externes_votum",
+    "freigabedatum"
+  ],
+  "title": "Nachweis",
+  "type": "object"
+}

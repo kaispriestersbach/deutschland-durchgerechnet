@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:dd:a4:v1:massnahme",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "kennung": {
+      "const": "A1-BESTAND",
+      "title": "Kennung",
+      "type": "string"
+    },
+    "programmversion": {
+      "const": "A1 v1, keine Parteizuschreibung",
+      "title": "Programmversion",
+      "type": "string"
+    },
+    "quelle": {
+      "const": "pilot/a1/referenzen.json",
+      "title": "Quelle",
+      "type": "string"
+    },
+    "fundstelle": {
+      "const": "L1.basis und K1.varianten[basis]",
+      "title": "Fundstelle",
+      "type": "string"
+    },
+    "beginn": {
+      "const": "2026-01-01",
+      "title": "Beginn",
+      "type": "string"
+    },
+    "umfang": {
+      "const": "Eine erwachsene Person, ein Job und ein Kind im selben Modellhaushalt",
+      "title": "Umfang",
+      "type": "string"
+    },
+    "ausnahmen": {
+      "const": "Keine weiteren Jobs oder Betreuungsangebote",
+      "title": "Ausnahmen",
+      "type": "string"
+    },
+    "interpretation": {
+      "const": "Bestand unverändert, Wege im Bedarf, verfügbare Zeit statt Anwesenheit",
+      "title": "Interpretation",
+      "type": "string"
+    },
+    "pruefstatus": {
+      "const": "Nur synthetische Rechenprobe",
+      "title": "Pruefstatus",
+      "type": "string"
+    },
+    "wirkungsparameter": {
+      "title": "Wirkungsparameter",
+      "type": "null"
+    }
+  },
+  "required": [
+    "schema_version",
+    "kennung",
+    "programmversion",
+    "quelle",
+    "fundstelle",
+    "beginn",
+    "umfang",
+    "ausnahmen",
+    "interpretation",
+    "pruefstatus",
+    "wirkungsparameter"
+  ],
+  "title": "Massnahme",
+  "type": "object"
+}
