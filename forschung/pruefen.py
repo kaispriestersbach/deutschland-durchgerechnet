@@ -76,7 +76,8 @@ def main():
     subprocess.run([sys.executable, HERE / "p01" / "pruefung.py"], check=True)
     check_models(registry)
     sys.stdout.flush()
-    subprocess.run([sys.executable, HERE / "p03" / "pruefen.py"], check=True)
+    for paket in ("p03", "p04", "p08"):
+        subprocess.run([sys.executable, HERE / paket / "pruefen.py"], check=True)
 
 
 if __name__ == "__main__":
