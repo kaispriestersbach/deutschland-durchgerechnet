@@ -5,60 +5,36 @@
 <title>Was bleibt übrig? · Bundestagswahl 2025</title>
 <meta name="author" content="Kai Spriestersbach">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23102e36'/%3E%3Cpath fill='%238bd9bd' d='M6 20h7v12H6zM17 7h7v25h-7z'/%3E%3Cpath fill='%23ffb16b' d='M28 13h6v19h-6z'/%3E%3C/svg%3E">
-<style>
-*{box-sizing:border-box}
-:root{--ink:#172e37;--grey:#52646b;--line:#cdd7d5;--teal:#086c66;--rust:#a44624}
-body{margin:0 auto;padding:30px 5% 50px;max-width:1250px;background:#f8f8f4;color:var(--ink);font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
-header,.flex{display:flex;align-items:center;justify-content:space-between;gap:12px}
-header{border-top:4px solid;padding:13px 0 0;text-transform:uppercase;letter-spacing:1.6px;font-size:12px;font-weight:700}
-h1,h2{font:normal clamp(40px,6.2vw,76px)/1.08 Georgia,serif;letter-spacing:-.04em;margin:28px 0 10px}
-h2{font-size:clamp(25px,3vw,34px);margin:0}
-p{margin:8px 0 15px}
-.intro{max-width:780px;font-size:18px;margin-bottom:30px}
-.intro a{display:inline-block;margin-top:10px;font-size:16px;font-weight:650;text-underline-offset:3px}
-main{display:grid;grid-template-columns:30% 1fr;gap:4%;align-items:start}
-aside{background:#e5efeb;padding:22px;border-radius:6px}
-label,summary{font-weight:650;font-size:15px}
-select,button,input,summary{cursor:pointer}
-select,button{font:inherit;color:inherit;background:white;border:1px solid #94aaa7;border-radius:5px;padding:9px}
-select{width:100%;margin:5px 0 14px;font-size:15px}
-button{font-size:13px;padding:6px 11px;background:transparent}
-button:hover{background:#d7e5df}
-hr{border:0;border-bottom:1px solid #b5c8c0;margin:20px 0}
-input{display:block;width:100%;margin:12px 0;accent-color:var(--teal)}
-output{font-weight:bold;white-space:nowrap;color:var(--teal)}
-small,.note,details p{display:block;font-size:14px;color:var(--grey)}
-aside details{border-top:1px solid #b5c8c0;padding:14px 0 0}
-aside details p{font-size:13px}
-aside summary{font-size:14px}
-section{min-width:0}
-table{width:100%;border-collapse:collapse;white-space:nowrap;text-align:right;font-size:15px}
-td,th{height:52px;padding:6px 5px;border-bottom:1px solid var(--line)}
-thead th{font-size:13px;font-weight:500;line-height:1.3;color:var(--grey);border-top:1px solid var(--ink)}
-th:first-child{text-align:left;padding-left:0}
-td:last-child,th:last-child{padding-right:0}
-td:last-child{font-size:17px;font-weight:700}
-.bar{width:32%;padding:0 12px}
-.track{height:16px;position:relative}
-.track:before{content:'';position:absolute;left:var(--zero);top:-9px;bottom:-9px;border-left:1px solid #9faab0}
-i{display:block;position:absolute;top:2px;height:12px;background:currentColor}
-.pos,a{color:var(--teal)}
-.neg{color:var(--rust)}
-#insight{margin:16px 0;border-left:3px solid var(--teal);background:#eef1ec;padding:12px 16px;font-size:15px}
-footer{margin-top:30px}
-footer details{border-top:1px solid var(--line);padding:15px 0}
-footer p{max-width:850px}
-@media(max-width:980px){main{grid-template-columns:280px 1fr;gap:24px}.bar{width:18%}body{padding:24px 3.5%}}
-@media(max-width:840px){main{display:block}aside{margin-bottom:26px;padding:18px}.bar{width:28%}}
-@media(max-width:590px){header{font-size:10px;letter-spacing:1px}h1{margin-top:20px}.intro{font-size:16px;margin-bottom:20px}.bar{display:none}td,th{padding:4px 2px;height:46px}table,td:last-child{font-size:13px}thead th{font-size:11px}body{padding:16px 4%}aside select{font-size:16px}button{font-size:12px}}
-@media(max-width:370px){table,td:last-child{font-size:11px}thead th{font-size:10px}}
-</style>
-<header><a href="index.html">← Zum Projekt</a><span>Bundestagswahl 2025</span></header>
-<h1>Was bleibt übrig?</h1>
-<p class="intro">Wie verändern ausgewählte Wahlversprechen das verfügbare Einkommen? Vergleiche sieben Reformpakete aus einer ZEW-Studie und probiere aus, was eine pauschale Gegenfinanzierung für denselben Haushalt bedeuten würde.<br>
-<a href="konzept/Deutschland-durchgerechnet.html">Forschungskonzept interaktiv lesen →</a></p>
-<main>
+<meta name="theme-color" content="#102e36">
+<link rel="stylesheet" href="assets/projekt.css">
+<link rel="stylesheet" href="assets/demo.css">
+<body id="oben">
+<nav class="site-nav" aria-label="Projekt">
+  <div class="wrap">
+    <a class="brand" href="index.html">Forschungsprojekt <span class="byline">Kai Spriestersbach</span></a>
+    <div class="pages">
+      <a href="index.html">Startseite</a>
+      <a href="demo.html" aria-current="page">Wahldemo</a>
+      <a href="konzept/Deutschland-durchgerechnet.html">Forschungskonzept</a>
+    </div>
+    <a class="repo" href="https://github.com/kaispriestersbach/deutschland-durchgerechnet">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true">
+        <path d="M9 22v-3c-4 1-4-2-6-2.5M9 22v-3c0-1 .2-1.6.8-2.2-4.1-.6-7-2.1-7-7 0-1.6.6-3 1.8-4.2-.3-1-.4-2.4.2-3.6 1.2 0 2.8.8 4 1.7a15 15 0 0 1 6.4 0C16.4 2.8 18 2 19.2 2c.6 1.2.5 2.6.2 3.6a5.8 5.8 0 0 1 1.8 4.2c0 4.9-2.9 6.4-7 7 .6.6.8 1.3.8 2.2v3"/>
+      </svg>
+      GitHub <span aria-hidden="true">↗</span>
+    </a>
+  </div>
+</nav>
+<div class="mast">
+  <div class="wrap">
+    <p class="eyebrow">Bundestagswahl 2025</p>
+    <h1>Was bleibt <span>übrig?</span></h1>
+    <p>Vergleiche sieben Reformpakete aus der ZEW-Studie. Was ändert sich für Deinen Haushalt, wenn alle Menschen pro Kopf gleich viel zur Finanzierung beitragen?</p>
+  </div>
+</div>
+<main class="wrap">
 <aside>
+<h2>Dein Haushalt</h2>
 <label for="family">Beispielhaushalt</label>
 <select id="family"><option>Single</option><option>Alleinerziehend, 1 Kind</option><option>Alleinerziehend, 2 Kinder</option><option>Paar ohne Kinder</option><option>Paar mit 2 Kindern</option></select>
 <label for="income">Haushaltsbrutto pro Jahr</label>
@@ -82,7 +58,7 @@ footer p{max-width:850px}
 </details>
 </aside>
 <section>
-<div class="flex"><h2>Im Jahr mehr oder weniger</h2><button id="reset">Zurücksetzen</button></div>
+<div class="flex"><h2>Mehr oder weniger im Jahr</h2><button id="reset">Zurücksetzen</button></div>
 <p class="note" id="caption"></p>
 <table aria-label="Jahresänderungen für Staat und Beispielhaushalt">
 <thead><tr><th>Paket</th><th>Staat¹<br>Mrd. €</th><th>Haushalt<br>ZEW · €</th><th>Ausgleich<br>€</th><th class="bar" aria-hidden="true"></th><th>Haushalt<br>gesamt · €</th></tr></thead>
@@ -92,7 +68,7 @@ footer p{max-width:850px}
 <p class="note">Der Vergleich erfasst nur einen Teil der Programme. Preisänderungen, Beschäftigungseffekte und der Wert öffentlicher Leistungen fehlen. Die Beispiele zeigen keine Durchschnittswerte für Deutschland.</p>
 </section>
 </main>
-<footer>
+<div class="sources wrap">
 <p class="note"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet#readme">Deutschland durchgerechnet</a> · Forschung und Demo von <a href="https://github.com/kaispriestersbach">Kai Spriestersbach</a></p>
 <details><summary>Wie wird gerechnet?</summary>
 <p>Jahreseffekt für den Haushalt = ZEW-Wert + staatlicher Saldo in Euro × gewählter Anteil × Personen im Haushalt ÷ 83.577.140. Der Saldo bezeichnet hier die Veränderung durch die untersuchten Maßnahmen. Der nicht ausgeglichene Teil bleibt im Staatshaushalt offen. Die Pauschale wird weder besteuert noch auf Transfers angerechnet. Sie belastet niedrige Einkommen relativ stärker als hohe, wenn es etwas zu finanzieren gibt.</p>
@@ -102,7 +78,15 @@ footer p{max-width:850px}
 <p>Das ZEW untersucht ausgewählte Änderungen bei Einkommensteuer, Solidaritätszuschlag, Vermögensteuer, Bürgergeld, Mindestlohn und Klimageld. Bei offenen Details ergänzten die Forschenden Annahmen. Die Szenarien beruhen teilweise auf Programmentwürfen und ergänzenden Anträgen. Basis ist der Rechtsstand vom Juli 2024.</p>
 <p>Für die gesamtstaatliche Rechnung verwendet das ZEW unter anderem das Sozio-oekonomische Panel von 2019 mit fortgeschriebenen Einkommen. Die Beispielhaushalte sind davon getrennt modelliert. Sie haben nur Arbeitseinkommen aus abhängiger Beschäftigung, pauschale Abzüge und wohnen in Mietstufe III.</p>
 <p>Holger Stichnoth und Michael Hebsaker, ZEW Mannheim, Januar 2025. <span id="localSource" hidden><a href="quellen/ZEW-2025.pdf">Gutachten lokal öffnen</a> oder </span><a href="https://www.zew.de/fileadmin/FTP/gutachten/Bundestagswahlprogramme_ZEW_2025.pdf">Original beim ZEW abrufen</a>. Die gedruckten Seiten 4–11 dokumentieren die Vorschläge und Schätzungen, S. 12–13 die Methodik, Abb. 33–37 die Haushalte und Abb. 42 die staatlichen Effekte. Bevölkerung laut <a href="https://genesis.destatis.de/datenbank/online/url/12d98bab">Destatis am 31.12.2024</a>.</p></details>
-</footer>
+</div>
+<div class="site-end" role="contentinfo">
+  <div class="wrap">
+    <span>Deutschland durchgerechnet · Kai Spriestersbach</span>
+    <a href="index.html#beispiel">Rechenbeispiel</a>
+    <a href="index.html#forschung">Forschungsstand</a>
+    <a href="#oben">Nach oben ↑</a>
+  </div>
+</div>
 <script>
 'use strict';
 const el=id=>document.getElementById(id);

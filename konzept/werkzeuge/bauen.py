@@ -26,7 +26,49 @@ for n,(title,body) in enumerate(pages,1):
     links+=f'<a href="#s{n}"><span>{n:02}</span>{title}</a>'
     if n in [5,6]:body+='<div class="experiment" id="e'+str(n)+'"></div>'
     content+=f'<section id="s{n}" class="p{n}"><header><b>Deutschland durchgerechnet</b><span>{label} / {n:02}</span></header><div class="body"><h1>{title}</h1>{body}</div><footer><span>Forschungskonzept · Arbeitsfassung 0.2</span><span>{n:02} / {len(pages)}</span></footer></section>\n'
-out='''<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Deutschland durchgerechnet · Konzept und Entwicklungsplan</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23102e36'/%3E%3Cpath fill='%238bd9bd' d='M6 20h7v12H6zM17 7h7v25h-7z'/%3E%3Cpath fill='%23ffb16b' d='M28 13h6v19h-6z'/%3E%3C/svg%3E"><style>'''+(here/'stil.css').read_text()+'''</style></head>
-<body><nav><details><summary>Kapitel auswählen</summary><div><a href="../index.html">← Zur Startseite</a><a href="../demo.html">Zur Wahldemo</a>'''+links+'''</div></details><button onclick="window.print()">Drucken</button></nav><main>'''+content+'''</main><script>'''+(here/'beispiele.js').read_text()+'''</script></body></html>'''
+intro=re.findall(r'<p>.*?</p>',pages[0][1])[1]
+out='''<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Deutschland durchgerechnet · Konzept und Entwicklungsplan</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23102e36'/%3E%3Cpath fill='%238bd9bd' d='M6 20h7v12H6zM17 7h7v25h-7z'/%3E%3Cpath fill='%23ffb16b' d='M28 13h6v19h-6z'/%3E%3C/svg%3E"><meta name="theme-color" content="#102e36">
+<link rel="stylesheet" href="../assets/projekt.css">
+<style>'''+(here/'stil.css').read_text()+'''</style></head>
+<body id="oben">
+<nav class="site-nav" aria-label="Projekt">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Forschungsprojekt <span class="byline">Kai Spriestersbach</span></a>
+    <div class="pages">
+      <a href="../index.html">Startseite</a>
+      <a href="../demo.html">Wahldemo</a>
+      <a href="../konzept/Deutschland-durchgerechnet.html" aria-current="page">Forschungskonzept</a>
+    </div>
+    <a class="repo" href="https://github.com/kaispriestersbach/deutschland-durchgerechnet">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true">
+        <path d="M9 22v-3c-4 1-4-2-6-2.5M9 22v-3c0-1 .2-1.6.8-2.2-4.1-.6-7-2.1-7-7 0-1.6.6-3 1.8-4.2-.3-1-.4-2.4.2-3.6 1.2 0 2.8.8 4 1.7a15 15 0 0 1 6.4 0C16.4 2.8 18 2 19.2 2c.6 1.2.5 2.6.2 3.6a5.8 5.8 0 0 1 1.8 4.2c0 4.9-2.9 6.4-7 7 .6.6.8 1.3.8 2.2v3"/>
+      </svg>
+      GitHub <span aria-hidden="true">↗</span>
+    </a>
+  </div>
+</nav>
+<div class="mast">
+  <div class="wrap">
+    <p class="eyebrow">Deutschland durchgerechnet</p>
+    <h1>Forschungskonzept</h1>
+    '''+intro+'''
+  </div>
+</div>
+<nav class="reader" aria-label="Lesefassung">
+  <div class="wrap">
+    <details><summary>Kapitel auswählen</summary><div>'''+links+'''</div></details>
+    <span id="position" aria-label="Leseposition">01 / 46</span>
+    <button onclick="window.print()">Drucken</button>
+  </div>
+</nav>
+<main>'''+content+'''</main>
+<div class="site-end" role="contentinfo">
+  <div class="wrap">
+    <span>Deutschland durchgerechnet · Kai Spriestersbach</span>
+    <a href="../index.html#beispiel">Rechenbeispiel</a>
+    <a href="../index.html#forschung">Forschungsstand</a>
+    <a href="#oben">Nach oben ↑</a>
+  </div>
+</div>
+<script>'''+(here/'beispiele.js').read_text()+'''</script></body></html>'''
 Path('Deutschland-durchgerechnet.html').write_text(out)
-

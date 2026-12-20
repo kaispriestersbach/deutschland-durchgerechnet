@@ -1,14 +1,24 @@
-<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Deutschland durchgerechnet · Konzept und Entwicklungsplan</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23102e36'/%3E%3Cpath fill='%238bd9bd' d='M6 20h7v12H6zM17 7h7v25h-7z'/%3E%3Cpath fill='%23ffb16b' d='M28 13h6v19h-6z'/%3E%3C/svg%3E"><style>*{box-sizing:border-box}
-:root{--ink:#132f37;--line:#c5d5d4;--teal:#08675f;--tint:#e6f2ec;--rust:#8a4418}
-body{margin:0;color:var(--ink);background:#eff2ef;font:17px/1.53 system-ui,sans-serif;font-variant-numeric:tabular-nums}
-a{color:var(--teal);text-underline-offset:.18em}
-nav{display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:5;background:var(--ink);color:white;padding:13px max(5%,(100% - 790px)/2)}
-summary,button{cursor:pointer;font:inherit;font-weight:600}
-button{color:white;border:1px solid #94b9b8;padding:4px 12px;border-radius:4px;background:none;font-size:.81em}
-details div{position:absolute;background:white;max-height:77vh;width:min(510px,94vw);top:100%;overflow:auto;box-shadow:0 10px 24px #172e3728;padding:8px 18px 20px}
-details a{display:flex;gap:12px;padding:4px 0;text-decoration:none;font-size:15px}
-details a:hover{text-decoration:underline}
-details strong{display:block;color:var(--ink);margin:12px 0 5px}
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Deutschland durchgerechnet · Konzept und Entwicklungsplan</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23102e36'/%3E%3Cpath fill='%238bd9bd' d='M6 20h7v12H6zM17 7h7v25h-7z'/%3E%3Cpath fill='%23ffb16b' d='M28 13h6v19h-6z'/%3E%3C/svg%3E"><meta name="theme-color" content="#102e36">
+<link rel="stylesheet" href="../assets/projekt.css">
+<style>body{font-variant-numeric:tabular-nums}
+:root{--tint:#e6f2ec;--rust:#8a4418;--illustration:url(../assets/konzept.svg)}
+.reader{position:sticky;top:var(--nav-height);z-index:5;background:#e5f0e9;border-bottom:1px solid var(--line);font-size:.92rem}
+.reader .wrap{display:flex;align-items:center;gap:24px;min-height:60px}
+.reader details{margin-right:auto;position:relative}
+.reader summary,.reader button{color:var(--teal);cursor:pointer;font:inherit;font-weight:650}
+.reader summary{padding:10px 0}
+.reader button{background:transparent;border:1px solid #94b5af;padding:6px 15px;border-radius:5px;font-size:.88em}
+.reader button:hover{background:#d3e6dc}
+#position{font-size:.88em;font-weight:600}
+.reader details div{position:absolute;background:var(--paper);max-height:min(65vh,calc(100dvh - var(--nav-height) - 80px));width:min(510px,89vw);top:100%;overflow:auto;overscroll-behavior:contain;box-shadow:0 12px 30px #102e3630;padding:8px 14px 20px;border:1px solid var(--line);border-radius:8px}
+.reader details a{display:flex;gap:12px;padding:7px 10px;text-decoration:none;font-size:15px;line-height:1.35;border-radius:4px}
+.reader details a:hover,.reader [aria-current]{background:var(--tint)}
+.reader [aria-current]{font-weight:700}
+.reader details strong{display:block;color:var(--ink);margin:14px 10px 6px}
+@media(max-width:540px){
+  .reader .wrap{gap:10px;min-height:54px;font-size:.8rem}
+  .reader button{padding:6px 8px}
+}
 section{margin:20px auto;background:#fff;max-width:920px;padding:46px 62px;scroll-margin-top:68px}
 header,footer{display:flex;gap:10px;justify-content:space-between;color:var(--teal);font-size:.76em;align-items:center;line-height:1.3}
 header{border-top:4px solid var(--ink);padding-top:12px;letter-spacing:.07em;text-transform:uppercase}
@@ -47,11 +57,31 @@ article a{font-weight:650}
 .experiment{background:#fff5e4;padding:1em;margin-top:1.25em}
 .experiment input{display:block;width:100%;accent-color:var(--teal);margin:.9em 0}
 .experiment output{display:block;font-weight:bold}
+@media screen {
+  body{background:#f1f0e7;line-height:1.57}
+  .mast h1{color:var(--mint)}
+  section{margin:32px auto;background:var(--paper);border-radius:10px;scroll-margin-top:78px}
+  section header{border-top:0;padding:0;letter-spacing:.1em;font-size:.7rem;font-weight:650}
+  section header b,.p1 .body>h1,.p1 .body>p:nth-child(2),.p1 .body>p:nth-child(3){display:none}
+  section header span{display:flex;align-items:center;gap:12px}
+  section header span::before{content:'';width:30px;height:3px;background:#e18542}
+  section h1{letter-spacing:-.043em;font-size:2.55em;margin:.48em 0}
+  h2{font:400 1.8em/1.14 var(--serif);letter-spacing:-.03em;color:var(--ink)}
+  blockquote{padding:1.1em 1.25em;border-radius:0 7px 7px 0}
+  .p1 blockquote{font:normal 1.38em/1.38 var(--serif);margin-top:1em}
+  tr:nth-child(even){background:#f1f4ec}
+  .experiment{background:#e5f0e9;border-radius:8px;padding:1.25em}
+  .experiment label{font-weight:650}
+  .experiment output{color:var(--teal)}
+  .experiment input{cursor:pointer}
+  .p1 td a{display:block}
+}
 @media screen and (max-width:740px){
 body{font-size:16px}
-section{padding:22px 5%;margin:12px auto}
-.p1 h1{font-size:clamp(29px,8.7vw,50px)}
-h1{font-size:1.92em}
+section{padding:30px 5.5%;margin:12px auto;border-radius:0;scroll-margin-top:62px;overflow-wrap:anywhere}
+section h1{font-size:1.92em;hyphens:auto}
+h2{font-size:1.55em}
+.p1 blockquote{font-size:1.18em}
 header{font-size:.65em}
 header span,footer span:last-child{text-align:right}
 table,tbody,tr,th,td{display:block}
@@ -63,7 +93,8 @@ td:before{content:attr(data-caption);display:block;text-transform:uppercase;font
 }
 @page{size:A4;margin:0}
 @media print{
-html,body{background:white;margin:0;padding:0;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.p1 td a{color:inherit;text-decoration:none}
+html,body{--ink:#132f37;--line:#c5d5d4;background:white;margin:0;padding:0;print-color-adjust:exact;-webkit-print-color-adjust:exact}
 body{font:11.2pt/1.385 'Fira Sans',Arial,sans-serif}
 nav,.experiment{display:none}
 section{margin:0;width:210mm;height:296.6mm;max-width:none;position:relative;padding:14mm 17mm 17mm;break-after:page}
@@ -94,7 +125,38 @@ article{font-size:1.04em;padding:1.28em 0;line-height:1.49}
 header span{white-space:nowrap}
 }
 </style></head>
-<body><nav><details><summary>Kapitel auswählen</summary><div><a href="../index.html">← Zur Startseite</a><a href="../demo.html">Zur Wahldemo</a><strong>Überblick</strong><a href="#s1"><span>01</span>Deutschland durchgerechnet</a><a href="#s2"><span>02</span>Was der Rechner leisten soll</a><a href="#s3"><span>03</span>Welches Deutschland vergleichen wir?</a><a href="#s4"><span>04</span>Wie aus einem Wahlprogramm eine Regel wird</a><strong>Rechenproben</strong><a href="#s5"><span>05</span>Was kommt vom höheren Stundenlohn an?</a><a href="#s6"><span>06</span>Wann hilft ein zusätzlicher Kitaplatz?</a><strong>Soziale Wirkungen</strong><a href="#s7"><span>07</span>Was wir unter sozialer Wirkung verstehen</a><a href="#s8"><span>08</span>Geld, Zeit und reale Möglichkeiten</a><a href="#s9"><span>09</span>Wie Menschen ihr Leben erleben</a><a href="#s10"><span>10</span>Wann darf eine Studie ins Modell?</a><strong>Forschungsdesign</strong><a href="#s11"><span>11</span>Daten für Fälle und für Deutschland</a><a href="#s12"><span>12</span>Wie die Teilmodelle zusammenspielen</a><a href="#s13"><span>13</span>Welche Themen als Nächstes folgen</a><a href="#s14"><span>14</span>Unsicherheit sichtbar und prüfbar machen</a><a href="#s15"><span>15</span>Wie das Modell scheitern kann</a><a href="#s16"><span>16</span>Wenn eine Reform den Alltag verändert</a><a href="#s17"><span>17</span>Welche Entscheidungen wir modellieren</a><a href="#s18"><span>18</span>Vom Wahlversprechen zum umsetzbaren Paket</a><strong>Phase 0</strong><a href="#s19"><span>19</span>P01 · Wer entscheidet, was wir zeigen?</a><a href="#s20"><span>20</span>P02 · Vorhandene Modelle prüfen</a><a href="#s21"><span>21</span>P03 · Daten und Lücken inventarisieren</a><a href="#s22"><span>22</span>P04 · Die Frage vor dem Ergebnis festlegen</a><a href="#s23"><span>23</span>P05 · Wie wir Studien auswählen</a><a href="#s24"><span>24</span>P06 · Wirkungswege und Gegenhypothesen</a><a href="#s25"><span>25</span>P07 · Ein Messplan für Lebensqualität</a><a href="#s26"><span>26</span>P08 · Politische Umsetzbarkeit prüfen</a><a href="#s27"><span>27</span>P09 · Modelle kontrolliert verbinden</a><a href="#s28"><span>28</span>P10 · Wie wir uns widerlegen lassen</a><a href="#s29"><span>29</span>P11 · Unabhängige Gegenprüfung</a><a href="#s30"><span>30</span>P12 · Welche Aussagen in den Pilot dürfen</a><strong>Entwicklungsplan</strong><a href="#s31"><span>31</span>Vom Forschungsauftrag zur Plattform</a><a href="#s32"><span>32</span>Die ersten sechs Pilotwochen</a><a href="#s33"><span>33</span>Pilotwochen 7 bis 17</a><a href="#s34"><span>34</span>Ein Rechenkern mit zwei Datenwegen</a><a href="#s35"><span>35</span>Was ein Ergebnis nachweisen muss</a><a href="#s36"><span>36</span>Wer über die Veröffentlichung entscheidet</a><a href="#s37"><span>37</span>Aufwand, Risiken und Startentscheidung</a><a href="#s38"><span>38</span>Phase 0 im Kalender</a><a href="#s39"><span>39</span>Nach dem Pilot bis Monat 36</a><a href="#s40"><span>40</span>Wann eine Forschungsplattform tragfähig ist</a><strong>Quellen</strong><a href="#s41"><span>41</span>Programme und Arbeitsmarkt</a><a href="#s42"><span>42</span>Rechenmodelle und Lebenslagen</a><a href="#s43"><span>43</span>Betreuung und Wohlbefinden</a><a href="#s44"><span>44</span>Wirkungsstudien und Methoden</a><a href="#s45"><span>45</span>Recherche und Reformstudien</a><a href="#s46"><span>46</span>Modelle und Evaluation</a></div></details><button onclick="window.print()">Drucken</button></nav><main><section id="s1" class="p1"><header><b>Deutschland durchgerechnet</b><span>Überblick / 01</span></header><div class="body"><h1>Deutschland durchgerechnet</h1><p><strong>Forschungskonzept und Entwicklungsplan</strong></p>
+<body id="oben">
+<nav class="site-nav" aria-label="Projekt">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Forschungsprojekt <span class="byline">Kai Spriestersbach</span></a>
+    <div class="pages">
+      <a href="../index.html">Startseite</a>
+      <a href="../demo.html">Wahldemo</a>
+      <a href="../konzept/Deutschland-durchgerechnet.html" aria-current="page">Forschungskonzept</a>
+    </div>
+    <a class="repo" href="https://github.com/kaispriestersbach/deutschland-durchgerechnet">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true">
+        <path d="M9 22v-3c-4 1-4-2-6-2.5M9 22v-3c0-1 .2-1.6.8-2.2-4.1-.6-7-2.1-7-7 0-1.6.6-3 1.8-4.2-.3-1-.4-2.4.2-3.6 1.2 0 2.8.8 4 1.7a15 15 0 0 1 6.4 0C16.4 2.8 18 2 19.2 2c.6 1.2.5 2.6.2 3.6a5.8 5.8 0 0 1 1.8 4.2c0 4.9-2.9 6.4-7 7 .6.6.8 1.3.8 2.2v3"/>
+      </svg>
+      GitHub <span aria-hidden="true">↗</span>
+    </a>
+  </div>
+</nav>
+<div class="mast">
+  <div class="wrap">
+    <p class="eyebrow">Deutschland durchgerechnet</p>
+    <h1>Forschungskonzept</h1>
+    <p>Was würde sich im Alltag der Menschen ändern, wenn Deutschland die Vorschläge einer Partei umsetzt? Und wie sicher können wir uns dabei sein?</p>
+  </div>
+</div>
+<nav class="reader" aria-label="Lesefassung">
+  <div class="wrap">
+    <details><summary>Kapitel auswählen</summary><div><strong>Überblick</strong><a href="#s1"><span>01</span>Deutschland durchgerechnet</a><a href="#s2"><span>02</span>Was der Rechner leisten soll</a><a href="#s3"><span>03</span>Welches Deutschland vergleichen wir?</a><a href="#s4"><span>04</span>Wie aus einem Wahlprogramm eine Regel wird</a><strong>Rechenproben</strong><a href="#s5"><span>05</span>Was kommt vom höheren Stundenlohn an?</a><a href="#s6"><span>06</span>Wann hilft ein zusätzlicher Kitaplatz?</a><strong>Soziale Wirkungen</strong><a href="#s7"><span>07</span>Was wir unter sozialer Wirkung verstehen</a><a href="#s8"><span>08</span>Geld, Zeit und reale Möglichkeiten</a><a href="#s9"><span>09</span>Wie Menschen ihr Leben erleben</a><a href="#s10"><span>10</span>Wann darf eine Studie ins Modell?</a><strong>Forschungsdesign</strong><a href="#s11"><span>11</span>Daten für Fälle und für Deutschland</a><a href="#s12"><span>12</span>Wie die Teilmodelle zusammenspielen</a><a href="#s13"><span>13</span>Welche Themen als Nächstes folgen</a><a href="#s14"><span>14</span>Unsicherheit sichtbar und prüfbar machen</a><a href="#s15"><span>15</span>Wie das Modell scheitern kann</a><a href="#s16"><span>16</span>Wenn eine Reform den Alltag verändert</a><a href="#s17"><span>17</span>Welche Entscheidungen wir modellieren</a><a href="#s18"><span>18</span>Vom Wahlversprechen zum umsetzbaren Paket</a><strong>Phase 0</strong><a href="#s19"><span>19</span>P01 · Wer entscheidet, was wir zeigen?</a><a href="#s20"><span>20</span>P02 · Vorhandene Modelle prüfen</a><a href="#s21"><span>21</span>P03 · Daten und Lücken inventarisieren</a><a href="#s22"><span>22</span>P04 · Die Frage vor dem Ergebnis festlegen</a><a href="#s23"><span>23</span>P05 · Wie wir Studien auswählen</a><a href="#s24"><span>24</span>P06 · Wirkungswege und Gegenhypothesen</a><a href="#s25"><span>25</span>P07 · Ein Messplan für Lebensqualität</a><a href="#s26"><span>26</span>P08 · Politische Umsetzbarkeit prüfen</a><a href="#s27"><span>27</span>P09 · Modelle kontrolliert verbinden</a><a href="#s28"><span>28</span>P10 · Wie wir uns widerlegen lassen</a><a href="#s29"><span>29</span>P11 · Unabhängige Gegenprüfung</a><a href="#s30"><span>30</span>P12 · Welche Aussagen in den Pilot dürfen</a><strong>Entwicklungsplan</strong><a href="#s31"><span>31</span>Vom Forschungsauftrag zur Plattform</a><a href="#s32"><span>32</span>Die ersten sechs Pilotwochen</a><a href="#s33"><span>33</span>Pilotwochen 7 bis 17</a><a href="#s34"><span>34</span>Ein Rechenkern mit zwei Datenwegen</a><a href="#s35"><span>35</span>Was ein Ergebnis nachweisen muss</a><a href="#s36"><span>36</span>Wer über die Veröffentlichung entscheidet</a><a href="#s37"><span>37</span>Aufwand, Risiken und Startentscheidung</a><a href="#s38"><span>38</span>Phase 0 im Kalender</a><a href="#s39"><span>39</span>Nach dem Pilot bis Monat 36</a><a href="#s40"><span>40</span>Wann eine Forschungsplattform tragfähig ist</a><strong>Quellen</strong><a href="#s41"><span>41</span>Programme und Arbeitsmarkt</a><a href="#s42"><span>42</span>Rechenmodelle und Lebenslagen</a><a href="#s43"><span>43</span>Betreuung und Wohlbefinden</a><a href="#s44"><span>44</span>Wirkungsstudien und Methoden</a><a href="#s45"><span>45</span>Recherche und Reformstudien</a><a href="#s46"><span>46</span>Modelle und Evaluation</a></div></details>
+    <span id="position" aria-label="Leseposition">01 / 46</span>
+    <button onclick="window.print()">Drucken</button>
+  </div>
+</nav>
+<main><section id="s1" class="p1"><header><b>Deutschland durchgerechnet</b><span>Überblick / 01</span></header><div class="body"><h1>Deutschland durchgerechnet</h1><p><strong>Forschungskonzept und Entwicklungsplan</strong></p>
 <p>Was würde sich im Alltag der Menschen ändern, wenn Deutschland die Vorschläge einer Partei umsetzt? Und wie sicher können wir uns dabei sein?</p>
 <blockquote>
 <p>Ein Kitaplatz kann das Einkommen einer Familie erhöhen und zugleich den Zeitdruck verschärfen. Wer nur das Einkommen ausweist, übersieht möglicherweise den wichtigsten Teil der Geschichte.</p>
@@ -1782,14 +1844,61 @@ header span{white-space:nowrap}
 <section id="s44" class="p44"><header><b>Deutschland durchgerechnet</b><span>Quellen / 44</span></header><div class="body"><h1>Wirkungsstudien und Methoden</h1><article><b>Q25</b><div><a href="https://www.diw.de/de/diw_01.c.584193.de/publikationen/soeppapers/2018_0969/the_impact_of_minimum_wages_on_well-being__evidence_from_a_quasi-experiment_in_germany.html">Gülal &amp; Ayaita · SOEPpapers 969, 2018</a><br>Quasiexperiment zur Mindestlohneinführung 2015. Arbeitspapier und kein allgemeiner Wirkungsparameter.</div></article><article><b>Q26</b><div><a href="https://onlinelibrary.wiley.com/doi/full/10.1111/labr.12117">Bossler &amp; Broszeit · Arbeitszufriedenheit</a><br>Untersuchung weiterbeschäftigter Arbeitnehmer nach der Mindestlohneinführung, DOI 10.1111/labr.12117.</div></article><article><b>Q27</b><div><a href="https://www.diw.de/de/diw_01.c.785966.de/publikationen/externe_referierte_aufsaetze/2020_0002/the_impact_of_publicly_funded_childcare_on__parental_well___being__evidence_from__cut___off_rules.html">Schmitz · European Journal of Population, 2020</a><br>Stichtagsregeln, Zugang zu Betreuung und subjektives Wohlbefinden von Eltern in Deutschland.</div></article><article><b>Q28</b><div><a href="https://methods.cochrane.org/bias/risk-bias-non-randomized-studies-interventions">Cochrane · ROBINS-I</a><br>Orientierung zur Bewertung systematischer Verzerrungen in nicht randomisierten Interventionsstudien.</div></article><article><b>Q29</b><div><a href="https://publications.jrc.ec.europa.eu/repository/handle/JRC122132">JRC · Uncertainty and Sensitivity Analysis</a><br>Unsicherheiten systematisch untersuchen und Bedeutung einzelner Annahmen sichtbar machen.</div></article><article><b>Q30</b><div><a href="https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsvorausberechnung/annahmen_ergebnisse_16te_kBv.html">Destatis · 16. Bevölkerungsvorausberechnung</a><br>Varianten zu demografischen Annahmen für längerfristige Szenarien.</div></article><article><b>Q31</b><div><a href="https://www.umweltbundesamt.de/publikationen/instrumente-fuer-die-treibhausgas-projektionen-2025">UBA · Treibhausgas-Projektionen</a><br>Abgrenzung beschlossener und geplanter Instrumente sowie sektorale Modellierung.</div></article><article><b>Q32</b><div><a href="https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Glossar/armut-soziale-ausgrenzung.html">Destatis · AROPE</a><br>Abgrenzung von Armutsrisiko, erheblicher Entbehrung und sehr geringer Erwerbsintensität.</div></article></div><footer><span>Forschungskonzept · Arbeitsfassung 0.2</span><span>44 / 46</span></footer></section>
 <section id="s45" class="p45"><header><b>Deutschland durchgerechnet</b><span>Quellen / 45</span></header><div class="body"><h1>Recherche und Reformstudien</h1><article><b>Q33</b><div><a href="https://www.prisma-statement.org/protocols">PRISMA-P · Studienprotokolle</a><br>Vorab festlegen, wie eine systematische Übersicht gesucht, ausgewählt und ausgewertet wird.</div></article><article><b>Q34</b><div><a href="https://www.prisma-statement.org/prisma-2020">PRISMA 2020 · Berichterstattung</a><br>Checklisten und Flussdiagramme zur nachvollziehbaren Darstellung der Studienauswahl.</div></article><article><b>Q35</b><div><a href="https://iab.de/publikationen/publikation/?id=16081308">Bossler, Chittka &amp; Schank · Mindestlohn 2022</a><br>Stunden- und Monatslöhne, Arbeitszeiten und Beschäftigung nach der zweistufigen Erhöhung.</div></article><article><b>Q36</b><div><a href="https://www.sciencedirect.com/science/article/pii/S0047272725002397">Journal of Public Economics · Arbeitsstunden</a><br>Unterschiedliche Arbeitszeitreaktionen nach Beschäftigungsform bei den Reformen 2015 und 2022.</div></article><article><b>Q37</b><div><a href="https://www.iza.org/publications/dp/18398/minimum-wages-and-work-pressure">Nagler &amp; Winkler · Arbeitsdruck</a><br>IZA Discussion Paper 18398, 2026. Hinweise auf veränderten Arbeitsdruck in stärker betroffenen Berufen.</div></article><article><b>Q38</b><div><a href="https://www.dji.de/veroeffentlichungen/pressemitteilungen/detailansicht/article/1730-unerwartete-kita-schliessungen-gehen-mit-verstaerkten-zweifeln-an-der-qualitaet-einher.html?cHash=8a9c12371ef218bdb32d51da8d8ebabc&amp;no_cache=1&amp;print=1">DJI · Ungeplante Schließungen</a><br>KiBS-Auswertung vom März 2026. Zusammenhang zwischen Ausfällen und Qualitätsbedenken.</div></article><article><b>Q39</b><div><a href="https://www.sciencedirect.com/science/article/pii/S0927537118301106">Felfe &amp; Zierow · Ganztagsbetreuung</a><br>Entwicklung von Kindern im Vergleich ganzer und halber Betreuungstage in einem westdeutschen Land.</div></article><article><b>Q40</b><div><a href="https://academic.oup.com/restud/article-abstract/90/5/2555/7039335?login=false">Rambachan &amp; Roth · Parallele Trends</a><br>Sensitivität kausaler Differenzenschätzungen bei Abweichungen von parallelen Trends. Korrektur mitprüfen.</div></article></div><footer><span>Forschungskonzept · Arbeitsfassung 0.2</span><span>45 / 46</span></footer></section>
 <section id="s46" class="p46"><header><b>Deutschland durchgerechnet</b><span>Quellen / 46</span></header><div class="body"><h1>Modelle und Evaluation</h1><article><b>Q41</b><div><a href="https://www.jasss.org/23/2/7/7.pdf#page=1">Grimm et al. · ODD-Protokoll</a><br>Modellbeschreibung, Entscheidungslogik, Eingaben und Replikation agentenbasierter Modelle.</div></article><article><b>Q42</b><div><a href="https://arxiv.org/abs/2011.01808">Gelman et al. · Bayesian Workflow</a><br>Methodenpapier zu Modellbildung, Prüfung von Vorannahmen und Vorhersagekontrollen.</div></article><article><b>Q43</b><div><a href="https://web.jrc.ec.europa.eu/policy-model-inventory/explore/models/model-quest/">EU-Kommission · QUEST</a><br>Neukeynesianisches dynamisches Gleichgewichtsmodell als Referenz für europäische Szenarien.</div></article><article><b>Q44</b><div><a href="https://www.oecd.org/en/publications/investing-in-climate-for-growth-and-development_16b7cbc7-en/full-report/modelling-framework-for-the-oecd_e403ed47.html">OECD · ENV-Linkages</a><br>Handel, Preise und internationale Verflechtung in einem dynamischen Gleichgewichtsmodell.</div></article><article><b>Q45</b><div><a href="https://downloads.gws-os.com/2020_11_27_cc_43_2020_politikinstrumente-klimaanpassung.pdf#page=59">GWS · PANTA RHEI</a><br>Modellbeschreibung in einer Studie zur Klimaanpassung. Sektorale makroökonometrische Perspektive.</div></article><article><b>Q46</b><div><a href="https://www.ifo.de/DocDL/ifo_Forschungsbericht_145_Transferentzug.pdf#page=13">ifo · Transferentzug und Arbeitsangebot</a><br>Beispiel für eine verhaltensbasierte Mikrosimulation des deutschen Steuer- und Transfersystems.</div></article><article><b>Q47</b><div><a href="https://www.gov.uk/guidance/the-aqua-book">AQuA Book · Qualitätssicherung</a><br>Leitfaden für die Prüfung von Modellen und Analysen. Orientierung für die unabhängige Abnahme.</div></article><article><b>Q48</b><div><a href="https://pubmed.ncbi.nlm.nih.gov/32253789/">Übertragung auf andere Populationen</a><br>Methodenbeispiel zur Rolle von Effektmodifikatoren bei der Übertragung von Studienergebnissen.</div></article></div><footer><span>Forschungskonzept · Arbeitsfassung 0.2</span><span>46 / 46</span></footer></section>
-</main><script>'use strict';
+</main>
+<div class="site-end" role="contentinfo">
+  <div class="wrap">
+    <span>Deutschland durchgerechnet · Kai Spriestersbach</span>
+    <a href="../index.html#beispiel">Rechenbeispiel</a>
+    <a href="../index.html#forschung">Forschungsstand</a>
+    <a href="#oben">Nach oben ↑</a>
+  </div>
+</div>
+<script>'use strict';
 for (const table of document.querySelectorAll('table')){
  const labels=Array.from(table.querySelectorAll('th'),th=>th.textContent);
  for(const row of table.tBodies[0].rows) Array.from(row.cells).forEach((td,i)=>td.dataset.caption=labels[i]);
 }
-const menu=document.querySelector('nav details');
-menu.addEventListener('click',e=>{if(e.target.closest('a'))menu.open=false});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')menu.open=false});
+const reader=document.querySelector('.reader');
+const menu=reader.querySelector('details');
+const chapters=Array.from(menu.querySelectorAll('a'));
+const sections=Array.from(document.querySelectorAll('main section'));
+const positionLabel=document.getElementById('position');
+let current=-1;
+function updatePosition(){
+ const threshold=reader.getBoundingClientRect().bottom+24;
+ const next=sections.findIndex(section=>section.getBoundingClientRect().bottom>threshold);
+ const index=next<0 ? sections.length-1 : next;
+ if(index===current)return;
+ if(current>=0)chapters[current].removeAttribute('aria-current');
+ chapters[index].setAttribute('aria-current','location');
+ positionLabel.textContent=String(index+1).padStart(2,'0')+' / '+sections.length;
+ current=index;
+}
+updatePosition();
+window.addEventListener('scroll',updatePosition,{passive:true});
+window.addEventListener('resize',updatePosition);
+menu.addEventListener('toggle',()=>{
+ if(menu.open){
+  reader.scrollIntoView({block:'start'});
+  const list=menu.querySelector('div');
+  list.scrollTop=chapters[current].offsetTop-list.clientHeight/3;
+ }
+});
+document.addEventListener('click',event=>{
+ if(!menu.contains(event.target)||event.target.closest('a'))menu.open=false;
+});
+document.addEventListener('keydown',event=>{
+ if(event.key==='Escape'&&menu.open){
+  menu.open=false;
+  menu.querySelector('summary').focus();
+ }
+});
+for(const row of document.querySelectorAll('.p1 tbody tr')){
+ const link=document.createElement('a');
+ link.href='#s'+parseInt(row.cells[1].textContent,10);
+ link.textContent=row.cells[0].textContent;
+ row.cells[0].replaceChildren(link);
+}
 function slider(id,label,min,max,value,describe){
  const node=document.getElementById(id);
  node.innerHTML='<label>'+label+'<input type="range" min="'+min+'" max="'+max+'" value="'+value+'"></label><output aria-live="polite"></output>';

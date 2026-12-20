@@ -1,39 +1,13 @@
-:root {
-  --ink: #102e36;
-  --paper: #fcfaf2;
-  --mint: #9ae2c8;
-  --teal: #08675f;
-  --line: #bed0c9;
-  --orange: #ffb16b;
-  font: 17px/1.58 system-ui, sans-serif;
-  color: var(--ink);
-  background: var(--paper);
-}
-* { box-sizing: border-box }
-body, h1, h2, h3, p { margin: 0 }
-.wrap { width: min(87%, 1190px); margin-inline: auto }
-a { color: var(--teal); text-underline-offset: .22em }
-a:focus-visible, input:focus-visible + span { outline: 3px solid #d36a23; outline-offset: 4px }
-header, .hero, footer { background: var(--ink); color: var(--paper) }
-header a, footer a, .actions a { color: inherit; text-decoration: none }
-header a:hover, footer a:hover { color: var(--mint); text-decoration: underline }
-.top, nav, .brand, .repo, .actions, .actions a, footer .wrap {
-  display: flex;
-  align-items: center;
-}
-.top, footer .wrap { justify-content: space-between }
-.top { border-bottom: 1px solid #416065; padding: 22px 0 }
-.brand, .label { font-size: .75rem; text-transform: uppercase; letter-spacing: .16em; font-weight: 720 }
-.brand { gap: 15px; color: #b9e8d5 }
-nav { gap: clamp(18px, 3vw, 46px); font-size: .87rem; font-weight: 550 }
-.repo { gap: 9px }
-.byline { padding-left: 16px; border-left: 1px solid #557179; color: #d3e2dd; font-size: .85rem; text-transform: none; letter-spacing: 0; font-weight: 450 }
-@media (max-width: 1000px) { .byline { display: none } }
-.repo span { color: var(--mint) }
+h1, h2, h3, p { margin: 0 }
+.hero { background: var(--ink); color: var(--paper) }
+.actions, .actions a { display: flex; align-items: center }
+.actions a { text-decoration: none; color: inherit }
+.label { font-size: .75rem; text-transform: uppercase; letter-spacing: .16em; font-weight: 720 }
+input:focus-visible + span { outline: 3px solid #d36a23; outline-offset: 4px }
 .hero { overflow: hidden }
 .hero .wrap { position: relative }
 .lead { position: relative; z-index: 1; padding: clamp(52px, 5.2vw, 86px) 0 clamp(58px, 6vw, 100px) }
-h1, h2, h3 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; line-height: 1.03; letter-spacing: -.045em }
+h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1.03; letter-spacing: -.045em }
 h1 { font-size: clamp(62px, 7.3vw, 104px); color: #fcf7e9; line-height: .99 }
 h1 span { display: block; color: var(--mint) }
 .lead p { max-width: min(48%, 535px); margin: 28px 0 34px; font-size: clamp(18px, 1.5vw, 21px); color: #e2ece8; line-height: 1.5; text-wrap: pretty }
@@ -112,17 +86,13 @@ output strong { display: block; font-size: 1.13rem; margin-bottom: 3px }
 .paths a:hover h3 { text-decoration: underline; text-decoration-thickness: 1px }
 h3 { font-size: 1.6rem; letter-spacing: -.03em }
 .paths p { font-size: .92rem }
-footer .wrap { gap: 24px; padding: 30px 0; color: #c4dfd5; font-size: .84rem }
-footer a { white-space: nowrap }
 @media (max-width: 1060px) {
-  .wrap { width: 91% }
   .art { width: 47vw }
   .actions { gap: 10px }
   .actions a { font-size: .86rem; padding: 0 15px; gap: 9px }
   .spread { gap: 4% }
 }
 @media (max-width: 890px) {
-  nav > a:not(.repo) { display: none }
   .lead { padding: 44px 0 52px }
   h1 { font-size: 7.45vw }
   .lead p { font-size: 17px; max-width: 51% }
@@ -133,11 +103,6 @@ footer a { white-space: nowrap }
   .example { padding: 34px }
 }
 @media (max-width: 680px) {
-  .wrap { width: 89% }
-  .brand { font-size: .64rem; letter-spacing: .12em; gap: 10px }
-  .brand svg { width: 24px }
-  .top { padding: 15px 0 }
-  .repo { font-size: .82rem; gap: 6px }
   .lead { padding: 38px 0 0 }
   h1 { font-size: 12.35vw }
   .lead p { max-width: 33em; margin: 20px 0 24px; font-size: clamp(16px, 4.25vw, 18px) }
@@ -152,13 +117,8 @@ footer a { white-space: nowrap }
   .choices span { font-size: .8rem }
   .chart { margin-left: 55px; font-size: .76rem }
   .row b { left: -55px }
-  footer .wrap { flex-wrap: wrap; gap: 12px }
 }
 @media (max-width: 470px) {
   .actions a { width: 100% }
   .actions .secondary { border-color: #537678 }
-}
-@media (max-width: 360px) {
-  .brand { letter-spacing: .06em; font-size: .6rem }
-  .repo { gap: 4px }
 }

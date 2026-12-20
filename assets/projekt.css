@@ -1,0 +1,131 @@
+:root {
+  --nav-height: 73px;
+  scroll-padding-top: var(--nav-height);
+  --ink: #102e36;
+  --paper: #fcfaf2;
+  --mint: #9ae2c8;
+  --teal: #08675f;
+  --line: #bed0c9;
+  --orange: #ffb16b;
+  --serif: Georgia, 'Times New Roman', serif;
+  font: 17px/1.58 system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+* { box-sizing: border-box }
+body { margin: 0 }
+.wrap { width: min(87%, 1190px); margin-inline: auto }
+a { color: var(--teal); text-underline-offset: .22em }
+:focus-visible { outline: 3px solid #d36a23; outline-offset: 4px }
+.site-nav, .site-end, .mast { background: var(--ink); color: var(--paper) }
+.site-nav .wrap, .site-nav a, .pages, .site-end .wrap {
+  display: flex;
+  align-items: center;
+}
+.site-nav .wrap { gap: clamp(20px, 2.5vw, 40px); border-bottom: 1px solid #416065 }
+.site-nav a, .site-end a { color: inherit; text-decoration: none }
+.site-nav a:hover, .site-end a:hover { color: var(--mint); text-decoration: underline }
+.site-nav { position: sticky; top: 0; z-index: 10; font: 550 .87rem/1.4 system-ui, sans-serif }
+.site-nav .brand {
+  margin-right: auto;
+  gap: 14px;
+  color: #b9e8d5;
+  font-size: .75rem;
+  text-transform: uppercase;
+  letter-spacing: .16em;
+  font-weight: 720;
+}
+.brand::before {
+  content: '';
+  width: 32px;
+  height: 27px;
+  background: linear-gradient(var(--mint) 0 0) left bottom / 24% 50%,
+              linear-gradient(var(--mint) 0 0) center bottom / 24% 100%,
+              linear-gradient(var(--orange) 0 0) right bottom / 24% 75%;
+  background-repeat: no-repeat;
+}
+.byline { padding-left: 15px; border-left: 1px solid #557179; color: #d3e2dd; font-size: .85rem; text-transform: none; letter-spacing: 0; font-weight: 450 }
+.pages { gap: inherit }
+.pages a { min-height: 72px; position: relative }
+.pages [aria-current] { color: var(--mint) }
+.pages [aria-current]::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 -1px;
+  height: 3px;
+  background: var(--mint);
+}
+.repo { gap: 8px }
+.repo span { color: var(--mint) }
+.site-end .wrap { gap: 24px; padding: 30px 0; color: #c4dfd5; font: 400 .84rem/1.5 system-ui,sans-serif }
+.site-end span { margin-right: auto }
+.site-end a { white-space: nowrap }
+.mast .wrap { position: relative; padding-block: clamp(34px, 3.3vw, 54px); isolation: isolate }
+.mast .wrap::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 3% 0 0 auto;
+  width: 34%;
+  background: var(--illustration) bottom right / contain no-repeat;
+}
+.mast h1 {
+  margin: 14px 0;
+  font: normal clamp(46px, 5.2vw, 76px)/1.04 var(--serif);
+  letter-spacing: -.045em;
+  color: #fcf7e9;
+}
+.mast h1 span { color: var(--mint) }
+.mast p { margin: 0; max-width: min(64%, 700px); color: #e2ece8; font: 400 clamp(17px, 1.35vw, 19px)/1.52 system-ui,sans-serif; text-wrap: pretty }
+.mast .eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #b9e8d5;
+  font-size: .73rem;
+  font-weight: 700;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+}
+.eyebrow::before { content: ''; width: 30px; height: 3px; background: var(--orange) }
+@media (max-width: 1060px) {
+  .wrap { width: 91% }
+  .byline { display: none }
+}
+@media (max-width: 810px) {
+  .site-nav .wrap { gap: 16px }
+  .site-nav .brand { letter-spacing: .1em; gap: 9px; font-size: .67rem }
+  .brand::before { width: 25px; height: 22px }
+  .site-nav { font-size: .81rem }
+  .mast .wrap::after { width: 29% }
+  .mast p { max-width: 70% }
+  .site-end .wrap { flex-wrap: wrap; gap: 14px }
+  .site-end span { width: 100% }
+}
+@media (max-width: 720px) {
+  .wrap { width: 89% }
+  :root { --nav-height: 45px }
+  .site-nav { top: -49px }
+  .site-nav .wrap { flex-wrap: wrap; gap: 0; padding-top: 5px }
+  .brand, .repo { min-height: 44px }
+  .pages { order: 1; width: 100%; justify-content: space-between }
+  .pages a { min-height: 44px }
+  .mast .wrap { padding-block: 28px 32px }
+  .mast .wrap::after { display: none }
+  .mast p { max-width: none; font-size: 16px }
+  .mast .eyebrow { font-size: .62rem; letter-spacing: .1em; gap: 8px }
+  .mast h1 { font-size: min(11vw, 54px); margin: 12px 0 }
+  .repo { gap: 5px }
+}
+@media (max-width: 370px) {
+  .site-nav { font-size: .74rem }
+  .site-nav .brand { font-size: .6rem }
+  .site-end .wrap { font-size: .76rem; gap: 10px }
+}
+@media (max-height: 470px) {
+  :root { --nav-height: 0px }
+  .site-nav { position: static }
+}
+@media print {
+  .site-nav, .site-end, .mast { display: none }
+}
