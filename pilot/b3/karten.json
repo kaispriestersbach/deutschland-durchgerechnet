@@ -1,0 +1,148 @@
+{
+  "fassung": 1,
+  "stand": "2026-12-20",
+  "historischer_stichtag": "2025-02-22",
+  "voten": {
+    "A": null,
+    "B": null,
+    "D": null,
+    "U": null,
+    "L": null
+  },
+  "freigabe": false,
+  "karten": {
+    "lohn": {
+      "modellfall": "L1",
+      "frage": "Erhöht ein weiterer Mindestlohnschritt die Lebenszufriedenheit der ursprünglich Betroffenen?",
+      "geltung": "A1-Modelljob mit festen Minuten. Für die spätere Wirkungsfrage alle ursprünglich Betroffenen einschließlich Abgängen.",
+      "luecken": "Kein gemeinsamer Verlauf für Beschäftigung, Druck, Budget und S1 bei der Zielgruppe der späteren Stufe.",
+      "befunde": [
+        {
+          "quelle": "Q25",
+          "kontext": "Einführung 2015",
+          "ziel": "Lebenszufriedenheit",
+          "weg": "L22",
+          "grenze": "Standardisierte Skala in einer früheren Reform. Kein Umrechnungsfaktor je Euro.",
+          "status": "gesperrt",
+          "parameter": null
+        },
+        {
+          "quelle": "Q26",
+          "kontext": "Einführung 2015",
+          "ziel": "Lohn- und Arbeitszufriedenheit",
+          "weg": null,
+          "grenze": "Andere Skalen und nur Weiterbeschäftigte. Vorfassung separat behandeln.",
+          "status": "gesperrt",
+          "parameter": null
+        },
+        {
+          "quelle": "HL",
+          "kontext": "Einführung 2015",
+          "ziel": "Gesundheit",
+          "weg": null,
+          "grenze": "Selbstbewertete Gesundheit misst weder Arbeitsdruck noch Lebenszufriedenheit.",
+          "status": "gesperrt",
+          "parameter": null
+        },
+        {
+          "quelle": "Q37",
+          "kontext": "Einführung 2015",
+          "ziel": "Arbeitsdruck",
+          "weg": "L08",
+          "grenze": "Berufsmittel statt individueller Veränderung nach zwölf Monaten.",
+          "status": "gesperrt",
+          "parameter": null
+        },
+        {
+          "quelle": "Q35a",
+          "kontext": "Anhebung 2022",
+          "ziel": "Monatsbrutto",
+          "weg": "L15",
+          "grenze": "Kurzfristiges Wachstum im selben Betrieb. Die Arbeitsfassung misst keine Lebenszufriedenheit.",
+          "status": "gesperrt",
+          "parameter": null
+        },
+        {
+          "quelle": "BA",
+          "kontext": "Anhebung 2022",
+          "ziel": "Monatsbrutto",
+          "weg": "L15",
+          "grenze": "Branchen- und Regionalvergleich statt aller Jobs der Ausgangsperson. Kein Nachweis für S1.",
+          "status": "gesperrt",
+          "parameter": null
+        }
+      ]
+    },
+    "betreuung": {
+      "modellfall": "K1",
+      "frage": "Wie wirken verlässlich passende Öffnungszeiten auf Eltern, helfende Personen und Kinder?",
+      "geltung": "A1-Kind mit ursprünglicher Lücke. Eltern, Kind, Angehörige und Einrichtung sind getrennte Beobachtungseinheiten.",
+      "luecken": "Kein verknüpfter Nachweis von tatsächlicher Öffnung, Wegen, Anwesenheit, Hilfezeit und späteren Befragungen.",
+      "befunde": [
+        {
+          "quelle": "Q27",
+          "kontext": "Kitazugang",
+          "ziel": "Lebenszufriedenheit der Eltern",
+          "weg": "K20",
+          "grenze": "Lokaler Zugangseffekt bei früherer Altersgrenze. Weder Entlastung je Stunde noch kindliches Wohlbefinden.",
+          "status": "gesperrt",
+          "parameter": null
+        },
+        {
+          "quelle": "KR",
+          "kontext": "Kitazugang",
+          "ziel": "Gesundheit der Mutter",
+          "weg": null,
+          "grenze": "Abweichende Altersgruppe und regionale Quote. Gesundheit ist kein direktes Entlastungsmaß.",
+          "status": "gesperrt",
+          "parameter": null
+        },
+        {
+          "quelle": "N03",
+          "kontext": "Öffnungszeiten",
+          "ziel": "Passung",
+          "weg": "K12",
+          "grenze": "Elternangaben bei Nutzenden. Die Häufigkeit unpassender Zeiten ersetzt keine Minutenbilanz.",
+          "status": "gesperrt",
+          "parameter": null
+        },
+        {
+          "quelle": "Q38",
+          "kontext": "Ausfälle",
+          "ziel": "Elternurteil nach Schließung",
+          "weg": null,
+          "grenze": "Qualitätseinschätzung ist keine Zeitmessung und kein allgemeines Vertrauensmaß.",
+          "status": "gesperrt",
+          "parameter": null
+        },
+        {
+          "quelle": "Q39",
+          "kontext": "Öffnungszeiten",
+          "ziel": "Entwicklung des Kindes",
+          "weg": "K22",
+          "grenze": "Kommunaler Ganztagsanteil statt eines bestimmten Zeitfensters. Empfindlich gegenüber lokalen Trends.",
+          "status": "gesperrt",
+          "parameter": null
+        },
+        {
+          "quelle": "Q27",
+          "kontext": "Öffnungszeiten",
+          "ziel": "Elterliche Entlastung",
+          "weg": "K17",
+          "grenze": "Es fehlen direkte Messungen von Planbarkeit und Belastung unter einer Änderung der Öffnungszeiten.",
+          "status": "gesperrt",
+          "parameter": null
+        },
+        {
+          "quelle": "N03",
+          "kontext": "Öffnungszeiten",
+          "ziel": "Unbezahlte Hilfe",
+          "weg": "K14",
+          "grenze": "Die formelle Lücke enthält keine Information, wer die Hilfe übernimmt oder ob sie entfällt.",
+          "status": "gesperrt",
+          "parameter": null
+        }
+      ]
+    }
+  }
+}
