@@ -37,7 +37,7 @@
   "Q39": {
     "treffer": "W04-002",
     "suchmerkmal": "From dawn till dusk",
-    "fassung": "Zeitschriftenartikel, für Tabelle 5 auf Arbeitspapier zurückgegriffen."
+    "fassung": "Zeitschriftenartikel aus dem Konstanzer Repositorium, Tab. 6–7. Vorfassung Tab. 5 separat abgeglichen."
   },
   "N01": {
     "treffer": "W03-008",
@@ -47,7 +47,7 @@
   "N02": {
     "treffer": "EL-062",
     "suchmerkmal": "Monatsentgelte stagnieren",
-    "fassung": "Monatsbrutto, Abbildung 6 des DIW-Berichts."
+    "fassung": "Monatsbrutto, Abb. 6 des DIW-Berichts. Über Fußnote 4 zur Originaltabelle 5 in SOEPpapers 948."
   },
   "N03": {
     "treffer": "W10-004",
@@ -58,5 +58,15 @@
     "treffer": "EK-074",
     "suchmerkmal": "Öffnungszeiten",
     "fassung": "Regionaler Vergleich. Keine Kinderkohorte."
+  },
+  "N05": {
+    "treffer": "EL-035",
+    "suchmerkmal": "Individual Wages and Monthly Earnings",
+    "fassung": "Tab. 7 im Zeitschriftenartikel. EL-051 ist eine DOI-Dublette."
+  },
+  "N06": {
+    "treffer": "W10-001",
+    "suchmerkmal": "Ausbaustand und Bedarf 2024",
+    "fassung": "Bundesbericht, Abb. 22 und 23. W10-009 ist derselbe Bericht mit anderem Seitenanker."
   }
 }
