@@ -1,0 +1,48 @@
+schema_version: '1'
+kennung: A4-LEER-01
+datenart: synthetisch
+vertrag: P09-01
+informationsschluss: '2025-02-22'
+preisjahr: 2025
+preisindex: 100
+aussenpfad: 'P09 konstant'
+variante: statisch
+zufallsstart: null
+haushalte: [H1]
+personen:
+  - {id: P1, haushalt: H1, rolle: erwerbsperson}
+  - {id: P2, haushalt: H1, rolle: kind}
+jobs:
+  - {id: J1, person: P1}
+massnahme:
+  schema_version: '1'
+  kennung: A1-BESTAND
+  programmversion: 'A1 v1, keine Parteizuschreibung'
+  quelle: pilot/a1/referenzen.json
+  fundstelle: L1.basis und K1.varianten[basis]
+  beginn: '2026-01-01'
+  umfang: 'Eine erwachsene Person, ein Job und ein Kind im selben Modellhaushalt'
+  ausnahmen: 'Keine weiteren Jobs oder Betreuungsangebote'
+  interpretation: 'Bestand unverändert, Wege im Bedarf, verfügbare Zeit statt Anwesenheit'
+  pruefstatus: 'Nur synthetische Rechenprobe'
+  wirkungsparameter: null
+basis:
+  massnahme: A1-BESTAND
+  job: J1
+  kind: P2
+  satz_einheit: Cent/Stunde
+  zeit_einheit: Minuten
+  cent_pro_stunde: 1350
+  bezahlte_minuten: 6000
+  bedarf: [[[480, 900]], [[480, 900]], [[480, 900]], [[480, 900]], [[480, 900]], [], []]
+  angebot: [[[480, 780]], [[480, 780]], [[480, 780]], [[480, 780]], [[480, 780]], [], []]
+reform:
+  massnahme: A1-BESTAND
+  job: J1
+  kind: P2
+  satz_einheit: Cent/Stunde
+  zeit_einheit: Minuten
+  cent_pro_stunde: 1350
+  bezahlte_minuten: 6000
+  bedarf: [[[480, 900]], [[480, 900]], [[480, 900]], [[480, 900]], [[480, 900]], [], []]
+  angebot: [[[480, 780]], [[480, 780]], [[480, 780]], [[480, 780]], [[480, 780]], [], []]

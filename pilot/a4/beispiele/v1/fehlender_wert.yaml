@@ -1,0 +1,7 @@
+schema_version: '1'
+kennung: S1
+wert: null
+grund: Keine geprüfte Übertragung von Geld oder Minuten auf Lebenszufriedenheit
+quelle: forschung/p12/entscheidung.json
+fundstelle: sozial
+naechster_schritt: Zielgruppe und Vergleich unabhängig prüfen
