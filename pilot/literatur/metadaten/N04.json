@@ -1,0 +1,119 @@
+{
+ "doi": "10.1515/pwp-2025-0011",
+ "abrufe": [
+  [
+   "https://api.crossref.org/works/10.1515/pwp-2025-0011",
+   "200",
+   "7f082a62625e729a831a777ac9fcf522c480ec614fc624816fac54cbc2a7212e"
+  ],
+  [
+   "https://api.openalex.org/works/https://doi.org/10.1515/pwp-2025-0011",
+   "200",
+   "c322a22ab6aac6e15c0a100981b1f95727d109911f517391d88387c1102ae050"
+  ],
+  [
+   "https://api.openalex.org/works?filter=cites:W7106246652&per_page=100&select=id,doi,title,publication_year",
+   "200",
+   "e3e8d1bee03ad5ecc72d9107502ff28ce00189e055916ffa68306b2cd864ca14"
+  ],
+  [
+   "https://api.openalex.org/works?filter=cited_by:W7106246652&per_page=100&select=id,doi,title,publication_year",
+   "200",
+   "87f2e579aee63e20b6b6fe261ab84da757d4b3782809fe7425cd2faeeff04f1c"
+  ]
+ ],
+ "crossref": {
+  "anzahl": 13,
+  "verweise": [
+   "10.2307/1926774",
+   "10.1016/j.jpubeco.2014.12.013",
+   null,
+   null,
+   null,
+   "10.1093/jeg/lbac037",
+   null,
+   "10.1016/j.jpubeco.2020.104252",
+   "10.1257/pandp.20191078",
+   "10.1257/pol.20210346",
+   "10.1016/j.labeco.2020.101819",
+   "10.1515/zfwp-2020-2034",
+   "10.1515/pwp-2021-0034"
+  ]
+ },
+ "id": "W7106246652",
+ "zitiert_von": 0,
+ "referenzen": [
+  "W1986327626",
+  "W2071083838",
+  "W2912858299",
+  "W2972677681",
+  "W3014941508",
+  "W3081119834",
+  "W3143382951",
+  "W3217433771",
+  "W4312105701"
+ ],
+ "cites": {
+  "anzahl": 0,
+  "treffer": []
+ },
+ "cited_by": {
+  "anzahl": 9,
+  "treffer": [
+   [
+    "W2912858299",
+    "https://doi.org/10.1257/pandp.20191078",
+    "Child Penalties across Countries: Evidence and Explanations",
+    2019
+   ],
+   [
+    "W1986327626",
+    "https://doi.org/10.2307/1926774",
+    "Child-Care Costs and Family Labor Supply",
+    1988
+   ],
+   [
+    "W2071083838",
+    "https://doi.org/10.1016/j.jpubeco.2014.12.013",
+    "Public child care and mothers' labor supply—Evidence from two quasi-experiments",
+    2015
+   ],
+   [
+    "W3014941508",
+    "https://doi.org/10.1016/j.labeco.2020.101819",
+    "Gender gaps and the structure of local labor markets",
+    2020
+   ],
+   [
+    "W3143382951",
+    "https://doi.org/10.1257/pol.20210346",
+    "Do Family Policies Reduce Gender Inequality? Evidence from 60 Years of Policy Experimentation",
+    2024
+   ],
+   [
+    "W2972677681",
+    "https://doi.org/10.1016/j.jpubeco.2020.104252",
+    "Understanding day care enrolment gaps",
+    2020
+   ],
+   [
+    "W4312105701",
+    "https://doi.org/10.1093/jeg/lbac037",
+    "Commuting time and the gender gap in labor market participation",
+    2022
+   ],
+   [
+    "W3217433771",
+    "https://doi.org/10.1515/pwp-2021-0034",
+    "Kita-Ökonomik – eine Perspektive für Deutschland",
+    2022
+   ],
+   [
+    "W3081119834",
+    "https://doi.org/10.1515/zfwp-2020-2034",
+    "Inklusive Beschäftigungspolitik: Fakten, Herausforderungen und neue Ideen zur Regulierung von Berufen",
+    2020
+   ]
+  ]
+ }
+}

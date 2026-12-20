@@ -1,0 +1,448 @@
+{
+ "doi": "10.65864/l441mzpo24",
+ "abrufe": [
+  [
+   "https://api.crossref.org/works/10.65864/l441mzpo24",
+   "200",
+   "4e8dcfa7471f7e8e88562cbec44c3e8cdbe9c663b402bf223880c0498307c3b5"
+  ],
+  [
+   "https://api.openalex.org/works/https://doi.org/10.65864/l441mzpo24",
+   "200",
+   "622f1767487118112dd6f4d22186bf622619fa78f249781fe87198ca51084f1b"
+  ],
+  [
+   "https://api.openalex.org/works?filter=cites:W7167624714&per_page=100&select=id,doi,title,publication_year",
+   "200",
+   "084e8b86b6e3acad879d853036ed1f79f15648740c0a14667626c3c799c8b53c"
+  ],
+  [
+   "https://api.openalex.org/works?filter=cited_by:W7167624714&per_page=100&select=id,doi,title,publication_year",
+   "200",
+   "a864d48f7e6240bb6ec76047d543f0efb02ab0202fca0c9710bcebd707cd6fc7"
+  ]
+ ],
+ "crossref": {
+  "anzahl": 0,
+  "verweise": []
+ },
+ "id": "W7167624714",
+ "zitiert_von": 1,
+ "referenzen": [
+  "W1589914970",
+  "W1990535218",
+  "W1997543237",
+  "W2046396817",
+  "W2062849055",
+  "W2106079711",
+  "W2116016271",
+  "W2124405421",
+  "W2156185522",
+  "W2175877536",
+  "W2188881060",
+  "W2301568312",
+  "W2310598696",
+  "W2341165442",
+  "W2485542902",
+  "W2525418795",
+  "W2753742387",
+  "W2784826941",
+  "W2800971982",
+  "W2806317178",
+  "W2918658499",
+  "W2931494055",
+  "W2942870997",
+  "W3008632805",
+  "W3010291718",
+  "W3036617034",
+  "W3121950571",
+  "W3122500159",
+  "W3124827607",
+  "W3126689283",
+  "W3137978233",
+  "W3161249017",
+  "W3212547630",
+  "W4200091750",
+  "W4205382267",
+  "W4223630945",
+  "W4225532471",
+  "W4285117651",
+  "W4289464906",
+  "W4294599670",
+  "W4297784296",
+  "W4308472298",
+  "W4385502202",
+  "W4387989376",
+  "W4389293977",
+  "W4392886532",
+  "W4396917514",
+  "W4396920612",
+  "W4398230175",
+  "W4399463545",
+  "W4402557759",
+  "W4403321571",
+  "W4404654398",
+  "W4405020287",
+  "W4405807367",
+  "W4414676575",
+  "W4417407047"
+ ],
+ "cites": {
+  "anzahl": 1,
+  "treffer": [
+   [
+    "W4407091949",
+    "https://doi.org/10.1016/j.jpubeco.2026.105734",
+    "Minimum Wage Laws and Job Search",
+    2026
+   ]
+  ]
+ },
+ "cited_by": {
+  "anzahl": 57,
+  "treffer": [
+   [
+    "W2942870997",
+    "https://doi.org/10.1093/qje/qjz014",
+    "The Effect of Minimum Wages on Low-Wage Jobs",
+    2019
+   ],
+   [
+    "W1990535218",
+    "https://doi.org/10.1016/s1573-4463(86)01015-5",
+    "Chapter 12 The theory of equalizing differences",
+    1986
+   ],
+   [
+    "W2175877536",
+    "https://doi.org/10.1086/499972",
+    "Technical Change, Job Tasks, and Rising Educational Demands: Looking outside the Wage Structure",
+    2006
+   ],
+   [
+    "W2525418795",
+    "https://doi.org/10.1257/aer.20161500",
+    "Valuing Alternative Work Arrangements",
+    2017
+   ],
+   [
+    "W2156185522",
+    "https://doi.org/10.1257/jep.28.1.167",
+    "From Sick Man of Europe to Economic Superstar: Germany's Resurgent Economy",
+    2014
+   ],
+   [
+    "W2106079711",
+    "https://doi.org/10.1287/mnsc.1040.0241",
+    "Do Scientists Pay to Be Scientists?",
+    2004
+   ],
+   [
+    "W2124405421",
+    "https://doi.org/10.1086/649786",
+    "How General Is Human Capital? A Task‐Based Approach",
+    2010
+   ],
+   [
+    "W2301568312",
+    "https://doi.org/10.1093/qje/qjx035",
+    "Preference for the Workplace, Investment in Human Capital, and Gender",
+    2017
+   ],
+   [
+    "W1997543237",
+    "https://doi.org/10.2307/1884607",
+    "Equalizing Differences in the Labor Market",
+    1980
+   ],
+   [
+    "W3124827607",
+    "https://doi.org/10.1007/s12651-013-0128-z",
+    "The “task approach” to labor markets: an overview",
+    2013
+   ],
+   [
+    "W2116016271",
+    "https://doi.org/10.1287/mnsc.2014.2115",
+    "The Relationship Between Workplace Stressors and Mortality and Health Costs in the United States",
+    2015
+   ],
+   [
+    "W2485542902",
+    "https://doi.org/10.1093/qje/qjy001",
+    "Ranking Firms Using Revealed Preference",
+    2018
+   ],
+   [
+    "W2188881060",
+    "https://doi.org/10.1257/aer.20171445",
+    "Who Pays for the Minimum Wage?",
+    2019
+   ],
+   [
+    "W3008632805",
+    "https://doi.org/10.1093/qje/qjab028",
+    "Reallocation Effects of the Minimum Wage",
+    2021
+   ],
+   [
+    "W4289464906",
+    "https://doi.org/10.1257/aer.20190846",
+    "The Value of Working Conditions in the United States and Implications for the Structure of Wages",
+    2023
+   ],
+   [
+    "W2310598696",
+    "https://doi.org/10.1257/app.20170085",
+    "Minimum Wages and the Distribution of Family Incomes",
+    2019
+   ],
+   [
+    "W3126689283",
+    "https://doi.org/10.1257/jep.35.1.51",
+    "How Do Firms Respond to Minimum Wage Increases? Understanding the Relevance of Non-Employment Margins",
+    2021
+   ],
+   [
+    "W3010291718",
+    "https://doi.org/10.1086/720391",
+    "Wage Inequality in Germany after the Minimum Wage Introduction",
+    2022
+   ],
+   [
+    "W4223630945",
+    "https://doi.org/10.1086/720397",
+    "Minimum Wage and Individual Worker Productivity: Evidence from a Large US Retailer",
+    2022
+   ],
+   [
+    "W3161249017",
+    "https://doi.org/10.1111/irel.12306",
+    "Myth or measurement: What does the new minimum wage research say about minimum wages and job loss in the United States?",
+    2022
+   ],
+   [
+    "W3121950571",
+    "https://doi.org/10.1093/restud/rdad091",
+    "Minimum Wage Employment Effects and Labour Market Concentration",
+    2023
+   ],
+   [
+    "W4385502202",
+    "https://doi.org/10.1257/jep.37.3.189",
+    "Compensating Wage Differentials in Labor Markets: Empirical Challenges and Applications",
+    2023
+   ],
+   [
+    "W4398230175",
+    "https://doi.org/10.1515/ger-2025-0062",
+    "A 22 Percent Increase in the German Minimum Wage: Nothing Crazy!",
+    2026
+   ],
+   [
+    "W2784826941",
+    "https://doi.org/10.1016/j.labeco.2018.07.002",
+    "The short-run employment effects of the German minimum wage reform",
+    2018
+   ],
+   [
+    "W2806317178",
+    "https://doi.org/10.1016/s2213-8587(18)30140-2",
+    "Work stress and risk of death in men and women with and without cardiometabolic disease: a multicohort study",
+    2018
+   ],
+   [
+    "W2046396817",
+    "https://doi.org/10.1086/676662",
+    "Wages or Fringes? Some Evidence on Trade-Offs and Sorting",
+    2014
+   ],
+   [
+    "W2341165442",
+    "https://doi.org/10.1177/0019793919889635",
+    "Employment Effects of the New German Minimum Wage: Evidence from Establishment-Level Microdata",
+    2019
+   ],
+   [
+    "W2918658499",
+    "https://doi.org/10.1111/geer.12191",
+    "The Causal Effects of the Minimum Wage Introduction in Germany – An Overview",
+    2019
+   ],
+   [
+    "W4308472298",
+    "https://doi.org/10.1257/jep.36.4.53",
+    "The German Model of Industrial Relations: Balancing Flexibility and Collective Action",
+    2022
+   ],
+   [
+    "W3137978233",
+    "https://doi.org/10.1086/711490",
+    "Dropouts Need Not Apply? The Minimum Wage and Skill Upgrading",
+    2020
+   ],
+   [
+    "W4297784296",
+    "https://doi.org/10.3386/w30441",
+    "Power and Dignity in the Low-Wage Labor Market: Theory and Evidence from Wal-Mart Workers",
+    2022
+   ],
+   [
+    "W4205382267",
+    "https://doi.org/10.1016/j.jpubeco.2021.104582",
+    "When the minimum wage really bites hard: The negative spillover effect on high-skilled workers",
+    2022
+   ],
+   [
+    "W4389293977",
+    "https://doi.org/10.1287/mnsc.2022.01807",
+    "The Gender Gap in Meaningful Work",
+    2023
+   ],
+   [
+    "W4405020287",
+    "https://doi.org/10.1016/bs.heslab.2024.11.004",
+    "Minimum wages in the 21st century",
+    2024
+   ],
+   [
+    "W4399463545",
+    "https://doi.org/10.1007/s00148-024-01035-6",
+    "Working from home, commuting, and gender",
+    2024
+   ],
+   [
+    "W3036617034",
+    "https://doi.org/10.1086/716347",
+    "Does Minimum Wage Increase Labor Productivity? Evidence from Piece Rate Workers",
+    2021
+   ],
+   [
+    "W3212547630",
+    "https://doi.org/10.2139/ssrn.4167445",
+    "Show Me the Amenity: Are Higher-Paying Firms Better All Around?",
+    2021
+   ],
+   [
+    "W4225532471",
+    "https://doi.org/10.1016/j.labeco.2022.102228",
+    "Did the minimum wage reduce the gender wage gap in Germany?",
+    2022
+   ],
+   [
+    "W4405807367",
+    "https://doi.org/10.2139/ssrn.5096973",
+    "AI, Task Changes in Jobs, and Worker Reallocation",
+    2024
+   ],
+   [
+    "W4402557759",
+    "https://doi.org/10.1016/j.jpubeco.2024.105236",
+    "The price and employment response of firms to the introduction of minimum wages",
+    2024
+   ],
+   [
+    "W2800971982",
+    "https://doi.org/10.1080/07350015.2018.1470000",
+    "The Estimation of Compensating Wage Differentials: Lessons From the Deadliest Catch",
+    2018
+   ],
+   [
+    "W2062849055",
+    "https://doi.org/10.1177/001979390405800103",
+    "Do Minimum Wages Affect Non-Wage Job Attributes? Evidence on Fringe Benefits",
+    2004
+   ],
+   [
+    "W3122500159",
+    "https://doi.org/10.1111/geer.12012",
+    "The Minimum Wage Affects Them All: Evidence on Employment Spillovers in the Roofing Sector",
+    2013
+   ],
+   [
+    "W4414676575",
+    "https://doi.org/10.1016/j.labeco.2025.102808",
+    "Work meaning and fair wages",
+    2025
+   ],
+   [
+    "W2753742387",
+    "https://doi.org/10.7249/tl269",
+    "The American Working Conditions Survey Data: Codebook and Data Description",
+    2017
+   ],
+   [
+    "W4417407047",
+    "https://doi.org/10.1016/j.jpubeco.2025.105540",
+    "The devil is in the details: Heterogeneous effects of the German minimum wage on working hours and minijobs",
+    2025
+   ],
+   [
+    "W4294599670",
+    "https://doi.org/10.1007/s00181-022-02288-4",
+    "The short- and medium-term distributional effects of the German minimum wage reform",
+    2022
+   ],
+   [
+    "W4404654398",
+    "https://doi.org/10.1016/j.labeco.2024.102648",
+    "Long-term employment effects of the minimum wage in Germany: New data and estimators",
+    2024
+   ],
+   [
+    "W4396920612",
+    "https://doi.org/10.5771/0943-2779-2025-2-5",
+    "The Demise of Works Councils in Germany",
+    2025
+   ],
+   [
+    "W1589914970",
+    "https://doi.org/10.3386/w4757",
+    "The Effect of the Minimum Wage When It Really Bites: A Reexamination of the Evidence from Puerto Rico",
+    1994
+   ],
+   [
+    "W4403321571",
+    "https://doi.org/10.1016/j.jpubeco.2024.105247",
+    "Unintended workplace safety consequences of minimum wages",
+    2024
+   ],
+   [
+    "W4200091750",
+    "https://doi.org/10.1257/app.20180077",
+    "Finally a Smoking Gun? Compensating Differentials and the Introduction of Smoking Bans",
+    2021
+   ],
+   [
+    "W4387989376",
+    "https://doi.org/10.1016/j.jhealeco.2023.102825",
+    "Do minimum wage laws affect employer-sponsored insurance provision?",
+    2023
+   ],
+   [
+    "W4396917514",
+    "https://doi.org/10.2139/ssrn.4827359",
+    "The Economic Burden of Burnout",
+    2024
+   ],
+   [
+    "W4392886532",
+    "https://doi.org/10.1287/mnsc.2023.02078",
+    "Time Pressure Preferences",
+    2024
+   ],
+   [
+    "W2931494055",
+    "https://doi.org/10.1007/s00181-021-02114-3",
+    "Do minimum wages improve self-rated health? Evidence from a natural experiment",
+    2021
+   ],
+   [
+    "W4285117651",
+    "https://doi.org/10.2139/ssrn.4168860",
+    "Minimum Wages and the Rise in Solo Self-Employment",
+    2022
+   ]
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "doi": "10.36189/DJI202529",
+ "abrufe": [
+  [
+   "https://api.crossref.org/works/10.36189/DJI202529",
+   "404",
+   "ae8462e3af85ca7577aaa97ff22a194f9dfd7fada58cf4944b53d2fdfa7b1f92"
+  ],
+  [
+   "https://api.openalex.org/works/https://doi.org/10.36189/DJI202529",
+   "200",
+   "737e3a171db3e094df6770493d0b68e09cf079c3318d227c4ae13cf7ac120cf5"
+  ],
+  [
+   "https://api.openalex.org/works?filter=cites:W7252921062&per_page=100&select=id,doi,title,publication_year",
+   "200",
+   "d8c347114d920372cf25d3ae951ae585d98000d7c229aed8177223a538617ef1"
+  ],
+  [
+   "https://api.openalex.org/works?filter=cited_by:W7252921062&per_page=100&select=id,doi,title,publication_year",
+   "200",
+   "b9844b7759d85cad93e2e43eafdbc2b5d72afa58947eb23893163460a0495e17"
+  ]
+ ],
+ "id": "W7252921062",
+ "zitiert_von": 1,
+ "referenzen": [],
+ "cites": {
+  "anzahl": 1,
+  "treffer": [
+   [
+    "W7214762871",
+    "https://doi.org/10.17877/de290r-26941",
+    "Kindertagesbetreuung NRW 2026",
+    2026
+   ]
+  ]
+ },
+ "cited_by": {
+  "anzahl": 0,
+  "treffer": []
+ }
+}

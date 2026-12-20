@@ -1,0 +1,10 @@
+# Ergänzung zu P05 · Zitationen in beide Richtungen
+
+20.12.2026 · Vor dem Serienabruf als eigene Git-Revision festgelegt. Interne Ergänzung, keine externe Vorregistrierung. Die KI bereitet Metadaten vor. Personen für A, B und Schlichtung, ihre Interessen, Finanzierung und unabhängige Bestätigung sind offen. Die bisherigen Ergebnisse von [P05](../../forschung/p05/README.md), [B3](../b3/README.md) und die Gegenproben im Pilot sind bekannt. Für Q35 wurden Verlagsseite, Anhang und Registereintrag bei Crossref bereits auf Verfügbarkeit geprüft. Keine verblindete Neusuche.
+
+## Suchraum und Abbruch
+
+1. Alle 14 P05-Karten. Startschlüssel sind die dort ausdrücklich verlinkten DOI. Fehlende Schlüssel separat melden. Keine Zuordnung allein über Titel oder Autoren.
+2. Je Schlüssel einmal die Referenzliste bei Crossref (works/DOI) erheben und die Arbeit in OpenAlex über DOI auflösen. Deren Referenzen sowie zitierende Arbeiten (Filter cites, alle verfügbaren Seiten) getrennt erfassen. Nur öffentliche Metadaten ohne Zugangsschlüssel. Auch bei fehlenden Verweisen die Abdeckung ausweisen. Bei nicht erreichbaren Diensten oder Beschränkungen Lücke dokumentieren. Unaufgelöste Referenzen zählen, soweit sichtbar. Keine zweite Zitationsstufe.
+3. DOI ohne Beachtung der Großschreibung und ohne Resolver-Präfix zusammenführen. Jede Herkunft behalten. Frühere Treffer und bekannte Karten kennzeichnen, keine Familien allein über DOI, Ähnlichkeit oder gemeinsame Zitation bilden. Keine Auswahl nach Richtung, Signifikanz oder Verfügbarkeit des Volltextes. Ohne DOI getrennte Nachsuche vorsehen.
+4. Beide Personen prüfen die zusätzlichen Fundstellen unabhängig nach denselben Regeln wie im ersten Lauf (2000 bis 20.12.2026, deutsch/englisch, L1, K1 und getrennte Nebenziele, andere Länder separat). Bis dahin keine inhaltlichen Ausschlüsse. Datensatz, Zeitraum, Mehrfachberichte und Verfügbarkeit am 22.02.2025 im Volltext klären. Neue Fassung und frühere Ergebnisse getrennt halten. Keine rückwirkende Änderung des P11-Pakets und keine Übernahme in die Rechnung.

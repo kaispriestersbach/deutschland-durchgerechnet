@@ -1,0 +1,575 @@
+{
+ "doi": "10.1016/j.labeco.2018.10.006",
+ "abrufe": [
+  [
+   "https://api.crossref.org/works/10.1016/j.labeco.2018.10.006",
+   "200",
+   "b69c4f6581799477eb3ed307255b26fcf5b264e77fc0f4b7e3d2d8f2ff278735"
+  ],
+  [
+   "https://api.openalex.org/works/https://doi.org/10.1016/j.labeco.2018.10.006",
+   "200",
+   "1ae94d369b9e34751dccabe4e6e56e062c2ca912b93465a142426f20966fc9d4"
+  ],
+  [
+   "https://api.openalex.org/works?filter=cites:W2188841335&per_page=100&select=id,doi,title,publication_year",
+   "200",
+   "1a3f7ad4afd4f57a9ecb1faf1aed7f036fe6b01bc8a0919b06095fe2b7307404"
+  ],
+  [
+   "https://api.openalex.org/works?filter=cited_by:W2188841335&per_page=100&select=id,doi,title,publication_year",
+   "200",
+   "b83fe1136a53cb86c9809f47f7ea9c795f192aba5701418796d2456ccab410e2"
+  ]
+ ],
+ "crossref": {
+  "anzahl": 42,
+  "verweise": [
+   "10.1086/591908",
+   "10.1016/j.jpubeco.2014.12.013",
+   "10.1016/j.jpubeco.2008.09.002",
+   "10.1016/S1574-0692(06)02020-4",
+   null,
+   "10.1111/1467-8624.00457",
+   "10.1002/pam.20174",
+   null,
+   "10.1016/0885-2006(92)90004-I",
+   "10.1257/aer.102.5.1927",
+   "10.1016/j.jpubeco.2009.10.001",
+   "10.1016/j.econedurev.2005.04.003",
+   "10.1037/0012-1649.43.6.1428",
+   "10.1016/j.econedurev.2012.06.008",
+   "10.1016/j.jpubeco.2018.01.014",
+   "10.1007/s00148-014-0532-x",
+   "10.1515/bejeap-2013-0131",
+   null,
+   null,
+   null,
+   null,
+   "10.1111/j.1469-7610.1997.tb01545.x",
+   "10.1126/science.1156019",
+   null,
+   null,
+   "10.1037/a0020104",
+   "10.1080/0030443001600102",
+   "10.1111/j.1467-8624.2005.00835.x",
+   null,
+   "10.1037/0012-1649.41.6.833",
+   "10.1007/s13524-011-0086-4",
+   null,
+   "10.1016/j.econedurev.2005.09.008",
+   "10.1037/0003-066X.53.2.185",
+   null,
+   "10.1086/664790",
+   null,
+   "10.1046/j.1467-8624.2003.00634.x",
+   null,
+   null,
+   "10.1353/dem.2002.0021",
+   null
+  ]
+ },
+ "id": "W2188841335",
+ "zitiert_von": 41,
+ "referenzen": [
+  "W588817364",
+  "W1537723470",
+  "W1539565107",
+  "W1586970671",
+  "W1720881856",
+  "W1966422075",
+  "W1972776992",
+  "W1988891842",
+  "W1995955778",
+  "W2008457198",
+  "W2016679285",
+  "W2020311437",
+  "W2024503557",
+  "W2025802167",
+  "W2029948682",
+  "W2043642016",
+  "W2059508824",
+  "W2071083838",
+  "W2072891654",
+  "W2073408439",
+  "W2087116143",
+  "W2087956445",
+  "W2101271080",
+  "W2118953563",
+  "W2127497787",
+  "W2132486671",
+  "W2135731612",
+  "W2151951881",
+  "W2167075761",
+  "W2239844539",
+  "W2794134803",
+  "W2800019038",
+  "W2890464952",
+  "W2891536820",
+  "W2939298651",
+  "W3121627853",
+  "W3122355446",
+  "W3124044712",
+  "W3125589405"
+ ],
+ "cites": {
+  "anzahl": 36,
+  "treffer": [
+   [
+    "W2886253573",
+    "https://doi.org/10.1016/j.econedurev.2018.08.001",
+    "Do children benefit from universal early childhood education and care? A meta-analysis of evidence from natural experiments",
+    2018
+   ],
+   [
+    "W4313531494",
+    "https://doi.org/10.1016/bs.hesedu.2022.11.005",
+    "Investing in early childhood development in preschool and at home",
+    2023
+   ],
+   [
+    "W4225326795",
+    "https://doi.org/10.3386/w29985",
+    "Investing in Early Childhood Development in Preschool and at Home",
+    2022
+   ],
+   [
+    "W4285123666",
+    "https://doi.org/10.1086/744913",
+    "Heterogeneous Effects of After-School Care on Child Development",
+    2026
+   ],
+   [
+    "W3000715548",
+    "https://doi.org/10.1007/s13524-019-00836-9",
+    "Does Starting Universal Childcare Earlier Influence Children’s Skill Development?",
+    2020
+   ],
+   [
+    "W4309243185",
+    "https://doi.org/10.1111/cdev.13871",
+    "Do more hours in center-based care cause more externalizing problems? A cross-national replication study",
+    2023
+   ],
+   [
+    "W4411162872",
+    "https://doi.org/10.1016/j.econedurev.2025.102659",
+    "Longer days, better performance? The impact of all-day primary schools in Germany",
+    2025
+   ],
+   [
+    "W7118717155",
+    "https://doi.org/10.1080/1350293x.2025.2578230",
+    "Association between speech production and ECEC intensity: differences by family background",
+    2026
+   ],
+   [
+    "W2966792136",
+    "https://doi.org/10.1016/j.labeco.2019.101754",
+    "Parental leave policies and socio-economic gaps in child development: Evidence from a substantial benefit reform using administrative data",
+    2019
+   ],
+   [
+    "W4401068899",
+    "https://doi.org/10.3368/jhr.0720-11051r1",
+    "Who Benefits from Cash‐for‐Care? Effects of a Home Care Subsidy on Maternal Employment, Childcare Choices, and Children’s Development",
+    2022
+   ],
+   [
+    "W3210436096",
+    "https://doi.org/10.1590/1806-93042021000300006",
+    "The influence of the quality in daycare environments on children’s motor development between six to 15 months old",
+    2021
+   ],
+   [
+    "W4220803352",
+    "https://doi.org/10.1080/02103702.2021.2009293",
+    "Latin American early childhood education and social vulnerability links to toddlers’ executive function and early communication (La educación temprana en Latinoamérica y las relaciones de la vulnerabilidad social con las funciones ejecutivas y la comunicación temprana en la primera infancia)",
+    2022
+   ],
+   [
+    "W3217433771",
+    "https://doi.org/10.1515/pwp-2021-0034",
+    "Kita-Ökonomik – eine Perspektive für Deutschland",
+    2022
+   ],
+   [
+    "W7247609030",
+    "https://doi.org/10.16978/ecec.2024.19.1.004",
+    "돌봄 서비스 정책에 대한 영유아복지 관점에서의 고찰",
+    2024
+   ],
+   [
+    "W2615269331",
+    "https://doi.org/10.14689/ejer.2017.68.14",
+    "The Effects of Early Childhood Classroom Size and Duration on Development of Children",
+    2017
+   ],
+   [
+    "W4393056034",
+    "https://doi.org/10.26481/dis.20240327lk",
+    "Governance of complex early childhood education and care systems: promising governance strategies for effective implementation of educational equity policy in early childhood",
+    2024
+   ],
+   [
+    "W4405852428",
+    "https://doi.org/10.1002/hec.4921",
+    "Green Cities, Healthier Children: The Effect of Expanding Urban Green Space on Body Weight for Primary School Starters",
+    2024
+   ],
+   [
+    "W4382797867",
+    "https://doi.org/10.1016/j.labeco.2023.102410",
+    "Education-oriented and care-oriented preschools: Implications on child development",
+    2023
+   ],
+   [
+    "W3168021398",
+    "https://doi.org/10.23887/jpp.v54i1.31802",
+    "Students' Perceptions Of The Full-Day School Application: Its Relationship Toward Science Learning Motivation",
+    2021
+   ],
+   [
+    "W4283069277",
+    "https://doi.org/10.1111/obes.12505",
+    "Centre‐Based Care and Parenting Activities",
+    2022
+   ],
+   [
+    "W4412913093",
+    "https://doi.org/10.2139/ssrn.5351993",
+    "The Impact of Family Policies on Maternal Health",
+    2025
+   ],
+   [
+    "W7132978616",
+    null,
+    "The Economic and Educational Impacts of Universal Early Childhood Education and Care Programs: A Meta-Analytic and Quasi-Experimental Approach",
+    2025
+   ],
+   [
+    "W3132118668",
+    "https://doi.org/10.2139/ssrn.3692260",
+    "Center-Based Care and Parenting Activities",
+    2020
+   ],
+   [
+    "W3096764788",
+    "https://doi.org/10.24215/2422572xe066",
+    "¿Se relacionan el temperamento y la asistencia a los jardines maternales con las habilidades sociales durante los primeros años de vida?",
+    2020
+   ],
+   [
+    "W4205889825",
+    "https://doi.org/10.1016/j.labeco.2022.102119",
+    "Melting pot kindergarten: The effect of linguistic diversity in early education",
+    2022
+   ],
+   [
+    "W3036751640",
+    "https://doi.org/10.1080/03004430.2020.1781104",
+    "Caregiver- versus mother-infant interactions in relation to cognitive, social and emotional measures at 11 years of age",
+    2020
+   ],
+   [
+    "W4404109335",
+    "https://doi.org/10.2139/ssrn.5009809",
+    "Caring Dads? Universal Childcare, Paternity Leave and Fathers' Involvement",
+    2024
+   ],
+   [
+    "W7241049476",
+    null,
+    "YERELDE TOPLUMSAL CİNSİYETE DUYARLI PROGRAM BÜTÇELEME: BERLİN ÖRNEĞİ VE TÜRKİYE BÜYÜKŞEHİR BELEDİYELERİ İÇİN BİR UYGULAMA ÖNERİSİ",
+    2020
+   ],
+   [
+    "W3048398381",
+    "https://doi.org/10.2139/ssrn.3959833",
+    "Center-Based Care and Parenting Activities",
+    2021
+   ],
+   [
+    "W3126809600",
+    null,
+    "The power of preschool: effects of a preschool and cash transfer program on children´s mental health in Uganda",
+    2020
+   ],
+   [
+    "W4413083842",
+    "https://doi.org/10.2139/ssrn.5338294",
+    "Children Skills Development",
+    2025
+   ],
+   [
+    "W4414788922",
+    "https://doi.org/10.1007/978-3-031-90911-5_9",
+    "Early Childhood Education",
+    2025
+   ],
+   [
+    "W4416266434",
+    "https://doi.org/10.14421/al-bidayah.v17i1.10833",
+    "Mapping the Parenting Style: A Child-Perspective Study at Darul Hikmah Islamic Full-Day Elementary School",
+    2025
+   ],
+   [
+    "W7135436511",
+    null,
+    "Who does preschool (not) help? Experience from a series of reforms to early and preschool care in Germany",
+    2018
+   ],
+   [
+    "W7172521818",
+    "https://doi.org/10.1007/978-3-319-57365-6_399-1",
+    "Causal Analysis of Childcare Policies",
+    2026
+   ],
+   [
+    "W7201124252",
+    null,
+    "Varhaiskasvatukseen osallistumisen yhteys 1. -luokkalaisten akateemisiin ja sosioemotionaalisiin taitoihin",
+    2026
+   ]
+  ]
+ },
+ "cited_by": {
+  "anzahl": 39,
+  "treffer": [
+   [
+    "W1720881856",
+    null,
+    "Attachment and Loss",
+    1969
+   ],
+   [
+    "W2025802167",
+    "https://doi.org/10.1111/j.1469-7610.1997.tb01545.x",
+    "The Strengths and Difficulties Questionnaire: A Research Note",
+    1997
+   ],
+   [
+    "W2135731612",
+    "https://doi.org/10.1037/0012-1649.43.6.1428",
+    "School readiness and later achievement.",
+    2007
+   ],
+   [
+    "W2016679285",
+    "https://doi.org/10.1037/0003-066x.53.2.185",
+    "Socioeconomic disadvantage and child development.",
+    1998
+   ],
+   [
+    "W2891536820",
+    "https://doi.org/10.1086/591908",
+    "Universal Child Care, Maternal Labor Supply, and Family Well‐Being",
+    2008
+   ],
+   [
+    "W3125589405",
+    "https://doi.org/10.1257/aer.102.5.1927",
+    "The Impact of Family Income on Child Achievement: Evidence from the Earned Income Tax Credit",
+    2012
+   ],
+   [
+    "W1988891842",
+    "https://doi.org/10.1257/pol.3.2.97",
+    "No Child Left Behind: Subsidized Child Care and Children's Long-Run Outcomes",
+    2011
+   ],
+   [
+    "W2029948682",
+    "https://doi.org/10.1037/a0020104",
+    "Fine motor skills and early comprehension of the world: Two new school readiness indicators.",
+    2010
+   ],
+   [
+    "W2151951881",
+    "https://doi.org/10.1093/qje/qjw019",
+    "Field of Study, Earnings, and Self-Selection",
+    2016
+   ],
+   [
+    "W2020311437",
+    "https://doi.org/10.1016/j.econedurev.2005.09.008",
+    "Does prekindergarten improve school preparation and performance?",
+    2006
+   ],
+   [
+    "W2024503557",
+    "https://doi.org/10.1016/j.jpubeco.2008.09.002",
+    "The effect of pre-primary education on primary school performance",
+    2008
+   ],
+   [
+    "W2132486671",
+    "https://doi.org/10.1111/1467-8624.00457",
+    "Maternal Employment and Child Cognitive Outcomes in the First Three Years of Life: The NICHD Study of Early Child Care",
+    2002
+   ],
+   [
+    "W1537723470",
+    "https://doi.org/10.1016/s1574-0692(06)02020-4",
+    "Chapter 20 Pre-School, Day Care, and After-School Care: Who's Minding the Kids?",
+    2006
+   ],
+   [
+    "W2087956445",
+    "https://doi.org/10.2307/3088344",
+    "The Effects of Early Maternal Employment on Child Cognitive Development",
+    2002
+   ],
+   [
+    "W2118953563",
+    "https://doi.org/10.1016/j.jpubeco.2009.10.001",
+    "Non-cognitive child outcomes and universal high quality child care",
+    2009
+   ],
+   [
+    "W2800019038",
+    "https://doi.org/10.1086/699979",
+    "Who Benefits from Universal Child Care? Estimating Marginal Returns to Early Child Care Attendance",
+    2018
+   ],
+   [
+    "W2071083838",
+    "https://doi.org/10.1016/j.jpubeco.2014.12.013",
+    "Public child care and mothers' labor supply—Evidence from two quasi-experiments",
+    2015
+   ],
+   [
+    "W2073408439",
+    "https://doi.org/10.1007/s13524-014-0334-5",
+    "When Does Time Matter? Maternal Employment, Children’s Time With Parents, and Child Development",
+    2014
+   ],
+   [
+    "W2794134803",
+    "https://doi.org/10.1016/j.jpubeco.2018.01.014",
+    "Does early child care affect children's development?",
+    2018
+   ],
+   [
+    "W1539565107",
+    "https://doi.org/10.1126/science.1156019",
+    "Preschool Programs Can Boost School Readiness",
+    2008
+   ],
+   [
+    "W1966422075",
+    "https://doi.org/10.1037/0012-1649.41.6.833",
+    "Maternal Employment and Child Development: A Fresh Look Using Newer Methods.",
+    2005
+   ],
+   [
+    "W2008457198",
+    "https://doi.org/10.2202/1935-1682.1897",
+    "Starting School at Four: The Effect of Universal Pre-Kindergarten on Children's Academic Achievement",
+    2008
+   ],
+   [
+    "W3121627853",
+    "https://doi.org/10.1007/s00148-014-0532-x",
+    "Can’t buy mommy’s love? Universal childcare and children’s long-term cognitive development",
+    2014
+   ],
+   [
+    "W2939298651",
+    "https://doi.org/10.1086/704075",
+    "Cognitive and Noncognitive Costs of Day Care at Age 0–2 for Children in Advantaged Families",
+    2019
+   ],
+   [
+    "W2072891654",
+    "https://doi.org/10.1007/s13524-011-0086-4",
+    "Employment Patterns of Less-Skilled Workers: Links to Children’s Behavior and Academic Progress",
+    2012
+   ],
+   [
+    "W2101271080",
+    "https://doi.org/10.1111/j.1467-8624.2005.00835.x",
+    "Maternal Nonstandard Work Schedules and Child Cognitive Outcomes",
+    2005
+   ],
+   [
+    "W2239844539",
+    null,
+    "From Kindergarten Through Third Grade Children's Beginning School Experiences. NCES 2004?007.",
+    2004
+   ],
+   [
+    "W2043642016",
+    "https://doi.org/10.1016/0885-2006(92)90004-i",
+    "Success outcomes of full-day kindergarten: More positive behavior and increased achievement in the years after",
+    1992
+   ],
+   [
+    "W2127497787",
+    "https://doi.org/10.1046/j.1467-8624.2003.00634.x",
+    "Does Work Pay Psychologically as Well as Economically? The Role of Employment in Predicting Depressive Symptoms and Parenting Among Low-Income Families",
+    2003
+   ],
+   [
+    "W1586970671",
+    "https://doi.org/10.3386/w14951",
+    "Do Investments in Universal Early Education Pay Off? Long-term Effects of Introducing Kindergartens into Public Schools",
+    2009
+   ],
+   [
+    "W3124044712",
+    "https://doi.org/10.1002/pam.20174",
+    "Is full better than half? Examining the longitudinal effects of full‐day kindergarten attendance",
+    2006
+   ],
+   [
+    "W2087116143",
+    "https://doi.org/10.1016/j.econedurev.2005.04.003",
+    "Does full-day kindergarten matter? Evidence from the first two years of schooling",
+    2006
+   ],
+   [
+    "W2059508824",
+    "https://doi.org/10.1086/664790",
+    "The Effects of Participation in Public Child Care Centers: Evidence from Chile",
+    2012
+   ],
+   [
+    "W1972776992",
+    "https://doi.org/10.1080/0030443001600102",
+    "The Long Term Educational Effects of Half‐Day vs Full‐Day Kindergarten",
+    2000
+   ],
+   [
+    "W2890464952",
+    "https://doi.org/10.3386/w20816",
+    "Field of Study, Earnings, and Self-Selection",
+    2014
+   ],
+   [
+    "W1995955778",
+    "https://doi.org/10.1016/j.econedurev.2012.06.008",
+    "Maternal work conditions and child development",
+    2012
+   ],
+   [
+    "W2167075761",
+    null,
+    "The Relationship Between Childhood Experiences, Subsequent Educational Attainment and Adult Labour Market Performance",
+    1999
+   ],
+   [
+    "W588817364",
+    "https://doi.org/10.1515/bejeap-2013-0131",
+    "After-School Center-Based Care and Children’s Development",
+    2014
+   ],
+   [
+    "W3122355446",
+    "https://doi.org/10.2139/ssrn.1933351",
+    "The Effects of a Universal Child Benefit",
+    2011
+   ]
+  ]
+ }
+}
