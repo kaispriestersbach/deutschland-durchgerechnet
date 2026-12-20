@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wer wartet auf die längere Betreuung? · Deutschland durchgerechnet</title>
+<style>/*CSS*/</style></head>
+<body>
+<header><div class="wrap bar"><div class="mark"><span></span>Deutschland durchgerechnet</div></div></header>
+<main class="wrap">
+<div class="intro">
+<p class="kicker">Erfundener Modellort · 20 Familien</p>
+<h1>Wer wartet auf die längere Betreuung?</h1>
+<p>Alle Kinder haben schon einen Platz. Für den Nachmittag fehlt jeder Familie eine Stunde pro Werktag. Zehn Familien können ein neues Zeitfenster direkt nutzen. Zehn brauchen dafür einen Diensttausch. Sie melden sich in diesem Beispiel zuletzt an.</p>
+</div>
+<noscript>Für die Auswahl bitte JavaScript lokal aktivieren. Im Juli bleiben bei zwölf passenden Plätzen mindestens acht Anträge offen.</noscript>
+<form>
+<label>Stand<select id="monat">
+<option>Januar 2026</option><option>Februar 2026</option><option>März 2026</option><option>April 2026</option><option>Mai 2026</option><option>Juni 2026</option><option selected>Juli 2026</option><option>August 2026</option><option>September 2026</option><option>Oktober 2026</option><option>November 2026</option><option>Dezember 2026</option><option>Januar 2027</option>
+</select></label>
+<label>Diensttausch möglich<select id="tausch"><option value="10">für alle zehn</option><option value="3">für drei</option><option value="1">für eine Familie</option><option value="0">für niemanden</option></select></label>
+<label>Losfolge<select id="los"></select></label>
+</form>
+<div class="antwort" role="status" aria-atomic="true"></div>
+<div class="regeln"></div>
+<p class="hinweis">Jeder Kreis steht für einen Antrag. Gefüllt bedeutet zugeteilt, gestrichelt bedeutet offen. Die Reihenfolge der Kreise folgt immer der Anmeldung. Die Nummern bleiben bei jedem Wechsel gleich.</p>
+<div class="einordnung">
+<section><h2>Was verliert der Nachbarort?</h2><p id="nachbar"></p>
+<p>Die Stunden beziehen sich auf die Betreuungslücke der Kinder in einer Woche. Wie viel freie Zeit ihre Eltern gewinnen, hängt zum Beispiel davon ab, ob mehrere Kinder gleichzeitig betreut werden.</p></section>
+<section><h2>Was sagt das Los?</h2>
+<p>Beide Losverfahren beginnen mit derselben Reihenfolge. Ändere die Losfolge, um zu sehen, welche Familien im selben Modell einen Platz erhalten. Bei zehn verfügbaren Dienstwechseln spielt der Zeitpunkt der Reservierung hier keine Rolle.</p>
+<p>Weder die Reihenfolge der Anmeldungen noch das Verhalten der Betriebe ist gemessen. Keine Empfehlung für eine Vergaberegel.</p></section>
+</div></main>
+<footer><div class="wrap">Forschungsbeispiel · G7 · 20. Dezember 2026 · Lokal ohne Datenübertragung</div></footer>
+<script>
+const daten=/*DATEN*/
+const monat=document.querySelector('#monat'), tausch=document.querySelector('#tausch'), los=document.querySelector('#los')
+for(let s=0;s<100;s++)los.add(new Option('Nr. '+s,s,false,s===37))
+const regeln=[
+ ['Warteschlange','Die erste Anmeldung kommt zuerst dran. Der Betrieb reserviert die Dienstwechsel vorab in derselben Reihenfolge.'],
+ ['Los mit Reservierung','Das Los legt die Reihenfolge der Angebote fest. Der Betrieb hat die Dienstwechsel schon nach Anmeldung reserviert.'],
+ ['Los mit Rückfrage','Das Los legt die Reihenfolge der Angebote fest. Erst bei einem Angebot fragt die Familie nach einem freien Dienstwechsel.']
+]
+function zeige(){
+ const spaet=monat.selectedIndex>=4, verlust=spaet?4:0, kapazitaet=spaet?12:8
+ const summen=[]
+ const karten=daten[tausch.value][los.value].map((code,index)=>{
+  const kinder=[...code].map(c=>c==='J'||(spaet&&c==='M'))
+  const n=kinder.filter(Boolean).length
+  const gruppe=(titel,von)=>{
+   const zehn=kinder.slice(von,von+10)
+   const liste=zehn.flatMap((ok,i)=>ok?[]:[i+von+1])
+   const punkte=zehn.map((ok,i)=>'<i class="'+(ok?'ja':'')+'">'+(i+von+1)+'</i>').join('')
+   return '<div class="gruppe"><b>'+titel+'</b><span>'+liste.length+' offen</span></div><div class="punkte" role="img" aria-label="Offene Anträge '+(liste.join(', ')||'keine')+'">'+punkte+'</div>'
+  }
+  summen.push(20-n)
+  return '<article><h2>'+regeln[index][0]+'</h2><p>'+regeln[index][1]+'</p>'+
+   '<div><span class="zahl">'+(20-n)+'</span> von 20 offen</div>'+
+   gruppe('Direkt möglich',0)+gruppe('Mit Diensttausch',10)+
+   '<div class="zeile">'+(kapazitaet-n)+' freie Zeitfenster im Ort<br><b>'+(n-verlust)*5+' Stunden</b> weniger ungedeckter Bedarf pro Woche in beiden Orten zusammen</div></article>'
+ })
+ document.querySelector('.regeln').innerHTML=karten.join('')
+ document.querySelector('.antwort').textContent=monat.value+' · '+kapazitaet+' Zeitfenster · '+tausch.value+' mögliche Dienstwechsel · Los Nr. '+los.value+'. '+
+  (new Set(summen).size===1?'Bei jeder Regel bleiben '+summen[0]+' Anträge offen. Die Kreise zeigen, welche Familien das betrifft.':'Offene Anträge in der Reihenfolge der drei Regeln → '+summen.join(', ')+'.')
+ document.querySelector('#nachbar').textContent=spaet?'Seit Mai stammen vier der zwölf passenden Zeitfenster aus dem Nachbarort. Dort fehlen nun vier Kindern je fünf Stunden pro Woche. Die Rechnung zieht diese 20 Stunden von der Entlastung im Ausbauort ab.':'Bis April behält der Nachbarort alle vier Zeitfenster. Im Mai wechselt ein Teil des Personals in den Ausbauort. Dort steigt die Zahl der passenden Zeitfenster von acht auf zwölf.'
+}
+document.querySelector('form').onchange=zeige
+zeige()
+</script></body></html>
