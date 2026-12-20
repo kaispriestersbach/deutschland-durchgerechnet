@@ -1,0 +1,94 @@
+{
+  "fassung": "F1-Prüfung 2015.1",
+  "stand": "2026-12-20",
+  "dustmann": {
+    "titel": "Reallocation Effects of the Minimum Wage",
+    "doi": "https://doi.org/10.1093/qje/qjab028",
+    "url": "https://academic.oup.com/qje/article/137/1/267/6355463",
+    "online": "2021-08-20",
+    "stelle": "Tabelle II, Panel A bis D. Pro Zeile die Koeffizienten (1)–(5) und die Standardfehler von (4) und (5).",
+    "spalten": [
+      "unten",
+      "mitte",
+      "oben",
+      "unten_minus_oben",
+      "mitte_minus_oben",
+      "se_unten_minus_oben",
+      "se_mitte_minus_oben"
+    ],
+    "ausgangslohn_cent_rechts_offen": [
+      [
+        450,
+        850
+      ],
+      [
+        850,
+        1250
+      ],
+      [
+        1250,
+        2050
+      ]
+    ],
+    "bezug": "2011–2013",
+    "placebo": "2012–2014",
+    "vergleich": "2014–2016",
+    "panels": {
+      "A": {
+        "ziel": "Stundenlohnwachstum, angenäherter Stundenlohn",
+        "vergleich": "0.060 0.021 0.006 0.054 0.015 0.0019 0.0005",
+        "placebo": "0.015 0.008 0.006 0.009 0.002 0.0005 0.0003"
+      },
+      "B": {
+        "ziel": "Tageslohnwachstum",
+        "vergleich": "0.099 0.031 0.006 0.093 0.025 0.0020 0.0007",
+        "placebo": "0.016 0.008 0.005 0.011 0.003 0.0009 0.0005"
+      },
+      "C": {
+        "ziel": "Beschäftigung am zweiten Stichtag, Indikator",
+        "vergleich": "0.011 0.005 0.003 0.008 0.002 0.0005 0.0003",
+        "placebo": "0.004 0.001 0.001 0.002 0.000 0.0004 0.0003"
+      },
+      "D": {
+        "ziel": "Vollzeitäquivalente, Veränderung",
+        "vergleich": "0.025 0.009 0.002 0.023 0.007 0.0008 0.0004",
+        "placebo": "0.007 0.002 0.001 0.006 0.002 0.0005 0.0003"
+      }
+    }
+  },
+  "caliendo": {
+    "titel": "The short- and medium-term distributional effects of the German minimum wage reform",
+    "doi": "https://doi.org/10.1007/s00181-022-02288-4",
+    "url": "https://d-nb.info/1273431677/34#page=18",
+    "online": "2022-09-05",
+    "stelle": "Tabelle 1, Working sample 2013 bis 2018. Tabelle 2, Q1 und Q4. Gleichungen (1) und (2).",
+    "anzahl": [
+      12189,
+      10336,
+      9065,
+      8546,
+      7909,
+      7265
+    ],
+    "gesamt": 55310,
+    "regionen": 88,
+    "spalten": [
+      "2015",
+      "p_2015",
+      "2016_2018",
+      "p_2016_2018",
+      "placebo_2014",
+      "p_placebo_2014"
+    ],
+    "Q1": {
+      "stundenlohn": "0.085 0.044 0.206 0.000 -0.005 0.936",
+      "monatsbrutto": "0.015 0.720 0.091 0.116 0.000 0.994",
+      "tatsaechliche_stunden": "-0.056 0.096 -0.099 0.032 0.004 0.924"
+    },
+    "Q4": {
+      "stundenlohn": "-0.021 0.197 0.008 0.627 -0.001 0.967",
+      "monatsbrutto": "-0.046 0.006 -0.024 0.264 -0.006 0.749",
+      "tatsaechliche_stunden": "-0.025 0.053 -0.041 0.016 -0.007 0.694"
+    }
+  }
+}

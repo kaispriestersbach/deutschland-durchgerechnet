@@ -1,0 +1,45 @@
+{
+  "destatis": {
+    "quelle": "https://www.destatis.de/DE/Themen/Arbeit/Verdienste/Mindestloehne/Tabellen/mindestlohnbereich.html",
+    "stand": "2026-12-07",
+    "spalten": ["2022-04", "2022-07", "2022-10"],
+    "band_cent_inklusive": [[977,986],[1040,1049],[1195,1204]],
+    "zeilen": {
+      "Vollzeit": {"monat_euro":[1584,1669,1927],"stunde_cent":[982,1045,1199],"woche_zehntelstunden":[371,368,370]},
+      "Teilzeit": {"monat_euro":[917,968,1106],"stunde_cent":[982,1045,1200],"woche_zehntelstunden":[215,213,212]},
+      "Minijob": {"monat_euro":[315,340,370],"stunde_cent":[982,1045,1200],"woche_zehntelstunden":[74,75,71]}
+    }
+  },
+  "ihs": {
+    "quelle": "https://www.mindestlohn-kommission.de/shareddocs/downloads/de/Abgeschlossene-Forschungsprojekte/2025/Auswirkungen-Beschaeftigungsbewegung-Lohnstruktur.pdf?__blob=publicationFile&v=3",
+    "bericht": "2025-01",
+    "gruppen": ["gesamt","1-4","5-150","151+"],
+    "t51": {
+      "seiten":[55,56],
+      "betriebe":[18976,6823,9919,2234],
+      "spalten_je_gruppe":["gesamt","in_SV","in_geB","in_AL"],
+      "einheit":"Hundertstel Prozentpunkte an der Gesamtbeschäftigung zum Quartalsende, Q2 2022",
+      "SV":[[602,264,32,78],[324,145,24,56],[604,274,30,83],[627,262,35,74]],
+      "geB":[[197,95,19,12],[286,141,25,31],[219,105,22,13],[161,79,14,9]]
+    },
+    "spalten_je_schaetzung":["placebo","se_placebo","sterne_placebo","ab_q3_2022","se_ab_q3_2022","sterne_ab_q3_2022"],
+    "beobachtungen":[278255,76456,163993,36924],
+    "t52": {
+      "seiten":[64,65],
+      "SV":[["-1.157","1.331",0,"-2.634","1.279",2],["-0.898","1.99",0,"-1.612","2.124",0],["0.835","1.105",0,"-0.014","1.14",0],["-0.618","2.326",0,"-3.166","2.252",0]],
+      "geB":[["4.318","1.426",3,"5.305","1.129",3],["-0.606","1.804",0,"0.078","1.801",0],["4.851","1.145",3,"5.836","1.06",3],["5.736","3.321",1,"6.736","2.372",3]]
+    },
+    "t53": {
+      "seiten":[67,68],
+      "SV":[["-0.01","0.006",1,"-0.011","0.006",1],["0.007","0.005",0,"0.008","0.005",0],["-0.003","0.005",0,"-0.001","0.005",0],["-0.015","0.009",0,"-0.018","0.009",2]],
+      "geB":[["0.004","0.003",1,"-0.001","0.003",0],["-0.001","0.005",0,"0.001","0.005",0],["0.003","0.003",0,"0.003","0.002",0],["0.007","0.007",0,"-0.009","0.007",0]]
+    },
+    "ta3": {
+      "seite":129,
+      "panel":["balanciert","unbalanciert"],
+      "beobachtungen":[278255,330165],
+      "SV":[["-1.157","1.331",0,"-2.634","1.279",2],["-0.011","0.014",0,"-0.014","0.017",0]],
+      "geB":[["4.318","1.426",3,"5.305","1.129",3],["0.035","0.013",3,"0.058","0.011",3]]
+    }
+  }
+}

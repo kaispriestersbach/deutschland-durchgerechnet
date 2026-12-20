@@ -87,10 +87,13 @@ def main():
                   "f4", "f5", "g1",
                   "g2", "g3", "g4",
                   "g5", "g6", "g7",
-                  "h1", "h2", "h3"):
+                  "h1", "h2", "h3",
+                  "pruefungen/lohn2015", "pruefungen/lohn2022", "pruefungen/messvergleich"):
         subprocess.run([sys.executable, ROOT / "pilot" / paket / "pruefen.py"],
                        check=True, stdout=sys.stderr if args.json else None)
     subprocess.run([sys.executable, ROOT / "pilot" / "kopplung.py"],
+                   check=True, stdout=sys.stderr if args.json else None)
+    subprocess.run([sys.executable, ROOT / "pilot" / "pruefungen" / "minijobs.py"],
                    check=True, stdout=sys.stderr if args.json else None)
     bericht = kontext(**unterlagen())
     if args.json:
