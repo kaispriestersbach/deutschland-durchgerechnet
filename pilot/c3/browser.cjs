@@ -21,6 +21,7 @@ async function run(){
   assert.deepEqual(errors,[])
   assert.deepEqual(await page.locator('#daten').evaluate(e=>JSON.parse(e.textContent)),d)
   await page.pdf({path:path.join(out,'vergleich.pdf'),printBackground:true,preferCSSPageSize:true,tagged:true})
+  assert.ok((await page.locator('footer').textContent()).includes('· '+d.fassung+' ·'))
   const check=async (z,col)=>{
     const ist=await page.locator('#zahlen tr td:nth-child('+col+')').allTextContents()
     assert.deepEqual(ist,d.kennzahlen.map(k=>format(z[k.id],k.id)))
