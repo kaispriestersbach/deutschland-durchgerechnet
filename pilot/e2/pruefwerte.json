@@ -1,0 +1,15 @@
+{
+  "art": "synthetisch",
+  "erhebungsjahr": 2025,
+  "einkommensjahr": 2024,
+  "gruppen": {
+    "N-A-T": {"masse": 8, "quantile_cent": [95000,105000,153000]},
+    "N-A-V": {"masse": 12, "quantile_cent": [189000,220000,330000]},
+    "N-F-T": {"masse": 9, "quantile_cent": [150000,160000,190000]},
+    "N-F-V": {"masse": 21, "quantile_cent": [235000,280000,390000]},
+    "S-A-T": {"masse": 4, "quantile_cent": [80000,117000,157000]},
+    "S-A-V": {"masse": 2, "quantile_cent": [215000,215000,270000]},
+    "S-F-T": {"masse": 3, "quantile_cent": [125000,154000,203000]},
+    "S-F-V": {"masse": 1, "quantile_cent": [230000,310000,380000]}
+  }
+}

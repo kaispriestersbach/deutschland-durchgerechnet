@@ -1,0 +1,317 @@
+{
+  "fassung": "E1.1",
+  "stand": "2026-12-20",
+  "national_freigegeben": false,
+  "freigabe_falldaten": false,
+  "produkte": {
+    "VE": {
+      "genehmigung": "Kein Zugang",
+      "vertragsbeleg": null,
+      "zulaessiger_speicherort_falldaten": null,
+      "ablauf": null,
+      "loeschbeleg": null,
+      "ausgabevotum": null
+    },
+    "SOEP": {
+      "genehmigung": "Kein Zugang",
+      "vertragsbeleg": null,
+      "zulaessiger_speicherort_falldaten": null,
+      "ablauf": null,
+      "loeschbeleg": null,
+      "ausgabevotum": null
+    },
+    "KIBS": {
+      "genehmigung": "Kein Zugang",
+      "vertragsbeleg": null,
+      "zulaessiger_speicherort_falldaten": null,
+      "ablauf": null,
+      "loeschbeleg": null,
+      "ausgabevotum": null
+    },
+    "PASS": {
+      "genehmigung": "Kein Zugang",
+      "vertragsbeleg": null,
+      "zulaessiger_speicherort_falldaten": null,
+      "ablauf": null,
+      "loeschbeleg": null,
+      "ausgabevotum": null
+    },
+    "ZVE": {
+      "genehmigung": "Kein Zugang",
+      "vertragsbeleg": null,
+      "zulaessiger_speicherort_falldaten": null,
+      "ablauf": null,
+      "loeschbeleg": null,
+      "ausgabevotum": null
+    },
+    "SCP": {
+      "genehmigung": "Kein Zugang",
+      "vertragsbeleg": null,
+      "zulaessiger_speicherort_falldaten": null,
+      "ablauf": null,
+      "loeschbeleg": null,
+      "ausgabevotum": null
+    },
+    "SEE": {
+      "genehmigung": "Ungeklärt",
+      "vertragsbeleg": null,
+      "zulaessiger_speicherort_falldaten": null,
+      "ablauf": null,
+      "loeschbeleg": null,
+      "ausgabevotum": null
+    },
+    "WG": {
+      "genehmigung": "Nur öffentliche Referenz",
+      "vertragsbeleg": null,
+      "zulaessiger_speicherort_falldaten": null,
+      "ablauf": null,
+      "loeschbeleg": null,
+      "ausgabevotum": null
+    },
+    "KITA": {
+      "genehmigung": "Nur öffentliche Referenz",
+      "vertragsbeleg": null,
+      "zulaessiger_speicherort_falldaten": null,
+      "ablauf": null,
+      "loeschbeleg": null,
+      "ausgabevotum": null
+    },
+    "GEDA": {
+      "genehmigung": "Nur öffentliche Referenz",
+      "vertragsbeleg": null,
+      "zulaessiger_speicherort_falldaten": null,
+      "ablauf": null,
+      "loeschbeleg": null,
+      "ausgabevotum": null
+    },
+    "OECD": {
+      "genehmigung": "Nur öffentliche Referenz",
+      "vertragsbeleg": null,
+      "zulaessiger_speicherort_falldaten": null,
+      "ablauf": null,
+      "loeschbeleg": null,
+      "ausgabevotum": null
+    },
+    "SILC": {
+      "genehmigung": "Nur öffentliche Referenz",
+      "vertragsbeleg": null,
+      "zulaessiger_speicherort_falldaten": null,
+      "ablauf": null,
+      "loeschbeleg": null,
+      "ausgabevotum": null
+    }
+  },
+  "felder": {
+    "L1-VE": {
+      "ersatz": "Modelllohn",
+      "rolle": "Z",
+      "person": null,
+      "verknuepfung_genehmigt": false,
+      "eingaben": [
+        "gesamtbrutto_eur",
+        "sonstige_bezuege_eur"
+      ]
+    },
+    "L2-VE": {
+      "ersatz": "Modellstunden",
+      "rolle": "Z",
+      "person": null,
+      "verknuepfung_genehmigt": false,
+      "eingaben": [
+        "bezahlt_regulaer_h",
+        "bezahlt_mehr_h"
+      ]
+    },
+    "L1-SOEP": {
+      "ersatz": "Modelllohn",
+      "rolle": "Z",
+      "person": null,
+      "verknuepfung_genehmigt": false,
+      "eingaben": [
+        "hauptjob_brutto_eur"
+      ]
+    },
+    "L2-SOEP": {
+      "ersatz": "Modellstunden",
+      "rolle": "Z",
+      "person": null,
+      "verknuepfung_genehmigt": false,
+      "eingaben": [
+        "tatsaechlich_h",
+        "vertrag_h",
+        "weg_km",
+        "weg_sonderfall",
+        "weg_min"
+      ]
+    },
+    "L3-SOEP": {
+      "ersatz": "Beschreibung",
+      "rolle": "Z",
+      "person": null,
+      "verknuepfung_genehmigt": false,
+      "eingaben": [
+        "zeitdruck"
+      ]
+    },
+    "L4-SOEP": {
+      "ersatz": "Belegstatus",
+      "rolle": "Z",
+      "person": null,
+      "verknuepfung_genehmigt": false,
+      "eingaben": [
+        "erwerbsstatus"
+      ]
+    },
+    "K1-KIBS": {
+      "ersatz": "Wochenplan",
+      "rolle": "Z",
+      "person": null,
+      "verknuepfung_genehmigt": false,
+      "eingaben": [
+        "wunschtag",
+        "wunsch_beginn",
+        "wunsch_ende",
+        "nutzungstag",
+        "nutzung_beginn",
+        "nutzung_ende",
+        "ersatzperson",
+        "zufriedenheit_oeffnung",
+        "schulbesuch",
+        "buchungsklasse",
+        "grosseltern_h",
+        "grosseltern",
+        "bezahlt",
+        "unbezahlt",
+        "geschwister",
+        "passungsproblem"
+      ]
+    },
+    "K1-KITA": {
+      "ersatz": "Beschreibung",
+      "rolle": "Z",
+      "person": null,
+      "verknuepfung_genehmigt": false,
+      "eingaben": [
+        "personalrelation"
+      ]
+    },
+    "K1-ZVE": {
+      "ersatz": "Wochenplan",
+      "rolle": "Z",
+      "person": null,
+      "verknuepfung_genehmigt": false,
+      "eingaben": [
+        "hauptaktivitaet",
+        "tagebuch_fehlt"
+      ]
+    },
+    "K2-ZVE": {
+      "ersatz": "Doppelhilfe",
+      "rolle": "Z",
+      "person": null,
+      "verknuepfung_genehmigt": false,
+      "eingaben": [
+        "hilfe_fremde_kinder_h",
+        "hauptaktivitaet",
+        "nebenaktivitaet"
+      ]
+    },
+    "K3-SEE": {
+      "ersatz": "Beschreibung",
+      "rolle": "Z",
+      "person": null,
+      "verknuepfung_genehmigt": false,
+      "eingaben": [
+        "schulreife",
+        "motorik",
+        "sozioemotional"
+      ]
+    },
+    "K4-KIBS": {
+      "ersatz": "Schließprobe",
+      "rolle": "Z",
+      "person": null,
+      "verknuepfung_genehmigt": false,
+      "eingaben": [
+        "geplant_tage",
+        "ungeplant_klasse",
+        "personalgrund",
+        "verkuerzung"
+      ]
+    },
+    "S1-SOEP": {
+      "ersatz": "Beschreibung",
+      "rolle": "Z",
+      "person": null,
+      "verknuepfung_genehmigt": false,
+      "eingaben": [
+        "lebenszufriedenheit"
+      ]
+    },
+    "S2-PASS": {
+      "ersatz": "Kostenprobe",
+      "rolle": "Z",
+      "person": null,
+      "verknuepfung_genehmigt": false,
+      "eingaben": [
+        "netto_hh_eur"
+      ]
+    },
+    "S2-WG": {
+      "ersatz": "Referenz",
+      "rolle": "Z",
+      "person": null,
+      "verknuepfung_genehmigt": false,
+      "eingaben": [
+        "haushalte",
+        "anspruch_eur"
+      ]
+    },
+    "S3-GEDA": {
+      "ersatz": "Referenz",
+      "rolle": "Z",
+      "person": null,
+      "verknuepfung_genehmigt": false,
+      "eingaben": [
+        "symptomatik_anteil"
+      ]
+    },
+    "S4-OECD": {
+      "ersatz": "Referenz",
+      "rolle": "Z",
+      "person": null,
+      "verknuepfung_genehmigt": false,
+      "eingaben": [
+        "vertrauen_anteil"
+      ]
+    },
+    "S5-SCP": {
+      "ersatz": "Beschreibung",
+      "rolle": "Z",
+      "person": null,
+      "verknuepfung_genehmigt": false,
+      "eingaben": [
+        "einsamkeit",
+        "besuche"
+      ]
+    },
+    "S6-SILC": {
+      "ersatz": "Referenz",
+      "rolle": "Z",
+      "person": null,
+      "verknuepfung_genehmigt": false,
+      "eingaben": [
+        "armutsgefaehrdung"
+      ]
+    },
+    "S7-SILC": {
+      "ersatz": "Referenz",
+      "rolle": "Z",
+      "person": null,
+      "verknuepfung_genehmigt": false,
+      "eingaben": [
+        "entbehrung"
+      ]
+    }
+  }
+}

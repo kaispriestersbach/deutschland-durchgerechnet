@@ -1,0 +1,20 @@
+{
+  "fassung": "E2.1",
+  "stand": "2026-12-20",
+  "art": "synthetisch",
+  "erhebungsjahr": 2025,
+  "einkommensjahr": 2024,
+  "einheit": "Cent je Modellhaushalt im Dezember 2024",
+  "kalibrierung": {"N": 50, "S": 10},
+  "quantile_prozent": [10, 50, 90],
+  "testgrenzen": {
+    "abweichung_anteil_basispunkte": 100,
+    "abweichung_quantil_cent": 1000,
+    "minimum_haushalte": 3,
+    "minimum_n_eff": 3,
+    "maximum_anteil_gewicht_prozent": 50
+  },
+  "empirische_toleranz": null,
+  "hochrechnung": false,
+  "personenverknuepfung": false
+}

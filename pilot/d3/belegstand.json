@@ -1,0 +1,17 @@
+{
+  "pilot/d3/entscheidung.json": "39092a6a96f0e5679819ebef607b9ec6c98442fa3b93af2958eb588344b074fd",
+  "pilot/d1/erhebung.json": "76a7f9ba20b2d0c56d37d7da2c1e8e21b820fea3ac4660dda271a25afa3b9ac1",
+  "pilot/d1/plan.json": "4c9c43df16e8713790081370e9aa026295cfdab8dfdd6ff8430bb5a1cf5e74d7",
+  "pilot/d1/pruefen.py": "d8587dfdae943c9b470156685a36e11c778a671216822c06ee35c976dd804518",
+  "pilot/d2/bestand.json": "dd82e51fc94a4e816388f20adb54cfdd0ccdc346fcc2135523566b255d61f448",
+  "pilot/d2/pruefen.py": "62ce98c6b08ee61b6590735aeca69de121c2cf7099e4cafd259a3c045aad7252",
+  "pilot/dp/auftrag.json": "fd5d5938280377ef4b606369091eec5cf40d9a25148ca0d2279958005ff7373d",
+  "pilot/dp/pruefen.py": "f333295834208cb97b744cfb2b2ed60c4109e0f758c42f0906cf7b6eb07a1765",
+  "pilot/reproduktionsbericht.md": "e954669838ff3ba2bcd1ee28ea73bc73bf155b1e234e805257751dc90fc175b4",
+  "forschung/p12/entscheidung.json": "6773e50ee45ad71197c3a4f2f0b50d7fd7bb39f32416266f9b169e3c8fad61b0",
+  "forschung/p12/belegstand.json": "67dcef294afe5615326ed49230391c2a547570bd0338053ee90e1dfc3a7abb8a",
+  "forschung/p12/aufwand.py": "e45c1ae328f7f46ceb67a73e2e83458cec159234eb85a674b94ad7f265847a19",
+  "forschung/p01/register.json": "a63336313bb45d33d57c6aeac309f32c0a96083d24e2c81a02ba2ada7d371620",
+  "forschung/p11/paket.json": "4b2b7a2b3c985c2ba20cd3adfd88d670949479d2679ecfe63d91d177c338fd01",
+  "konzept/Entwicklungsplan.md": "d1ffd39b9a239f31f67fd9e0ba379e3221677e2acdd322bbb0698b2472185b02"
+}

@@ -1,0 +1,103 @@
+{
+  "fassung": "D3.1",
+  "stand": "2026-12-20",
+  "grundlage": "800641f2474024fda9fbd84f6af094bb3bc19899",
+  "status": "Vorlage ohne Leitungsbeschluss",
+  "freigabe": false,
+  "beschluss": null,
+  "kritische_befunde_extern": null,
+  "vorschlag": "Nacharbeit vor erneuter Vorlage. Technische Beispiele im Prüfbestand belassen. Keine Aussagen zu Parteien, realen Haushalten oder der Bevölkerung freigeben.",
+  "abweichung": "P12 enthält Vorschläge ohne Startbeschluss. A bis D liegen als technische Vorarbeiten vor. D2 und D-P wurden vor Abschluss von D1 vorbereitet. Es fehlt die im Plan verlangte Reihenfolge von Prüfung und Übergabe. Für keine der fünf Aussagen wurde der zulässige Umfang erweitert.",
+  "matrix": {
+    "quellen": {
+      "bereich": "Quellen",
+      "p12_vorschlag": null,
+      "vorschlag": "Nacharbeit",
+      "befund": "A2 und C2 dokumentieren 21 Felder aus sieben Programmen. Sechs sind teilweise bestimmt, davon vier Lohnziele. 15 bleiben offen. Alle 42 Bewertungen fehlen.",
+      "sperre": "Keine Zuschreibung für Parteirechnungen, keine Rangfolge. Aus einem Verfahren keinen Eurobetrag und aus einem Personalschlüssel keine Öffnungszeit ableiten.",
+      "nacharbeit": "A und B prüfen getrennt alle Seiten, Fassungen und Leerstellen zum Stichtag. D dokumentiert jeden Dissens. Vor neuer C2-Ausgabe müssen Herkunft und zwei unabhängige Urteile je Feld vorliegen. Offene Werte bleiben leer.",
+      "belege": ["pilot/a2/register.json", "pilot/c2/varianten.json", "pilot/c2/README.md"],
+      "beschluss": null,
+      "freigabe": false
+    },
+    "brutto": {
+      "bereich": "Fallrechnung L1",
+      "p12_vorschlag": "Weiter",
+      "vorschlag": "Weiter",
+      "befund": "B1 reproduziert bei 100 bezahlten Stunden und 13,50 bzw. 15 Euro die Differenz von 15.000 Cent. Bei 90 Stunden zu 15 Euro fällt die Differenz zum Ausgangsfall auf null.",
+      "sperre": "Nur künstlicher Job mit vorgegebenen Stunden. Keine Prognose von Beschäftigung, Stunden oder Einkommen einer Person.",
+      "nacharbeit": "U rechnet vor Abnahme in D-P die Zustände einschließlich Ausfall separat nach. T prüft Abweichungen je Job auf den Cent und wiederholt B1, B4 und C4. Jeder ungeklärte Unterschied stoppt den Fall.",
+      "belege": ["pilot/a1/README.md", "pilot/b1/README.md", "pilot/c4/README.md"],
+      "beschluss": null,
+      "freigabe": false
+    },
+    "betreuung": {
+      "bereich": "Fallrechnung K1",
+      "p12_vorschlag": "Weiter",
+      "vorschlag": "Weiter",
+      "befund": "Der künstliche Bedarf 8 bis 15 Uhr an fünf Tagen lässt bei Öffnung 8 bis 13 Uhr 600 Minuten offen. Mit 7 bis 14 Uhr bleiben 300 Minuten. Bei 8 bis 15 Uhr entfällt die Lücke.",
+      "sperre": "Nur Wochenplan bei festem Bedarf. Kein Beleg für tatsächliche Nutzung, Mehrarbeit, Verfügbarkeit von Personal oder Kindesentwicklung.",
+      "nacharbeit": "U erstellt vor Abnahme in D-P eine eigene Minutenbilanz mit Ausfall und Ersatz. T prüft jede Überschneidung, Wege und Kapazitätsgrenzen. Abweichung um eine Minute oder doppelte Hilfe sperrt den Fall.",
+      "belege": ["pilot/a1/README.md", "pilot/b1/README.md", "pilot/c4/README.md"],
+      "beschluss": null,
+      "freigabe": false
+    },
+    "netto": {
+      "bereich": "Fallrechnung und Finanzierung",
+      "p12_vorschlag": "Nacharbeit",
+      "vorschlag": "Nacharbeit",
+      "befund": "B2 vergleicht 89 Werte. 70 stimmen direkt und 15 nach Rundung. Zwei RV-Fälle weichen um je einen Cent ab, zwei Steuerwerte mit Kenntnisstand Juli 2024 um −25 und −33 Euro. C1 erhält die Sperren H08 bis H12.",
+      "sperre": "Keine Netto-, Transfer- oder Haushaltsbudgetwirkung. Keine fiskalischen Summen. Auch passende Einzelregeln begründen keine Freigabe für Januar 2027.",
+      "nacharbeit": "Ökonomie trennt Geltung und Bekanntgabe des Tarifs und prüft die Zwischenrundung beim RV-Beitrag. Vor C1-Neubewertung alle Grenzfälle je Rechtsstand unabhängig nachrechnen und Gegenbuchungen samt Monats- und Jahresbezug prüfen. Jede offene Differenz sperrt die Regel.",
+      "belege": ["pilot/b2/freigabeliste.json", "pilot/b2/README.md", "pilot/c1/README.md"],
+      "beschluss": null,
+      "freigabe": false
+    },
+    "national": {
+      "bereich": "Hochrechnung",
+      "p12_vorschlag": "Stopp",
+      "vorschlag": "Stopp",
+      "befund": "B4 prüft 24 konstruierte Haushalte. 86 von 875 Exportzeilen enthalten fehlende Werte. A3 liefert Feldpläne ohne bewilligten Zugang oder belegte gemeinsame Verteilung.",
+      "sperre": "Keine Gewichte für Musterhaushalte, keine Bevölkerungssummen oder Verteilungs-, BIP- und Budgeteffekte. Fehlend bleibt offen.",
+      "nacharbeit": "Datenteam weist vor jeder Hochrechnung Zugangsrechte, Zielpopulation, gemeinsame Schlüssel, Überlappung und sichere Ausgabe nach. U prüft Gewichte unabhängig. P10-Grenzen mit zurückgehaltenen Daten prüfen und jede nicht gedeckte Gruppe ausschließen.",
+      "belege": ["pilot/a3/felder.json", "pilot/b4/README.md", "forschung/p10/matrix.json", "pilot/reproduktionsbericht.md"],
+      "beschluss": null,
+      "freigabe": false
+    },
+    "sozial": {
+      "bereich": "Soziale Wirkung",
+      "p12_vorschlag": "Nacharbeit",
+      "vorschlag": "Nacharbeit",
+      "befund": "B3 legt zwei Evidenzkarten mit Gegenbefunden vor. Weder der Lohnschritt noch das zusätzliche Zeitfenster liefern einen übertragbaren Parameter für Lebenszufriedenheit.",
+      "sperre": "Keine Zufriedenheitspunkte, kein Rückschluss von Eltern auf Kinder oder von Zugang auf tatsächlich genutzte Stunden. Keine Gesamtwertung.",
+      "nacharbeit": "Vor neuer Evidenzkarte sichten A und B getrennt auch Nullbefunde. D klärt Konflikte. Sozialforschung und U prüfen Eingriff, Zielgruppe, gemeinsame Messung, Zeitraum, Skala und Präzision je Karte. Ohne Übereinstimmung bleibt die Übertragung gesperrt.",
+      "belege": ["pilot/b3/karten.json", "pilot/b3/README.md"],
+      "beschluss": null,
+      "freigabe": false
+    },
+    "veroeffentlichung": {
+      "bereich": "Veröffentlichung",
+      "p12_vorschlag": null,
+      "vorschlag": "Stopp",
+      "befund": "C3.2 und vier Exporte sind technisch geprüft. Für die sieben D1-Fragen fehlen Beobachtungen. D2 ist eine technische Vorfassung. D-P hat keine Übergabe und kein Votum.",
+      "sperre": "Keine Aussage zur Verständlichkeit, keine unabhängige Bestätigung oder öffentliche Ergebnisfreigabe. Kritische Befunde sperren jede Freigabe.",
+      "nacharbeit": "Produkt führt D1 durch und testet Korrekturen erneut. Entwicklung prüft danach Wiederholbarkeit, Barrieren und Datenschutz, friert D2 neu ein und übergibt den identischen Bestand an U. Alle kritischen Befunde beheben und unabhängig nachprüfen. Leitung entscheidet anschließend gesondert.",
+      "belege": ["pilot/d1/erhebung.json", "pilot/d2/bestand.json", "pilot/dp/auftrag.json", "pilot/reproduktionsbericht.md"],
+      "beschluss": null,
+      "freigabe": false
+    }
+  },
+  "naechste_stufe": {
+    "ziel": "M5",
+    "vorschlag": "Zurückstellen. Nur offene Vorarbeiten für den Fall fehlender Daten planen.",
+    "ohne_mikrodaten": "Künstliche Grenzfälle für Wohngeldanspruch und tatsächlichen Bezug trennen. Amtliche Aggregate mit Jahr, Einheit und Grundgesamtheit je Quelle getrennt dokumentieren. Keine Gewichtung, Verknüpfung oder Hochrechnung.",
+    "mit_mikrodaten": "Erst nach separatem Mandat, Bewilligung, abgesicherter Umgebung und Ausgabekontrolle den E1-Zugang verwenden. E2-Gewichte und E3-Anspruch und Bezug getrennt prüfen. E4 nur für validierte Gruppen erneut vorlegen.",
+    "bedingung": "P12, D1, finales D2, unabhängiges D-P, geprüfte Interessen, Finanzierung und Nachkalkulation vorlegen. Kritische Fehler müssen behoben und nachgeprüft sein. M5 benötigt einen eigenen Leitungsbeschluss.",
+    "datenweg": null,
+    "intern_tage": null,
+    "extern_tage": null,
+    "budget_cent": null,
+    "beschluss": null,
+    "freigabe": false
+  }
+}
