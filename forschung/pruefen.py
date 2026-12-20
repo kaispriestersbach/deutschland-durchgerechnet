@@ -76,7 +76,7 @@ def main():
     subprocess.run([sys.executable, HERE / "p01" / "pruefung.py"], check=True)
     check_models(registry)
     sys.stdout.flush()
-    for paket in ("p03", "p04", "p05", "p06", "p07", "p08", "p09"):
+    for paket in ("p03", "p04", "p05", "p06", "p07", "p08", "p09", "p10", "p11", "p12"):
         subprocess.run([sys.executable, HERE / paket / "pruefen.py"], check=True)
 
 

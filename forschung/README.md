@@ -6,6 +6,8 @@ Stand 0.2 ist ein Ausgangsentwurf. Die Pfeile sind zu prüfende Hypothesen. Die 
 
 ## Arbeitsstand in Phase 0
 
+**Der Pilot ist noch nicht fachlich freigegeben.** Die [Entscheidungsvorlage](p12/README.md) nennt die fünf getrennt zu beurteilenden Aussagen und die noch fehlenden Nachweise. Das [Prüfpaket](p11/README.md) hält fest, welche Fassung eine externe Fachperson prüfen soll. Ein Merge bestätigt keine wissenschaftliche Wirkung.
+
 | Unterlagen | Befund | Nächster Schritt |
 |---|---|---|
 | [P01 · Auftrag und Unabhängigkeit](p01/README.md) · [zwei Streitfälle](p01/streitfaelle.md) | Programmauswahl und damaliger Informationsstand sind getrennt. Ein Nullbefund kann zu ungenau sein, um einen relevanten Effekt auszuschließen. | Vor einer Entscheidung Besetzung, Interessen und unabhängige Prüfung nachweisen. Für P04 und P08 die Annahmen im Auftrag verwenden. |
@@ -17,6 +19,9 @@ Stand 0.2 ist ein Ausgangsentwurf. Die Pfeile sind zu prüfende Hypothesen. Die 
 | [P07 · Lebenslagen](p07/README.md) · [58 Messblätter](p07/messblaetter.json) | Zwei Kinder können zusammen 105 Minuten zusätzliche Abdeckung erhalten, während eine Angehörige eine Stunde weniger betreut. | [Fallzahlen planen und Ausfälle prüfen](p07/planung.md). Vergleichbarkeit je Sprache, Gruppe und Erhebungsform belegen. |
 | [P08 · Politische Umsetzung](p08/README.md) · [Varianten und Quellen](p08/umsetzung.json) | Für beide Fälle sind vollständige, verspätete und eingeschränkte Umsetzung sowie die spätere Koalitionsvereinbarung getrennt erfasst. | P09 übernimmt die Varianten einzeln. In P10 historische Rechtsstände und tatsächlichen Vollzug prüfen. |
 | [P09 · Modellübergaben](p09/README.md) · [Vertrag](p09/vertrag.json) | Zwölf Kinder erhalten passende Fenster. Vier verlieren sie im Nachbarort. In der Rechenprobe bleibt der Staatsetat durch Umschichtung gleich. | Vor einer Kopplung mit Verhaltens- oder Makromodellen die zusätzlichen Annahmen anhand von P10 überprüfen. |
+| [P10 · Validierungsplan](p10/README.md) · [Prüfmatrix](p10/matrix.json) | Rechentests haben exakte Sollwerte. Offene empirische Toleranzen sperren die Abnahme. Ein zukünftiger Vergleich mit dem Nominallohnindex ist separat geplant. | Vor der Abgabe Datenstand, Schwellen und Testzeitraum bestätigen. |
+| [P11 · Gegenprüfung](p11/README.md) · [Prüfpaket](p11/paket.json) | Fünf technische Gegenproben sind reproduzierbar. Das unabhängige Urteil fehlt. | Eine unbeteiligte Fachperson erklärt Interessen und prüft das festgeschriebene Paket. |
+| [P12 · Pilotentscheidung](p12/README.md) · [Matrix](p12/entscheidung.json) | Weiterarbeit an konstruierten Fällen ist möglich. Hochrechnung und ungesicherte Wirkungen bleiben gesperrt. | Nach externer Prüfung die Leitung je Aussage entscheiden lassen und den Aufwand nachkalkulieren. |
 
 Mit `python3 forschung/p09/vergleich.py` lässt sich das [künstliche Szenarienpaar](p09/vergleich.py) als JSON ausgeben. Die Ausgabe enthält Basispfad, Reform und Differenz je Zielgröße mit Messmonat, Einheit, Modul und Vertragsprüfsumme. Die Marktproben sind separat ausgewiesen. Werte ohne Freigabe zur Makrokopplung bleiben leer.
 
