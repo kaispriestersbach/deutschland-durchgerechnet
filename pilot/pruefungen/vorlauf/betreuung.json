@@ -1,0 +1,47 @@
+[
+  {
+    "id": "K1-1",
+    "datum": "2015-09-03",
+    "quelle": "https://www.bmbfsfj.bund.de/bmbfsfj/aktuelles/alle-meldungen/neues-bundesprogramm-kitaplus-foerdert-passgenaue-betreuungsangebote-89746",
+    "stelle": "Bundesfamilienministerium, Meldung zum Interessenbekundungsverfahren, Einleitung",
+    "aussage": "Das Bundesprogramm KitaPlus soll flexiblere Zeiten ermöglichen. Die Meldung weist Bad Laasphe keinen Start zu.",
+    "pfad": "K1",
+    "stufe": "konkret"
+  },
+  {
+    "id": "K1-2",
+    "datum": "2016-11-15",
+    "quelle": "https://www.siegen-wittgenstein.de/Kreisverwaltung/Mitteilungen-R%C3%BCckfallebene/Pilotprojekt-L%C3%A4ngere-und-flexiblere-%C3%96ffnungszeiten-in-drei-Kitas-geplant.php?FID=2170.1110.1&ModID=255",
+    "stelle": "Kreis Siegen-Wittgenstein, Vorschlag für drei Kitas, Einleitung und Abschnitte zur maximalen Betreuungszeit und zur Stadt Siegen",
+    "aussage": "Der Kreis schlägt für August 2017 unter anderem in Bad Laasphe ein Fenster von 6 bis 19 Uhr bei höchstens 45 Wochenstunden vor. In Kreuztal läuft bereits die Umsetzung.",
+    "pfad": "K1",
+    "stufe": "konkret"
+  },
+  {
+    "id": "K1-3",
+    "datum": "2017-10-31",
+    "quelle": "https://www.siegen-wittgenstein.de/Kreisverwaltung/Mitteilungen-R%C3%BCckfallebene/KitaPlus-L%C3%A4ngere-Offnungszeiten-gut-nachgefragt.php?FID=2170.1482.1&ModID=255",
+    "stelle": "Kreis Siegen-Wittgenstein, Besuch im Familienzentrum Auf der Pfingstweide, Zeitvergleich und Abschnitt zur Wochenplanung",
+    "aussage": "Der Kreis berichtet über längere Zeiten seit August und in Bad Laasphe über 6 bis 19 Uhr statt 7 bis 16.30 Uhr. Die Eltern melden Zeiten wöchentlich im Voraus. Das Startdatum bleibt strittig.",
+    "pfad": "K1",
+    "stufe": "umsetzung"
+  },
+  {
+    "id": "K1-4",
+    "datum": "2018-05-29",
+    "quelle": "https://www.siegen-wittgenstein.de/Kreisverwaltung/Mitteilungen-R%C3%BCckfallebene/PM-KitaPlus.php?FID=2170.1714.1&ModID=255",
+    "stelle": "Kreis Siegen-Wittgenstein, Vorschlag zur Ausweitung auf zehn Kitas, Bestandsliste der vier geförderten Standorte",
+    "aussage": "Der Kreis zählt Bad Laasphe, Bad Berleburg, Freudenberg und Kreuztal als beteiligt und erwägt Angebote in den übrigen sechs Kommunen seines Jugendamts.",
+    "pfad": "K1",
+    "stufe": "rueckblick"
+  },
+  {
+    "id": "K1-5",
+    "datum": "2020-02-28",
+    "quelle": "https://www.siegen-wittgenstein.de/Kreisverwaltung/Mitteilungen-R%C3%BCckfallebene/Vier-weitere-Kitas-mit-l%C3%A4ngeren-%C3%96ffnungszeiten-geplant.php?FID=2170.2453.1&ModID=255",
+    "stelle": "Kreis Siegen-Wittgenstein, Planung vier weiterer Kitas, Einleitung und Absatz zur nächsten Gruppe",
+    "aussage": "Der Kreis plant Angebote in Netphen, Wilnsdorf, Erndtebrück und Hilchenbach. Dies belegt keine unbeeinflusste Ausgangslage im Jahr 2017.",
+    "pfad": "K1",
+    "stufe": "rueckblick"
+  }
+]

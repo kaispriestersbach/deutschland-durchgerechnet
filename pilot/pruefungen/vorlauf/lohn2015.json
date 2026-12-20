@@ -1,0 +1,74 @@
+[
+  {
+    "id": "F1-1",
+    "datum": "2011-02-10",
+    "quelle": "https://www.bundestag.de/webarchiv/textarchiv/2011/33298005_kw06_de_mindestlohn-204544",
+    "stelle": "Bundestag, Plenardebatte vom 10. Februar, Abschnitt zum europäischen Vergleich, zweiter Absatz und Einleitung",
+    "aussage": "Die SPD schlägt bereits 8,50 Euro vor. Die damaligen Regierungsfraktionen lehnen eine feste Grenze ab. Kein Start im Januar 2015 benannt.",
+    "pfad": "F1",
+    "stufe": "forderung"
+  },
+  {
+    "id": "F1-2",
+    "datum": "2013-03-01",
+    "quelle": "https://www.tagesschau.de/wirtschaft/mindestlohn-bundesrat-ts-100.html",
+    "stelle": "Tagesschau, Bericht zur Bundesratsentscheidung, 12.49 Uhr, Vorspann und erster Absatz",
+    "aussage": "Die Länderkammer stimmt für eine Initiative zu bundesweit 8,50 Euro. Der Bericht erwartet Widerstand im Bundestag. Der Start bleibt unbestimmt.",
+    "pfad": "F1",
+    "stufe": "forderung"
+  },
+  {
+    "id": "F1-3",
+    "datum": "2013-04-24",
+    "quelle": "https://www.bundestag.de/webarchiv/textarchiv/2013/44404676_kw17_sp_lohnpolitik-212080",
+    "stelle": "Bundestag, Vorschau vom 24. April auf die Sitzung am Folgetag, Abschnitt zur SPD-Forderung und Verweis auf Drucksache 17/12857",
+    "aussage": "Die SPD fordert mindestens 8,50 Euro brutto pro Stunde. Auch ein Entwurf des Bundesrates steht zur Beratung. Kein vereinbarter Start im Januar 2015.",
+    "pfad": "F1",
+    "stufe": "forderung"
+  },
+  {
+    "id": "F1-4",
+    "datum": "2013-10-23",
+    "quelle": "https://www.deutschlandfunk.de/wer-hat-angst-vorm-mindestlohn-100.html",
+    "stelle": "Deutschlandfunk, Michael Braun, Vorspann sowie Absätze zum Taxi- und Einzelhandelsgewerbe",
+    "aussage": "Der Bericht verbindet die SPD-Forderung von bundesweit 8,50 Euro mit möglichem Entgegenkommen der Union. Branchen erörtern Folgen. Ein Starttermin fehlt.",
+    "pfad": "F1",
+    "stufe": "konkret"
+  },
+  {
+    "id": "F1-5",
+    "datum": "2013-11-21",
+    "quelle": "https://www.deutschlandfunk.de/mindestlohn-kommission-keine-revolution-in-der-lohnpolitik-100.html",
+    "stelle": "Deutschlandfunk, Interview von Silvia Engels mit Armin Schild, Antworten zur erwarteten Einigung, zur Dynamisierung und zur eigenen Mitarbeit in der Arbeitsgruppe",
+    "aussage": "Ein Mitglied der Verhandlungsgruppe erwartet einen Mindestlohn und spricht von 8,50 Euro zum Einstieg. Einzelheiten und Termin bleiben offen.",
+    "pfad": "F1",
+    "stufe": "konkret"
+  },
+  {
+    "id": "F1-6",
+    "datum": "2013-11-25",
+    "quelle": "https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/bulletin/rede-von-bundeskanzlerin-dr-angela-merkel-786516",
+    "stelle": "Bundesregierung, Bulletin 100-2, Rede Angela Merkels beim IG-Metall-Gewerkschaftstag, dritter Punkt der Koalitionsgespräche, erste zwei Absätze zum Mindestlohn",
+    "aussage": "Bei erfolgreichen Verhandlungen stellt Merkel einen allgemeinen gesetzlichen Mindestlohn in Aussicht. Sie nennt 8,50 Euro im Zusammenhang mit ihrem Wahlkreis. Höhe und Beginn sagt sie hier nicht zu.",
+    "pfad": "F1",
+    "stufe": "konkret"
+  },
+  {
+    "id": "F1-7",
+    "datum": "2013-11-26",
+    "quelle": "https://www.zeit.de/politik/deutschland/2013-11/spd-cdu-rente-koalition",
+    "stelle": "ZEIT ONLINE, Aktualisierung um 23.53 Uhr, zweiter und dritter Absatz des Berichts über die Einigung bei Rente und Mindestlohn",
+    "aussage": "Aus Verhandlungskreisen wird eine Einigung über 8,50 Euro je Stunde ab 2015 gemeldet. Tag, Monat und Ausnahmen bleiben in der Meldung offen.",
+    "pfad": "F1",
+    "stufe": "konkret"
+  },
+  {
+    "id": "F1-8",
+    "datum": "2013-11-27",
+    "quelle": "https://www.bundestag.de/resource/blob/194886/696f36f795961df200fb27fb6803d83e/koalitionsvertrag-data.pdf#page=68",
+    "stelle": "Koalitionsvertrag von CDU, CSU und SPD, S. 68, allgemeine gesetzliche Mindestlohnregelung einschließlich tariflicher Übergänge. Datumsbelege in lohn2015.md.",
+    "aussage": "Die Verhandlungspartner vereinbaren bundesweit 8,50 Euro brutto je Zeitstunde ab 1. Januar 2015 mit tariflichen Übergängen. Gesetzgebung und tatsächlicher Vollzug stehen noch aus.",
+    "pfad": "F1",
+    "stufe": "einigung"
+  }
+]
