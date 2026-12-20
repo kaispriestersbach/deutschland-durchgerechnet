@@ -1,0 +1,35 @@
+{
+  "fassung":"G6.1",
+  "stand":"2026-12-20",
+  "preisjahr":2025,
+  "zweck":"Getrennte technische Proben mit W2 und G1-Außenpfaden. Keine Prognose.",
+  "europa":{
+    "gemeinsam":"Euro, feste Währungsumrechnung und unveränderte Mitgliedschaft als Testkonvention. Kein eigener Leitzinspfad.",
+    "konstant":"Keine zusätzliche Handelshürde.",
+    "bruch":"Ab 2030 vorgegebene Handelshürde. Keine Schätzung von Zollsatz, Gegenmaßnahmen oder Rechtsänderung.",
+    "offen":"Ein Wechsel von Währungsrahmen oder Binnenmarktzugang benötigt einen neuen Vertrag."
+  },
+  "transfer":{
+    "ab":2026,"nominal_cent":100000,"konsum_prozent":60,"davon_import_prozent":20,
+    "basiszins_bp":200,"tilgung_cent":0
+  },
+  "teilprobe":{
+    "export_stueck_2025":1000,
+    "investition_cent_2025":2000000,
+    "partner_anteil_prozent":50,
+    "partner_bei_huerde_prozent":40,
+    "investor_anteil_prozent":50,
+    "investor_bei_huerde_prozent":35
+  },
+  "wahlvergleich":false,
+  "kopplung":false,
+  "gesamtwirkung":null,
+  "externes_votum":null,
+  "sperren":[
+    "Künstliche Aufteilung von Bestellungen und Investitionen. Keine geschätzten Reaktionen.",
+    "Das Ausland finanziert den gesamten Beispieltransfer und die Zinsen. Tragfähigkeit und Verdrängung sind offen.",
+    "G4 verbucht Energie im getrennten Haushalt. Keine zweite Belastung und keine nationale Importrechnung.",
+    "Bei veränderten Handels- oder Währungsregeln ist die Übertragbarkeit ungeklärt. Keine Schätzung des Gesamteffekts.",
+    "Externe Methodenprüfung, unabhängige Replikation und Entscheidung über eine Kopplung fehlen."
+  ]
+}

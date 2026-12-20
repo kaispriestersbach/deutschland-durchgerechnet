@@ -1,0 +1,27 @@
+{
+  "fassung":"G6.1",
+  "stand":"2026-12-20",
+  "zweck":"Unabhängige Quellenkontrolle nach der Modellrechnung. Keine Kalibrierung.",
+  "Q43":"https://web.jrc.ec.europa.eu/policy-model-inventory/explore/models/model-quest/",
+  "Q44":"https://www.oecd.org/en/publications/investing-in-climate-for-growth-and-development_16b7cbc7-en/full-report/modelling-framework-for-the-oecd_e403ed47.html",
+  "destatis":{
+    "url":"https://www.destatis.de/DE/Presse/Pressemitteilungen/2025/02/PD25_076_614.html",
+    "datum":"2025-02-28",
+    "tabelle":"PM 076, Importpreise, Deutschland, Gesamtindex und ausgewählte Gütergruppen",
+    "indexbasis":2021,
+    "gesamt":{"2024-01":111.7,"2024-12":113.9,"2025-01":115.2},
+    "januar_2025_vorjahr_prozent":3.1,
+    "januar_2025_vormonat_prozent":1.1,
+    "energie_januar_2025":{"index":124.3,"vorjahr_prozent":6.2},
+    "ohne_energie_januar_2025":{"index":114.2,"vorjahr_prozent":2.8}
+  },
+  "auslandsnachfrage":{
+    "maerz_url":"https://www.ecb.europa.eu/pub/pdf/other/ecb.projections202503_ecbstaff~106050a4fa.en.pdf#page=5",
+    "juni_url":"https://www.ecb.europa.eu/pub/pdf/other/ecb.projections202506_eurosystemstaff~16a68fbaf4.en.pdf#page=5",
+    "tabelle":"Jeweils Tabelle 2, Euro area foreign demand, jährliche Änderungen in Prozent, Revisionen in Prozentpunkten",
+    "jahre":[2024,2025,2026,2027],
+    "maerz_2025":[3.4,3.2,3.1,3.1],
+    "juni_2025":[3.5,2.8,1.7,3.1],
+    "revision":[0.1,-0.4,-1.4,0.0]
+  }
+}
