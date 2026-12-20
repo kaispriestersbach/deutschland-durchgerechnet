@@ -15,6 +15,11 @@ Die [Entscheidung über den Pilotversuch](../forschung/p12/README.md) steht aus.
 | [B3 · Evidenzkarten](b3/README.md) | Vergleich von Intervention, Zielgruppe, Zeitraum und Messgröße. [Zusatzprüfung zu Q27](q27.md) für beide Elternteile | Unabhängige Sichtung und Nachweise zur Übertragbarkeit |
 | [B4 · 24 Haushalte](b4/README.md) | Arbeitsverhältnisse, Betreuungsaufgaben und Kosten. Bekannter Nullverdienst und fehlender Nachweis bleiben getrennt | Ausschließlich konstruierte Fälle, keine Gewichte für Deutschland |
 | [C1 · Haushaltskonto und öffentlicher Saldo](c1/README.md) | Monatliche Gegenbuchungen, verschiedene Deckungen und eine absichtlich doppelt erfasste Zahlung | Vollständiger Nettolohn und tatsächlich verfügbares Budget |
+| [C2 · Prüfung der Programme](c2/README.md) | Textbefund und mögliche Auslegung für 21 Felder mit gleichem Prüfverfahren | Getrennte menschliche Bewertungen und gegebenenfalls Klärung |
+| [C3 · Interaktiver Vergleich](c3/README.md) | Zwei fiktive Pakete für dieselbe Familie, 20 vorberechnete Einstellungen, Druck und CSV | Verständlichkeit und Bedienung durch Testpersonen |
+| [C4 · Varianten und Vergleichsgrenzen](c4/README.md) | 80 Paare je Außenlage, Gegenrechnungen, unzulässige Kombinationen und exportierbare Prüfung | Unabhängige Wiederholung und empirische Unsicherheit |
+
+**Direkt ausprobieren.** [Lohn und Kita im Vergleich](c3/vergleich.html) herunterladen und lokal öffnen. Wähle für Kita A einen geschlossenen Mittwoch. Wie viele zusätzliche Stunden müsste die Verwandte gegenüber der bisherigen Betreuung übernehmen? Die Ansicht enthält die Antwort und den genauen Rechenweg.
 
 ## Die Unterlagen gemeinsam prüfen
 

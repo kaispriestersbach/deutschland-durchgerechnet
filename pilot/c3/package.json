@@ -1,0 +1,14 @@
+{
+  "name": "deutschland-durchgerechnet-vergleich",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "build": "tsc && node bauen.cjs",
+    "test": "npm run build && node browser.cjs"
+  },
+  "devDependencies": {
+    "axe-core": "4.11.0",
+    "playwright-core": "1.56.1",
+    "typescript": "5.9.3"
+  }
+}
