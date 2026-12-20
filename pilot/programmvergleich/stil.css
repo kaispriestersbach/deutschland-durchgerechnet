@@ -1,0 +1,76 @@
+:root{--ink:#102e36;--paper:#fcfaf2;--sea:#08675f;--line:#b6cac3;--muted:#415b5f;--mint:#9ae2c8;--orange:#ffb16b;color:var(--ink);background:var(--paper);font:17px/1.53 system-ui,sans-serif}
+*{box-sizing:border-box}
+body,h1,h2,h3,p{margin:0}
+.wrap{width:min(1110px,90%);margin:auto}
+header,footer{background:var(--ink);color:var(--paper)}
+.bar,.mark,.tools{display:flex;align-items:center;gap:12px}
+.bar{min-height:74px;padding:12px 0;justify-content:space-between}
+.mark{font-weight:690;letter-spacing:-.02em}
+.mark span{width:30px;height:26px;flex-shrink:0;background:linear-gradient(to top,var(--mint) 42%,transparent 42%) 0 0/7px 100%,linear-gradient(to top,var(--orange) 100%,transparent 100%) 11px 0/7px 100%,linear-gradient(to top,var(--mint) 70%,transparent 70%) 22px 0/7px 100%;background-repeat:no-repeat}
+a{color:var(--sea);text-underline-offset:.2em}
+:focus-visible{outline:3px solid #ca5e14;outline-offset:3px}
+h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.08;letter-spacing:-.035em}
+h1{font-size:clamp(2rem,4.8vw,3.8rem);margin:.35em 0}
+h2{font-size:clamp(1.65rem,3vw,2.4rem)}
+.intro{padding:42px 0 32px}
+.intro p{max-width:76ch}
+.kicker{font-size:.77rem;letter-spacing:.11em;text-transform:uppercase;font-weight:720;color:var(--sea)}
+button,select{border:1px solid var(--sea);border-radius:5px;font:inherit;padding:.57em .8em;cursor:pointer;background:#fff;color:var(--ink)}
+button{font-weight:650}
+button:hover{background:#e5f4ed}
+footer{padding:24px 0;font-size:.88rem}
+
+.toolbar{background:#e8f0ea;border-block:1px solid var(--line);padding:17px 0}
+.tools{flex-wrap:wrap}
+label{font-size:.92rem;font-weight:650}select{font-size:1rem;margin:0 10px;max-width:100%}
+button{color:white;background:var(--sea)}button:hover{background:var(--ink)}
+.controls{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:12px}
+#hinweis{max-width:86ch;font-size:.95rem;min-height:1.55em}
+#inhalt{padding-block:26px 40px}
+article{border-top:1px solid var(--line);padding-block:26px}
+article:first-child{border-top:0;padding-top:0}
+.abschnitt{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.grund{color:var(--muted);max-width:80ch;margin:.7em 0 1.3em}
+.feld{display:grid;grid-template-columns: minmax(0,1.3fr) minmax(0,1fr);gap:30px}
+.teil{background:white;border:1px solid var(--line);border-radius:8px;overflow:hidden;padding:1.1rem 1.25rem}
+details{border-top:1px solid var(--line);margin-top:14px;padding-top:13px}
+summary{font-weight:655;color:var(--sea);cursor:pointer}
+summary:hover{text-decoration:underline}
+h3{font-size:1.26rem;margin-bottom:.5em;letter-spacing:-.02em}
+dt{font-weight:655;margin:.88em 0 .2em}dd{margin:0}dl{font-size:.93rem;margin:0}
+a{overflow-wrap:anywhere}
+.status{background:#ffe5c8;border-radius:4px;padding:.3em .65em;font-weight:670;font-size:.86rem}
+.quelle{font-size:.9rem;margin-top:.85em}
+.hinweis{background:#e1eee7;border-left:5px solid var(--sea);padding:14px 18px;font-size:.96rem;margin:1.3em 0}
+[hidden]{display:none!important}
+@media(max-width:770px){.feld{grid-template-columns:1fr;gap:12px}
+label,select{display:block;width:100%}select{margin:4px 0 0}.teil{padding:1rem}.intro{padding:24px 0}.bar{font-size:.85rem}}
+@page{size:A4;margin:13mm}
+@media print{body{font-size:10pt;background:white}
+.toolbar,.bar,footer,button{display:none}.wrap{width:100%}
+h1{font-size:24pt}h2{font-size:19pt}h3{font-size:13pt}.intro{padding:0 0 .5em}
+.teil{padding:.65rem;break-inside:avoid}
+.feld{display:block}.teil+.teil{margin-top:9pt}article{padding:0}
+dt{margin:.5em 0 0}dl,.quelle{font-size:9.5pt}#inhalt{padding:0}details{margin-top:7px;padding-top:7px}
+}
+.hinweis{max-width:79ch}
+.beispiel{max-width:79ch}
+.beispiel p{margin-top:.55em}
+.feld{align-items:start}
+.abschnitt h2 small{display:block;color:var(--sea);font:650 .83rem/1.5 system-ui,sans-serif;letter-spacing:.03em;margin-bottom:.3em}
+.kennzahl{display:inline-block;font-variant-numeric:tabular-nums;color:var(--muted)}
+.back{display:inline-block;margin-top:1em;font-size:.88rem}
+[hidden]~#inhalt .back{display:none}
+@media print{.back{display:none}.feld{display:block}details>summary{color:var(--ink)}.beispiel{display:none}}
+
+@media print{
+ html{font-size:10pt;line-height:1.32}
+ .intro{display:none}
+ header{display:none}article{border:0}article:not([hidden])~article{break-before:page}
+ article:before{content:"Deutschland durchgerechnet   ·   Bundestagswahl 2025   ·   Quellenprüfung vom 20.12.2026";display:block;font-weight:650;border-bottom:1pt solid var(--ink);padding-bottom:6pt;margin-bottom:12pt}
+ article:after{content:"Informationsschluss 22.02.2025. Bereitstellung der jeweiligen PDF-Fassung zum Stichtag ungeklärt. Vorläufige Auslegung ohne Freigabe. Kein Vergleich der Salden.";display:block;color:var(--muted);font-size:9pt;border-top:1pt solid var(--line);margin-top:12pt;padding-top:6pt}
+ .feld{display:grid;grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);gap:10pt}
+ .teil{padding:9pt}.teil+.teil{margin:0}.abschnitt{align-items:center}
+ .grund{max-width:none}.teil{break-inside:avoid}
+ details>summary{list-style:none}dt{break-after:avoid}
+}

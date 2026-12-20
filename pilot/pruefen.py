@@ -83,7 +83,8 @@ def main():
                   "d1", "d2", "dp",
                   "d3", "e1", "e2",
                   "e3", "e4", "f1",
-                  "f2", "f3", "f6"):
+                  "f2", "f3", "f6",
+                  "f4", "f5", "g1"):
         subprocess.run([sys.executable, ROOT / "pilot" / paket / "pruefen.py"],
                        check=True, stdout=sys.stderr if args.json else None)
     bericht = kontext(**unterlagen())
