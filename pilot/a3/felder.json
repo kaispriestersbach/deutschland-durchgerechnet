@@ -1,0 +1,310 @@
+{
+  "version": "0.1",
+  "stand": "2026-12-20",
+  "p03": "0.1",
+  "stichtag": "2025-02-22",
+  "produkte": {
+    "VE": {
+      "fassung": "April 2022, SUF 10.21242/62361.2022.04.00.3.1.0",
+      "verfuegbar_ab": null,
+      "verknuepfung": "Felder nur in derselben Jobzeile. Kein verlässlicher Personen- oder Folgemonatsschlüssel belegt.",
+      "umgebung": "FDZ-SUF nur in genehmigten Räumen der Einrichtung, On-Site wäre eigener Antrag.",
+      "status": "Entwurf"
+    },
+    "SOEP": {
+      "fassung": "2021 und 2023, 10.5684/soep.core.v40eu",
+      "verfuegbar_ab": "2025-06-27",
+      "verknuepfung": "pid × syear innerhalb SOEP. Eindeutigkeit je Datensatz und Interviewmonat prüfen. Ohne Zusatzfreigabe keine kleinräumige Verknüpfung.",
+      "umgebung": "Vertraglich erlaubter Institutsbereich, Feinregionen ggf. nur vor Ort beim DIW.",
+      "status": "Entwurf"
+    },
+    "KIBS": {
+      "fassung": "Welle 12 (2023), Längsschnitt 2012–2023 v1",
+      "verfuegbar_ab": null,
+      "verknuepfung": "kid × dokumentierte Erhebungswelle, intjahr und intmon zur zeitlichen Prüfung. buland nur Land. Kein Schlüssel für Einrichtung, Arbeitgeber oder ZVE.",
+      "umgebung": "Isolierter Institutsbereich erst nach Bestätigung durch DJI.",
+      "status": "Entwurf"
+    },
+    "PASS": {
+      "fassung": "Welle 17 (2023), SUF 0623 v2, 10.5164/IAB.PASS-SUF0623.de.en.v2",
+      "verfuegbar_ab": "2025-06-05",
+      "verknuepfung": "hnr × welle nur im PASS-Haushaltsquerschnitt. Haushaltswechsel gesondert klären. Keine Fallverknüpfung mit WG.",
+      "umgebung": "Vertragsgebundener SUF-Bereich der Forschungseinrichtung nach FDZ-Bestätigung.",
+      "status": "Entwurf"
+    },
+    "ZVE": {
+      "fassung": "2022, SUF 10.21242/63911.2022.00.00.3.1.1",
+      "verfuegbar_ab": null,
+      "verknuepfung": "Nur nach Prüfung der gelieferten Haushalts-, Personen- und Tagebuchschlüssel. Helfer und betreutes Kind über Haushalte hinweg nicht zuordenbar.",
+      "umgebung": "FDZ-SUF nur in genehmigten Räumen der Einrichtung.",
+      "status": "Entwurf"
+    },
+    "SCP": {
+      "fassung": "Welle 1 (2021), Teil 2, Ankerpersonen, Papierinstrument. Paket W1–2, 10.60532/scp.2021-22.w1-2.v1",
+      "verfuegbar_ab": "2026-01-26",
+      "verknuepfung": "Ankerperson × Welle und Fragebogenteil nach bestätigtem Schlüssel. Keine Gleichsetzung mit SOEP-Personen.",
+      "umgebung": "Abgeschotteter Bereich gemäß noch zu prüfenden FGZ-Bedingungen.",
+      "status": "Entwurf"
+    },
+    "SEE": {
+      "fassung": "2004–2011, Studienkontext Felfe und Zierow",
+      "verfuegbar_ab": null,
+      "verknuepfung": "Kein Schlüssel für eine Zusammenführung über Kohorten oder mit KiBS belegt.",
+      "umgebung": "Kein genehmigter Ort. Vorgaben der jeweils zuständigen Stelle offen.",
+      "status": "gesperrt"
+    },
+    "WG": {
+      "fassung": "31.12.2023, Pressemitteilung 373",
+      "verfuegbar_ab": "2024-09-30",
+      "verknuepfung": "Nur Tabellenvergleich über Stichtag und Haushaltstyp. Keine Personenverknüpfung.",
+      "umgebung": "Öffentliches Original lokal sichten. Keine Übernahme von Rohdaten.",
+      "status": "Zitatprüfung"
+    },
+    "KITA": {
+      "fassung": "1. März 2022, nach Land und Gruppenform",
+      "verfuegbar_ab": null,
+      "verknuepfung": "Nur Tabellenvergleich über Land, Stichtag und Gruppenform. Keine Personenverknüpfung.",
+      "umgebung": "Öffentliches Original lokal sichten. Keine Übernahme von Rohdaten.",
+      "status": "Zitatprüfung"
+    },
+    "GEDA": {
+      "fassung": "04/2019–01/2020 und 04/2020–01/2021, Analyse in Journal of Health Monitoring 7(4)",
+      "verfuegbar_ab": "2022-12-20",
+      "verknuepfung": "Nur Tabellenvergleich über Erhebungszeitraum und veröffentlichte Gruppe. Keine Personenverknüpfung.",
+      "umgebung": "Öffentliches Original lokal sichten. Keine Übernahme von Rohdaten.",
+      "status": "Zitatprüfung"
+    },
+    "OECD": {
+      "fassung": "2023, Deutschlandbericht Abb. 1 und 2",
+      "verfuegbar_ab": "2024-07-10",
+      "verknuepfung": "Nur Tabellenvergleich über Institution und Land. Keine Personenverknüpfung.",
+      "umgebung": "Öffentliches Original lokal sichten. Keine Übernahme von Rohdaten.",
+      "status": "Zitatprüfung"
+    },
+    "SILC": {
+      "fassung": "Erhebung 2023, Erstergebnisse, Pressemitteilung 147",
+      "verfuegbar_ab": "2024-04-10",
+      "verknuepfung": "Nur Tabellenvergleich über Erhebungsjahr, Einkommensjahr und Bezugsgruppe. Keine Personenverknüpfung.",
+      "umgebung": "Öffentliches Original lokal sichten. Keine Übernahme von Rohdaten.",
+      "status": "Zitatprüfung"
+    }
+  },
+  "felder": {
+    "L1-VE": {
+      "welle": "April 2022",
+      "bezugsjahr": "2022-04",
+      "eingaben": {
+        "gesamtbrutto_eur": "F21",
+        "sonstige_bezuege_eur": "F22, Teil von F21"
+      },
+      "grenze": "Querschnitt je Job, kein vollständiger Erwerbsverlauf oder Nachweis aller Lohnbestandteile.",
+      "ersatz": "Synthetische Abrechnungen je Person in P04."
+    },
+    "L2-VE": {
+      "welle": "April 2022",
+      "bezugsjahr": "2022-04",
+      "eingaben": {
+        "bezahlt_regulaer_h": "F19",
+        "bezahlt_mehr_h": "F20"
+      },
+      "grenze": "(F19 + F20) × 60 nur bei vollständiger Angabe. Keine Lage, Wege oder unbezahlten Überstunden.",
+      "ersatz": "Schichtbeispiel Z1 mit identischer Stundensumme."
+    },
+    "L1-SOEP": {
+      "welle": "2023",
+      "bezugsjahr": "Interviewmonat minus eins, ggf. Dezember 2022",
+      "eingaben": {
+        "hauptjob_brutto_eur": "pgen.pglabgro"
+      },
+      "grenze": "Nebentätigkeiten, Monatsbezug und Abgänge für L1 unvollständig.",
+      "ersatz": "P04-Summenregel für zwei synthetische Jobs."
+    },
+    "L2-SOEP": {
+      "welle": "2023",
+      "bezugsjahr": "2023, typische Woche und normaler Arbeitstag",
+      "eingaben": {
+        "tatsaechlich_h": "pgen.pgtatzeit",
+        "vertrag_h": "pgen.pgvebzeit",
+        "weg_km": "pl.plb0158",
+        "weg_sonderfall": "pl.plb0159_v3",
+        "weg_min": "pl.plb0592"
+      },
+      "grenze": "Pendelweg je Richtung, keine datierte Schicht oder Kita-Wegekette.",
+      "ersatz": "Z1 mit getrennten Hin- und Rückwegen.",
+      "einheit": "Stunden je Woche, einfacher Pendelweg in km und Minuten, Sonderfall als Kategorie"
+    },
+    "L3-SOEP": {
+      "welle": "2021",
+      "bezugsjahr": "2021",
+      "eingaben": {
+        "zeitdruck": "pl.plb0607, F83 Item 7"
+      },
+      "grenze": "Anderes Jahr als die Verdienstfelder. Keine Diagnose.",
+      "ersatz": "Sperre für zeitgleichen Belastungseffekt."
+    },
+    "L4-SOEP": {
+      "welle": "2023",
+      "bezugsjahr": "2023",
+      "eingaben": {
+        "erwerbsstatus": "pgen.pgemplst"
+      },
+      "grenze": "Interviewstatus belegt kein Monatsbrutto von null.",
+      "ersatz": "P04 unterscheidet belegten Nullverdienst und fehlende Beobachtung."
+    },
+    "K1-KIBS": {
+      "welle": "W12",
+      "bezugsjahr": "2023, typische Woche vor Schuleintritt",
+      "eingaben": {
+        "wunschtag": "KW006a–g",
+        "wunsch_beginn": "KW007a–g",
+        "wunsch_ende": "KW008a–g",
+        "nutzungstag": "KB058a–e",
+        "nutzung_beginn": "KB059a–e",
+        "nutzung_ende": "KB060a–e",
+        "ersatzperson": "CB102a–d und CB102f, Mehrfachangabe",
+        "zufriedenheit_oeffnung": "KQ016c",
+        "schulbesuch": "kschul",
+        "buchungsklasse": "KB014",
+        "grosseltern_h": "KB003b, nur Wochenumfang",
+        "grosseltern": "KB001b",
+        "bezahlt": "KB001j",
+        "unbezahlt": "KB001k",
+        "geschwister": "KB001l",
+        "passungsproblem": "KB079f"
+      },
+      "grenze": "Wunsch, typische Nutzung und mögliche Helfer. Keine belegte B-Woche, reservierte Öffnung oder tatsächliche Ersatzzeit.",
+      "ersatz": "Z1 und P04 mit frei gesetzten Fenstern.",
+      "gewicht": "gewicht laut DJI, kein bestätigtes Verlaufsgewicht",
+      "einheit": "Tag, Beginn und Ende in Ortszeit je Kind, Betreuungsformen und Schulbesuch als Kategorien, Großeltern in Stunden je Woche, Buchungsklasse, Zufriedenheit und Lösbarkeit als Kategorien"
+    },
+    "K1-KITA": {
+      "welle": "01.03.2022",
+      "bezugsjahr": "2022",
+      "eingaben": {
+        "personalrelation": "Tabellenwert je Land und Gruppenform, Fußnote 2"
+      },
+      "grenze": "Keine Dienstzeiten oder Verfügbarkeit je Kind.",
+      "ersatz": "Strukturvergleich nur nach Quellenprüfung. Z1 für Minuten."
+    },
+    "K1-ZVE": {
+      "welle": "2022",
+      "bezugsjahr": "2022, Tagebuchtag 04–04 Uhr",
+      "eingaben": {
+        "hauptaktivitaet": "tb1_1 bis tb1_144, Weg 947 und Wegegruppe 92",
+        "tagebuch_fehlt": "t1_fehlt bis t3_fehlt"
+      },
+      "grenze": "Zehnminutentakt, kein Kind-Angebot-Schlüssel oder verlässlicher Wochenplan.",
+      "ersatz": "Z1 mit gesetztem Weg. Keine Modellierung realer Routen."
+    },
+    "K2-ZVE": {
+      "welle": "2022",
+      "bezugsjahr": "2022, Woche bzw. Tagebuchtag",
+      "eingaben": {
+        "hilfe_fremde_kinder_h": "ph362bx",
+        "hauptaktivitaet": "tb1_* Code 524",
+        "nebenaktivitaet": "tb2_* Code 524"
+      },
+      "grenze": "Nicht eigene Kinder und anderer Haushalt sind verschiedene Gruppen. Vergütung, Empfänger und regelmäßige Hilfe offen.",
+      "ersatz": "P07 vereinigt überlappende Personenminuten in künstlichen Fällen."
+    },
+    "K3-SEE": {
+      "welle": "Kohorten 2004–2011",
+      "bezugsjahr": "2004–2011",
+      "eingaben": {
+        "schulreife": "Publikation, Schulreife",
+        "motorik": "Publikation, Motorik",
+        "sozioemotional": "Publikation, sozioemotionale Reife"
+      },
+      "grenze": "Ungeklärte Skalen, Rechte und Übertragbarkeit.",
+      "ersatz": "Sperre für Fallwerte und Bundeshochrechnung."
+    },
+    "K4-KIBS": {
+      "welle": "W12",
+      "bezugsjahr": "2023, laufendes Kitajahr",
+      "eingaben": {
+        "geplant_tage": "KB085",
+        "ungeplant_klasse": "KB090",
+        "personalgrund": "KB086a und KB086b",
+        "verkuerzung": "KB088a"
+      },
+      "grenze": "Plan einschließlich Zukunft, bisheriger Ausfall als Kategorie. Kein Datum, Ersatz oder Stundenumfang.",
+      "ersatz": "P04-Mittwoch mit und ohne Ersatz.",
+      "gewicht": "gewicht laut DJI, kein bestätigtes Verlaufsgewicht",
+      "einheit": "Plan in Tagen, Ausfall als vier Kategorien, Personalgründe als Indikatoren und Verkürzung als Häufigkeitsklasse je Kind"
+    },
+    "S1-SOEP": {
+      "welle": "2023",
+      "bezugsjahr": "2023",
+      "eingaben": {
+        "lebenszufriedenheit": "pl.plh0182, F214"
+      },
+      "grenze": "Keine belegte Umrechnung von Zeit oder Lohn in Skalenpunkte.",
+      "ersatz": "Sperre für abgeleiteten Wohlfahrtseffekt."
+    },
+    "S2-PASS": {
+      "welle": "W17",
+      "bezugsjahr": "2023",
+      "eingaben": {
+        "netto_hh_eur": "HHENDDAT.hhincome aus HEK0600–1100"
+      },
+      "grenze": "Keine vollständige Kosten- und Zahlungsaufstellung. Transfer könnte enthalten sein.",
+      "ersatz": "Synthetisches Netto 1600 inklusive 100 Transfer minus 600 Wohnkosten ergibt 1000 Rest."
+    },
+    "S2-WG": {
+      "welle": "31.12.2023",
+      "bezugsjahr": "2023",
+      "eingaben": {
+        "haushalte": "PM 373, Bestand",
+        "anspruch_eur": "PM 373, reiner Haushalt je Monat"
+      },
+      "grenze": "Anspruch im Bestand belegt keinen individuellen Zufluss.",
+      "ersatz": "Öffentlicher Bestand, S2-PASS für Rechentest."
+    },
+    "S3-GEDA": {
+      "welle": "2019/20 und 2020/21",
+      "bezugsjahr": "04/2019–01/2020 und 04/2020–01/2021",
+      "eingaben": {
+        "symptomatik_anteil": "Tabelle 1, PHQ-8"
+      },
+      "grenze": "Keine Einzeldiagnose oder Übertragung auf Reformgruppen.",
+      "ersatz": "Publizierte Anteile getrennt nach Zeitraum."
+    },
+    "S4-OECD": {
+      "welle": "2023",
+      "bezugsjahr": "2023",
+      "eingaben": {
+        "vertrauen_anteil": "Deutschland Abb. 1, Bundesregierung, 6–10"
+      },
+      "grenze": "Keine Parteienpräferenz oder Panelveränderung.",
+      "ersatz": "Publizierter Anteil je Institution."
+    },
+    "S5-SCP": {
+      "welle": "W1 Teil 2",
+      "bezugsjahr": "2021",
+      "eingaben": {
+        "einsamkeit": "Papier F2, letzte vier Wochen",
+        "besuche": "Papier F48, übliche Häufigkeit"
+      },
+      "grenze": "Variablenkürzel und Ankergewicht ungeprüft.",
+      "ersatz": "Getrennte Items beschreiben. Sperre für gemeinsame Skala."
+    },
+    "S6-SILC": {
+      "welle": "2023",
+      "bezugsjahr": "2022, Einkommen",
+      "eingaben": {
+        "armutsgefaehrdung": "PM 147, Anteil unter 60 % des Medians"
+      },
+      "grenze": "Kein individueller Einkommensverlauf oder dynamischer Median.",
+      "ersatz": "Öffentlicher Anteil mit Referenzjahr."
+    },
+    "S7-SILC": {
+      "welle": "2023",
+      "bezugsjahr": "2023, je Kriterium Rückblick prüfen",
+      "eingaben": {
+        "entbehrung": "PM 147, Anteil mit mindestens sieben von 13 Kriterien"
+      },
+      "grenze": "Keine individuellen Antwortmuster.",
+      "ersatz": "Öffentlicher Anteil und synthetische Ungewissheit in P07."
+    }
+  }
+}

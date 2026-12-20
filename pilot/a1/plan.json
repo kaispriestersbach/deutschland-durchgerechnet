@@ -1,0 +1,50 @@
+{
+  "fassung": 1,
+  "stand": "2026-12-20",
+  "status": "synthetische Vorarbeit",
+  "p04_fassung": 1,
+  "p10_fassung": 1,
+  "p12_fassung": 1,
+  "startbeschluss": null,
+  "pilotfreigabe": false,
+  "pruefdaten_eingesehen": false,
+  "vorwissen": "Veröffentlichte Lohnbefunde 2015 und 2022, Konzepttabellen, P04 und P09. Alle Handwerte sind Entwicklungsfälle.",
+  "zeitstaende": {
+    "wahl": {"schluss": "2025-02-22", "zone": "Europe/Berlin", "jahre": [2026, 2027, 2028, 2029]},
+    "aktualisiert": {"schluss": "2026-12-19", "rechtsstand": "2026-12-19", "jahr": 2027, "umfang": "nur verbleibende Differenz"},
+    "ruecktest": {
+      "L22O": {"schluss": "2022-09-30", "monat": "2022-10", "jahr": 2022, "zielmonat": "2023-10", "vergleich": "Julischritt ohne Oktoberschritt"},
+      "KITA": {"schluss": null, "monat": null, "jahr": null, "zielwoche": null}
+    }
+  },
+  "musterkalender": {
+    "signal": "2025-02-19",
+    "start": "2026-01-01",
+    "erster_monat": "2026-01",
+    "kalenderjahr": 2026
+  },
+  "protokolle": {
+    "L1": {
+      "p04": "p04/lohn.md", "p12": "brutto", "entwurf": "lohn.md",
+      "basis": "2025-01", "ziel": "2027-01", "monate": 12,
+      "einheit": "Cent/Monat", "technik": "GELD", "toleranz": 0,
+      "reserviert": "Alle laufenden Monatsbruttowerte einschließlich Abgängen und Fehlstatus der Ausgangspersonen bis Oktober 2023 im Rücktest, beide Gruppen und alle Jobs.",
+      "forschung": "L22O", "pruefdatenkennung": null, "empirische_toleranz": null, "mindestvorteil": null
+    },
+    "K1": {
+      "p04": "p04/betreuung.md", "p12": "betreuung", "entwurf": "betreuung.md",
+      "basis": ["2025-02-10", "2025-02-16"], "ziel": ["2026-07-06", "2026-07-12"], "monate": 6,
+      "einheit": "Minuten/Woche", "technik": "ZEIT", "toleranz": 0,
+      "reserviert": "Tagesberichte in Zielwoche und vierwöchigem Zusatzfenster, Lücken und Ausfälle der Ausgangskinder in Einführungs- und Vergleichsgebieten samt verbundenen Nachbarorten.",
+      "forschung": "KITA", "pruefdatenkennung": null, "empirische_toleranz": null, "mindestvorteil": null
+    }
+  },
+  "sha256": {
+    "forschung/p04/versionen.json": "7cb49b320cbe2649c7d60481e35313b073e17054290ea2a7ceb031a6c000f9e6",
+    "forschung/p10/matrix.json": "9b2eb53c5819dc4f7f2ed984430e3f0ab22c30489cbcad5dac6c78aea16cb08a",
+    "forschung/p12/entscheidung.json": "6773e50ee45ad71197c3a4f2f0b50d7fd7bb39f32416266f9b169e3c8fad61b0",
+    "pilot/a1/lohn.md": "f802b6879d33315f70ef612db66dbd007c33f3253f43ebdbeba55dda02780f10",
+    "pilot/a1/betreuung.md": "1d77f4a27b0d3dfe2e0d47a0fd744de125c977eb934a5814f86b4f896d04d6b0",
+    "pilot/a1/referenzen.json": "5364f5d5a43c5344b49de0f5f4c69615f5e4995050ae834bbf4aa86b0c669875"
+  }
+}

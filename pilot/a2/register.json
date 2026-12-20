@@ -1,0 +1,889 @@
+{
+  "stand": "2026-12-20",
+  "informationsschluss": "2025-02-22",
+  "status": "Vorentwurf",
+  "pilotbeschluss": false,
+  "stimmen": [],
+  "programme": {
+    "afd": {
+      "name": "AfD",
+      "titel": "Zeit für Deutschland",
+      "datum": "2025-01-12",
+      "fassung": "Bundesparteitag in Riesa, 11.–12. Januar. Beschlussvermerk auf PDF-Seite 177, Web-Langfassung zur Wahl zum 21. Bundestag.",
+      "belege": [
+        "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=177",
+        "https://www.afd.de/wahlprogramm25/"
+      ],
+      "url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf",
+      "pdf_erstellt": "2025-02-03",
+      "abruf": "2026-12-20",
+      "datei": "afd.pdf",
+      "seiten": 177,
+      "bytes": 908024,
+      "sha256": "e2d0a944f54017aa432bcd0c069c7908aefb3ea65af4904e7f86ca7c7bd0d4bb",
+      "erstverfuegbarkeit_datei": null
+    },
+    "bsw": {
+      "name": "BSW",
+      "titel": "Unser Land verdient mehr!",
+      "datum": "2025-01-12",
+      "fassung": "Zweiter Bundesparteitag in Bonn, Langfassung des damaligen Bündnisses Sahra Wagenknecht.",
+      "belege": [
+        "https://hb.bsw-vg.de/bsw-startet-in-den-wahlkampf-2025-und-verabschiedet-wahlprogramm/",
+        "https://www.deutschlandfunk.de/bsw-beschliesst-wahlprogramm-100.html"
+      ],
+      "url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf",
+      "pdf_erstellt": "2025-01-15",
+      "abruf": "2026-12-20",
+      "datei": "bsw.pdf",
+      "seiten": 45,
+      "bytes": 1199500,
+      "sha256": "bd4640aab7c6ff214becc7e44bc6dc67539ebd80992bb39fb8853839d3a7ccda",
+      "erstverfuegbarkeit_datei": null
+    },
+    "union": {
+      "name": "CDU/CSU",
+      "titel": "Politikwechsel für Deutschland",
+      "datum": "2024-12-17",
+      "fassung": "Gemeinsame Langfassung von CDU und CSU. Datum der gemeinsamen Vorstellung mit Verweis auf die Verabschiedung.",
+      "belege": [
+        "https://www.cdu.de/aktuelles/cdu-deutschlands/gemeinsames-wahlprogramm-von-cdu-und-csu/"
+      ],
+      "url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf",
+      "pdf_erstellt": "2024-12-20",
+      "abruf": "2026-12-20",
+      "datei": "union.pdf",
+      "seiten": 82,
+      "bytes": 1819357,
+      "sha256": "08f751316e731b77aa2f18090b8695d88268f2942481399f37a3a47317361795",
+      "erstverfuegbarkeit_datei": null
+    },
+    "fdp": {
+      "name": "FDP",
+      "titel": "Alles lässt sich ändern",
+      "datum": "2024-12-17",
+      "fassung": "Vom Bundesvorstand verabschiedetes Hauptprogramm, am 18. Dezember vorgestellt. Spätere Module gehören zum gesonderten Abgleich.",
+      "belege": [
+        "https://www.fdp.de/ambitioniertes-und-zukunftsgewandtes-wahlprogramm",
+        "https://www.fdp.de/media/7270/download?inline=#page=47"
+      ],
+      "url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf",
+      "pdf_erstellt": "2024-12-18",
+      "abruf": "2026-12-20",
+      "datei": "fdp.pdf",
+      "seiten": 52,
+      "bytes": 854229,
+      "sha256": "a549dcb318f60fdd8a257fb2e68745d1df50151f4914910e2afde20c3b0fa039",
+      "erstverfuegbarkeit_datei": null
+    },
+    "gruene": {
+      "name": "Bündnis 90/Die Grünen",
+      "titel": "Zusammen wachsen",
+      "datum": "2025-01-26",
+      "fassung": "Regierungsprogramm 2025, Parteitag in Berlin, Langfassung.",
+      "belege": [
+        "https://www.gruene.de/artikel/unser-programm-ist-beschlossen"
+      ],
+      "url": "https://cms.gruene.de/uploads/assets/Gruenes-Bundestagswahlprogramm-2025.pdf",
+      "pdf_erstellt": "2025-02-05",
+      "abruf": "2026-12-20",
+      "datei": "gruene.pdf",
+      "seiten": 160,
+      "bytes": 1341165,
+      "sha256": "0d1f7530ddecadc8d98db15b2189f3ee4ddcccd9619df825703911f1aac18dda",
+      "erstverfuegbarkeit_datei": null
+    },
+    "linke": {
+      "name": "Die Linke",
+      "titel": "Alle wollen regieren. Wir wollen verändern.",
+      "datum": "2025-01-18",
+      "fassung": "Außerordentlicher Parteitag in Berlin, Langfassung.",
+      "belege": [
+        "https://www.die-linke.de/partei/parteidemokratie/parteitag/ausserordentlicher-parteitag-zur-bundestagswahl-2025/",
+        "https://www.deutschlandfunk.de/die-linke-verabschiedet-wahlprogramm-schwerdtner-es-braucht-eine-soziale-opposition-100.html"
+      ],
+      "url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf",
+      "pdf_erstellt": "2025-01-28",
+      "abruf": "2026-12-20",
+      "datei": "linke.pdf",
+      "seiten": 60,
+      "bytes": 867185,
+      "sha256": "301bd30a5fcd2a7e791adc4db5294e79d8f3fd71b8c9b080b057f14bf8cae600",
+      "erstverfuegbarkeit_datei": null
+    },
+    "spd": {
+      "name": "SPD",
+      "titel": "Mehr für Dich. Besser für Deutschland.",
+      "datum": "2025-01-11",
+      "fassung": "Regierungsprogramm, Beschlussfassung des außerordentlichen Bundesparteitags in Berlin, Vermerk PDF-Seite 68.",
+      "belege": [
+        "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=68",
+        "https://www.spd.de/service/pressemitteilungen/detail/news/ausserordentlicher-bundesparteitag-olaf-scholz-als-kanzlerkandidat-bestaetigt-und-spd-regierungsprogramm-fuer-die-bundestagswahl-beschlossen/11/01/2025"
+      ],
+      "url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf",
+      "pdf_erstellt": "2025-01-22",
+      "abruf": "2026-12-20",
+      "datei": "spd.pdf",
+      "seiten": 68,
+      "bytes": 791521,
+      "sha256": "05aeb9eb19fd423288d94de1d15cabcddbcb9bb1ecf65237657d10e4839b9d7e",
+      "erstverfuegbarkeit_datei": null
+    }
+  },
+  "felder": [
+    {
+      "id": "afd-arbeit",
+      "programm": "afd",
+      "thema": "arbeit",
+      "status": "schweigen",
+      "fundstellen": [
+        {
+          "seite": 23,
+          "suchbegriff": "Mindestlohn"
+        },
+        {
+          "seite": 24,
+          "suchbegriff": "selbstbestimmtes"
+        }
+      ],
+      "zielgruppe": "Allgemeine Lohnuntergrenze, gesonderter Befund für Beschäftigte in Werkstätten",
+      "instrument": "Keine allgemeine Anhebung oder Festschreibung ermittelt. Auf S. 23–24 geht es um den Zugang zum Mindestlohn für Menschen in Werkstätten.",
+      "betrag": null,
+      "einheit": null,
+      "zeitraum": "Kein Termin für die Sonderregel.",
+      "finanzierung": "Für die Werkstätten wird eine Umschichtung genannt, Quelle und Umfang offen.",
+      "grenze": "Das Vorkommen allein belegt kein allgemeines Lohnziel. Keine allgemeine Festlegung auch bei den Suchmustern auf den übrigen Seiten gefunden.",
+      "wechselwirkung": "Werkstattentgelt und Sozialleistungsbezug getrennt vom allgemeinen Lohnpfad prüfen.",
+      "zustaendigkeit": "Für Werkstätten Zuständigkeit nach Teilhaberecht getrennt klären. Bund und Kommission für das allgemeine Verfahren, Arbeitgeber für Abrechnung, Zoll für Kontrolle.",
+      "p08": {
+        "pfad": "L1",
+        "beschluss": "Kommissionsvorschlag und Verordnung oder neues Gesetz getrennt nachweisen. Verabschiedung, Verkündung und Geltung sind offen.",
+        "vollzug": "Anspruch, Stunden, Abrechnung und Zahlung einschließlich Nachzahlung je Job prüfen. Personal für Kontrollen belegen.",
+        "datenstand": "Vor dem 22.02.2025 verkündete vierte Anpassungsverordnung als Basis. Historische Rechtsprüfung und Beobachtung T+12 offen."
+      },
+      "annahme": null,
+      "freigabe": false,
+      "leermeldung": {
+        "umfang": "Über alle PDF-Seiten der Langfassung in der maschinenlesbaren Textebene.",
+        "suchbegriffe": [
+          "mindestlohn",
+          "lohnuntergrenze",
+          "lohngrenze",
+          "lohnkommission",
+          "mindestentgelt",
+          "stundenlohn"
+        ],
+        "trefferseiten": [
+          23
+        ],
+        "ergebnis": "Nur der Sonderfall in Werkstätten. Kein allgemeiner Satz, keine ausdrückliche Beibehaltung der allgemeinen Höhe ermittelt."
+      }
+    },
+    {
+      "id": "bsw-arbeit",
+      "programm": "bsw",
+      "thema": "arbeit",
+      "status": "auslegungsbedürftig",
+      "fundstellen": [
+        {
+          "seite": 3,
+          "suchbegriff": "Mindestlohn"
+        },
+        {
+          "seite": 21,
+          "suchbegriff": "unverzüglich"
+        }
+      ],
+      "zielgruppe": "Beschäftigte im Geltungsbereich der gesetzlichen Lohnuntergrenze",
+      "instrument": "Auf 15 Euro erhöhen. Künftige Anpassungen an 60 Prozent des Medianeinkommens orientieren.",
+      "betrag": 15,
+      "einheit": "Euro je Stunde",
+      "zeitraum": "Unverzüglich. Kein konkreter Kalendertag oder Endtermin.",
+      "finanzierung": "Keine konkrete Gegenfinanzierung im Beleg.",
+      "grenze": "Unklar sind der Auslöser des ersten Schritts und die spätere Bindungswirkung des Richtwerts.",
+      "wechselwirkung": "Vorgaben zu Mini- und Midijobs gesondert gegen den Stundenpfad prüfen.",
+      "zustaendigkeit": "Verfahren der ersten Erhöhung offen. Bund und Kommission für das allgemeine Verfahren, Arbeitgeber für Abrechnung, Zoll für Kontrolle.",
+      "p08": {
+        "pfad": "L1",
+        "beschluss": "Kommissionsvorschlag und Verordnung oder neues Gesetz getrennt nachweisen. Verabschiedung, Verkündung und Geltung sind offen.",
+        "vollzug": "Anspruch, Stunden, Abrechnung und Zahlung einschließlich Nachzahlung je Job prüfen. Personal für Kontrollen belegen.",
+        "datenstand": "Vor dem 22.02.2025 verkündete vierte Anpassungsverordnung als Basis. Historische Rechtsprüfung und Beobachtung T+12 offen."
+      },
+      "annahme": null,
+      "freigabe": false
+    },
+    {
+      "id": "union-arbeit",
+      "programm": "union",
+      "thema": "arbeit",
+      "status": "verfahrensziel",
+      "fundstellen": [
+        {
+          "seite": 5,
+          "suchbegriff": "Mindestlohn"
+        },
+        {
+          "seite": 32,
+          "suchbegriff": "Mindestlohn"
+        },
+        {
+          "seite": 33,
+          "suchbegriff": "Mindestlohnkommission"
+        }
+      ],
+      "zielgruppe": "Beschäftigte im gesetzlichen Mindestlohnsystem",
+      "instrument": "Die gesetzliche Untergrenze und die unabhängige Kommission ausdrücklich erhalten. Eine einvernehmliche Lösung anstreben, keine Entscheidung über die Höhe im Bundestag.",
+      "betrag": null,
+      "einheit": null,
+      "zeitraum": "Fortdauerndes Verfahren. Kein Geltungsbeginn für eine bestimmte Höhe.",
+      "finanzierung": "Keine zusätzliche Finanzierung im Beleg.",
+      "grenze": "Das Festhalten an der Institution bestimmt keinen künftigen Satz.",
+      "wechselwirkung": "Tarifabschlüsse getrennt vom gesetzlichen Mindestlohn erfassen.",
+      "zustaendigkeit": "Unabhängige Kommission und Sozialpartner ausdrücklich genannt. Bund und Kommission für das allgemeine Verfahren, Arbeitgeber für Abrechnung, Zoll für Kontrolle.",
+      "p08": {
+        "pfad": "L1",
+        "beschluss": "Kommissionsvorschlag und Verordnung oder neues Gesetz getrennt nachweisen. Verabschiedung, Verkündung und Geltung sind offen.",
+        "vollzug": "Anspruch, Stunden, Abrechnung und Zahlung einschließlich Nachzahlung je Job prüfen. Personal für Kontrollen belegen.",
+        "datenstand": "Vor dem 22.02.2025 verkündete vierte Anpassungsverordnung als Basis. Historische Rechtsprüfung und Beobachtung T+12 offen."
+      },
+      "annahme": null,
+      "freigabe": false,
+      "teilregel": {
+        "status": "beibehaltung",
+        "gegenstand": "Gesetzlicher Mindestlohn und unabhängige Kommission als Institutionen, keine Festschreibung des Eurobetrags.",
+        "seite": 32
+      }
+    },
+    {
+      "id": "fdp-arbeit",
+      "programm": "fdp",
+      "thema": "arbeit",
+      "status": "verfahrensziel",
+      "fundstellen": [
+        {
+          "seite": 18,
+          "suchbegriff": "Mindestlohnkommission"
+        }
+      ],
+      "zielgruppe": "Beschäftigte im Mindestlohnsystem sowie dokumentationspflichtige Betriebe",
+      "instrument": "Politische Einflussnahme auf die Kommission ablehnen. Nachweispflichten vereinfachen.",
+      "betrag": null,
+      "einheit": null,
+      "zeitraum": "Kein Termin für neue Nachweise oder Lohnsätze.",
+      "finanzierung": "Keine zusätzliche Finanzierung im Beleg.",
+      "grenze": "Eine Verfahrenspräferenz und weniger Dokumentation bestimmen keinen Betrag.",
+      "wechselwirkung": "Mögliche Folgen für Prüfbarkeit und Durchsetzung eigenständig belegen.",
+      "zustaendigkeit": "Unabhängige Kommission ausdrücklich genannt. Bund und Kommission für das allgemeine Verfahren, Arbeitgeber für Abrechnung, Zoll für Kontrolle.",
+      "p08": {
+        "pfad": "L1",
+        "beschluss": "Kommissionsvorschlag und Verordnung oder neues Gesetz getrennt nachweisen. Verabschiedung, Verkündung und Geltung sind offen.",
+        "vollzug": "Anspruch, Stunden, Abrechnung und Zahlung einschließlich Nachzahlung je Job prüfen. Personal für Kontrollen belegen.",
+        "datenstand": "Vor dem 22.02.2025 verkündete vierte Anpassungsverordnung als Basis. Historische Rechtsprüfung und Beobachtung T+12 offen."
+      },
+      "annahme": null,
+      "freigabe": false
+    },
+    {
+      "id": "gruene-arbeit",
+      "programm": "gruene",
+      "thema": "arbeit",
+      "status": "auslegungsbedürftig",
+      "fundstellen": [
+        {
+          "seite": 67,
+          "suchbegriff": "Medianlohns"
+        },
+        {
+          "seite": 123,
+          "suchbegriff": "Mindestlohn"
+        }
+      ],
+      "zielgruppe": "Beschäftigte einschließlich unter 18-Jähriger. Entlohnung in Werkstätten zusätzlich angesprochen.",
+      "instrument": "Schrittweise auf zunächst 15 Euro erhöhen. 60 Prozent des Medianlohns gesetzlich als Referenz verankern.",
+      "betrag": 15,
+      "einheit": "Euro je Stunde",
+      "zeitraum": "Zunächst 2025, Zwischenschritte und Endtermin fehlen.",
+      "finanzierung": "Keine konkrete Gegenfinanzierung im Beleg.",
+      "grenze": "Eine Stufung innerhalb des Jahres und die Fortschreibung sind auszulegen. Einbezug unter 18 ausdrücklich verlangt.",
+      "wechselwirkung": "Tarifbindung, Lohnabstände und persönliche Reichweite der Werkstattreform separat prüfen.",
+      "zustaendigkeit": "Änderung des Mindestlohngesetzes für den Referenzwert vorgesehen. Bund und Kommission für das allgemeine Verfahren, Arbeitgeber für Abrechnung, Zoll für Kontrolle.",
+      "p08": {
+        "pfad": "L1",
+        "beschluss": "Kommissionsvorschlag und Verordnung oder neues Gesetz getrennt nachweisen. Verabschiedung, Verkündung und Geltung sind offen.",
+        "vollzug": "Anspruch, Stunden, Abrechnung und Zahlung einschließlich Nachzahlung je Job prüfen. Personal für Kontrollen belegen.",
+        "datenstand": "Vor dem 22.02.2025 verkündete vierte Anpassungsverordnung als Basis. Historische Rechtsprüfung und Beobachtung T+12 offen."
+      },
+      "annahme": null,
+      "freigabe": false
+    },
+    {
+      "id": "linke-arbeit",
+      "programm": "linke",
+      "thema": "arbeit",
+      "status": "auslegungsbedürftig",
+      "fundstellen": [
+        {
+          "seite": 15,
+          "suchbegriff": "Mindestlohn"
+        },
+        {
+          "seite": 26,
+          "suchbegriff": "Medianlohn"
+        },
+        {
+          "seite": 27,
+          "suchbegriff": "Zoll"
+        },
+        {
+          "seite": 45,
+          "suchbegriff": "Mindestlohn"
+        }
+      ],
+      "zielgruppe": "Alle Beschäftigten, ausdrücklich auch unter 18-Jährige, Menschen in Werkstätten und Langzeiterwerbslose",
+      "instrument": "Untergrenze von mindestens 60 Prozent des Medianlohns. 2025 als etwa 15 Euro beschrieben, andernorts mindestens 15. Spätestens 2026 16 Euro. Danach am Median ausrichten und jährlich mindestens mit der Inflation anheben. Ausnahmen abschaffen.",
+      "betrag": 16,
+      "einheit": "Euro je Stunde",
+      "zeitraum": "Zweite Stufe spätestens 2026, dann fortlaufend. Erster Stichtag und Monat der zweiten Stufe offen.",
+      "finanzierung": "Zusätzliches Zollpersonal gefordert. Deckung der Mehrkosten im Beleg offen.",
+      "grenze": "Der gespeicherte Betrag bezieht sich auf die zweite Stufe. Die Aussagen zu 2025 unterscheiden sich im Präzisionsgrad. Vorrang der Anpassungsregeln klären.",
+      "wechselwirkung": "Kontrollen, Reichweite, Inflation und Median beeinflussen den erreichten Betrag.",
+      "zustaendigkeit": "Veränderte Regeln für Entscheidungen der Kommission und mehr Zollpersonal vorgesehen. Bund und Kommission für das allgemeine Verfahren, Arbeitgeber für Abrechnung, Zoll für Kontrolle.",
+      "p08": {
+        "pfad": "L1",
+        "beschluss": "Kommissionsvorschlag und Verordnung oder neues Gesetz getrennt nachweisen. Verabschiedung, Verkündung und Geltung sind offen.",
+        "vollzug": "Anspruch, Stunden, Abrechnung und Zahlung einschließlich Nachzahlung je Job prüfen. Personal für Kontrollen belegen.",
+        "datenstand": "Vor dem 22.02.2025 verkündete vierte Anpassungsverordnung als Basis. Historische Rechtsprüfung und Beobachtung T+12 offen."
+      },
+      "annahme": null,
+      "freigabe": false
+    },
+    {
+      "id": "spd-arbeit",
+      "programm": "spd",
+      "thema": "arbeit",
+      "status": "auslegungsbedürftig",
+      "fundstellen": [
+        {
+          "seite": 23,
+          "suchbegriff": "Mindestlohnkommission"
+        },
+        {
+          "seite": 66,
+          "suchbegriff": "Mindestlohn"
+        }
+      ],
+      "zielgruppe": "Beschäftigte im gesetzlichen Mindestlohnsystem",
+      "instrument": "Mindestens 60 Prozent des mittleren Einkommens als Orientierung für die Kommission. Zielwert 15 Euro.",
+      "betrag": 15,
+      "einheit": "Euro je Stunde",
+      "zeitraum": "Spätestens ab 2026. Startmonat und weiterer Pfad offen.",
+      "finanzierung": "Keine konkrete Gegenfinanzierung im Beleg.",
+      "grenze": "Das Ziel legt keinen Vollzugsmonat fest. Der Januarstart im Konzept ist eine eigene Variante.",
+      "wechselwirkung": "Stärkere Tarifbindung kann Löhne oberhalb der Grenze betreffen.",
+      "zustaendigkeit": "Kommission soll Referenz berücksichtigen. Weg zur Zielerreichung im Einzelnen offen. Bund und Kommission für das allgemeine Verfahren, Arbeitgeber für Abrechnung, Zoll für Kontrolle.",
+      "p08": {
+        "pfad": "L1",
+        "beschluss": "Kommissionsvorschlag und Verordnung oder neues Gesetz getrennt nachweisen. Verabschiedung, Verkündung und Geltung sind offen.",
+        "vollzug": "Anspruch, Stunden, Abrechnung und Zahlung einschließlich Nachzahlung je Job prüfen. Personal für Kontrollen belegen.",
+        "datenstand": "Vor dem 22.02.2025 verkündete vierte Anpassungsverordnung als Basis. Historische Rechtsprüfung und Beobachtung T+12 offen."
+      },
+      "annahme": null,
+      "freigabe": false
+    },
+    {
+      "id": "afd-familie",
+      "programm": "afd",
+      "thema": "familie",
+      "status": "auslegungsbedürftig",
+      "fundstellen": [
+        {
+          "seite": 21,
+          "suchbegriff": "Kitaplätzen"
+        },
+        {
+          "seite": 148,
+          "suchbegriff": "Betreuungsgehalt"
+        },
+        {
+          "seite": 149,
+          "suchbegriff": "Nettolohn"
+        },
+        {
+          "seite": 153,
+          "suchbegriff": "Krippen"
+        }
+      ],
+      "zielgruppe": "Familien mit Kindern, bei wohnortnahen Plätzen bevorzugt berufstätige Elternpaare und erwerbstätige Alleinerziehende",
+      "instrument": "Wohnortnahe Plätze mit Vorrangregeln und mehr Betriebskindergärten. Krippen und Kitas ausreichend mit qualifiziertem Personal besetzen.",
+      "betrag": null,
+      "einheit": null,
+      "zeitraum": "Keine Ausbaufrist. Die Altersgrenze bis zum dritten Geburtstag gehört zum gesonderten Betreuungsgehalt.",
+      "finanzierung": "Förderung für Betriebskindergärten, Höhe und Aufteilung offen.",
+      "grenze": "Vorrangkriterien im Konfliktfall, Zahl der Plätze und Schichten fehlen.",
+      "wechselwirkung": "Betreuungsgehalt für Eltern oder Großeltern als mögliche Veränderung der Nachfrage behandeln. Die erwartete Entlastung ist unbelegt.",
+      "zustaendigkeit": "Betriebe für betriebliche Angebote einbeziehen. Länder, örtliche Jugendhilfe, Träger und zuständige Aufsicht für Planung, Kapazität und Betrieb.",
+      "p08": {
+        "pfad": "K1",
+        "beschluss": "Gesetz, Ländervereinbarung, Bewilligung, Mittelabfluss und ggf. Betriebserlaubnis je Standort nachweisen. Umsetzung offen.",
+        "vollzug": "Finanzierte Schichten, Räume und Vertretung mit Zuteilung, tatsächlichen Öffnungszeiten, Ausfällen, Wegen und Nutzung abgleichen.",
+        "datenstand": "Zum 22.02.2025 nur Programmziel erfasst. Historisches Landesrecht, Standortdaten und Beobachtung T+6 offen."
+      },
+      "annahme": null,
+      "freigabe": false
+    },
+    {
+      "id": "bsw-familie",
+      "programm": "bsw",
+      "thema": "familie",
+      "status": "auslegungsbedürftig",
+      "fundstellen": [
+        {
+          "seite": 24,
+          "suchbegriff": "KitaBeiträgen"
+        },
+        {
+          "seite": 32,
+          "suchbegriff": "Kita-Plätzen"
+        },
+        {
+          "seite": 33,
+          "suchbegriff": "Kinderkrippen"
+        }
+      ],
+      "zielgruppe": "Familien mit Vorschulkindern, bei Sprachförderung zusätzlich Kinder ab drei Jahren mit festgestelltem Bedarf",
+      "instrument": "Flächendeckend genügend Plätze, Betriebe stärker beteiligen und Beiträge stabilisieren oder senken, später abschaffen. Bei festgestelltem Sprachdefizit beitragsfreien Kitabesuch verpflichtend machen.",
+      "betrag": null,
+      "einheit": null,
+      "zeitraum": "Beitragsfreiheit mittelfristig. Kein Ausbaukalender.",
+      "finanzierung": "Steuervorteile für beteiligte Betriebe, Ausgleich für Beitragswegfall offen.",
+      "grenze": "Zielmenge, Rechtsform der Unternehmensbeteiligung und Tagesfenster fehlen.",
+      "wechselwirkung": "Schulferien und Hortzeiten auf Seite 33 für Schulkinder getrennt behandeln.",
+      "zustaendigkeit": "Betriebe in der Platzbereitstellung, steuerliche Regelung zu klären. Länder, örtliche Jugendhilfe, Träger und zuständige Aufsicht für Planung, Kapazität und Betrieb.",
+      "p08": {
+        "pfad": "K1",
+        "beschluss": "Gesetz, Ländervereinbarung, Bewilligung, Mittelabfluss und ggf. Betriebserlaubnis je Standort nachweisen. Umsetzung offen.",
+        "vollzug": "Finanzierte Schichten, Räume und Vertretung mit Zuteilung, tatsächlichen Öffnungszeiten, Ausfällen, Wegen und Nutzung abgleichen.",
+        "datenstand": "Zum 22.02.2025 nur Programmziel erfasst. Historisches Landesrecht, Standortdaten und Beobachtung T+6 offen."
+      },
+      "annahme": null,
+      "freigabe": false
+    },
+    {
+      "id": "union-familie",
+      "programm": "union",
+      "thema": "familie",
+      "status": "auslegungsbedürftig",
+      "fundstellen": [
+        {
+          "seite": 63,
+          "suchbegriff": "Betreuungssituation"
+        },
+        {
+          "seite": 65,
+          "suchbegriff": "Sprach-Kitas"
+        }
+      ],
+      "zielgruppe": "Familien mit Kindern, zusätzliche Sprachförderung vor der Einschulung",
+      "instrument": "Platzangebot ausbauen, Mindeststandards und erneute Sprach-Kitas vorsehen. Bei Förderbedarf verpflichtende vorschulische Teilnahme in mehreren möglichen Einrichtungsformen.",
+      "betrag": null,
+      "einheit": null,
+      "zeitraum": "Kein fester Beginn oder Abschluss der Erweiterung.",
+      "finanzierung": "Weiteres Investitionsprogramm für Länder und Kommunen, laufende Betriebsmittel offen.",
+      "grenze": "Keine Zahl der zusätzlichen Plätze, Dienste oder Stunden. Förderung ist kein individueller Zeitplan.",
+      "wechselwirkung": "Steuerlicher Abzug für Betreuungskosten und Sprachförderung getrennt prüfen.",
+      "zustaendigkeit": "Länder und Kommunen ausdrücklich als Partner des Ausbaus angesprochen. Länder, örtliche Jugendhilfe, Träger und zuständige Aufsicht für Planung, Kapazität und Betrieb.",
+      "p08": {
+        "pfad": "K1",
+        "beschluss": "Gesetz, Ländervereinbarung, Bewilligung, Mittelabfluss und ggf. Betriebserlaubnis je Standort nachweisen. Umsetzung offen.",
+        "vollzug": "Finanzierte Schichten, Räume und Vertretung mit Zuteilung, tatsächlichen Öffnungszeiten, Ausfällen, Wegen und Nutzung abgleichen.",
+        "datenstand": "Zum 22.02.2025 nur Programmziel erfasst. Historisches Landesrecht, Standortdaten und Beobachtung T+6 offen."
+      },
+      "annahme": null,
+      "freigabe": false
+    },
+    {
+      "id": "fdp-familie",
+      "programm": "fdp",
+      "thema": "familie",
+      "status": "auslegungsbedürftig",
+      "fundstellen": [
+        {
+          "seite": 7,
+          "suchbegriff": "Betreuungsschlüssel"
+        },
+        {
+          "seite": 8,
+          "suchbegriff": "Kita-Teams"
+        },
+        {
+          "seite": 31,
+          "suchbegriff": "Betriebskindergärten"
+        }
+      ],
+      "zielgruppe": "Kinder in Kitas und Tagespflege, besondere Unterstützung bei Platzmangel oder sozialer Benachteiligung",
+      "instrument": "Einheitliche Qualitätsstandards und bedarfsbezogener Personalschlüssel einschließlich Verwaltung und Ausfallzeiten. Verschiedene Berufsgruppen, Tagespflege und Betriebskitas einbeziehen.",
+      "betrag": null,
+      "einheit": null,
+      "zeitraum": "Keine feste Frist zur Umsetzung.",
+      "finanzierung": "Startchancenprogramm und Unterstützung betrieblicher Angebote. Betrag und Aufteilung offen.",
+      "grenze": "Kein konkreter Personalschlüssel und keine garantierten Zeitfenster.",
+      "wechselwirkung": "Steuerlicher Abzug von Betreuungskosten wirkt auf das Budget. Daraus folgen keine zusätzlichen Plätze.",
+      "zustaendigkeit": "Zuständigkeit für Kitas auf Bundesebene zum Bildungsressort verlagern. Länder, örtliche Jugendhilfe, Träger und zuständige Aufsicht für Planung, Kapazität und Betrieb.",
+      "p08": {
+        "pfad": "K1",
+        "beschluss": "Gesetz, Ländervereinbarung, Bewilligung, Mittelabfluss und ggf. Betriebserlaubnis je Standort nachweisen. Umsetzung offen.",
+        "vollzug": "Finanzierte Schichten, Räume und Vertretung mit Zuteilung, tatsächlichen Öffnungszeiten, Ausfällen, Wegen und Nutzung abgleichen.",
+        "datenstand": "Zum 22.02.2025 nur Programmziel erfasst. Historisches Landesrecht, Standortdaten und Beobachtung T+6 offen."
+      },
+      "annahme": null,
+      "freigabe": false
+    },
+    {
+      "id": "gruene-familie",
+      "programm": "gruene",
+      "thema": "familie",
+      "status": "auslegungsbedürftig",
+      "fundstellen": [
+        {
+          "seite": 75,
+          "suchbegriff": "Kita-Qualitätsgesetz"
+        },
+        {
+          "seite": 76,
+          "suchbegriff": "Kitagebühren"
+        }
+      ],
+      "zielgruppe": "Kinder in Kitas und Kindertagespflege, besonders Einrichtungen mit vielen sozial benachteiligten Kindern",
+      "instrument": "Gesetzliche Qualitätsstandards, vergütete Ausbildung ohne Schulgeld und leichterer Einstieg von Fachkräften. Ganztägige, verlässliche Angebote anstreben.",
+      "betrag": null,
+      "einheit": null,
+      "zeitraum": "Verstetigung vorgesehen, keine datierte Zusage pro Standort.",
+      "finanzierung": "Bundesinvestitionen erhöhen und verstetigen. Rund zwei Milliarden Euro jährlich beschreiben den bisherigen Einsatz. Steuervorteile für betriebliche Plätze vorgesehen.",
+      "grenze": "Die Höhe des Aufwuchses und die tatsächlich belegbaren Schichten sind offen.",
+      "wechselwirkung": "Einkommensabhängige Gebühren verändern Kosten. Personalgewinnung und Ausfälle bestimmen verfügbare Zeit.",
+      "zustaendigkeit": "Bundesweite Standards und Beteiligung des Bundes genannt. Länder, örtliche Jugendhilfe, Träger und zuständige Aufsicht für Planung, Kapazität und Betrieb.",
+      "p08": {
+        "pfad": "K1",
+        "beschluss": "Gesetz, Ländervereinbarung, Bewilligung, Mittelabfluss und ggf. Betriebserlaubnis je Standort nachweisen. Umsetzung offen.",
+        "vollzug": "Finanzierte Schichten, Räume und Vertretung mit Zuteilung, tatsächlichen Öffnungszeiten, Ausfällen, Wegen und Nutzung abgleichen.",
+        "datenstand": "Zum 22.02.2025 nur Programmziel erfasst. Historisches Landesrecht, Standortdaten und Beobachtung T+6 offen."
+      },
+      "annahme": null,
+      "freigabe": false
+    },
+    {
+      "id": "linke-familie",
+      "programm": "linke",
+      "thema": "familie",
+      "status": "bestimmt",
+      "fundstellen": [
+        {
+          "seite": 16,
+          "suchbegriff": "Kitaplätzen"
+        },
+        {
+          "seite": 38,
+          "suchbegriff": "Betreuungsschlüssel"
+        }
+      ],
+      "zielgruppe": "Kinder unter drei Jahren und ab drei Jahren in Kitas",
+      "instrument": "Als Teilregel je Erziehungskraft höchstens drei Kinder unter drei Jahren oder 7,5 Kinder ab drei. Vorbereitungszeit, Ausfälle und Elternarbeit berücksichtigen. Gebührenfreiheit und mehr Plätze ergänzen das Vorhaben.",
+      "betrag": null,
+      "einheit": null,
+      "zeitraum": "Keine feste Einführungsfrist.",
+      "finanzierung": "Tarifrefinanzierung einfordern. Deckung der zusätzlichen Stellen und Gebührenausfälle offen.",
+      "grenze": "Numerischer Schlüssel je Altersklasse bestimmt. Für Mischgruppen, Personalstunden und Ausfälle fehlen Überleitungsregeln. Der Schlüssel bestimmt keine Öffnungsdauer.",
+      "wechselwirkung": "Bei knappen Fachkräften kann ein engerer Schlüssel die belegbaren Plätze begrenzen. Personal und Plätze zusammen prüfen.",
+      "zustaendigkeit": "Kitaqualitätsgesetz gefordert, Zuständigkeiten der Ebenen klären. Länder, örtliche Jugendhilfe, Träger und zuständige Aufsicht für Planung, Kapazität und Betrieb.",
+      "p08": {
+        "pfad": "K1",
+        "beschluss": "Gesetz, Ländervereinbarung, Bewilligung, Mittelabfluss und ggf. Betriebserlaubnis je Standort nachweisen. Umsetzung offen.",
+        "vollzug": "Finanzierte Schichten, Räume und Vertretung mit Zuteilung, tatsächlichen Öffnungszeiten, Ausfällen, Wegen und Nutzung abgleichen.",
+        "datenstand": "Zum 22.02.2025 nur Programmziel erfasst. Historisches Landesrecht, Standortdaten und Beobachtung T+6 offen."
+      },
+      "annahme": null,
+      "freigabe": false,
+      "teilregel": {
+        "status": "bestimmt",
+        "gegenstand": "Maximale Kinderzahl je Erziehungskraft nach Altersgruppe.",
+        "seite": 38,
+        "unter_drei": 3,
+        "ab_drei": 7.5
+      }
+    },
+    {
+      "id": "spd-familie",
+      "programm": "spd",
+      "thema": "familie",
+      "status": "auslegungsbedürftig",
+      "fundstellen": [
+        {
+          "seite": 15,
+          "suchbegriff": "Schließzeiten"
+        },
+        {
+          "seite": 26,
+          "suchbegriff": "Kita"
+        },
+        {
+          "seite": 27,
+          "suchbegriff": "Startchancenprogramm"
+        },
+        {
+          "seite": 47,
+          "suchbegriff": "Schließzeiten"
+        }
+      ],
+      "zielgruppe": "Familien mit Betreuungsbedarf, besonders Kitas in benachteiligten Lagen",
+      "instrument": "Mit mehr Ausbildungsplätzen, vergüteter Ausbildung, Quereinstiegen und längeren Beschäftigungszeiten mehr Betreuung ermöglichen und Schließzeiten reduzieren.",
+      "betrag": null,
+      "einheit": null,
+      "zeitraum": "Keine genaue Frist für Kitas. Das Datum 2026 auf Seite 15 betrifft die Grundschule.",
+      "finanzierung": "Gemeinsame Investitionen von Bund, Ländern und Gemeinden sowie Bundesmittel für Startchancen in Kitas. Einzelbeträge offen.",
+      "grenze": "Öffnungs- und Schließzeiten pro Einrichtung fehlen. Die Zahl zusätzlicher nutzbarer Minuten bleibt offen.",
+      "wechselwirkung": "Zusätzliches Personal kann auf Platzausbau, Qualität und längere Zeiten verteilt werden. Mehrfachanrechnung vermeiden.",
+      "zustaendigkeit": "Verbindliche Abstimmung der Fachkräftegewinnung zwischen den Ländern vorgesehen. Länder, örtliche Jugendhilfe, Träger und zuständige Aufsicht für Planung, Kapazität und Betrieb.",
+      "p08": {
+        "pfad": "K1",
+        "beschluss": "Gesetz, Ländervereinbarung, Bewilligung, Mittelabfluss und ggf. Betriebserlaubnis je Standort nachweisen. Umsetzung offen.",
+        "vollzug": "Finanzierte Schichten, Räume und Vertretung mit Zuteilung, tatsächlichen Öffnungszeiten, Ausfällen, Wegen und Nutzung abgleichen.",
+        "datenstand": "Zum 22.02.2025 nur Programmziel erfasst. Historisches Landesrecht, Standortdaten und Beobachtung T+6 offen."
+      },
+      "annahme": null,
+      "freigabe": false
+    },
+    {
+      "id": "afd-wohnen",
+      "programm": "afd",
+      "thema": "wohnen",
+      "status": "auslegungsbedürftig",
+      "fundstellen": [
+        {
+          "seite": 38,
+          "suchbegriff": "Wohngeld"
+        },
+        {
+          "seite": 39,
+          "suchbegriff": "Mietpreisbremse"
+        }
+      ],
+      "zielgruppe": "Einkommensschwache Mieter, insbesondere bei weiter unzureichender Wohnraumversorgung",
+      "instrument": "Mehr Unterstützung über Wohngeld anstelle sozialen Wohnungsbaus. Wenn es zum Sichern einer Wohnung nicht reicht, zusätzlich kommunales Wohngeld.",
+      "betrag": null,
+      "einheit": null,
+      "zeitraum": "Keine Datierung.",
+      "finanzierung": "Zusatzleistung auf kommunaler Ebene. Finanzierungsquelle und Verteilung der Lasten offen.",
+      "grenze": "Weder Schwelle für unzureichende Leistung noch Zuschusshöhe geregelt.",
+      "wechselwirkung": "Ablehnung von Mietpreisbremse und Mietendeckel. Preise und Programmausgaben gemeinsam prüfen.",
+      "zustaendigkeit": "Für die zusätzliche Leistung kommunale Rechtsgrundlage und Zuständigkeit gesondert klären. Bundesrechtlicher Rahmen für Wohngeld, Durchführung nach Landesrecht.",
+      "p08": {
+        "pfad": "S2",
+        "beschluss": "Eine Änderung der Formel oder des Verwaltungswegs braucht einen eigenen Nachweis. Beschluss und Geltung offen.",
+        "vollzug": "Zugang, Anspruch, Bescheid und Zahlung getrennt beobachten. Wohnkosten und Transferüberschneidungen prüfen.",
+        "datenstand": "Zum 22.02.2025 nur Programmziel erfasst. Historische Formel, Datenzugang und reale Zahlungen offen."
+      },
+      "annahme": null,
+      "freigabe": false
+    },
+    {
+      "id": "bsw-wohnen",
+      "programm": "bsw",
+      "thema": "wohnen",
+      "status": "offen",
+      "fundstellen": [
+        {
+          "seite": 28,
+          "suchbegriff": "Wohngeld"
+        }
+      ],
+      "zielgruppe": "Miethaushalte, besonders in Regionen mit für normale Einkommen schwer bezahlbarem Wohnraum",
+      "instrument": "Mieten begrenzen und preiswerten Bau unterstützen, statt Wohngeld zu erhöhen. In betroffenen Regionen Mieten einfrieren.",
+      "betrag": null,
+      "einheit": null,
+      "zeitraum": "Mietenstopp bis Ende des Jahrzehnts. Kein Zeitraum für das Wohngeld.",
+      "finanzierung": "Öffentliche Investitionen in Wohnungsbau angestrebt. Finanzierung in der Passage offen.",
+      "grenze": "Die Priorisierung anderer Instrumente ist keine präzise Regel zur künftigen Wohngeldanpassung. Regionales Kriterium offen.",
+      "wechselwirkung": "Kosten der Sanierungen sollen Vermieter tragen. Kein Wohngeldbetrag aus dem Mietenziel ableitbar.",
+      "zustaendigkeit": "Zusätzlich bundesweiten Rahmen für Mietbegrenzung prüfen. Bundesrechtlicher Rahmen für Wohngeld, Durchführung nach Landesrecht.",
+      "p08": {
+        "pfad": "S2",
+        "beschluss": "Eine Änderung der Formel oder des Verwaltungswegs braucht einen eigenen Nachweis. Beschluss und Geltung offen.",
+        "vollzug": "Zugang, Anspruch, Bescheid und Zahlung getrennt beobachten. Wohnkosten und Transferüberschneidungen prüfen.",
+        "datenstand": "Zum 22.02.2025 nur Programmziel erfasst. Historische Formel, Datenzugang und reale Zahlungen offen."
+      },
+      "annahme": null,
+      "freigabe": false
+    },
+    {
+      "id": "union-wohnen",
+      "programm": "union",
+      "thema": "wohnen",
+      "status": "offen",
+      "fundstellen": [
+        {
+          "seite": 10,
+          "suchbegriff": "Wohngeld"
+        },
+        {
+          "seite": 73,
+          "suchbegriff": "Wohngeld"
+        }
+      ],
+      "zielgruppe": "Wohngeldhaushalte und Haushalte auf angespannten Wohnungsmärkten",
+      "instrument": "Regelmäßige Anpassung des Wohngelds und Förderung des sozialen Wohnungsbaus.",
+      "betrag": null,
+      "einheit": null,
+      "zeitraum": "Wiederkehrend, ohne Takt oder Enddatum.",
+      "finanzierung": "Förderung für sozialen Wohnungsbau, keine konkrete Finanzierung der Anpassungen im Beleg.",
+      "grenze": "Kein Index und keine Abgrenzung zur bereits vorgesehenen Fortschreibung. Differenz zum Basispfad offen.",
+      "wechselwirkung": "Entwicklung der Mieten und Förderung des Angebots beeinflussen die Belastung.",
+      "zustaendigkeit": "Zuständige Stellen je Land ermitteln. Bundesrechtlicher Rahmen für Wohngeld, Durchführung nach Landesrecht.",
+      "p08": {
+        "pfad": "S2",
+        "beschluss": "Eine Änderung der Formel oder des Verwaltungswegs braucht einen eigenen Nachweis. Beschluss und Geltung offen.",
+        "vollzug": "Zugang, Anspruch, Bescheid und Zahlung getrennt beobachten. Wohnkosten und Transferüberschneidungen prüfen.",
+        "datenstand": "Zum 22.02.2025 nur Programmziel erfasst. Historische Formel, Datenzugang und reale Zahlungen offen."
+      },
+      "annahme": null,
+      "freigabe": false
+    },
+    {
+      "id": "fdp-wohnen",
+      "programm": "fdp",
+      "thema": "wohnen",
+      "status": "auslegungsbedürftig",
+      "fundstellen": [
+        {
+          "seite": 20,
+          "suchbegriff": "Wohngeld"
+        },
+        {
+          "seite": 44,
+          "suchbegriff": "Wohngeld"
+        }
+      ],
+      "zielgruppe": "Haushalte mit niedrigen Erwerbseinkommen, insbesondere bei Überschneidung von Leistungen",
+      "instrument": "Hinzuverdienstregeln ändern. Steuerfinanzierte Leistungen einschließlich Bürgergeld und Wohngeld zu einer Leistung bei einer Stelle bündeln.",
+      "betrag": null,
+      "einheit": null,
+      "zeitraum": "Kein Termin für die Zusammenführung.",
+      "finanzierung": "Steuerfinanzierte Leistungen als Ausgangspunkt. Mehrkosten und Verwaltungsaufwand offen.",
+      "grenze": "Leistungsformel und Übergang in die neue Verwaltung fehlen. Kein zweiter paralleler Wohngeldbezug unterstellt.",
+      "wechselwirkung": "Auslaufen der Mietpreisbremse und Erwerbsanreize sind eigene Wirkungswege.",
+      "zustaendigkeit": "Zuständigkeit der künftigen Stelle nicht festgelegt. Bundesrechtlicher Rahmen für Wohngeld, Durchführung nach Landesrecht.",
+      "p08": {
+        "pfad": "S2",
+        "beschluss": "Eine Änderung der Formel oder des Verwaltungswegs braucht einen eigenen Nachweis. Beschluss und Geltung offen.",
+        "vollzug": "Zugang, Anspruch, Bescheid und Zahlung getrennt beobachten. Wohnkosten und Transferüberschneidungen prüfen.",
+        "datenstand": "Zum 22.02.2025 nur Programmziel erfasst. Historische Formel, Datenzugang und reale Zahlungen offen."
+      },
+      "annahme": null,
+      "freigabe": false
+    },
+    {
+      "id": "gruene-wohnen",
+      "programm": "gruene",
+      "thema": "wohnen",
+      "status": "offen",
+      "fundstellen": [
+        {
+          "seite": 44,
+          "suchbegriff": "Klimakomponente"
+        },
+        {
+          "seite": 69,
+          "suchbegriff": "Mietpreisbremse"
+        }
+      ],
+      "zielgruppe": "Wohngeldhaushalte und Mieter bei energetischen Veränderungen",
+      "instrument": "Klimakomponente des Wohngeldes verstärken. Mietpreisbremse ergänzend verlängern und ausweiten.",
+      "betrag": null,
+      "einheit": null,
+      "zeitraum": "Keine Datierung der Wohngeldänderung.",
+      "finanzierung": "Keine konkrete Gegenfinanzierung der Komponente im Beleg.",
+      "grenze": "Kein neuer Wert für die Komponente und keine Zielgröße für die Erhöhung.",
+      "wechselwirkung": "Warmmieten nach Sanierungen, Mieterschutz und Wohngeld getrennt bilanzieren.",
+      "zustaendigkeit": "Leistungsparameter und mietrechtliche Regelungen getrennt prüfen. Bundesrechtlicher Rahmen für Wohngeld, Durchführung nach Landesrecht.",
+      "p08": {
+        "pfad": "S2",
+        "beschluss": "Eine Änderung der Formel oder des Verwaltungswegs braucht einen eigenen Nachweis. Beschluss und Geltung offen.",
+        "vollzug": "Zugang, Anspruch, Bescheid und Zahlung getrennt beobachten. Wohnkosten und Transferüberschneidungen prüfen.",
+        "datenstand": "Zum 22.02.2025 nur Programmziel erfasst. Historische Formel, Datenzugang und reale Zahlungen offen."
+      },
+      "annahme": null,
+      "freigabe": false
+    },
+    {
+      "id": "linke-wohnen",
+      "programm": "linke",
+      "thema": "wohnen",
+      "status": "bestimmt",
+      "fundstellen": [
+        {
+          "seite": 8,
+          "suchbegriff": "Wohngeld"
+        },
+        {
+          "seite": 8,
+          "suchbegriff": "drei Monate"
+        }
+      ],
+      "zielgruppe": "Personen mit Wohngeldantrag",
+      "instrument": "Anträge vereinfachen und spätestens drei Monate nach Antragstellung entscheiden. Die konkrete Teilregel ist die Frist.",
+      "betrag": null,
+      "einheit": null,
+      "zeitraum": "Höchstens drei Monate ab Antrag. Kein Einführungsdatum.",
+      "finanzierung": "Bearbeitungskapazität und Deckung des zusätzlichen Aufwands offen.",
+      "grenze": "Zeitgrenze bestimmt. Welche Kriterien entfallen, Folgen bei Überschreitung und Zahlungsbeginn offen.",
+      "wechselwirkung": "Mietendeckel und gemeinnütziger Bau sollen den Bedarf mindern. Schnellere Bescheide können den Bezug verändern.",
+      "zustaendigkeit": "Wohngeldbehörden und Verwaltungsverfahren der Länder prüfen. Bundesrechtlicher Rahmen für Wohngeld, Durchführung nach Landesrecht.",
+      "p08": {
+        "pfad": "S2",
+        "beschluss": "Eine Änderung der Formel oder des Verwaltungswegs braucht einen eigenen Nachweis. Beschluss und Geltung offen.",
+        "vollzug": "Zugang, Anspruch, Bescheid und Zahlung getrennt beobachten. Wohnkosten und Transferüberschneidungen prüfen.",
+        "datenstand": "Zum 22.02.2025 nur Programmziel erfasst. Historische Formel, Datenzugang und reale Zahlungen offen."
+      },
+      "annahme": null,
+      "freigabe": false,
+      "teilregel": {
+        "status": "bestimmt",
+        "gegenstand": "Bescheidfrist in Monaten ab Antragstellung.",
+        "seite": 8,
+        "monate": 3
+      }
+    },
+    {
+      "id": "spd-wohnen",
+      "programm": "spd",
+      "thema": "wohnen",
+      "status": "verfahrensziel",
+      "fundstellen": [
+        {
+          "seite": 21,
+          "suchbegriff": "Wohngeldgesetz"
+        },
+        {
+          "seite": 27,
+          "suchbegriff": "Wohngeld"
+        }
+      ],
+      "zielgruppe": "Haushalte mit geringem Erwerbseinkommen und Kindern, besonders Alleinerziehende",
+      "instrument": "Zugang zu Kindergeld, Kinderzuschlag und Wohngeld über eine gemeinsame Stelle vereinfachen. Automatische Beantragung und Auszahlung soweit möglich. Ergänzendes Bürgergeld vermeiden.",
+      "betrag": null,
+      "einheit": null,
+      "zeitraum": "Nächster Schritt ohne festgelegten Termin.",
+      "finanzierung": "Keine konkrete Gegenfinanzierung der Umstellung im Beleg.",
+      "grenze": "Die automatische Wohngeldanpassung auf S. 21 wird als bisherige Änderung beschrieben. Keine neue Leistungsformel ableiten.",
+      "wechselwirkung": "Mehr tatsächliche Inanspruchnahme und geänderter Anspruch sind verschiedene Kanäle.",
+      "zustaendigkeit": "Zentrale Ansprechstelle gefordert, Trägerschaft und Datenaustausch klären. Bundesrechtlicher Rahmen für Wohngeld, Durchführung nach Landesrecht.",
+      "p08": {
+        "pfad": "S2",
+        "beschluss": "Eine Änderung der Formel oder des Verwaltungswegs braucht einen eigenen Nachweis. Beschluss und Geltung offen.",
+        "vollzug": "Zugang, Anspruch, Bescheid und Zahlung getrennt beobachten. Wohnkosten und Transferüberschneidungen prüfen.",
+        "datenstand": "Zum 22.02.2025 nur Programmziel erfasst. Historische Formel, Datenzugang und reale Zahlungen offen."
+      },
+      "annahme": null,
+      "freigabe": false
+    }
+  ]
+}
