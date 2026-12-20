@@ -1,0 +1,40 @@
+{
+  "fassung": 1,
+  "art": "synthetischer Handsollwert",
+  "L1": {
+    "einheit": "Cent je Verdienstmonat",
+    "monat": "2027-01",
+    "basis": {"cent_pro_stunde": 1350, "bezahlte_minuten": 6000, "brutto_cent": 135000},
+    "varianten": [
+      {"id": "gleich", "cent_pro_stunde": 1500, "bezahlte_minuten": 6000, "brutto_cent": 150000, "differenz_cent": 15000},
+      {"id": "kuerzer", "cent_pro_stunde": 1500, "bezahlte_minuten": 5700, "brutto_cent": 142500, "differenz_cent": 7500},
+      {"id": "schwelle", "cent_pro_stunde": 1500, "bezahlte_minuten": 5400, "brutto_cent": 135000, "differenz_cent": 0},
+      {"id": "unterhalb", "cent_pro_stunde": 1500, "bezahlte_minuten": 5100, "brutto_cent": 127500, "differenz_cent": -7500},
+      {"id": "kombiniert", "cent_pro_stunde": 1500, "bezahlte_minuten": 6600, "brutto_cent": 165000, "differenz_cent": 30000,
+       "anteile_cent": {"satz": 15000, "zeit": 13500, "zusammenspiel": 1500}}
+    ],
+    "eigener_fall": {
+      "bezahlte_minuten": 5840, "basis_cent_pro_stunde": 1350, "reform_cent_pro_stunde": 1500,
+      "basis_cent": 131400, "reform_cent": 146000, "differenz_cent": 14600
+    }
+  },
+  "K1": {
+    "einheit": "Minuten je Kind und Woche",
+    "montag": "2026-07-06",
+    "bedarf_mo_fr": [[480, 900]],
+    "bedarf_sa_so": [],
+    "bedarf_minuten": 2100,
+    "wege_in_bedarf": true,
+    "varianten": [
+      {"id": "basis", "mo_fr": [[480, 780]], "offen": 1500, "passend": 1500, "luecke": 600, "differenz": 0},
+      {"id": "frueher", "mo_fr": [[420, 840]], "offen": 2100, "passend": 1800, "luecke": 300, "differenz": -300},
+      {"id": "laenger", "mo_fr": [[480, 900]], "offen": 2100, "passend": 2100, "luecke": 0, "differenz": -600},
+      {"id": "schliessung", "mo_fr": [[480, 900]], "mittwoch_stattdessen": [], "offen": 1680, "passend": 1680, "luecke": 420, "differenz": -180},
+      {"id": "ersatz", "mo_fr": [[420, 840]], "mittwoch_stattdessen": [[555, 765], [735, 870]], "offen": 1995, "passend": 1755, "luecke": 345, "differenz": -255},
+      {"id": "fehlend", "mo_fr": [[420, 840]], "mittwoch_stattdessen": null, "offen": null, "passend": null, "luecke": null, "differenz": null,
+       "luecke_grenzen": [240, 660], "differenz_grenzen": [-360, 60]}
+    ],
+    "doppelhilfe": {"kinder": 2, "helfende_personen": 1, "montag_je_kind": [[780, 900]], "kindminuten": 240, "personenminuten": 120},
+    "kapazitaet": {"zusagen": 20, "besetzbar": 12, "abgang_nachbarort": 4, "netto_plaetze": 8, "ohne_neuen_platz": 8, "zusatzluecke_dritte": 1200}
+  }
+}
