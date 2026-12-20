@@ -1,0 +1,25 @@
+{
+  "fassung": "DP.1",
+  "stand": "2026-12-20",
+  "gegenstand": "Implementierung",
+  "pilotwochen": [14, 15],
+  "externe_prueftage_geplant": 8,
+  "geleistete_prueftage": null,
+  "kandidat": "7ff7ac7e5c1d18ec93013d765853d545861a33e9",
+  "bestand_sha256": "dd82e51fc94a4e816388f20adb54cfdd0ccdc346fcc2135523566b255d61f448",
+  "uebergabe": null,
+  "pruefende": [],
+  "protokoll": [],
+  "votum": null,
+  "freigabe": false,
+  "tage": [
+    {"tag": 1, "teil": "D2", "ziel": "Unabhängigkeit, Bestand, frische Umgebung und Wiederholung", "nachweis": "Versionsabgleich, Befehle, Laufzeiten, Differenz der Dateien"},
+    {"tag": 2, "teil": "L1", "ziel": "Brutto, Stunden, Ausfall und Ausgangsgruppe", "nachweis": "Eigene Handwerte, Fehler je Zustand und Abgleich mit B1 und B4"},
+    {"tag": 3, "teil": "K1", "ziel": "Öffnung, Ersatz, Hilfezeit und Dritte", "nachweis": "Unabhängiger Wochenplan mit Minutenschnitten und Gegenfall"},
+    {"tag": 4, "teil": "B2", "ziel": "Rechtsstand, Rundung und gesperrte Prüfgruppen", "nachweis": "Nachrechnung anhand der Normen und Vergleich mit Roh- und Centwerten"},
+    {"tag": 5, "teil": "C1", "ziel": "24 Haushalte, Gegenkonten und Finanzierung", "nachweis": "Zwei Einzelkontenblätter, Jahresabgleich und doppelte Buchung"},
+    {"tag": 6, "teil": "B3", "ziel": "Soziale Evidenz und Grenzen der Übertragung", "nachweis": "Zwei Quellenabgleiche mit Gegenbefund und ausgeschlossenen Zielgrößen"},
+    {"tag": 7, "teil": "C2", "ziel": "Zuschreibung, Mehrdeutigkeit und Vergleichssperren", "nachweis": "Verdeckter Gegenfall, Belegkette und absichtlich ungültige Vergleiche"},
+    {"tag": 8, "teil": "C3", "ziel": "Anzeige, D1-Korrekturen, Nachprüfungen und Schlussvotum", "nachweis": "Befundliste, Druck- und CSV-Abgleich, getrennte Voten für alle acht Teile"}
+  ]
+}

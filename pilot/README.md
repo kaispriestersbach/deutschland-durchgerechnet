@@ -18,6 +18,9 @@ Die [Entscheidung über den Pilotversuch](../forschung/p12/README.md) steht aus.
 | [C2 · Prüfung der Programme](c2/README.md) | Textbefund und mögliche Auslegung für 21 Felder mit gleichem Prüfverfahren | Getrennte menschliche Bewertungen und gegebenenfalls Klärung |
 | [C3 · Interaktiver Vergleich](c3/README.md) | Zwei fiktive Pakete für dieselbe Familie, 20 vorberechnete Einstellungen, Druck und CSV | Verständlichkeit und Bedienung durch Testpersonen |
 | [C4 · Varianten und Vergleichsgrenzen](c4/README.md) | 80 Paare je Außenlage, Gegenrechnungen, unzulässige Kombinationen und exportierbare Prüfung | Unabhängige Wiederholung und empirische Unsicherheit |
+| [D1 · Verständlichkeit](d1/README.md) | Moderation, sieben Aufgaben und Auswertung je Frage | Zwei Runden mit je fünf Menschen, ggf. Wiederholung |
+| [D2 · Reproduktion](d2/README.md) | [Protokoll der technischen Wiederholung](reproduktionsbericht.md), Gegenproben und portables ZIP | D1-Korrekturen und abschließende Prüfung |
+| [D-P · Fachprüfung](dp/README.md) | Auftrag für acht Prüftage und gesondertes Votenprotokoll | Unabhängige Besetzung, Prüfung und Votum |
 
 **Direkt ausprobieren.** [Lohn und Kita im Vergleich](c3/vergleich.html) herunterladen und lokal öffnen. Wähle für Kita A einen geschlossenen Mittwoch. Wie viele zusätzliche Stunden müsste die Verwandte gegenüber der bisherigen Betreuung übernehmen? Die Ansicht enthält die Antwort und den genauen Rechenweg.
 

@@ -59,6 +59,7 @@ class Vergleich(unittest.TestCase):
         self.assertEqual(status, {"berechnet", "unter Annahmen", "geschätzt", "beobachtet", "offen"})
         for k in self.daten["kennzahlen"]:
             self.assertTrue(k["url"].startswith(REPO))
+            self.assertRegex(k["url"], r"\.md\?plain=1#L\d+-L\d+$")
             self.assertEqual(k["einheit"], "€/Monat" if k["id"].endswith("_cent") else "h/Woche")
             self.assertTrue(all(k[x].strip() for x in ("massnahme", "formel", "quelle")))
 

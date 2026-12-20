@@ -45,9 +45,9 @@ def _kennzahlen():
     satz = "Beide Pakete setzen 15 € statt 13,50 € je Stunde an. Die bezahlten Stunden sind frei gewählt."
     kita = "Die Kita bietet in A 7–14 Uhr und in B 8–15 Uhr an. Bei Schließung entfällt der Mittwoch ohne Ersatz."
     hilfeplan = "Zusätzliche Modellannahme für beide Pakete. Die Verwandte hilft in jeder Lücke, bei Schließung mittwochs von 8 bis 15 Uhr."
-    lohn = ("Konzept · Modelljob und Mehrstunden", "konzept/Konzept.md#L94-L135")
-    zeiten = ("Konzept · Öffnung und Bedarf", "konzept/Konzept.md#L118-L134")
-    pflege = ("Konzept · Hilfe der Verwandten", "konzept/Konzept.md#L120-L129")
+    lohn = ("Konzept · Modelljob und Mehrstunden", "konzept/Konzept.md?plain=1#L94-L135")
+    zeiten = ("Konzept · Öffnung und Bedarf", "konzept/Konzept.md?plain=1#L118-L134")
+    pflege = ("Konzept · Hilfe der Verwandten", "konzept/Konzept.md?plain=1#L120-L129")
     felder = [
         ("brutto_cent", "Monatsbrutto", "Stundensatz × bezahlte Monatsstunden.", satz, lohn),
         ("differenz_cent", "Bruttoänderung", "Monatsbrutto minus 1.350 € der Basis.", satz, lohn),
@@ -68,19 +68,19 @@ def _luecken():
     felder = [
         ("netto", "Nettoeinkommen", "Abzüge und Transfers im Zielmonat sind ungeklärt.",
          "Haushaltsangaben und Regeln für Januar 2027 gemeinsam prüfen.",
-         "B2 · Fehlende Regeln", "pilot/b2/README.md#L38-L43"),
+         "B2 · Fehlende Regeln", "pilot/b2/README.md?plain=1#L38-L43"),
         ("freizeit", "Freie Zeit der Mutter", "Die Verwandte hat die bisherige Lücke abgedeckt.",
          "Tagebücher beider Personen getrennt vergleichen.",
-         "P07 · Zeit je Person", "forschung/p07/README.md#L7-L16"),
+         "P07 · Zeit je Person", "forschung/p07/README.md?plain=1#L7-L16"),
         ("arbeitsdruck", "Arbeitsdruck", "Bezahlte Stunden sagen wenig über die Intensität der Arbeit.",
          "Zeitdruck und Unterbrechungen am Arbeitsplatz vor und nach der Änderung erheben.",
-         "B3 · Arbeitsdruck", "pilot/b3/README.md#L15-L18"),
+         "B3 · Arbeitsdruck", "pilot/b3/README.md?plain=1#L15-L18"),
         ("befinden", "Befinden der Mutter", "Es fehlt ihre eigene Einschätzung der Belastung und Lebenszufriedenheit.",
          "Die Mutter zu beiden Themen getrennt befragen und ähnliche Familien vergleichen.",
-         "B3 · Elternbefragung", "pilot/b3/README.md#L26-L31"),
+         "B3 · Elternbefragung", "pilot/b3/README.md?plain=1#L26-L31"),
         ("kindeswohl", "Kindeswohl", "Öffnungszeiten belegen weder Teilnahme noch Betreuungsqualität.",
          "Anwesenheit und Qualität erfassen und das Wohlbefinden des Kindes altersgerecht prüfen.",
-         "B3 · Entwicklung des Kindes", "pilot/b3/README.md#L29-L31"),
+         "B3 · Entwicklung des Kindes", "pilot/b3/README.md?plain=1#L29-L31"),
     ]
     return [{"id": key, "titel": titel, "status": "offen", "wert": None, "grund": grund,
              "naechster_schritt": schritt, "quelle": quelle, "url": REPO + pfad}
@@ -128,6 +128,6 @@ def bericht():
         "unsicherheit": "Stunden, verfügbare Plätze und private Hilfe sind Annahmen. Die Varianten haben keine zugeordneten Wahrscheinlichkeiten. Eine Hochrechnung auf Deutschland ist ausgeschlossen.",
         "studienstand": karten["stand"],
     }
-    return {"fassung": "C3.1", "kontext": kontext, "basis": zeile("Basis", 100, False),
+    return {"fassung": "C3.2", "kontext": kontext, "basis": zeile("Basis", 100, False),
             "varianten": [zeile(*x) for x in product(("A", "B"), STUNDEN, (False, True))],
             "kennzahlen": _kennzahlen(), "luecken": _luecken(), "studien": _studien(karten)}
