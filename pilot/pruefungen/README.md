@@ -9,6 +9,10 @@ Ergänzung vom 20. Dezember 2026 zum [Entwicklungsfall 2015](../f1/README.md), d
 | [2022 · Wie viele Menschen fehlen am nächsten Stichtag?](#bestände-und-wechsel) | Gemeldete Personen und Jobs getrennt nach Bereich und Quartal | Verknüpfte Eintritte, Austritte und Ziele |
 | [Messung · Welche Gruppen werden erreicht?](messvergleich/README.md) | Zusammenhang von Teilnahme, Befragungssprache und Erhebungsform mit der Zusammensetzung und den ausgewiesenen Ergebnissen | Geprüfte Vergleichbarkeit und begründete Mindestfallzahlen je Aussage |
 
+## Wann kann sich das Verhalten erstmals ändern?
+
+Der [Abgleich der Ankündigungen](vorlauf/README.md) ergänzt die Tabellen. Er zeigt, welche früheren Lohnmonate bei einer Vorwegnahme benötigt würden. Bei der Betreuung scheidet ein Vergleichsgebiet bereits durch eine Ankündigung vor Ende des jeweiligen Prüfzeitraums aus.
+
 ## Bestände und Wechsel
 
 Für [#43](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/43) vergleichen wir getrennt Ende Juni mit Ende September und Ende September mit Ende Dezember. Dazwischen lag 2022 jeweils ein Schritt des Mindestlohns. Im Oktober änderte sich auch die Grenze des Minijobs. Ein Jahresabstand allein würde beide Ereignisse verdecken.
