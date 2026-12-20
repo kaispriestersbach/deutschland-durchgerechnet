@@ -12,7 +12,7 @@ if not __package__:
 
 from pilot.f5 import h2
 
-BESTAND = "770982672407a0a93d0ed3b06fb2be659b7a1e3cf1b5ff3c3d851df7eb4ef8fb"
+BESTAND = "5e51c1c14c69aa1836979dd2de24032fff00622efd893b9f9318ae04581107ff"
 BEREICHE = {
     "F1": ("Mindestlohn 2015", "Entwicklungsfall und Q25-Rohdifferenzen",
            "Alle Jobs, Abgänge, früheste Ankündigung und Ausgangsgruppen historisch prüfen."),
@@ -131,7 +131,7 @@ def bericht():
     dp = quelle("pilot/dp/auftrag.json")
     fordere(p12["pilotfreigabe"] is dp["freigabe"] is False and
             p12["externes_votum"] is dp["votum"] is None, "Grundlagen neu prüfen")
-    return {"fassung": "F5.1", "stand": "2026-12-20", "quellstand": d["quellstand"],
+    return {"fassung": "F5.2", "nachtrag": d["nachtrag"], "stand": "2026-12-20", "quellstand": d["quellstand"],
             "bestand_sha256": BESTAND, "dateien": len(d["sha256_dateien"]),
             "historie": wiederholen(d),
             "matrix": {k: {"aussage": ziel, "intern": umfang, "nacharbeit": offen,

@@ -33,6 +33,11 @@ Die [Entscheidung über den Pilotversuch](../forschung/p12/README.md) steht aus.
 | [F4 · Programmfelder](f4/README.md) | [Lokale Quellenansicht](programmvergleich/README.md) für sieben Programme und drei Fragen | Unabhängige Auslegung und tatsächliche Umsetzung |
 | [F5 · Externe Replikation](f5/README.md) | Übergabe, Quellenkorrektur und künftiger Vorhersagetest | Prüfteam, Prognosedaten und Freigabe |
 | [G1 · Bevölkerung](g1/README.md) | Kohortenbilanz bis 2035 und 2045 mit Wanderungsvarianten | Empirische Basis und Validierung |
+| [G2 · Lebensverläufe](g2/README.md) | Beiträge, Renten und Pflegezeit im Modell | Empirische Übergänge und unabhängige Abnahme |
+| [G3 · Soziale Folgen](g3/README.md) | [Zeitbudget für einen Montag](zeit/README.md), Teilhabe und subjektives Wohlbefinden | Unabhängige Beurteilung der Übertragbarkeit |
+| [G4 · Energie und Mobilität](g4/README.md) | Kosten, erreichbare Ziele und Umbau über die Zeit | Freigabe einer wirtschaftlichen Kopplung |
+
+**Wer hat eine Stunde mehr?** Im [Tagebuch](zeit/README.md) übernehmen Großmutter, Mutter oder Kita die Betreuung. Die [Altersangabe der GEDA-Referenz](e1/README.md) wurde in E1.2 korrigiert.
 
 **Direkt ausprobieren.** [Lohn und Kita im Vergleich](c3/vergleich.html) herunterladen und lokal öffnen. Wähle für Kita A einen geschlossenen Mittwoch. Wie viele zusätzliche Stunden müsste die Verwandte gegenüber der bisherigen Betreuung übernehmen? Die Ansicht enthält die Antwort und den genauen Rechenweg.
 

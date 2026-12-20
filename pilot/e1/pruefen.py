@@ -19,8 +19,8 @@ from pilot.b4.faelle import haushalte
 STAND = {
     "forschung/p03/katalog.json": "ec605bbd562165f5a98fe83641aac128bc42e2e27971e99133004cbc2d9cb13a",
     "pilot/a3/felder.json": "bba4cf47eb297e55773d26f684e2a0cc693a56f2ed4b2c7798665df9645a516a",
-    "pilot/e1/protokoll.json": "f977d5f5df39f0657fdea7d0615d0ac689c9cf5a24bee8ae7b7412fe233310d9",
-    "pilot/e1/referenzen.json": "b1efe6993a0f784636fc5636e1ee45147ded5279d8a614d4be2ef42aabc947ba",
+    "pilot/e1/protokoll.json": "49485d67d820c13d95c19c44eb83007339252a2e4f5bc37c86dcc9b0c394a90d",
+    "pilot/e1/referenzen.json": "2c4727d24c586470d20401feb40e5588337f34051f120dc403a03681747efc85",
     "pilot/e1/ausgabe.py": "4b0c38ff3c789f0c340f50314b7aa837d5cab8de94fda063b69f1736ad610b8a",
 }
 
