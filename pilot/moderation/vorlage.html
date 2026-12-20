@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>D1 – Moderation und Fragensummen</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f4ef;color:#162f38;font:1rem/1.48 system-ui,sans-serif}
+main,header>div{max-width:65rem;margin:auto;padding:1.2rem}
+header{background:#12333d;color:white;border-bottom:5px solid #d09b4a}
+header>div,.reihe{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.65rem}
+header span:first-child{font-family:Georgia,serif;font-size:1.35rem}
+h1{font:normal clamp(2.1rem,5vw,3rem)/1.15 Georgia,serif;letter-spacing:-.03em;margin:1.3rem 0 .6rem}
+h2,h3,p{margin:0 0 .6rem}h2{font-size:1.22rem}h3{font-size:1.1rem}p{max-width:75ch}
+.intro{color:#40565e;margin-bottom:1.5rem}
+section,article,.blatt{background:white;border:1px solid #c9d4d1;border-radius:12px;padding:1.2rem;margin:1rem 0}
+summary{cursor:pointer;font-weight:650}
+details[open] summary{margin-bottom:.75rem}
+label{cursor:pointer}
+input,select,button{font:inherit;color:inherit;background:#fff;border:1px solid #697e82;border-radius:.34rem;max-width:100%;padding:.4rem .55rem;min-height:44px}
+input[type=checkbox]{min-height:0;width:1.2rem;height:1.2rem;accent-color:#006757;margin:.22rem .5rem 0 0;flex-shrink:0}
+label:has(input[type=checkbox]){display:flex;align-items:flex-start;padding:.33rem 0}
+:focus-visible{outline:3px solid #90460c;outline-offset:3px}
+#stand{color:#07493d;font-weight:700}
+progress{width:100%;accent-color:#006757;height:1rem}
+.nummer{color:#006556;padding-right:.6rem;font-variant-numeric:tabular-nums}
+.zaehler{font-weight:600;background:#eff2f0;padding:.24rem .7rem;border-radius:1rem;color:#354c53}
+.fertig{background:#d7efe5;color:#005143}
+.gruppe{display:grid;grid-template-columns:repeat(4,1fr);gap:.65rem;margin:.75rem 0}
+.gruppe label{font-size:.95rem;font-weight:500;display:flex;flex-direction:column;justify-content:space-between}
+.gruppe select{display:block;width:100%;margin-top:.34rem;font-size:1.06rem;font-weight:650}
+fieldset{border:0;background:#fcf4e3;border-radius:.5rem;padding:.65rem 1rem;margin:1rem 0}
+legend{font-weight:650}
+.korrektur{font-size:.92rem;color:#40565e}
+.hinweis{margin-top:.4rem;font-weight:600;color:#82410e}
+button{color:white;background:#006556;font-weight:650;padding:.75rem 1rem;border:none;cursor:pointer}
+button:hover{background:#003e37}
+button:disabled{background:#dce4e1;color:#394e54;cursor:default}
+footer{padding:1rem 0 2rem;color:#40565e}
+@media(max-width:680px){main{padding:.75rem}section,article,.blatt{padding:.9rem}.gruppe{grid-template-columns:repeat(2,1fr)}}
+@media print{body{background:white}header{color:#12333d;background:white}article,section{break-inside:avoid}button,progress{display:none}}
+</style>
+</head>
+<body>
+<header><div><span>Deutschland durchgerechnet</span><span id="fassung"></span></div></header>
+<main>
+<h1>Fragensummen erfassen</h1>
+<p class="intro">Nur für die Moderation. Übertrage nach fünf abgeschlossenen Teilnahmen die gemeinsame Strichliste. Es gibt keine Felder für Namen oder einzelne Antworten.</p>
+<noscript>Für die Eingabe wird JavaScript benötigt. Alternativ die JSON-Vorlage aus D1 verwenden.</noscript>
+<details class="blatt"><summary>Wie werden die Antworten gezählt?</summary>
+<p>Richtig zählt nur ohne fachliche Hilfe. Bedienhilfen und wortgleiche Wiederholungen sind erlaubt. Eine erst nach einem fachlichen Hinweis richtige Antwort zählt unter „Mit Hilfe“. Auch ausgelassene Antworten zählen mit. Abgebrochene Teilnahmen gehören nicht in die Summen.</p>
+<p>Bei falschen Antworten jede beobachtete Fehlerart einmal markieren. Unter vier richtigen Antworten ist Nacharbeit erforderlich. Eine weitere Prüfung bleibt auch bei fünf richtigen Antworten möglich.</p>
+</details>
+<form autocomplete="off" id="eingabe">
+<section aria-labelledby="runde">
+<div class="reihe"><h2 id="runde"></h2><output id="stand" for="monat"></output></div>
+<progress id="fortschritt" value="0" max="7" aria-label="Vollständig erfasste Fragen"></progress>
+<label for="monat">Monat der Runde</label> <input type="month" id="monat" placeholder="JJJJ-MM" required>
+<div id="voraussetzung"></div>
+</section>
+<div id="fragen"></div>
+<section aria-labelledby="pruefung">
+<h2 id="pruefung">Summen gemeinsam prüfen</h2>
+<label><input id="neu" type="checkbox">Alle fünf Personen haben erstmals an dieser Testserie teilgenommen.</label>
+<label><input id="betreuung" type="checkbox">Mindestens eine Person trägt regelmäßig Betreuungsverantwortung.</label>
+<label><input id="geprueft" type="checkbox">Eine zweite Person hat die eingetragenen Summen mit mir geprüft.</label>
+<p id="rest" class="hinweis" role="status"></p>
+<button type="button" disabled id="export">Rundensummen speichern</button>
+</section>
+</form>
+<footer>Die Seite arbeitet offline. Sie speichert Eingaben erst beim Export in eine JSON-Datei. Beim Neuladen können Einträge verloren gehen. Ablage und Downloadordner vorab klären. Der Export erteilt keine Freigabe.</footer>
+</main>
+<script>
+"use strict";
+const plan=__PLAN__;
+const titel={brutto:"Brutto und Zuwachs",zeit:"Zeitgewinn und betroffene Person",annahme:"Annahme zur Arbeitszeit",offen:"Null oder unbekannt",eltern_kind:"Eltern und Kind",spanne:"Spanne und Wahrscheinlichkeit",verfahren:"Zielbetrag und Verfahren"};
+const fehler={betrag:"Gesamtbetrag und Zuwachs verwechselt",netto:"Brutto als Auszahlung gelesen",doppelt:"Zeitgewinn doppelt angerechnet",dauer:"Dauer oder Einheit verwechselt",mehrarbeit:"Mehrarbeit als Wirkung ausgelegt",beobachtung:"Szenario für Beobachtung gehalten",null:"Fehlenden Wert als null gelesen",druck:"Arbeitsdruck aus Stunden abgeleitet",eltern:"Elternbefund auf Kind übertragen",entwicklung:"Entwicklung des Kindes vorhergesagt",grenzen:"Falsche Endpunkte",wahrscheinlichkeit:"Chance aus den Varianten abgeleitet",satz:"Stundensatz erfunden",vergleich:"Differenz als gesichert behandelt",sonstiges:"Andere Fehlinterpretation"};
+const kategorien={richtig:"Ohne Hilfe richtig",hilfe:"Mit Hilfe richtig",falsch:"Falsch",ausgelassen:"Ausgelassen"};
+const id=k=>document.getElementById(k);
+const fragen=Object.keys(plan.fragen);
+function element(tag,parent,text=""){
+ const el=document.createElement(tag);el.textContent=text;parent.append(el);return el
+}
+function auswahl(parent,text,werte,key){
+ const label=element("label",parent,text);
+ const select=element("select",label);select.id=key;
+ for(const [k,v] of werte)select.add(new Option(v,k));
+ return select
+}
+function haken(parent,text,key){
+ const label=element("label",parent,text),cb=document.createElement("input");
+ cb.type="checkbox";cb.id=key;label.prepend(cb);return cb
+}
+id("fassung").textContent=plan.stand+" · "+plan.material.oberflaeche;
+id("runde").textContent="Runde "+plan.nummer;
+if(plan.fruehestens)id("monat").min=plan.fruehestens;
+for(const key of plan.nacharbeit)haken(id("voraussetzung"),"Umsetzung geprüft – "+plan.fragen[key].korrektur,"um-"+key);
+const zeilen=fragen.map((k,i)=>{
+ const block=element("article",id("fragen")),kopf=element("div",block);
+ kopf.className="reihe";
+ const h=element("h3",kopf);h.id="frage-"+k;
+ block.setAttribute("aria-labelledby",h.id);
+ element("span",h,String(i+1).padStart(2,"0")).className="nummer";
+ h.append(titel[k]);
+ const summe=element("span",kopf);summe.className="zaehler";
+ const gruppe=element("div",block);gruppe.className="gruppe";
+ const werte=Object.entries(kategorien).map(([m,t])=>[m,auswahl(gruppe,t,Array.from({length:6},(_,n)=>[String(n),String(n)]),k+"-"+m)]);
+ const muster=element("fieldset",block);
+ element("legend",muster,"Beobachtete Fehlermuster");
+ const codes=[...plan.fragen[k].muster,"sonstiges"].map(c=>[c,haken(muster,fehler[c],k+"-"+c)]);
+ element("p",block,plan.fragen[k].korrektur).className="korrektur";
+ const aktion=auswahl(block,"Nacharbeit ",[["","Entscheidung offen"],["ja","Erforderlich"],["nein","Keine"]],k+"-nacharbeit");
+ const info=element("p",block);info.className="hinweis";
+ return {k,summe,werte,muster,codes,aktion,info}
+});
+function pruefen(){
+ const antworten={},offen=[];
+ for(const z of zeilen){
+  const a=Object.fromEntries(z.werte.map(([k,s])=>[k,Number(s.value)]));
+  const n=Object.values(a).reduce((x,y)=>x+y,0);
+  z.muster.hidden=a.falsch===0;
+  if(z.muster.hidden)for(const [,box] of z.codes)box.checked=false;
+  a.muster=z.codes.filter(([,cb])=>cb.checked).map(([c])=>c);
+  a.nacharbeit=z.aktion.value==="ja";
+  let grund="";
+  if(n!==plan.personen)grund=n>5?"Mehr als fünf Antworten. Bitte Summen abgleichen.":"";
+  else if(a.falsch>0 && (!a.muster.length||a.muster.length>a.falsch))grund="Mindestens ein Muster und höchstens eines je falscher Antwort auswählen.";
+  else if(a.richtig<plan.ziel&&!a.nacharbeit)grund="Unter vier richtigen Antworten ist Nacharbeit erforderlich.";
+  else if(!z.aktion.value)grund="Bitte über die Nacharbeit entscheiden.";
+  const ok=!grund&&n===plan.personen;
+  if(!ok)offen.push(z.k);
+  z.summe.textContent=ok?"Vollständig":n+" von 5 erfasst";
+  z.summe.classList.toggle("fertig",ok);
+  z.info.textContent=grund;z.info.hidden=!grund;
+  antworten[z.k]=a
+ }
+ const fertig=fragen.length-offen.length;
+ id("stand").textContent=fertig+" von "+fragen.length+" vollständig";
+ id("fortschritt").value=fertig;
+ const monat=id("monat").value;
+ const grund=!/^[0-9]{4}-(0[1-9]|1[0-2])$/.test(monat)||monat.startsWith("0000")||(plan.fruehestens&&monat<plan.fruehestens)||!id("monat").validity.valid?"Monat der Runde prüfen.":
+ plan.nacharbeit.some(k=>!id("um-"+k).checked)?"Umsetzung der Korrekturen prüfen.":
+ offen.length?"Noch offen – "+offen.map(k=>titel[k]).join(", "):
+ !id("neu").checked||!id("betreuung").checked||!id("geprueft").checked?"Bestätigungen für die Runde fehlen.":"";
+ id("rest").textContent=grund||"Alle Summen vollständig. Die fachliche Prüfung steht aus.";
+ id("export").disabled=Boolean(grund);
+ if(grund)return null;
+ return {bezug:plan,runde:{nummer:plan.nummer,material:plan.stand,monat,personen:plan.personen,betreuungsverantwortung_vertreten:true,neue_gruppe:true,summen_geprueft:true,umgesetzt:plan.nacharbeit,antworten}}
+}
+id("eingabe").addEventListener("input",e=>{
+ if(e.target!==id("geprueft"))id("geprueft").checked=false;
+ pruefen()
+});
+id("eingabe").addEventListener("submit",e=>e.preventDefault());
+id("export").addEventListener("click",()=>{
+ const daten=pruefen();if(!daten)return;
+ const link=document.createElement("a");
+ link.href=URL.createObjectURL(new Blob([JSON.stringify(daten,null,2)],{type:"application/json"}));
+ link.download="D1-Runde-"+plan.nummer+".json";link.click();
+ setTimeout(()=>URL.revokeObjectURL(link.href),1000)
+});
+pruefen();
+</script>
+</body>
+</html>
