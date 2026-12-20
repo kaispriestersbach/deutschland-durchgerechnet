@@ -1,0 +1,455 @@
+{
+  "fassung": 1,
+  "stand": "2026-12-20",
+  "informationsschluss": "2025-02-22",
+  "felder": {
+    "afd-arbeit": {
+      "code": "schweigen",
+      "finanzierung": "offen",
+      "freigabe": false,
+      "dissens": "ungeprüft",
+      "varianten": [
+        {
+          "art": "programmbefund",
+          "beschreibung": "Keine allgemeine Höhe ermittelt. Die Werkstattpassage hat eine eigene Zielgruppe.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        },
+        {
+          "art": "prüfannahme",
+          "beschreibung": "Werkstattregel gesondert untersuchen. Ohne eigenen Rechts- und Finanzierungspfad auch dort keine Anwendung.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        }
+      ]
+    },
+    "bsw-arbeit": {
+      "code": "auslegungsbedürftig",
+      "finanzierung": "offen",
+      "freigabe": false,
+      "dissens": "ungeprüft",
+      "varianten": [
+        {
+          "art": "programmbefund",
+          "beschreibung": "Zielwert unverzüglich. Die spätere Orientierung am Median ist davon getrennt.",
+          "cent_pro_stunde": 1500,
+          "teilwerte": {}
+        },
+        {
+          "art": "prüfannahme",
+          "beschreibung": "Ersten vollen Geltungsmonat erst nach gesondert dokumentiertem Beschluss einsetzen. Für die spätere Fortschreibung Bindung und Datenreihe klären.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        }
+      ]
+    },
+    "union-arbeit": {
+      "code": "verfahrensziel",
+      "finanzierung": "offen",
+      "freigabe": false,
+      "dissens": "ungeprüft",
+      "varianten": [
+        {
+          "art": "programmbefund",
+          "beschreibung": "Die Institution bleibt erhalten. Die unabhängige Kommission soll sich einigen.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        },
+        {
+          "art": "prüfannahme",
+          "beschreibung": "Eine externe Fortschreibung ausschließlich als gemeinsamen Vergleichspfad führen. Es gibt keinen zugeschriebenen Satz und keine Zusage unveränderter Höhe.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        }
+      ]
+    },
+    "fdp-arbeit": {
+      "code": "verfahrensziel",
+      "finanzierung": "offen",
+      "freigabe": false,
+      "dissens": "ungeprüft",
+      "varianten": [
+        {
+          "art": "programmbefund",
+          "beschreibung": "Unabhängige Kommission und vereinfachte Aufzeichnung sind verschiedene Instrumente.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        },
+        {
+          "art": "prüfannahme",
+          "beschreibung": "Nur die Änderung des Aufzeichnungsaufwands untersuchen. Keine Annahme über dadurch bezahlte Minuten oder eine Lohnhöhe.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        }
+      ]
+    },
+    "gruene-arbeit": {
+      "code": "auslegungsbedürftig",
+      "finanzierung": "offen",
+      "freigabe": false,
+      "dissens": "ungeprüft",
+      "varianten": [
+        {
+          "art": "programmbefund",
+          "beschreibung": "Stufen auf zunächst 15 Euro im Jahr 2025, einschließlich unter 18-Jähriger.",
+          "cent_pro_stunde": 1500,
+          "teilwerte": {}
+        },
+        {
+          "art": "prüfannahme",
+          "beschreibung": "Jede Zwischenstufe gesondert datieren. Nur den Zielwert am Ende eines angenommenen Stufenpfads testen, keine Rückrechnung auf den Jahresbeginn.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        }
+      ]
+    },
+    "linke-arbeit": {
+      "code": "auslegungsbedürftig",
+      "finanzierung": "offen",
+      "freigabe": false,
+      "dissens": "ungeprüft",
+      "varianten": [
+        {
+          "art": "programmbefund",
+          "beschreibung": "Zweite Stufe 16 Euro spätestens 2026. Für 2025 stehen Näherung am Median und Mindestbetrag nebeneinander.",
+          "cent_pro_stunde": 1600,
+          "teilwerte": {}
+        },
+        {
+          "art": "prüfannahme",
+          "beschreibung": "Die 2025er Untergrenze getrennt von der Medianberechnung testen. Das Verhältnis zur späteren Inflationsregel vor Fortschreibung klären.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        }
+      ]
+    },
+    "spd-arbeit": {
+      "code": "auslegungsbedürftig",
+      "finanzierung": "offen",
+      "freigabe": false,
+      "dissens": "ungeprüft",
+      "varianten": [
+        {
+          "art": "programmbefund",
+          "beschreibung": "Ziel 15 Euro spätestens ab 2026 mit Orientierung der Kommission am mittleren Einkommen.",
+          "cent_pro_stunde": 1500,
+          "teilwerte": {}
+        },
+        {
+          "art": "prüfannahme",
+          "beschreibung": "Für den Vollzug als ersten Modellmonat Januar 2026 ansetzen. Das ist der gesetzte Kalender aus P08 und keine zusätzliche Terminzusage.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        }
+      ]
+    },
+    "afd-familie": {
+      "code": "auslegungsbedürftig",
+      "finanzierung": "offen",
+      "freigabe": false,
+      "dissens": "ungeprüft",
+      "varianten": [
+        {
+          "art": "programmbefund",
+          "beschreibung": "Vergabe wohnortnaher Plätze mit Vorrangkriterien und Ausbau von Betriebskitas.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        },
+        {
+          "art": "prüfannahme",
+          "beschreibung": "Bei beschränkter Kapazität zuerst nur die Vergabe verändern, verdrängte Kinder mitzählen. Erst nach Personaldaten zusätzliche Schichten annehmen.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        }
+      ]
+    },
+    "bsw-familie": {
+      "code": "auslegungsbedürftig",
+      "finanzierung": "offen",
+      "freigabe": false,
+      "dissens": "ungeprüft",
+      "varianten": [
+        {
+          "art": "programmbefund",
+          "beschreibung": "Plätze ausbauen, Beiträge schrittweise abbauen und bei Förderbedarf Teilnahme verlangen.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        },
+        {
+          "art": "prüfannahme",
+          "beschreibung": "Zunächst nur die Kostenvariante bei unveränderten Schichten betrachten. Zusätzliche Nachfrage durch eine Pflicht gesondert prüfen.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        }
+      ]
+    },
+    "union-familie": {
+      "code": "auslegungsbedürftig",
+      "finanzierung": "offen",
+      "freigabe": false,
+      "dissens": "ungeprüft",
+      "varianten": [
+        {
+          "art": "programmbefund",
+          "beschreibung": "Platzangebot, Standards und Sprachförderung in mehreren Einrichtungsformen.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        },
+        {
+          "art": "prüfannahme",
+          "beschreibung": "Eine Förderzeit innerhalb bestehender Öffnung der zusätzlichen Betreuung gegenüberstellen. Vor einer Zeitgutschrift tatsächliche Lage der Förderung klären.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        }
+      ]
+    },
+    "fdp-familie": {
+      "code": "auslegungsbedürftig",
+      "finanzierung": "offen",
+      "freigabe": false,
+      "dissens": "ungeprüft",
+      "varianten": [
+        {
+          "art": "programmbefund",
+          "beschreibung": "Personal nach Bedarf einschließlich Ausfällen und Verwaltung, betriebliche Angebote ergänzen.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        },
+        {
+          "art": "prüfannahme",
+          "beschreibung": "Bei gleicher Personalzahl zunächst verlässlichere Besetzung prüfen. Betriebsplätze nur mit gesonderter Zugangsregel für Beschäftigte einbeziehen.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        }
+      ]
+    },
+    "gruene-familie": {
+      "code": "auslegungsbedürftig",
+      "finanzierung": "offen",
+      "freigabe": false,
+      "dissens": "ungeprüft",
+      "varianten": [
+        {
+          "art": "programmbefund",
+          "beschreibung": "Qualitätsstandards und Ausbildung für ganztägige, verlässliche Angebote.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        },
+        {
+          "art": "prüfannahme",
+          "beschreibung": "Zusätzliches Personal zuerst als Ausfallreserve untersuchen. Eine Randzeit erfordert einen neuen Dienstplan. Bisherige Mittel nicht erneut als Zuwachs ansetzen.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        }
+      ]
+    },
+    "linke-familie": {
+      "code": "bestimmt",
+      "finanzierung": "offen",
+      "freigabe": false,
+      "dissens": "ungeprüft",
+      "varianten": [
+        {
+          "art": "programmbefund",
+          "beschreibung": "Höchstzahl Kinder je Erziehungskraft nach Alter. Ausfall, Vorbereitung und Elternarbeit berücksichtigen.",
+          "cent_pro_stunde": null,
+          "teilwerte": {
+            "unter_drei": 3,
+            "ab_drei": 7.5
+          }
+        },
+        {
+          "art": "prüfannahme",
+          "beschreibung": "Altersreine Gruppen getrennt prüfen. Für Mischgruppen die Gewichtung als offene Regel behandeln. Aus dem Schlüssel folgt kein Öffnungsfenster.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        }
+      ]
+    },
+    "spd-familie": {
+      "code": "auslegungsbedürftig",
+      "finanzierung": "offen",
+      "freigabe": false,
+      "dissens": "ungeprüft",
+      "varianten": [
+        {
+          "art": "programmbefund",
+          "beschreibung": "Mehr Fachkräfte und weniger Schließzeiten in Kitas.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        },
+        {
+          "art": "prüfannahme",
+          "beschreibung": "Bestehende Randzeiten durch Vertretung sichern oder die Schicht verlängern. Das Datum des Ganztagsanspruchs an Grundschulen nicht übertragen.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        }
+      ]
+    },
+    "afd-wohnen": {
+      "code": "auslegungsbedürftig",
+      "finanzierung": "offen",
+      "freigabe": false,
+      "dissens": "ungeprüft",
+      "varianten": [
+        {
+          "art": "programmbefund",
+          "beschreibung": "Kommunaler Zuschlag bei unzureichendem Wohngeld.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        },
+        {
+          "art": "prüfannahme",
+          "beschreibung": "Eine örtliche Aufstockung getrennt von einer bundesweiten Tarifänderung prüfen. Schwelle, Höchstbetrag und örtliche Finanzierung fehlen.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        }
+      ]
+    },
+    "bsw-wohnen": {
+      "code": "offen",
+      "finanzierung": "offen",
+      "freigabe": false,
+      "dissens": "ungeprüft",
+      "varianten": [
+        {
+          "art": "programmbefund",
+          "beschreibung": "Vorrang für niedrigere Mieten und günstiges Bauen gegenüber einer Wohngelderhöhung.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        },
+        {
+          "art": "prüfannahme",
+          "beschreibung": "Eine günstigere Miete bei eigenständigem Tarifpfad prüfen. Die Priorität schließt die reguläre Fortschreibung nicht nachweislich aus.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        }
+      ]
+    },
+    "union-wohnen": {
+      "code": "offen",
+      "finanzierung": "offen",
+      "freigabe": false,
+      "dissens": "ungeprüft",
+      "varianten": [
+        {
+          "art": "programmbefund",
+          "beschreibung": "Regelmäßige Anpassung ohne neuen Takt oder Index.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        },
+        {
+          "art": "prüfannahme",
+          "beschreibung": "Erst nach Prüfung der geltenden Fortschreibung zwischen deren Fortsetzung und einer zusätzlichen Anpassung unterscheiden.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        }
+      ]
+    },
+    "fdp-wohnen": {
+      "code": "auslegungsbedürftig",
+      "finanzierung": "offen",
+      "freigabe": false,
+      "dissens": "ungeprüft",
+      "varianten": [
+        {
+          "art": "programmbefund",
+          "beschreibung": "Steuerfinanzierte Leistungen bündeln und Hinzuverdienst anpassen.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        },
+        {
+          "art": "prüfannahme",
+          "beschreibung": "Eine gemeinsame Verwaltung getrennt vom neuen Tarif prüfen. Beim Übergang alte und neue Leistungen nicht gleichzeitig buchen.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        }
+      ]
+    },
+    "gruene-wohnen": {
+      "code": "offen",
+      "finanzierung": "offen",
+      "freigabe": false,
+      "dissens": "ungeprüft",
+      "varianten": [
+        {
+          "art": "programmbefund",
+          "beschreibung": "Klimakomponente des Wohngeldes verstärken.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        },
+        {
+          "art": "prüfannahme",
+          "beschreibung": "Die Veränderung des anerkannten Mietbetrags isoliert untersuchen. Mietpreisbremse und Ausweitung des Empfängerkreises brauchen eigene Regeln.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        }
+      ]
+    },
+    "linke-wohnen": {
+      "code": "bestimmt",
+      "finanzierung": "offen",
+      "freigabe": false,
+      "dissens": "ungeprüft",
+      "varianten": [
+        {
+          "art": "programmbefund",
+          "beschreibung": "Bescheid spätestens drei Monate nach Antragstellung.",
+          "cent_pro_stunde": null,
+          "teilwerte": {
+            "monate": 3
+          }
+        },
+        {
+          "art": "prüfannahme",
+          "beschreibung": "Den Bescheidtermin als Frist prüfen. Weder tatsächliche Zahlung noch Genehmigung oder ein fiktiver Beginn ergeben sich daraus.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        }
+      ]
+    },
+    "spd-wohnen": {
+      "code": "verfahrensziel",
+      "finanzierung": "offen",
+      "freigabe": false,
+      "dissens": "ungeprüft",
+      "varianten": [
+        {
+          "art": "programmbefund",
+          "beschreibung": "Gemeinsamer Zugang zu Leistungen und möglichst automatisierte Verfahren.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        },
+        {
+          "art": "prüfannahme",
+          "beschreibung": "Bei unveränderter Anspruchsregel nur den Zugangsweg prüfen. Aus dem Rückblick auf automatische Anpassungen keinen neuen Betrag bilden.",
+          "cent_pro_stunde": null,
+          "teilwerte": {}
+        }
+      ]
+    }
+  },
+  "nachtraege": [
+    {
+      "datum": "2025-01-13",
+      "art": "Ergänzender Beschluss nach dem Hauptprogramm",
+      "bezug": [
+        "fdp-arbeit",
+        "fdp-familie",
+        "fdp-wohnen"
+      ],
+      "quelle": "https://www.fdp.de/beschluss/beschluss-des-bundesvorstandes-ergaenzende-beschluesse-zum-bundestagswahlprogramm-2025",
+      "grund": "Anderer Dokumenttyp. Gesonderte Auswahlprobe, keine Nachcodierung nur einer Partei."
+    },
+    {
+      "datum": "2025-05-05",
+      "art": "Unterzeichnung einer Koalitionsvereinbarung",
+      "bezug": [
+        "spd-arbeit",
+        "union-arbeit"
+      ],
+      "quelle": "https://www.bundesregierung.de/breg-de/aktuelles/koalitionsvertrag-2025-2340970",
+      "grund": "Andere Akteure und späterer Informationsstand. Kein nachträglicher Betrag für das Verfahren."
+    }
+  ]
+}
