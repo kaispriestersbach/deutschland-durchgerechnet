@@ -9,6 +9,9 @@ Die [Entscheidung über den Pilotversuch](../forschung/p12/README.md) steht aus.
 | [A1 · Testdefinitionen](a1/README.md) | [Lohn](a1/lohn.md) im Januar 2027 und [Betreuung](a1/betreuung.md) in der Woche vom 6. bis 12. Juli 2026. Die [Handrechnungen](a1/referenzen.json) stehen vor der Implementierung fest. | Empirische Grenzen und Stichproben, Entscheidung über die tatsächliche Durchführung |
 | [A2 · Wahlprogramme](a2/README.md) | Sieben Langfassungen, je drei ausgewählte Fragen zu Arbeit, Familie und Wohnen. Ein [Vergleich mit einem ergänzenden Beschluss](quellenvergleich.md) zeigt eine Grenze dieser Auswahl. | Zwei getrennte menschliche Sichtungen, gegebenenfalls Klärung abweichender Lesarten |
 | [A3 · Datenbedarf](a3/README.md) | Öffentliche Dokumentation, Datenfelder und ihre Messgrenzen. Welche Beobachtungen würden wir brauchen? | Genehmigte Datenzugänge und Prüfung der wirklich gelieferten Fassungen |
+| [A4 · Rechenkern](a4/README.md) | Zwei identische Ausgangslagen mit Quellen- und Einheitenprüfung, YAML-Beispielen und JSON-Schemata | Wirkungsparameter und reale Haushalte bleiben ausgeschlossen |
+| [B1 · Lohn und Zeit](b1/README.md) | Beide Tabellen aus dem Konzept, ein gemeinsamer Haushalt und die getrennten Rollen von Kind, Angehöriger, Einrichtung und Mutter | Keine Ableitung von Mehrarbeit, Nettoverdienst oder Zufriedenheit |
+| [B2 · Regeltests](b2/README.md) | Unabhängig hergeleitete Sollwerte und ein technischer Abgleich mit GETTSIM | Vollständige Haushaltsrechnung, historische Rechtsprüfung und unabhängige Freigabe |
 
 ## Die Unterlagen gemeinsam prüfen
 
@@ -25,6 +28,27 @@ python3 pilot/pruefen.py --json
 Der [gemeinsame Abgleich](pruefen.py) hält den Informationsschluss am 22.02.2025, die Programmauswahl und die Messzeiträume zusammen. Die JSON-Ausgabe ordnet den beiden Hauptfragen die betroffenen Programmfelder und die benötigten Dateneingänge zu. Für jeden Eingang bleiben die Messgrenze und der mögliche Ersatz sichtbar. Der empirische Wert bleibt leer. Die Prüfsummen beziehen sich auf die Dateien der Zuordnung. Für die Volltexte gibt es einen getrennten [Quellenabgleich](a2/README.md).
 
 Ein Beispiel für den Unterschied zwischen einer Messlücke und einer Null findet sich bei der [Betreuungszeit](a1/betreuung.md). Ist die Einrichtung am Mittwoch sicher geschlossen, fallen an diesem Tag alle sieben benötigten Stunden aus. Fehlt im früher beginnenden Betreuungsangebot die Meldung für Mittwoch, bleiben für die ganze Woche vier bis elf Stunden ungedeckt. Das ist eine Spannweite möglicher Werte. Beide Fälle brauchen unterschiedliche Einträge.
+
+## Die Rechnungen wiederholen
+
+Für die [beiden Tabellen des Musterhaushalts](b1/README.md) reicht die Standardbibliothek. In der Ausgabe sind Cent pro Verdienstmonat und Minuten je Woche getrennt.
+
+```sh
+python3 pilot/b1/pruefen.py
+python3 pilot/b1/pruefen.py --json
+```
+
+Der [Abgleich des Leerlaufs](abgleich.py) lädt beide Seiten des YAML-Beispiels, vergleicht jeden Eingang mit dem Ausgangsfall in B1 und prüft beide Ergebnisse gegen die Handwerte aus A1. Dazu mit `uv` die eigene Umgebung von A4 verwenden. Der erste Aufruf benötigt Zugriff auf die festgelegten Python-Pakete.
+
+```sh
+uv run --locked --project pilot/a4 python pilot/abgleich.py
+```
+
+**Sollwerte im Leerlauf.** Beide Seiten liefern 135.000 Cent im Januar 2027 und 600 Minuten Betreuungslücke in der Woche ab dem 6. Juli 2026. Nur die beiden Abweichungen sind null. Eine doppelt falsche Basis würde bei einer reinen Differenzprüfung unentdeckt bleiben.
+
+Die [Übergabetests](test_uebergabe.py) vergleichen das Zusammenführen von Zeitintervallen mit dem Minutenzählen in P04 für 504 Kombinationen. Im [Verbund aus P09](../forschung/p09/README.md) gilt für die 20 Kinder im Ausbauort ein anderes Ausgangsangebot von 7 bis 14 Uhr. Für jedes zugeteilte und jedes verbleibende Kind wird die Lücke neu berechnet. Die Minuten im Nachbarort bleiben separat. Die 24 Lohnproben prüfen exakte Centbeträge und lehnen ungeklärte Centbruchteile ab.
+
+Für den [erneuten GETTSIM-Lauf](b2/README.md) die getrennte Umgebung von B2 verwenden. Der Offline-Test prüft die gesicherten Vergleiche. Eine Übereinstimmung bei einem Stichtag erlaubt keine automatische Übertragung auf die anderen Zeitpunkte.
 
 ## Nachvollziehbarkeit und Grenzen
 
