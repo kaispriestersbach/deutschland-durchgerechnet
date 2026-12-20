@@ -4,6 +4,8 @@
 
 Die [Entscheidung über den Pilotversuch](../forschung/p12/README.md) steht aus. Die folgenden Unterlagen enthalten öffentlich prüfbare Quellenverweise und erfundene Beispiele. Eine bestandene Rechenprobe sagt nichts darüber aus, ob sich die Arbeitszeit der Eltern, die Lebenszufriedenheit oder die Entwicklung eines Kindes tatsächlich ändern.
 
+**[Fünf interaktive Beispiele und alle 48 Aufgaben](stand/README.md)** · Die [Startdatei](stand/index.html) lokal aus dem entpackten Projekt öffnen.
+
 | Arbeitsauftrag | Was sich prüfen lässt | Was noch fehlt |
 |---|---|---|
 | [A1 · Testdefinitionen](a1/README.md) | [Lohn](a1/lohn.md) im Januar 2027 und [Betreuung](a1/betreuung.md) in der Woche vom 6. bis 12. Juli 2026. Die [Handrechnungen](a1/referenzen.json) stehen vor der Implementierung fest. | Empirische Grenzen und Stichproben, Entscheidung über die tatsächliche Durchführung |
@@ -39,10 +41,14 @@ Die [Entscheidung über den Pilotversuch](../forschung/p12/README.md) steht aus.
 | [G5 · Gesamtwirtschaft](g5/README.md) | Bilanzen mit und ohne Rückwirkungen | Unabhängige Beurteilung einer Kopplung |
 | [G6 · Außenwirtschaft](g6/README.md) | Importpreise, Handel und Finanzierung | Externe Prüfung der Übertragbarkeit |
 | [G7 · Knappes Angebot](g7/README.md) | [Wer wartet auf die längere Betreuung?](vergabe/README.md) | Unabhängige Daten und Fachprüfung |
+| [H1 · Modellvergleich](h1/README.md) | Referenz, Alternativen und Prüfauftrag für ein zweites Team | Unabhängige Nachrechnung |
+| [H2 · Vorhersagetest](h2/README.md) | Getrennte Unterlagen für Abgabe, Erstdaten und Revision | Datierte Vorhersage und künftige Beobachtungen |
+| [H3 · Betrieb und Archiv](h3/README.md) | Korrekturprobe und Plan für den Erhalt der Unterlagen | Leitungsentscheidung und Ressourcen |
 
 **Wer hat eine Stunde mehr?** Im [Tagebuch](zeit/README.md) übernehmen Großmutter, Mutter oder Kita die Betreuung. Die [Altersangabe der GEDA-Referenz](e1/README.md) wurde in E1.2 korrigiert.
 
 **Was darf zusammenfließen?** Der [Modellvergleich](kopplung.md) vergleicht einfache und alternative Rechnungen bei gleichen äußeren Bedingungen.
+Bei festen Preisen erfüllen im konstanten Pfad zwei Centbeträge die gerundete Gleichung. Die [vollständige Gegenprobe](stand/README.md) zeigt beide Lösungen.
 
 **Direkt ausprobieren.** [Lohn und Kita im Vergleich](c3/vergleich.html) herunterladen und lokal öffnen. Wähle für Kita A einen geschlossenen Mittwoch. Wie viele zusätzliche Stunden müsste die Verwandte gegenüber der bisherigen Betreuung übernehmen? Die Ansicht enthält die Antwort und den genauen Rechenweg.
 

@@ -86,7 +86,8 @@ def main():
                   "f2", "f3", "f6",
                   "f4", "f5", "g1",
                   "g2", "g3", "g4",
-                  "g5", "g6", "g7"):
+                  "g5", "g6", "g7",
+                  "h1", "h2", "h3"):
         subprocess.run([sys.executable, ROOT / "pilot" / paket / "pruefen.py"],
                        check=True, stdout=sys.stderr if args.json else None)
     subprocess.run([sys.executable, ROOT / "pilot" / "kopplung.py"],
