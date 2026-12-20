@@ -1,0 +1,62 @@
+{
+  "Q25": {
+    "treffer": "W07-001",
+    "suchmerkmal": "The Impact of Minimum Wages",
+    "fassung": "SOEPpapers 969, W07-004 als spätere Fassung prüfen."
+  },
+  "Q26": {
+    "treffer": "EL-049",
+    "suchmerkmal": "Do minimum wages",
+    "fassung": "DOI des Zeitschriftenartikels, Tabellen aus Vorfassung."
+  },
+  "Q27": {
+    "treffer": "PK-048",
+    "suchmerkmal": "Publicly Funded Childcare",
+    "fassung": "Zeitschriftenartikel, weitere Fundstelle W04-008."
+  },
+  "Q35": {
+    "treffer": "W03-006",
+    "suchmerkmal": "22 Percent Increase",
+    "fassung": "IZA DP 17575, Vorläufer. Endfassung gezielt über Q35 nachgezogen."
+  },
+  "Q36": {
+    "treffer": "EL-001",
+    "suchmerkmal": "The devil is in the details",
+    "fassung": "DOI der Verlagsfassung, zusätzlich W03-003."
+  },
+  "Q37": {
+    "treffer": "W03-005",
+    "suchmerkmal": "Minimum Wages and Work Pressure",
+    "fassung": "CESifo 12460, Parallelfassung. IZA 18398 gezielt über Q37 nachgezogen."
+  },
+  "Q38": {
+    "treffer": "W10-011",
+    "suchmerkmal": "Unerwartete Kita",
+    "fassung": "DJI-Mitteilung, für die Extraktion zum zugrunde liegenden Preprint gewechselt."
+  },
+  "Q39": {
+    "treffer": "W04-002",
+    "suchmerkmal": "From dawn till dusk",
+    "fassung": "Zeitschriftenartikel, für Tabelle 5 auf Arbeitspapier zurückgegriffen."
+  },
+  "N01": {
+    "treffer": "W03-008",
+    "suchmerkmal": "Impact of the Minimum Wage on Working Hours",
+    "fassung": "Vertragliche und tatsächliche Zeit getrennt."
+  },
+  "N02": {
+    "treffer": "EL-062",
+    "suchmerkmal": "Monatsentgelte stagnieren",
+    "fassung": "Monatsbrutto, Abbildung 6 des DIW-Berichts."
+  },
+  "N03": {
+    "treffer": "W10-004",
+    "suchmerkmal": "Kinderbetreuungsreport",
+    "fassung": "Passung und Bezugswoche."
+  },
+  "N04": {
+    "treffer": "EK-074",
+    "suchmerkmal": "Öffnungszeiten",
+    "fassung": "Regionaler Vergleich. Keine Kinderkohorte."
+  }
+}
