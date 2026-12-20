@@ -1,0 +1,125 @@
+:root{--ink:#102e36;--paper:#fcfaf2;--sea:#08675f;--line:#bdd1c9;--muted:#415b5f;--mint:#9ae2c8;--orange:#ffb16b;color:var(--ink);background:var(--paper);font:16px/1.5 system-ui,sans-serif}
+*{box-sizing:border-box}
+body,h1,h2,h3,p{margin:0}
+.wrap{width:min(1100px,91%);margin:auto}
+header,footer{background:var(--ink);color:var(--paper)}
+.bar,.mark,.tools,.toolbar,.wahl,.wahl label,h3{display:flex;align-items:center;gap:12px}
+.bar,.toolbar,.wahl{justify-content:space-between}
+.bar{min-height:72px;padding:12px 0}
+.mark{font-weight:690;letter-spacing:-.02em}
+.mark span{width:30px;height:26px;flex-shrink:0;background:linear-gradient(var(--mint) 0 0) 0 100%/23% 45%,linear-gradient(var(--mint) 0 0) 50% 100%/23% 76%,linear-gradient(var(--orange) 0 0) 100% 100%/23% 100%;background-repeat:no-repeat}
+a,summary{color:var(--sea);text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+button,input,select,summary{cursor:pointer;font:inherit}
+button,select{border:1px solid currentColor;border-radius:6px;color:inherit;background:transparent;min-height:40px;padding:7px 14px;font-weight:600;font-size:.88rem}
+button:hover,select:hover{background:#d4ede1;color:var(--ink)}
+#csv{background:var(--mint);color:var(--ink)}
+#csv:hover{background:white}
+:focus-visible{outline:3px solid #b94a05;outline-offset:3px}
+header :focus-visible{outline-color:var(--orange)}
+.sr,.skip:not(:focus),caption{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip:focus{display:block;padding:10px}
+.intro{display:grid;grid-template-columns:1fr 280px;gap:7%;align-items:center;padding:46px 0 38px}
+.label,.wahlstand{font-size:.77rem;letter-spacing:.1em;text-transform:uppercase;font-weight:720;color:var(--sea)}
+h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.09;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(2.5rem,5.1vw,4.35rem);margin:.12em 0 .26em}
+h2{font-size:clamp(1.7rem,3vw,2.4rem)}
+.intro p:last-child{max-width:69ch;font-size:1.08rem}
+aside{border-left:3px solid var(--sea);padding-left:22px;font-size:.94rem;color:var(--muted);line-height:1.75}
+aside b{color:var(--ink)}
+section+section{padding:32px 0;border-top:1px solid var(--line)}
+.hint,.tag,#info{color:var(--muted);font-size:.95rem;margin-top:8px}
+#pakete{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:22px}
+article{background:white;border:1px solid var(--line);border-radius:14px;padding:22px 24px;min-width:0}
+h3{font-size:1.24rem;line-height:1.25}
+h3 span{display:inline-grid;place-items:center;min-width:35px;height:35px;border-radius:50%;background:var(--mint)}
+#karteB h3 span{background:var(--orange)}
+.zeitbild{padding:16px 0 2px}
+.skala{height:24px;position:relative;font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.skala span{position:absolute}
+.skala span:nth-child(2){left:12.5%}
+.skala span:nth-child(3){left:75%}
+.skala span:nth-child(4){left:87.5%}
+.skala span:last-child{right:0}
+.band{height:21px;border-radius:4px;background:linear-gradient(90deg,transparent 12.5%,var(--sea) 12.5% 87.5%,#e0e9e6 87.5%),repeating-linear-gradient(130deg,#d9f3ea 0 4px,#649e90 4px 6px)}
+#karteB .band{background:linear-gradient(90deg,#e0e9e6 12.5%,#c46221 12.5%)}
+.tag{min-height:3em;font-size:.87rem}
+.wahl{border-block:1px solid var(--line);padding:12px 0;margin:13px 0;flex-wrap:wrap;font-size:.91rem;font-weight:540}
+.wahl label{gap:7px;min-height:40px}
+select{padding:4px 8px;background:#fff}
+input{width:19px;height:19px;accent-color:var(--sea);margin:0}
+.wahlstand{font-size:.73rem;letter-spacing:.045em}
+.summen{display:grid;grid-template-columns:1fr 1.24fr;gap:10px;margin-top:9px;font-size:.89rem}
+.summen strong{display:block;font:600 clamp(2.1rem,3vw,2.85rem)/1.22 Georgia,serif;letter-spacing:-.035em}
+#info{margin-top:15px}
+table{width:100%;border-collapse:collapse;table-layout:fixed;margin:22px 0 12px;font-variant-numeric:tabular-nums}
+td,th{padding:10px 14px;border-bottom:1px solid var(--line);text-align:right}
+td{font-size:1.1rem}
+th:first-child{text-align:left;width:42%}
+thead{background:var(--ink);color:white}
+tbody td:nth-child(3){background:#e2f5ee}
+tbody td:nth-child(4){background:#ffead6}
+tbody th small{display:block}
+small{font-size:.8rem;color:var(--muted);font-weight:450}
+summary{font-weight:660;padding:14px 0}
+summary small{margin-left:10px}
+details+details{border-top:1px solid var(--line)}
+details{scroll-margin:20px}
+details div{padding:0 12px 18px 22px;max-width:82ch}
+details p+p{margin-top:7px}
+h2+div,h2+p{margin-top:14px}
+.evidenz h2:not(:first-child){margin-top:24px}
+footer{padding:22px 0;font-size:.87rem}
+@media(max-width:980px){
+  .intro{grid-template-columns:1fr;gap:20px}
+  aside{display:flex;flex-wrap:wrap;gap:0 20px;line-height:1.55;padding-left:13px}
+  .wahl{display:grid;gap:3px}
+  article{padding:17px}
+}
+@media(max-width:720px){
+  .bar,.toolbar{align-items:flex-start;flex-direction:column}
+  .bar{padding:18px 0}.tools{gap:10px}
+  .intro{padding:28px 0}.intro p:last-child{font-size:1rem}
+  #pakete{grid-template-columns:1fr;gap:14px}.tag{min-height:0}
+  .summen{font-size:.8rem}.summen strong{font-size:1.85rem}
+  .wahl{display:flex;flex-wrap:wrap}.wahl label{font-size:.85rem}
+  td,th{padding:9px 3px;font-size:clamp(.77rem,3.8vw,1rem)}
+  th:first-child{width:36%;hyphens:auto;overflow-wrap:anywhere}
+  td{white-space:nowrap}
+  tbody th small{font-size:.7rem;line-height:1.2}
+  .skala span:first-child{left:-3px}
+  .label{font-size:.72rem}
+}
+@media print{
+  @page{size:A4;margin:13mm}
+  :root{font:10pt/1.35 Arial,sans-serif;background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .wrap{width:100%}.bar{min-height:0;padding:7px 10px}
+  button,.wahl,.skip,.tools,noscript,.zeitbild{display:none}
+  .intro{padding:12px 0;display:block}.intro p:last-child{font-size:10pt}
+  aside{display:flex;flex-wrap:wrap;gap:0 13px;font-size:9pt;margin-top:7px}
+  h1{font-size:25pt}h2{font-size:17pt}h3{font-size:12pt}h3 span{min-width:23px;height:23px}
+  #pakete{margin-top:9px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  section+section{padding:10px 0}
+  article{padding:10px;border-radius:6px}.tag{min-height:2.6em}
+  .summen{font-size:9pt;margin-top:5px}.summen strong{font-size:17pt}
+  .wahlstand{font-size:8pt;letter-spacing:0;margin-top:5px}
+  #info,.hint{font-size:9pt;margin-top:6px}
+  table{margin:8px 0 5px}thead th,tbody th,td{font-size:10pt;padding:5px 8px}
+  tbody th small{font-size:8pt}a{text-decoration:none}
+  #wege,.evidenz{break-before:page;border:none}
+  details{break-inside:avoid}
+  details div{max-width:none;padding:0 0 7px 14px;font-size:9pt}
+  details p+p{margin-top:2px}summary{padding:6px 0 3px}
+  .evidenz h2:not(:first-child){margin-top:11px}
+  footer{color:var(--ink);background:white;padding:8px 0}
+}
+.skala span:not(:first-child):not(:last-child){transform:translateX(-50%)}
+@media (max-width:435px){.skala span:first-child{font-size:0}.skala span:first-child::before{content:"7";font-size:.8rem}}
+@media print{
+  .evidenz{padding-bottom:0}
+  .evidenz h2+p{margin:6px 0}
+  .evidenz details div{padding:0 0 4px 14px;line-height:1.25}
+  .evidenz summary{padding:4px 0 2px}
+  footer{padding:4px 0;font-size:8pt}
+  .nur-bildschirm{display:none}
+}

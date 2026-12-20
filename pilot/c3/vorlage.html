@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Lohn und Kita im Vergleich · Deutschland durchgerechnet</title>
+<style>/*STIL*/</style>
+</head>
+<body>
+<a class="skip" href="#werte">Zum Zahlenvergleich</a>
+<header><div class="wrap bar">
+<div class="mark"><span aria-hidden="true"></span>Deutschland durchgerechnet</div>
+<div class="tools"><button id="print" type="button">Drucken</button><button type="button" id="csv">CSV speichern ↓</button></div>
+</div></header>
+<main class="wrap">
+<noscript>Für die Auswahl der vorberechneten Fälle aktiviere bitte JavaScript. Alle Daten sind in dieser Datei enthalten.</noscript>
+<section class="intro" aria-labelledby="frage">
+<div><p class="label">Modellhaushalt · Eine Mutter und ihr Kind</p>
+<h1 id="frage">Mehr Lohn, mehr Zeit?</h1>
+<p>Eine Mutter arbeitet 100 Stunden im Monat für 13,50 € pro Stunde. Mit Arbeitsweg braucht sie montags bis freitags von 8 bis 15 Uhr Betreuung. Die Kita schließt um 13 Uhr. Eine Verwandte übernimmt die übrigen zehn Stunden.</p></div>
+<aside aria-label="Rahmen der Rechnung"><b>Künstliches Beispiel</b><div>Wissensstand 22.02.2025</div><div>Verdienst im Januar 2027</div><div>Betreuung vom 6. bis 12. Juli 2026</div><div>Ein Job, ein Kind, keine Hochrechnung</div></aside>
+</section>
+<section aria-label="Vergleich zweier Modellpakete" class="pair">
+<div class="toolbar"><h2>15 € pro Stunde und zwei Kita-Angebote</h2><button id="reset" type="button">Zurücksetzen ↺</button></div>
+<p class="hint">Beide Kitas bieten regulär 35 Wochenstunden an. <span class="nur-bildschirm">Ändere Arbeitszeit und Schließtag unabhängig voneinander.</span></p>
+<div id="pakete"></div>
+<p id="info" role="status" aria-live="polite"></p>
+</section>
+<section id="werte" tabindex="-1" aria-labelledby="tabelle">
+<h2 id="tabelle">Was ändert sich gegenüber der Basis?</h2>
+<p class="hint">Die Basis ist die unveränderte Modellwoche mit einer Öffnung von 8 bis 13 Uhr. <span class="nur-bildschirm">Wähle eine Kennzahl für Rechenweg und Quelle.</span></p>
+<table><caption>Monatsverdienst und wöchentliche Betreuungszeit</caption>
+<thead><tr><th scope="col">Kennzahl</th><th scope="col">Basis</th><th scope="col">Kita A</th><th scope="col">Kita B</th></tr></thead>
+<tbody id="zahlen"></tbody></table>
+<p class="hint">Die Hilfezeiten setzen voraus, dass die Verwandte alle Lücken abdeckt. Dieselben Stunden werden der Mutter kein zweites Mal gutgeschrieben. Zusätzliche Erwerbsarbeit wird nur auf eigene Eingabe angenommen.</p>
+</section>
+<section id="wege" aria-labelledby="quellen"><h2 id="quellen">Wie kommt die Zahl zustande?</h2><div id="formeln"></div></section>
+<section class="evidenz" aria-labelledby="grenzen"><h2 id="grenzen">Was bleibt offen?</h2>
+<p>Eine fehlende Angabe bedeutet weder null Euro noch eine ausbleibende Wirkung.</p>
+<div id="luecken"></div>
+<h2>Was wissen wir aus Studien?</h2>
+<p>Stand der Studienauswahl 20.12.2026. Beobachtungen und geschätzte Wirkungen aus früheren Untersuchungen werden nicht auf diese Modellfamilie übertragen.</p>
+<div id="studien"></div></section>
+</main>
+<footer><div class="wrap">Deutschland durchgerechnet · C3.1 · Synthetische Prüfversion ohne Pilotfreigabe</div></footer>
+<script type="application/json" id="daten">/*DATEN*/</script>
+<script>/*CODE*/</script>
+</body></html>
