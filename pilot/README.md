@@ -21,6 +21,9 @@ Die [Entscheidung über den Pilotversuch](../forschung/p12/README.md) steht aus.
 | [D1 · Verständlichkeit](d1/README.md) | Moderation, sieben Aufgaben und Auswertung je Frage | Zwei Runden mit je fünf Menschen, ggf. Wiederholung |
 | [D2 · Reproduktion](d2/README.md) | [Protokoll der technischen Wiederholung](reproduktionsbericht.md), Gegenproben und portables ZIP | D1-Korrekturen und abschließende Prüfung |
 | [D-P · Fachprüfung](dp/README.md) | Auftrag für acht Prüftage und gesondertes Votenprotokoll | Unabhängige Besetzung, Prüfung und Votum |
+| [D3 · Auswertung](d3/README.md) | Stand je Teilmodell, Aufwand und Entscheidungsvorlage | Ergebnisse mit Menschen und gesonderter Beschluss |
+| [E1 · Datenzugang](e1/README.md) | Quellen, Ersatzwege und Prüfungen auf Rückschlüsse | Besetzung und Genehmigungen |
+| [E2 · Gewichte](e2/README.md) | Künstliche Prüfzellen, getrennte [Mikrozensus-Referenzen](elternquoten.md) | Empirische gemeinsame Verteilung und unabhängige Gewichtskontrolle |
 
 **Direkt ausprobieren.** [Lohn und Kita im Vergleich](c3/vergleich.html) herunterladen und lokal öffnen. Wähle für Kita A einen geschlossenen Mittwoch. Wie viele zusätzliche Stunden müsste die Verwandte gegenüber der bisherigen Betreuung übernehmen? Die Ansicht enthält die Antwort und den genauen Rechenweg.
 
@@ -39,6 +42,12 @@ python3 pilot/pruefen.py --json
 Der [gemeinsame Abgleich](pruefen.py) hält den Informationsschluss am 22.02.2025, die Programmauswahl und die Messzeiträume zusammen. Die JSON-Ausgabe ordnet den beiden Hauptfragen die betroffenen Programmfelder und die benötigten Dateneingänge zu. Für jeden Eingang bleiben die Messgrenze und der mögliche Ersatz sichtbar. Der empirische Wert bleibt leer. Die Prüfsummen beziehen sich auf die Dateien der Zuordnung. Für die Volltexte gibt es einen getrennten [Quellenabgleich](a2/README.md).
 
 Ein Beispiel für den Unterschied zwischen einer Messlücke und einer Null findet sich bei der [Betreuungszeit](a1/betreuung.md). Ist die Einrichtung am Mittwoch sicher geschlossen, fallen an diesem Tag alle sieben benötigten Stunden aus. Fehlt im früher beginnenden Betreuungsangebot die Meldung für Mittwoch, bleiben für die ganze Woche vier bis elf Stunden ungedeckt. Das ist eine Spannweite möglicher Werte. Beide Fälle brauchen unterschiedliche Einträge.
+
+## Warum zwei passende Zahlen keine gemeinsame Statistik ergeben
+
+Die [Referenztabellen für Mütter und Väter](elternquoten.md) zeigen, wie sich Erwerbsumfang und Alter des jüngsten Kindes für dieselbe Bezugsgruppe zusammenlesen lassen. Die [künstlichen Gegenbeispiele](e2/struktur.py) machen eine Grenze deutlich. Zwei Verteilungen stimmen in jedem einzelnen Merkmal und sogar in allen Zweierkombinationen überein. In einer tritt die Kombination Vollzeit, Betreuungslücke und materielle Belastung nie auf, in der anderen bei einem Viertel der Fälle. Für eine gemeinsame Hochrechnung reichen die Ränder deshalb nicht.
+
+Die [SQL-Gegenrechnung](test_gewichtskontrolle.py) prüft in einer leeren SQLite-Datenbank die beiden festen Skalierungen, Zellmassen, effektiven Fallzahlen und Quantile aus E2. Die Gewichte der Kunstfälle bleiben getrennt von den amtlichen Tabellen. Die Gegenrechnung ist ein zweiter technischer Rechenweg. Die personell unabhängige Prüfung echter Gewichte steht aus.
 
 ## Die Rechnungen wiederholen
 
