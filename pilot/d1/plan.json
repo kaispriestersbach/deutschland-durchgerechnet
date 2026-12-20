@@ -1,0 +1,65 @@
+{
+  "fassung": 1,
+  "stand": "2026-12-20",
+  "leitfaden_sha256": "2f933a18b376af75f1b1f02a603a7c3b412344d16726948238c26b911cb560c2",
+  "staende": {
+    "D1-01": {
+      "oberflaeche": "C3.2",
+      "html_sha256": "3bf2d367bb27f075875641413346b7b3b94c6f6af6a4ebd91b649addb30b7252",
+      "daten_sha256": "dd9d6aa0f5cf495e17ede05f271ae63123bf4f330dff8ce0fc94ed5e80c7fede",
+      "karte_sha256": "3fac8927a333917157fc70379292e42a70d8ce4767b52660eb75054631724a22"
+    }
+  },
+  "aktuell": "D1-01",
+  "fragen": {
+    "brutto": {
+      "muster": [
+        "betrag",
+        "netto"
+      ],
+      "korrektur": "Brutto vor Abzügen und Veränderung getrennt beschriften"
+    },
+    "zeit": {
+      "muster": [
+        "doppelt",
+        "dauer"
+      ],
+      "korrektur": "Verwandte, verbleibende Hilfe und Wochenbezug zusammen anzeigen"
+    },
+    "annahme": {
+      "muster": [
+        "mehrarbeit",
+        "beobachtung"
+      ],
+      "korrektur": "Gewählte Arbeitszeit unmittelbar am Ergebnis als Annahme ausweisen"
+    },
+    "offen": {
+      "muster": [
+        "null",
+        "druck"
+      ],
+      "korrektur": "Berechnete Null und fehlenden Arbeitsdruck nebeneinander erklären"
+    },
+    "eltern_kind": {
+      "muster": [
+        "eltern",
+        "entwicklung"
+      ],
+      "korrektur": "Befragte Person und untersuchte Zielgröße vor jedem Befund nennen"
+    },
+    "spanne": {
+      "muster": [
+        "grenzen",
+        "wahrscheinlichkeit"
+      ],
+      "korrektur": "Grenzen der wählbaren Fälle ohne Eintrittschancen kenntlich machen"
+    },
+    "verfahren": {
+      "muster": [
+        "satz",
+        "vergleich"
+      ],
+      "korrektur": "Auf der Zusatzkarte Zielbetrag und Verfahren getrennt darstellen"
+    }
+  }
+}
