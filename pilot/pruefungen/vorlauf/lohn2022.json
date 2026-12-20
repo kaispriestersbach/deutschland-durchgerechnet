@@ -1,0 +1,101 @@
+[
+  {
+    "id": "JUL-1",
+    "datum": "2020-06-30",
+    "quelle": "https://www.mindestlohn-kommission.de/shareddocs/downloads/de/Pressemitteilungen/PM20200630.pdf?__blob=publicationFile&v=4#page=1",
+    "stelle": "Mindestlohnkommission, Pressemitteilung vom 30. Juni 2020, S. 1, erster Absatz.",
+    "aussage": "Einstimmiger Beschluss über vier Stufen, darunter 9,82 Euro ab Januar 2022 und 10,45 Euro ab 1. Juli 2022. Die Übernahme in eine Verordnung steht aus.",
+    "pfad": "JUL",
+    "stufe": "einigung"
+  },
+  {
+    "id": "JUL-2",
+    "datum": "2020-11-13",
+    "quelle": "https://media.offenegesetze.de/bgbl1/2020/bgbl1_2020_51.pdf#page=14",
+    "stelle": "BGBl. I 2020 Nr. 51, S. 2356, Dritte Mindestlohnanpassungsverordnung, § 1 Nr. 4 und § 2.",
+    "aussage": "Die am 13. November verkündete Verordnung vom 9. November tritt am 1. Januar 2021 in Kraft. Die vierte Stufe setzt 10,45 Euro ab 1. Juli 2022 fest.",
+    "pfad": "JUL",
+    "stufe": "regel"
+  },
+  {
+    "id": "OKT-1",
+    "datum": "2018-04-18",
+    "quelle": "https://www.bundestag.de/webarchiv/presse/hib/2018_04/550834-550834",
+    "stelle": "Deutscher Bundestag, hib 241/2018, Meldung zum Antrag 19/1687, erster Absatz.",
+    "aussage": "Die Linke fordert im Rahmen der Armutsbekämpfung 12 Euro pro Stunde. Keine Festlegung auf Oktober 2022.",
+    "pfad": "OKT",
+    "stufe": "forderung"
+  },
+  {
+    "id": "OKT-2",
+    "datum": "2019-02-08",
+    "quelle": "https://www.spd.de/aktuelles/detail/news/recht-auf-arbeit-statt-grundeinkommen/08/02/2019",
+    "stelle": "SPD, Recht auf Arbeit statt Grundeinkommen, Vorspann und Absatz zu öffentlichen Aufträgen.",
+    "aussage": "Die SPD nennt 12 Euro als Ziel ihres Sozialstaatskonzepts. Ein Starttermin fehlt.",
+    "pfad": "OKT",
+    "stufe": "forderung"
+  },
+  {
+    "id": "OKT-3",
+    "datum": "2020-04-19",
+    "quelle": "https://olaf-scholz.spd.de/aktuelles/detail/news/interview-mit-der-welt-am-sonntag/19/04/2020",
+    "stelle": "Olaf Scholz, Interview mit der Welt am Sonntag, Antwort zur Tarifbindung in Branchen mit schwachen Tarifparteien.",
+    "aussage": "Scholz bekräftigt die Forderung nach 12 Euro. Die Passage enthält keinen Termin für die Anhebung.",
+    "pfad": "OKT",
+    "stufe": "forderung"
+  },
+  {
+    "id": "OKT-4",
+    "datum": "2020-06-17",
+    "quelle": "https://www.bundestag.de/webarchiv/textarchiv/2020/kw25-de-mindestlohn-698624",
+    "stelle": "Deutscher Bundestag, erste Beratung und Überweisung des Antrags 19/20030, Absätze 1 und 2.",
+    "aussage": "Die Linke beantragt 12 Euro in einem Schritt spätestens zum 1. Januar 2021. Dieser Termin weicht vom späteren Gesetz ab.",
+    "pfad": "OKT",
+    "stufe": "forderung"
+  },
+  {
+    "id": "OKT-5",
+    "datum": "2021-03-09",
+    "quelle": "https://www.spd.de/aktuelles/detail/news/12-euro-mindestlohn-als-zeichen-des-respekts/09/03/2021",
+    "stelle": "SPD, 12 Euro Mindestlohn als Zeichen des Respekts, Vorspann und Absatz zum Eckpunktepapier.",
+    "aussage": "Scholz und Heil verbinden 12 Euro mit dem Zeithorizont bis 2022. Der Oktobertermin bleibt offen.",
+    "pfad": "OKT",
+    "stufe": "konkret"
+  },
+  {
+    "id": "OKT-6",
+    "datum": "2021-10-15",
+    "quelle": "https://www.spd.de/fileadmin/Dokumente/Sonstiges/20211015_Ergebnis_Sondierungen.pdf#page=4",
+    "stelle": "Sondierungsergebnis von SPD, Grünen und FDP, S. 4 unten bis S. 5 oben. Beleg zur Veröffentlichung im Begleittext.",
+    "aussage": "Die drei Verhandlungspartner planen einmalig 12 Euro im ersten Jahr, eine Minijobgrenze von 520 Euro und eine Midijobgrenze von 1.600 Euro. Der Monat fehlt.",
+    "pfad": "OKT",
+    "stufe": "einigung"
+  },
+  {
+    "id": "OKT-7",
+    "datum": "2022-01-21",
+    "quelle": "https://www.spd.de/aktuelles/detail/news/12eur-mindestlohn-schon-ab-oktober/21/01/2022",
+    "stelle": "SPD, Mitteilung zum Gesetzentwurf in Ressortabstimmung, Vorspann und Absatz zum Sprung nach der Julistufe.",
+    "aussage": "Der öffentlich vorgestellte Entwurf sieht nach 10,45 Euro im Juli den Sprung auf 12 Euro am 1. Oktober 2022 vor. Die Ressortabstimmung läuft.",
+    "pfad": "OKT",
+    "stufe": "konkret"
+  },
+  {
+    "id": "OKT-8",
+    "datum": "2022-02-23",
+    "quelle": "https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2022/gesetzlicher-mindestlohn-steigt-auf-12-euro.html",
+    "stelle": "BMAS, Pressemitteilung zum Kabinettsbeschluss vom 23. Februar 2022, erster Absatz und Absätze zur Entgeltgrenze und zum Übergangsbereich.",
+    "aussage": "Das Kabinett beschließt den Entwurf mit 12 Euro zum 1. Oktober 2022, Minijobgrenze 520 Euro und oberer Grenze des Übergangsbereichs 1.600 Euro.",
+    "pfad": "OKT",
+    "stufe": "einigung"
+  },
+  {
+    "id": "OKT-9",
+    "datum": "2022-06-30",
+    "quelle": "https://media.offenegesetze.de/bgbl1/2022/bgbl1_2022_22.pdf#page=13",
+    "stelle": "BGBl. I 2022 Nr. 22, S. 969, Artikel 1 Nr. 1, Neufassung von § 1 Absatz 2 Satz 1 MiLoG.",
+    "aussage": "Das am 30. Juni verkündete Gesetz vom 28. Juni setzt 12 Euro brutto pro Stunde ab dem 1. Oktober 2022 fest.",
+    "pfad": "OKT",
+    "stufe": "regel"
+  }
+]
