@@ -1,5 +1,7 @@
 # F1 · Wie empfindlich ist der Vergleich für die Mindestlohneinführung 2015?
 
+[Konzept des Rücktests](ruecktest/README.md) · [Erste Machbarkeitsprüfung](ruecktest/Machbarkeit.md)
+
 [Auftrag #21](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/21) · [Gebundener F1-Stand](../../f1/README.md) · [Zahlenauszüge](tabellen.json) · [Rechnung](pruefen.py) · [Tests](../../test_lohn2015.py)
 
 **Ergänzung vom 20.12.2026.** Selbst das weiter entfernte F1-Vergleichsband von 9,35 bis unter 10,20 € liegt vollständig in einer Lohngruppe, die Dustmann und Kollegen als möglicherweise mitbetroffen einstufen. In ihrer Einteilung sinkt der Kontrast beim Stundenlohnwachstum von 0,054 auf 0,039, wenn wir die mittlere anstelle der oberen Gruppe zum Vergleich heranziehen. Die beiden Kontrollgruppen beantworten daher unterschiedliche Fragen. Ob der Lohn gerade im engeren F1-Band tatsächlich mitstieg, bleibt offen.

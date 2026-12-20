@@ -89,7 +89,7 @@ def main():
                   "g5", "g6", "g7",
                   "h1", "h2", "h3",
                   "pruefungen/lohn2015", "pruefungen/lohn2022", "pruefungen/messvergleich",
-                  "pruefungen/vorlauf"):
+                  "pruefungen/vorlauf", "pruefungen/lohn2015/ruecktest"):
         subprocess.run([sys.executable, ROOT / "pilot" / paket / "pruefen.py"],
                        check=True, stdout=sys.stderr if args.json else None)
     subprocess.run([sys.executable, ROOT / "pilot" / "kopplung.py"],
