@@ -1,0 +1,109 @@
+{
+  "fassung": "H1.1",
+  "stand": "2026-12-20",
+  "zweck": "Unabhängige technische Nachrechnung in einer getrennten Umgebung. Keine Wirkungsschätzung.",
+  "daten": "Ausschließlich erfundene Werte dieses Auftrags. Kein Zugriff auf Repository, Quelldaten, Testwerte oder Ausgaben des ersten Teams für die blinde Phase erforderlich. Weitergabe erst nach dokumentierter Rechteprüfung.",
+  "vorab": [
+    "Unabhängigkeit, Finanzierung, Interessen und bekannte Ergebnisse dokumentieren. Unbekannte Angaben bleiben leer.",
+    "Vor Einsicht in Vergleichswerte diesen Auftrag und den eigenen Plan datieren und deren SHA-256 hinterlegen. Keine fremden Verfahren importieren.",
+    "Abgabe je Arm und Variante mit Eingaben, eigenen Quellen, Code, Laufumgebung, Ergebnissen und Abbrüchen getrennt hinterlegen. Erst danach Vergleich öffnen."
+  ],
+  "vorbelegung": {
+    "team": null,
+    "interessen": null,
+    "vorwissen": null,
+    "datenberechtigung": null,
+    "auftrags_sha256": null,
+    "plan_sha256": null,
+    "registriert_am": null,
+    "abgabe_sha256": null,
+    "abgegeben_am": null,
+    "vergleich_geoeffnet_am": null,
+    "fachvotum": null
+  },
+  "einheiten": "Beträge sind nominale Jahrescent, außer ausdrücklich mit Preisen von 2025 bezeichnete Werte. Je Division auf nichtnegative ganze Cent oder Basispunkte kaufmännisch runden. Differenz immer Reform minus Basis, Strukturvergleich jeweils Alternative minus Referenz.",
+  "finanzierung": "Jährlicher Transfer in der Basis null. Reform ab 2026 jährlich 100000 Cent. Anfangsschuld 2025 null. Finanzierung durch Auslandskredit zu 2 % plus Zinsänderung auf Anfangsschuld, keine Tilgung. Kredit = Transfer plus Zins minus Mehrsteuer in G5. In G6 entfällt die Mehrsteuer.",
+  "w2": {
+    "zeit": "2025–2045 einschließlich, unveränderte Regeln nach 2029. Gleicher Pfad in beiden Armen. Euro und Mitgliedschaft unverändert. Indizes 2025 = 100.",
+    "schluessel": [
+      "Exportnachfrage",
+      "Importpreis",
+      "Energiepreis",
+      "Zinsänderung in Basispunkten",
+      "Investitionsvolumen",
+      "Produktivität",
+      "Handelshürde"
+    ],
+    "konstant": [
+      100,
+      100,
+      100,
+      0,
+      100,
+      100,
+      false
+    ],
+    "bruch_ab_2030": [
+      90,
+      110,
+      120,
+      100,
+      95,
+      98,
+      true
+    ]
+  },
+  "g5": {
+    "regel": "Zusatzkonsum C = Quote mal (Transfer + Mehrlohn − Mehrsteuer − Mehrbeitrag). Mehr gegenüber der Basis im selben Jahr. 20 % von C sind zusätzliche Importe. Rest lokal. Lokale Mehrmenge zu Basispreisen gleich lokalem Zusatzbudget, bei Engpass maximal 20000 Cent. Bruttolohn = (800000 + 26000 × Exportindex + lokale Mehrmenge) × 50 / Produktivitätsindex. Steuer 20 %, Sozialbeitrag 10 % vom jeweiligen gerundeten Lohn. Beide separat runden.",
+    "preise": "Inlandspreis in bp = 10000 × (800000 + lokales Zusatzbudget) / (800000 + lokale Mehrmenge). Verbraucherpreis in bp = (4 × gerundeter Inlandspreis + 100 × Importindex) / 5. Realer Stundenlohn in Cent von 2025 = 20000000 / gerundeten Verbraucherpreis.",
+    "rechnung": "Konsum-Sockel 800000 inländisch plus 200000 importiert. Ersatzinvestition 15 × Investitionsindex × Importindex, Energie 1000 × Energieindex, jeweils importiert. Staatliche Grundzahlung gleich Basissteuer. Konten von Haushalten, Betrieben, Sozialkasse, Staat und Ausland müssen bilanziert sein. Kredit als Schuld und Gegenforderung ausweisen. Iterativer Referenzweg startet bei null, max. 20 Schritte, Änderung und Residuum höchstens ein Cent, Zweierzyklus sperren. Alternativen dürfen anders lösen, Mehrfachlösungen melden.",
+    "quoten_prozent": {
+      "statisch": 0,
+      "festpreis": 60,
+      "engpass": 60,
+      "niedrig": 40,
+      "hoch": 80
+    }
+  },
+  "g6": {
+    "regel": "Erste Runde 60 % Konsum, davon 20 % Import. Keine Rückwirkung. Getrennter Betrieb mit Kontingenten von 1000 Exportstücken und 2000000 Cent Investitionen zu Preisen von 2025, fortgeschrieben mit jeweiligem Index. Betrieb erhält je 50 %. Nur bei Hürde mit Partnerreaktion 40 % der Exportstücke, mit Investorenreaktion 35 % der Investitionen. Rest anderen Betrieben zurechnen. Gleich in beiden Armen.",
+    "wege": [
+      "einfach",
+      "partner",
+      "investoren",
+      "beide"
+    ]
+  },
+  "g7": {
+    "regel": "Eigener Kapazitätsfall Januar 2026 bis Januar 2027, kein Transfer aus G5. Basis keine Zuteilung. Reform 20 Zusagen, 8 Plätze ab Monat 0 und vier weitere ab Monat 4 aus dem Nachbarort. Monatsbudget 120000 Cent, davon 10000 je betriebsbereitem Platz zulasten des Alternativanbieters. Bestand einmal vergeben, bisher Belegte behalten Plätze. Pro belegtem Platz 300 Minuten Lücke je Kind und Woche weniger, je verdrängtem Platz im Nachbarort dort 300 Minuten mehr. Ortslücke als Mittel über alle 20, Verbundentlastung als Summe beider Orte. Monatliche Stichtage nie addieren.",
+    "vergabe": "Kennungen 0–9 direkt, 10–19 mit Diensttausch. Je 10 und 3 Tauschmöglichkeiten insgesamt. Warteschlange aufsteigend, Los fest in gegebener Reihenfolge. Beide reservieren Tauschmöglichkeiten vorab für die kleinsten Kennungen ab 10. Agenten reservieren erst beim Angebot in derselben Losfolge. Übergehen falls kein Tausch möglich. Wartezeit = Zugangsmonat ab null, noch offen bei 12 rechtszensiert, bis 12 in die beschränkte Summe zählen. Pro Gruppe zehn Personen. Zusatzstress nur H1 bei zehn Tauschmöglichkeiten mit umgekehrtem Losrang.",
+    "los37": [
+      13,
+      18,
+      0,
+      15,
+      9,
+      3,
+      5,
+      6,
+      4,
+      14,
+      10,
+      17,
+      12,
+      8,
+      7,
+      11,
+      1,
+      16,
+      2,
+      19
+    ]
+  },
+  "ziele": {
+    "G5": "Jährliche Differenzen für Konsum, Bruttolohn, Reallohn je Stunde und Endschuld. Alle fünf Wege getrennt, Referenz statisch.",
+    "G6": "Jährlich Transfer, erste Importe, Zinsen, Exportstücke und Investitionen. Je Modell Basisniveau und Differenz zeigen. Referenz einfach.",
+    "G7": "Je Monatsstand zugeteilt, offen, mittlere Wochenlücke vor Ort und Verbundentlastung. Wartemonate bis T+12 sowie offene Fälle nach Gruppe. Alle drei Wege getrennt, Referenz Warteschlange."
+  },
+  "abweichung": "Jede Differenz in Cent, Minuten oder Anzahlen einzeln klären. Vorzeichenwechsel bei strikt gegensätzlichen Werten desselben Ziels mit gleichem Nenner gesondert untersuchen. Wechsel von oder nach null separat. Keine Gewichtung, empirische Kopplung, BIP- oder Gesamtwirkung. Unabhängige Prognosetests fehlen."
+}

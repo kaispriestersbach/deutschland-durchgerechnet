@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deutschland durchgerechnet · Fünf Beispiele und der Stand der Forschung</title>
+<style>:root{--ink:#102e36;--paper:#fcfaf2;--sea:#08675f;--line:#b6cac3;--muted:#415b5f;--mint:#9ae2c8;--orange:#ffb16b;color:var(--ink);background:var(--paper);font:17px/1.46 system-ui,sans-serif}
+*{box-sizing:border-box}
+body,h1,h2,h3,p{margin:0}
+.wrap{width:min(1110px,91%);margin:auto}
+header,footer{background:var(--ink);color:var(--paper)}
+.bar,.mark,.tools{display:flex;align-items:center;gap:12px}
+.bar{min-height:74px;padding:12px 0;justify-content:space-between}
+.mark{font-weight:690;letter-spacing:-.02em}
+.mark span{width:30px;height:26px;flex-shrink:0;background:linear-gradient(to top,var(--mint) 42%,transparent 42%) 0 0/7px 100%,linear-gradient(to top,var(--orange) 100%,transparent 100%) 11px 0/7px 100%,linear-gradient(to top,var(--mint) 70%,transparent 70%) 22px 0/7px 100%;background-repeat:no-repeat}
+a{color:var(--sea);text-underline-offset:.2em}
+:focus-visible{outline:3px solid #ca5e14;outline-offset:3px}
+h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.08;letter-spacing:-.035em}
+h1{font-size:clamp(2rem,4.8vw,3.8rem);margin:.35em 0}
+h2{font-size:clamp(1.65rem,3vw,2.4rem)}
+.intro{padding:42px 0 32px}
+.intro p{max-width:76ch}
+.kicker{font-size:.77rem;letter-spacing:.11em;text-transform:uppercase;font-weight:720;color:var(--sea)}
+button,select{border:1px solid var(--sea);border-radius:5px;font:inherit;padding:.57em .8em;cursor:pointer;background:#fff;color:var(--ink)}
+button{font-weight:650}
+button:hover{background:#e5f4ed}
+footer{padding:24px 0;font-size:.88rem}
+
+.intro{padding:32px 0 23px}.intro p{max-width:79ch}
+
+[hidden]{display:none!important}
+.bar a{color:var(--mint);font-size:.92em}
+.intro p:not(.kicker){font-size:clamp(1rem,1.6vw,1.18rem);max-width:70ch}
+.karten{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.karte{display:flex;flex-direction:column;grid-column:span 2;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:8px;padding:1.25rem;color:var(--ink);gap:13px}
+.karte:nth-child(-n+2){grid-column:span 3}
+.karte:first-child{background:var(--ink);color:#fff;border-color:var(--ink)}
+.karte:nth-child(2){background:#dcefe5}
+.karte>span{font-size:.81rem;font-weight:650;letter-spacing:.05em}
+.karte h2{font-size:clamp(1.6rem,2.4vw,2.1rem)}
+.karte strong{font-weight:620;margin-top:auto;color:var(--sea)}
+.karte:first-child strong{color:var(--mint)}
+.karte:hover strong{text-decoration:underline;text-underline-offset:.25em}
+.karte p{max-width:46ch}
+.hinweis{margin:20px 0;color:var(--muted);max-width:85ch;font-size:.94rem}
+#stand{margin:44px 0;border-top:1px solid var(--line);padding-top:27px}
+#stand h2{margin:.44em 0}
+#stand p{max-width:80ch}
+#filter{display:flex;gap:14px;align-items:end;flex-wrap:wrap}
+label{font-weight:630;display:grid;gap:6px;max-width:100%;font-size:.94rem}
+label:nth-child(3){flex:1;min-width:min(100%,240px)}
+input,select,button{padding:.75em;font:inherit;background:white;border-radius:4px;border:1px solid var(--sea);width:100%;min-width:0;height:3rem;color:var(--ink);font-weight:450}
+button{color:white;background:var(--sea);width:auto;font-weight:570}
+button:hover{background:var(--ink)}
+#zahl{margin:24px 0;font-weight:640}
+ul{list-style:none;padding:0}
+li{display:grid;grid-template-columns:9rem 1fr 10rem;gap:1em;border-top:1px solid var(--line);padding:16px 0;align-items:start}
+h3{font-size:1.03rem;font-weight:675}
+li p{margin-top:5px;font-size:.95rem;color:var(--muted)}
+.stand,.links{display:flex;gap:.8em;font-size:.92rem;align-items:baseline}
+.stand b{min-width:3rem}
+[data-status=Offen] .stand{color:#884009}
+.links{justify-content:flex-end}
+@media(max-width:900px){.karte,.karte:nth-child(-n+2){grid-column:span 3}.karte:first-child{grid-column:span 6}
+li{grid-template-columns:1fr 9rem}li>div:nth-child(2){grid-column:1/-1;grid-row:2}}
+@media(max-width:640px){.bar{flex-wrap:wrap;gap:3px;padding:13px 0;font-size:.85rem}
+.karten,#filter{display:flex;flex-direction:column;align-items:stretch}
+.intro{padding:21px 0}.karte{padding:17px}
+li{grid-template-columns:1fr auto;gap:6px;overflow-wrap:anywhere}
+.stand,.links{font-size:.84rem;gap:.5em}.stand b{min-width:0}}
+@page{size:A4;margin:13mm}
+@media print{html{print-color-adjust:exact;font-size:10pt}#filter,.bar a,footer{display:none}
+.wrap{width:100%}.bar{min-height:0}#stand{break-before:page;border:none;padding:0;margin:0}
+.karte{grid-column:span 6;gap:6px}li{break-inside:avoid;padding:8pt 0}
+.karte p{max-width:100%}.karte strong{display:none}}
+
+@media print{
+ html,body{font-size:10pt;line-height:1.28}
+ .intro{padding:10pt 0}h1{font-size:23pt}
+ .intro p:not(.kicker){font-size:11pt}
+ .karten{display:block}.karte{padding:10pt;display:block;margin:8pt 0;break-inside:avoid}
+ .karte h2{font-size:16pt!important;margin:3pt 0}h2{font-size:20pt}
+ .hinweis{margin:9pt 0}
+ li{display:grid;grid-template-columns:7rem 1fr 9rem;gap:8px;padding:8pt 0}
+ li>div:nth-child(2){grid-column:auto;grid-row:auto}.stand,.links{font-size:9pt}
+ .stand b{min-width:2rem}.links{gap:6pt}h3{font-size:10.4pt}
+}
+</style></head>
+<body>
+<header><div class="wrap bar"><div class="mark"><span></span>Deutschland durchgerechnet</div><a href="#stand">Zu den Aufgaben ↓</a></div></header>
+<main class="wrap">
+<div class="intro">
+<p class="kicker">Forschungsstand · 20. Dezember 2026</p>
+<h1>Was ändert sich im Alltag?</h1>
+<p>Eine Kita öffnet länger. Wer hat dadurch mehr Zeit? Fünf Beispiele zeigen, was sich unter festen Annahmen rechnen lässt und wo Daten fehlen.</p>
+</div>
+<div class="karten"><a class="karte" href="../zeit/zeit.html"><span>01 · Sorgearbeit</span><h2>Wer gewinnt eine Stunde?</h2><p>Mutter, Großmutter oder Kita übernehmen die Betreuung. Verfolge beide Tagespläne von 4 bis 4 Uhr.</p><strong>Ausprobieren <span aria-hidden="true">→</span></strong></a><a class="karte" href="../vergabe/vergabe.html"><span>02 · Knappe Plätze</span><h2>Welche Familien warten?</h2><p>Vergleiche Warteschlange und Los. Begrenze die Zahl der möglichen Dienstwechsel.</p><strong>Ausprobieren <span aria-hidden="true">→</span></strong></a><a class="karte" href="../c3/vergleich.html"><span>03 · Lohn und Kita</span><h2>Mehr Lohn, weniger Stunden?</h2><p>Ändere die Arbeitszeit und schließe die Kita am Mittwoch. Wohin verschiebt sich die Lücke?</p><strong>Ausprobieren <span aria-hidden="true">→</span></strong></a><a class="karte" href="../programmvergleich/programme.html"><span>04 · Bundestagswahl 2025</span><h2>Was steht im Programm?</h2><p>Prüfe sieben Programme an drei Fragen und öffne die Fundstellen in den Originaltexten.</p><strong>Ausprobieren <span aria-hidden="true">→</span></strong></a><a class="karte" href="../wohnvergleich/vergleich.html"><span>05 · Wohngeld 2023</span><h2>Wie weit lag die Rechnung daneben?</h2><p>Wechsle den Datenstand und vergleiche die einfache Fortschreibung mit den Zahlen der 16 Länder.</p><strong>Ausprobieren <span aria-hidden="true">→</span></strong></a></div>
+<p class="hinweis">Die Beispiele laufen lokal. Nur für externe Quellen und GitHub brauchst Du Internet. Die Familien sind erfunden. Aus den Beispielen lässt sich keine Wirkung eines Parteiprogramms auf Deutschland ableiten.</p>
+<section id="stand">
+<p class="kicker">Projektplan · M0 bis M8</p>
+<h2>Welche Prüfungen stehen noch aus?</h2>
+<p>Von 48 Aufgaben sind 20 erledigt und 28 offen. Der Pilot wartet auf die unabhängige Prüfung des Forschungsdesigns und die Startentscheidung. Auch ein abgeschlossenes Rechenmodul kann für Wirkungsprognosen gesperrt sein.</p>
+<p class="hinweis">Die Liste zeigt den datierten Stand. Die Links führen zum aktuellen Issue und zu den Unterlagen auf GitHub.</p>
+<div id="filter" hidden>
+<label>Status<select id="status"><option>Offen</option><option>Erledigt</option><option>Alle</option></select></label>
+<label>Meilenstein<select id="phase"><option value="">Alle Meilensteine</option><option value="0">M0 · Grundlagen</option><option value="1">M1 · Vorbereitung</option><option value="2">M2 · Haushalte</option><option value="3">M3 · Vergleich</option><option value="4">M4 · Nutzertests</option><option value="5">M5 · Wohngeld</option><option value="6">M6 · Rücktests</option><option value="7">M7 · Langfristige Szenarien</option><option value="8">M8 · Unabhängige Prüfung</option></select></label>
+<label>Suche<input type="search" id="suche" placeholder="Thema, Kürzel oder #Nummer"></label>
+<button type="button">Alle zeigen</button>
+</div>
+<p id="zahl" role="status"></p>
+<ul><li data-status="Erledigt" data-phase="0">
+<div class="stand"><b>P01</b> Erledigt</div>
+<div><h3>Forschungsauftrag, Rollen und Unabhängigkeit festlegen</h3></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/31" aria-label="Issue 31">#31</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/forschung/p01/README.md" aria-label="Unterlagen P01">Unterlagen</a></div></li><li data-status="Erledigt" data-phase="0">
+<div class="stand"><b>P02</b> Erledigt</div>
+<div><h3>Modellinventar erstellen und Referenzmodelle auswählen</h3></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/32" aria-label="Issue 32">#32</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/forschung/p02/README.md" aria-label="Unterlagen P02">Unterlagen</a></div></li><li data-status="Erledigt" data-phase="0">
+<div class="stand"><b>P03</b> Erledigt</div>
+<div><h3>Variablen, Verfügbarkeit und Ersatzdaten inventarisieren</h3></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/33" aria-label="Issue 33">#33</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/forschung/p03/README.md" aria-label="Unterlagen P03">Unterlagen</a></div></li><li data-status="Erledigt" data-phase="0">
+<div class="stand"><b>P04</b> Erledigt</div>
+<div><h3>Zwei kausale Untersuchungsprotokolle vorab fixieren</h3></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/34" aria-label="Issue 34">#34</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/forschung/p04/README.md" aria-label="Unterlagen P04">Unterlagen</a></div></li><li data-status="Offen" data-phase="0">
+<div class="stand"><b>P05</b> Offen</div>
+<div><h3>Studien systematisch suchen, sichten und Übertragbarkeit bewerten</h3><p>Zwei unabhängige Sichtungen abschließen und über offene Volltexte entscheiden.</p></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/35" aria-label="Issue 35">#35</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/forschung/p05/README.md" aria-label="Unterlagen P05">Unterlagen</a></div></li><li data-status="Erledigt" data-phase="0">
+<div class="stand"><b>P06</b> Erledigt</div>
+<div><h3>Wirkungspfade für Mindestlohn und Kita samt Gegenhypothesen kartieren</h3></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/36" aria-label="Issue 36">#36</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/forschung/p06/README.md" aria-label="Unterlagen P06">Unterlagen</a></div></li><li data-status="Offen" data-phase="0">
+<div class="stand"><b>P07</b> Offen</div>
+<div><h3>Messkatalog für Ressourcen, Zeit und erlebte Lebensqualität vervollständigen</h3><p>Die Stichprobenplanung je Zielgröße abschließen. Sprach-, Auswahl- und Moduseffekte untersuchen.</p></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/37" aria-label="Issue 37">#37</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/forschung/p07/README.md" aria-label="Unterlagen P07">Unterlagen</a></div></li><li data-status="Erledigt" data-phase="0">
+<div class="stand"><b>P08</b> Erledigt</div>
+<div><h3>Umsetzbarkeit, Zuständigkeiten und Koalitionsvarianten abgrenzen</h3></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/38" aria-label="Issue 38">#38</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/forschung/p08/README.md" aria-label="Unterlagen P08">Unterlagen</a></div></li><li data-status="Erledigt" data-phase="0">
+<div class="stand"><b>P09</b> Erledigt</div>
+<div><h3>Schnittstellen, Verhaltensregeln und alternative Modellstrukturen entwerfen</h3></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/39" aria-label="Issue 39">#39</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/forschung/p09/README.md" aria-label="Unterlagen P09">Unterlagen</a></div></li><li data-status="Erledigt" data-phase="0">
+<div class="stand"><b>P10</b> Erledigt</div>
+<div><h3>Validierungsplan mit Fehlergrenzen, Gegenmodellen und Prüfdaten einfrieren</h3></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/40" aria-label="Issue 40">#40</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/forschung/p10/README.md" aria-label="Unterlagen P10">Unterlagen</a></div></li><li data-status="Offen" data-phase="0">
+<div class="stand"><b>P11</b> Offen</div>
+<div><h3>Forschungsdesign unabhängig auf Fehler und blinde Flecken prüfen</h3><p>Unabhängigkeit und Interessen erklären. Ein externes Votum zum Forschungsdesign einholen.</p></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/41" aria-label="Issue 41">#41</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/forschung/p11/README.md" aria-label="Unterlagen P11">Unterlagen</a></div></li><li data-status="Offen" data-phase="0">
+<div class="stand"><b>P12</b> Offen</div>
+<div><h3>Phase 0 auswerten und Pilotumfang je Aussage beschließen</h3><p>Aufwand und Zugänge aktualisieren. Erst nach fachlicher Prüfung über den Pilotumfang entscheiden.</p></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/42" aria-label="Issue 42">#42</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/forschung/p12/README.md" aria-label="Unterlagen P12">Unterlagen</a></div></li><li data-status="Offen" data-phase="1">
+<div class="stand"><b>A1</b> Offen</div>
+<div><h3>Untersuchungspläne für Mindestlohn und Kinderbetreuung festschreiben</h3><p>Datentrennung und Fehlertoleranzen vor der Auswertung sichern. Startbeschluss P12 belegen.</p></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/1" aria-label="Issue 1">#1</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/a1/README.md" aria-label="Unterlagen A1">Unterlagen</a></div></li><li data-status="Offen" data-phase="1">
+<div class="stand"><b>A2</b> Offen</div>
+<div><h3>Sieben Wahlprogramme archivieren und 21 Themenfelder erfassen</h3><p>Zwei Personen prüfen dieselben Quellen unabhängig für Lohn und Betreuung.</p></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/2" aria-label="Issue 2">#2</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/a2/README.md" aria-label="Unterlagen A2">Unterlagen</a></div></li><li data-status="Erledigt" data-phase="1">
+<div class="stand"><b>A3</b> Erledigt</div>
+<div><h3>Datenbedarf, Zugang und Ersatzquellen für SOEP, PASS und KiBS klären</h3></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/3" aria-label="Issue 3">#3</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/a3/README.md" aria-label="Unterlagen A3">Unterlagen</a></div></li><li data-status="Erledigt" data-phase="1">
+<div class="stand"><b>A4</b> Erledigt</div>
+<div><h3>Python-Rechenkern mit validierten Eingaben und Leerlauf aufsetzen</h3></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/4" aria-label="Issue 4">#4</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/a4/README.md" aria-label="Unterlagen A4">Unterlagen</a></div></li><li data-status="Erledigt" data-phase="2">
+<div class="stand"><b>B1</b> Erledigt</div>
+<div><h3>Lohn, Betreuungszeiten und gemeinsamen Haushalt automatisiert berechnen</h3></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/5" aria-label="Issue 5">#5</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/b1/README.md" aria-label="Unterlagen B1">Unterlagen</a></div></li><li data-status="Erledigt" data-phase="2">
+<div class="stand"><b>B2</b> Erledigt</div>
+<div><h3>GETTSIM an zwölf unabhängig gelösten Grenzfällen prüfen</h3></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/6" aria-label="Issue 6">#6</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/b2/README.md" aria-label="Unterlagen B2">Unterlagen</a></div></li><li data-status="Offen" data-phase="2">
+<div class="stand"><b>B3</b> Offen</div>
+<div><h3>Evidenzkarten für Lohn, Betreuung und Lebenszufriedenheit erstellen</h3><p>Zwei Studienkarten von unabhängigen Prüfenden gegenlesen lassen.</p></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/7" aria-label="Issue 7">#7</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/b3/README.md" aria-label="Unterlagen B3">Unterlagen</a></div></li><li data-status="Erledigt" data-phase="2">
+<div class="stand"><b>B4</b> Erledigt</div>
+<div><h3>24 Testhaushalte mit Sollwerten und Negativtests aufbauen</h3></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/8" aria-label="Issue 8">#8</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/b4/README.md" aria-label="Unterlagen B4">Unterlagen</a></div></li><li data-status="Erledigt" data-phase="3">
+<div class="stand"><b>C1</b> Erledigt</div>
+<div><h3>Haushaltsbudget und Gegenfinanzierung ohne Doppelbuchungen bilanzieren</h3></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/9" aria-label="Issue 9">#9</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/c1/README.md" aria-label="Unterlagen C1">Unterlagen</a></div></li><li data-status="Offen" data-phase="3">
+<div class="stand"><b>C2</b> Offen</div>
+<div><h3>21 Programmfelder unabhängig nachprüfen und Auslegungen klären</h3><p>Für die 21 Programmfelder zwei Bewertungen einholen. Widersprüche getrennt klären.</p></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/10" aria-label="Issue 10">#10</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/c2/README.md" aria-label="Unterlagen C2">Unterlagen</a></div></li><li data-status="Erledigt" data-phase="3">
+<div class="stand"><b>C3</b> Erledigt</div>
+<div><h3>Zwei Pakete mit Geld, Zeit, Evidenz und Quellenweg vergleichbar anzeigen</h3></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/11" aria-label="Issue 11">#11</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/c3/README.md" aria-label="Unterlagen C3">Unterlagen</a></div></li><li data-status="Erledigt" data-phase="3">
+<div class="stand"><b>C4</b> Erledigt</div>
+<div><h3>Annahmen variieren und unzulässige Vergleiche blockieren</h3></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/12" aria-label="Issue 12">#12</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/c4/README.md" aria-label="Unterlagen C4">Unterlagen</a></div></li><li data-status="Offen" data-phase="4">
+<div class="stand"><b>D1</b> Offen</div>
+<div><h3>Verständlichkeit mit zweimal fünf Testpersonen prüfen</h3><p>Zwei moderierte Runden mit je fünf Personen auswerten. Zwischen den Runden die Oberfläche korrigieren.</p></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/13" aria-label="Issue 13">#13</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/d1/README.md" aria-label="Unterlagen D1">Unterlagen</a></div></li><li data-status="Offen" data-phase="4">
+<div class="stand"><b>D2</b> Offen</div>
+<div><h3>Forschungsdemo reproduzieren, absichern und Prüfversion einfrieren</h3><p>Die korrigierte Fassung nach der zweiten Nutzungsrunde neu einfrieren.</p></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/14" aria-label="Issue 14">#14</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/d2/README.md" aria-label="Unterlagen D2">Unterlagen</a></div></li><li data-status="Offen" data-phase="4">
+<div class="stand"><b>D-P</b> Offen</div>
+<div><h3>Pilot unabhängig fachlich prüfen und Abweichungen protokollieren</h3><p>Die Implementierung unabhängig nachrechnen und Abweichungen sowie Voten dokumentieren.</p></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/15" aria-label="Issue 15">#15</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/dp/README.md" aria-label="Unterlagen D-P">Unterlagen</a></div></li><li data-status="Offen" data-phase="4">
+<div class="stand"><b>D3</b> Offen</div>
+<div><h3>Pilot auswerten und über Fortsetzung, Nacharbeit oder Stopp entscheiden</h3><p>Ist-Aufwand, D1, D2 und Fachvotum zusammenführen. Je Teilmodell entscheiden.</p></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/16" aria-label="Issue 16">#16</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/d3/README.md" aria-label="Unterlagen D3">Unterlagen</a></div></li><li data-status="Offen" data-phase="5">
+<div class="stand"><b>E1</b> Offen</div>
+<div><h3>Datenzugang entscheiden und sicheren Ausführungsweg nachweisen</h3><p>Verantwortung für die Daten benennen, Rechte und Ablage je Feld klären.</p></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/17" aria-label="Issue 17">#17</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/e1/README.md" aria-label="Unterlagen E1">Unterlagen</a></div></li><li data-status="Offen" data-phase="5">
+<div class="stand"><b>E2</b> Offen</div>
+<div><h3>Ausgangspopulation aufbauen und Gewichte unabhängig prüfen</h3><p>Mit genehmigten Mikrodaten Gewichte, Ausfälle und Ergänzungen nach Gruppe prüfen.</p></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/18" aria-label="Issue 18">#18</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/e2/README.md" aria-label="Unterlagen E2">Unterlagen</a></div></li><li data-status="Erledigt" data-phase="5">
+<div class="stand"><b>E3</b> Erledigt</div>
+<div><h3>Wohngeldanspruch, Bezug und verbleibendes Haushaltsbudget modellieren</h3></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/19" aria-label="Issue 19">#19</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/e3/README.md" aria-label="Unterlagen E3">Unterlagen</a></div></li><li data-status="Offen" data-phase="5">
+<div class="stand"><b>E4</b> Offen</div>
+<div><h3>Verteilungskennzahlen validieren und zulässige Gruppen freigeben</h3><p>Verteilungen an zurückgehaltenen Daten prüfen und kleine Zellen unterdrücken.</p></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/20" aria-label="Issue 20">#20</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/e4/README.md" aria-label="Unterlagen E4">Unterlagen</a></div></li><li data-status="Offen" data-phase="6">
+<div class="stand"><b>F1</b> Offen</div>
+<div><h3>Mindestlohneinführung 2015 als historischen Reformtest auswerten</h3><p>Damalige Datenstände vorlegen. Vortrends, Austritte und Alternativgruppen prüfen.</p></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/21" aria-label="Issue 21">#21</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/f1/README.md" aria-label="Unterlagen F1">Unterlagen</a></div></li><li data-status="Offen" data-phase="6">
+<div class="stand"><b>F2</b> Offen</div>
+<div><h3>Wohngeldreform 2023 an unabhängigen Ergebnissen überprüfen</h3><p>Eine unbenutzte Prüfung mit vorab begründeten Toleranzen vereinbaren. Den bekannten Rückblick getrennt halten.</p></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/22" aria-label="Issue 22">#22</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/f2/README.md" aria-label="Unterlagen F2">Unterlagen</a></div></li><li data-status="Erledigt" data-phase="6">
+<div class="stand"><b>F3</b> Erledigt</div>
+<div><h3>Betreuungsstudie nachzeichnen und Übertragbarkeit prüfen</h3></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/23" aria-label="Issue 23">#23</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/f3/README.md" aria-label="Unterlagen F3">Unterlagen</a></div></li><li data-status="Erledigt" data-phase="6">
+<div class="stand"><b>F4</b> Erledigt</div>
+<div><h3>Vergleichbare Teilpakete der sieben Programme zusammenstellen</h3></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/24" aria-label="Issue 24">#24</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/f4/README.md" aria-label="Unterlagen F4">Unterlagen</a></div></li><li data-status="Offen" data-phase="6">
+<div class="stand"><b>F5</b> Offen</div>
+<div><h3>Erste Fassung extern replizieren und Veröffentlichung bewerten</h3><p>Historische Fälle extern prüfen. Die spätere Vorhersage und den genauen Freigabeumfang dokumentieren.</p></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/25" aria-label="Issue 25">#25</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/f5/README.md" aria-label="Unterlagen F5">Unterlagen</a></div></li><li data-status="Offen" data-phase="6">
+<div class="stand"><b>F6</b> Offen</div>
+<div><h3>Mindestlohnerhöhung 2022 als zweiten historischen Reformtest prüfen</h3><p>Datenstand, Vortrends, Abgänge und die Überlagerung der beiden Reformstufen prüfen.</p></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/43" aria-label="Issue 43">#43</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/f6/README.md" aria-label="Unterlagen F6">Unterlagen</a></div></li><li data-status="Erledigt" data-phase="7">
+<div class="stand"><b>G1</b> Erledigt</div>
+<div><h3>Bevölkerung und Migration bis 2035 und 2045 in Varianten fortschreiben</h3></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/26" aria-label="Issue 26">#26</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/g1/README.md" aria-label="Unterlagen G1">Unterlagen</a></div></li><li data-status="Offen" data-phase="7">
+<div class="stand"><b>G2</b> Offen</div>
+<div><h3>Rente, Altersarmut und Pflegezeit nach Kohorten untersuchen</h3><p>Unabhängige Prüfung der Lebensläufe und Sterblichkeitsvarianten einholen.</p></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/27" aria-label="Issue 27">#27</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/g2/README.md" aria-label="Unterlagen G2">Unterlagen</a></div></li><li data-status="Offen" data-phase="7">
+<div class="stand"><b>G3</b> Offen</div>
+<div><h3>Zeitdruck, Teilhabe und subjektives Wohlbefinden differenziert auswerten</h3><p>Den Übergang von Kitazugang zu längerer Betreuung für die betroffenen Gruppen unabhängig prüfen.</p></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/28" aria-label="Issue 28">#28</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/g3/README.md" aria-label="Unterlagen G3">Unterlagen</a></div></li><li data-status="Offen" data-phase="7">
+<div class="stand"><b>G4</b> Offen</div>
+<div><h3>Energie, Mobilität und Erreichbarkeit auf Machbarkeit prüfen</h3><p>Teilwirkungen und mögliche Kopplung fachlich beurteilen lassen.</p></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/29" aria-label="Issue 29">#29</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/g4/README.md" aria-label="Unterlagen G4">Unterlagen</a></div></li><li data-status="Offen" data-phase="7">
+<div class="stand"><b>G5</b> Offen</div>
+<div><h3>Gesamtwirtschaftliche Rückwirkungen testen und über Kopplung entscheiden</h3><p>Über zulässige Rückwirkungen und Grenzen bis 2045 unabhängig befinden.</p></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/30" aria-label="Issue 30">#30</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/g5/README.md" aria-label="Unterlagen G5">Unterlagen</a></div></li><li data-status="Offen" data-phase="7">
+<div class="stand"><b>G6</b> Offen</div>
+<div><h3>Außenwirtschaftliche Rückwirkungen unter gemeinsamen Schocks prüfen</h3><p>Eine externe Bewertung von Strukturbrüchen und Kopplungsgrenzen einholen.</p></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/44" aria-label="Issue 44">#44</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/g6/README.md" aria-label="Unterlagen G6">Unterlagen</a></div></li><li data-status="Offen" data-phase="7">
+<div class="stand"><b>G7</b> Offen</div>
+<div><h3>Verhaltensentscheidungen und knappe Kapazitäten gegen einfache Modelle testen</h3><p>Wartezeiten bei Verlängerungen in unabhängigen Daten prüfen. Über die Auswahl des Verfahrens entscheiden.</p></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/45" aria-label="Issue 45">#45</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/g7/README.md" aria-label="Unterlagen G7">Unterlagen</a></div></li><li data-status="Offen" data-phase="8">
+<div class="stand"><b>H1</b> Offen</div>
+<div><h3>Modellvergleich durch ein unabhängiges Team reproduzieren</h3><p>Eine unabhängige zweite Gruppe muss Referenz und Alternative selbst nachrechnen.</p></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/46" aria-label="Issue 46">#46</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/h1/README.md" aria-label="Unterlagen H1">Unterlagen</a></div></li><li data-status="Offen" data-phase="8">
+<div class="stand"><b>H2</b> Offen</div>
+<div><h3>Datierte Vorhersagen gegen neue Beobachtungen auswerten</h3><p>Originaldaten und Prognose 2028 sichern. Mit den ersten Beobachtungen 2029 und späteren Revisionen vergleichen.</p></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/47" aria-label="Issue 47">#47</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/h2/README.md" aria-label="Unterlagen H2">Unterlagen</a></div></li><li data-status="Offen" data-phase="8">
+<div class="stand"><b>H3</b> Offen</div>
+<div><h3>Betrieb, begrenzte Forschungsfassung oder Archivierung entscheiden</h3><p>Verantwortung, Ressourcen und ausstehende Prüfungen klären. Die Leitung entscheidet über Betrieb oder Archivierung.</p></div>
+<div class="links"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/48" aria-label="Issue 48">#48</a>
+<a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/pilot/h3/README.md" aria-label="Unterlagen H3">Unterlagen</a></div></li></ul>
+</section>
+</main>
+<footer><div class="wrap">Deutschland durchgerechnet · Forschungsbeispiele ohne wissenschaftliche Freigabe</div></footer>
+<script>
+const auswahl=document.querySelector('#filter'), zeilen=[...document.querySelectorAll('li')]
+const stand=document.querySelector('#status'), phase=document.querySelector('#phase'), suche=document.querySelector('#suche')
+function zeige(){
+ const s=suche.value.trim().toLocaleLowerCase('de')
+ let n=0
+ for(const z of zeilen){
+  const treffer=/^#\d+$/.test(s)?z.querySelector('a').textContent===s:z.textContent.toLocaleLowerCase('de').includes(s)
+  z.hidden=!(treffer&&(!phase.value||z.dataset.phase===phase.value)&&(stand.value==='Alle'||z.dataset.status===stand.value))
+  if(!z.hidden)n++
+ }
+ document.querySelector('#zahl').textContent=n?n+' von '+zeilen.length+' Aufgaben':'Keine Treffer. Wähle einen anderen Filter.'
+}
+auswahl.oninput=zeige
+auswahl.onchange=zeige
+auswahl.querySelector('button').onclick=()=>{stand.value='Alle';phase.value='';suche.value='';zeige()}
+auswahl.hidden=false
+zeige()
+</script></body></html>

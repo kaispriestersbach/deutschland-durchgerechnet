@@ -1,0 +1,53 @@
+const {chromium}=require('../c3/node_modules/playwright-core')
+const assert=require('node:assert/strict')
+const path=require('node:path')
+const {pathToFileURL}=require('node:url')
+const ziel=name=>path.resolve(__dirname,'../c3/build',name)
+async function run(){
+ const browser=await chromium.launch({channel:process.env.CHROME_CHANNEL||'chrome',headless:true})
+ try{
+  const page=await browser.newPage({offline:true})
+  const fehler=[]
+  page.on('pageerror',e=>fehler.push(String(e)))
+  page.on('request',r=>{if(!r.url().startsWith('file:'))fehler.push(r.url())})
+  await page.goto(pathToFileURL(path.resolve(process.argv[2]||path.join(__dirname,'index.html'))).href)
+  await page.addScriptTag({path:require.resolve('../c3/node_modules/axe-core/axe.min.js')})
+  const zeilen=page.locator('li:visible')
+  assert.equal(await zeilen.count(),28)
+  for(const width of [320,390,768,1280]){
+    await page.setViewportSize({width,height:1010})
+    const bad=await page.evaluate(()=>[...document.querySelectorAll('body, select, li, .karte, #filter')].filter(e=>e.scrollWidth>e.clientWidth+1).map(e=>[e.tagName,e.id,e.clientWidth,e.scrollWidth]))
+    assert.deepEqual(bad,[],'Überbreite '+width+' '+JSON.stringify(bad))
+    const probs=await page.evaluate(async()=> (await window.axe.run({runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa']}})).violations.map(v=>[v.id,v.nodes[0].target]))
+    assert.deepEqual(probs,[])
+    if(width===1280||width===320)await page.screenshot({path:ziel('start-'+width+'.png')})
+  }
+  await page.fill('#suche','#1')
+  assert.equal(await zeilen.count(),1)
+  await page.locator('button').focus()
+  await page.keyboard.press('Enter')
+  assert.equal(await zeilen.count(),48)
+  await page.selectOption('#phase','0')
+  assert.equal(await zeilen.count(),12)
+  await page.selectOption('#status','Offen')
+  assert.equal(await zeilen.count(),4)
+  await page.selectOption('#phase','8')
+  assert.equal(await zeilen.count(),3)
+  await page.selectOption('#status','Erledigt')
+  assert.equal(await zeilen.count(),0)
+  await page.selectOption('#phase','')
+  assert.equal(await zeilen.count(),20)
+  await page.selectOption('#status','Offen')
+  await page.pdf({path:ziel('stand.pdf'),preferCSSPageSize:true,printBackground:true})
+  const ziele=await page.locator('.karte').evaluateAll(as=>as.map(a=>a.href))
+  assert.equal(new Set(ziele).size,5)
+  for(const url of ziele){
+   assert.ok(url.startsWith('file:'))
+   await page.goto(url)
+   assert.ok((await page.locator('h1').first().innerText()).length>4)
+  }
+  assert.deepEqual(fehler,[])
+  console.log('Offline-Einstieg, fünf Ansichten, vier Breiten, Filter und axe bestanden')
+ }finally{await browser.close()}
+}
+run().catch(e=>{console.error(e);process.exitCode=1})

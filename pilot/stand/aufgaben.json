@@ -1,0 +1,338 @@
+[
+  {
+    "nummer": 31,
+    "id": "P01",
+    "phase": 0,
+    "titel": "Forschungsauftrag, Rollen und Unabhängigkeit festlegen",
+    "weiter": null
+  },
+  {
+    "nummer": 32,
+    "id": "P02",
+    "phase": 0,
+    "titel": "Modellinventar erstellen und Referenzmodelle auswählen",
+    "weiter": null
+  },
+  {
+    "nummer": 33,
+    "id": "P03",
+    "phase": 0,
+    "titel": "Variablen, Verfügbarkeit und Ersatzdaten inventarisieren",
+    "weiter": null
+  },
+  {
+    "nummer": 34,
+    "id": "P04",
+    "phase": 0,
+    "titel": "Zwei kausale Untersuchungsprotokolle vorab fixieren",
+    "weiter": null
+  },
+  {
+    "nummer": 35,
+    "id": "P05",
+    "phase": 0,
+    "titel": "Studien systematisch suchen, sichten und Übertragbarkeit bewerten",
+    "weiter": "Zwei unabhängige Sichtungen abschließen und über offene Volltexte entscheiden."
+  },
+  {
+    "nummer": 36,
+    "id": "P06",
+    "phase": 0,
+    "titel": "Wirkungspfade für Mindestlohn und Kita samt Gegenhypothesen kartieren",
+    "weiter": null
+  },
+  {
+    "nummer": 37,
+    "id": "P07",
+    "phase": 0,
+    "titel": "Messkatalog für Ressourcen, Zeit und erlebte Lebensqualität vervollständigen",
+    "weiter": "Die Stichprobenplanung je Zielgröße abschließen. Sprach-, Auswahl- und Moduseffekte untersuchen."
+  },
+  {
+    "nummer": 38,
+    "id": "P08",
+    "phase": 0,
+    "titel": "Umsetzbarkeit, Zuständigkeiten und Koalitionsvarianten abgrenzen",
+    "weiter": null
+  },
+  {
+    "nummer": 39,
+    "id": "P09",
+    "phase": 0,
+    "titel": "Schnittstellen, Verhaltensregeln und alternative Modellstrukturen entwerfen",
+    "weiter": null
+  },
+  {
+    "nummer": 40,
+    "id": "P10",
+    "phase": 0,
+    "titel": "Validierungsplan mit Fehlergrenzen, Gegenmodellen und Prüfdaten einfrieren",
+    "weiter": null
+  },
+  {
+    "nummer": 41,
+    "id": "P11",
+    "phase": 0,
+    "titel": "Forschungsdesign unabhängig auf Fehler und blinde Flecken prüfen",
+    "weiter": "Unabhängigkeit und Interessen erklären. Ein externes Votum zum Forschungsdesign einholen."
+  },
+  {
+    "nummer": 42,
+    "id": "P12",
+    "phase": 0,
+    "titel": "Phase 0 auswerten und Pilotumfang je Aussage beschließen",
+    "weiter": "Aufwand und Zugänge aktualisieren. Erst nach fachlicher Prüfung über den Pilotumfang entscheiden."
+  },
+  {
+    "nummer": 1,
+    "id": "A1",
+    "phase": 1,
+    "titel": "Untersuchungspläne für Mindestlohn und Kinderbetreuung festschreiben",
+    "weiter": "Datentrennung und Fehlertoleranzen vor der Auswertung sichern. Startbeschluss P12 belegen."
+  },
+  {
+    "nummer": 2,
+    "id": "A2",
+    "phase": 1,
+    "titel": "Sieben Wahlprogramme archivieren und 21 Themenfelder erfassen",
+    "weiter": "Zwei Personen prüfen dieselben Quellen unabhängig für Lohn und Betreuung."
+  },
+  {
+    "nummer": 3,
+    "id": "A3",
+    "phase": 1,
+    "titel": "Datenbedarf, Zugang und Ersatzquellen für SOEP, PASS und KiBS klären",
+    "weiter": null
+  },
+  {
+    "nummer": 4,
+    "id": "A4",
+    "phase": 1,
+    "titel": "Python-Rechenkern mit validierten Eingaben und Leerlauf aufsetzen",
+    "weiter": null
+  },
+  {
+    "nummer": 5,
+    "id": "B1",
+    "phase": 2,
+    "titel": "Lohn, Betreuungszeiten und gemeinsamen Haushalt automatisiert berechnen",
+    "weiter": null
+  },
+  {
+    "nummer": 6,
+    "id": "B2",
+    "phase": 2,
+    "titel": "GETTSIM an zwölf unabhängig gelösten Grenzfällen prüfen",
+    "weiter": null
+  },
+  {
+    "nummer": 7,
+    "id": "B3",
+    "phase": 2,
+    "titel": "Evidenzkarten für Lohn, Betreuung und Lebenszufriedenheit erstellen",
+    "weiter": "Zwei Studienkarten von unabhängigen Prüfenden gegenlesen lassen."
+  },
+  {
+    "nummer": 8,
+    "id": "B4",
+    "phase": 2,
+    "titel": "24 Testhaushalte mit Sollwerten und Negativtests aufbauen",
+    "weiter": null
+  },
+  {
+    "nummer": 9,
+    "id": "C1",
+    "phase": 3,
+    "titel": "Haushaltsbudget und Gegenfinanzierung ohne Doppelbuchungen bilanzieren",
+    "weiter": null
+  },
+  {
+    "nummer": 10,
+    "id": "C2",
+    "phase": 3,
+    "titel": "21 Programmfelder unabhängig nachprüfen und Auslegungen klären",
+    "weiter": "Für die 21 Programmfelder zwei Bewertungen einholen. Widersprüche getrennt klären."
+  },
+  {
+    "nummer": 11,
+    "id": "C3",
+    "phase": 3,
+    "titel": "Zwei Pakete mit Geld, Zeit, Evidenz und Quellenweg vergleichbar anzeigen",
+    "weiter": null
+  },
+  {
+    "nummer": 12,
+    "id": "C4",
+    "phase": 3,
+    "titel": "Annahmen variieren und unzulässige Vergleiche blockieren",
+    "weiter": null
+  },
+  {
+    "nummer": 13,
+    "id": "D1",
+    "phase": 4,
+    "titel": "Verständlichkeit mit zweimal fünf Testpersonen prüfen",
+    "weiter": "Zwei moderierte Runden mit je fünf Personen auswerten. Zwischen den Runden die Oberfläche korrigieren."
+  },
+  {
+    "nummer": 14,
+    "id": "D2",
+    "phase": 4,
+    "titel": "Forschungsdemo reproduzieren, absichern und Prüfversion einfrieren",
+    "weiter": "Die korrigierte Fassung nach der zweiten Nutzungsrunde neu einfrieren."
+  },
+  {
+    "nummer": 15,
+    "id": "D-P",
+    "phase": 4,
+    "titel": "Pilot unabhängig fachlich prüfen und Abweichungen protokollieren",
+    "weiter": "Die Implementierung unabhängig nachrechnen und Abweichungen sowie Voten dokumentieren."
+  },
+  {
+    "nummer": 16,
+    "id": "D3",
+    "phase": 4,
+    "titel": "Pilot auswerten und über Fortsetzung, Nacharbeit oder Stopp entscheiden",
+    "weiter": "Ist-Aufwand, D1, D2 und Fachvotum zusammenführen. Je Teilmodell entscheiden."
+  },
+  {
+    "nummer": 17,
+    "id": "E1",
+    "phase": 5,
+    "titel": "Datenzugang entscheiden und sicheren Ausführungsweg nachweisen",
+    "weiter": "Verantwortung für die Daten benennen, Rechte und Ablage je Feld klären."
+  },
+  {
+    "nummer": 18,
+    "id": "E2",
+    "phase": 5,
+    "titel": "Ausgangspopulation aufbauen und Gewichte unabhängig prüfen",
+    "weiter": "Mit genehmigten Mikrodaten Gewichte, Ausfälle und Ergänzungen nach Gruppe prüfen."
+  },
+  {
+    "nummer": 19,
+    "id": "E3",
+    "phase": 5,
+    "titel": "Wohngeldanspruch, Bezug und verbleibendes Haushaltsbudget modellieren",
+    "weiter": null
+  },
+  {
+    "nummer": 20,
+    "id": "E4",
+    "phase": 5,
+    "titel": "Verteilungskennzahlen validieren und zulässige Gruppen freigeben",
+    "weiter": "Verteilungen an zurückgehaltenen Daten prüfen und kleine Zellen unterdrücken."
+  },
+  {
+    "nummer": 21,
+    "id": "F1",
+    "phase": 6,
+    "titel": "Mindestlohneinführung 2015 als historischen Reformtest auswerten",
+    "weiter": "Damalige Datenstände vorlegen. Vortrends, Austritte und Alternativgruppen prüfen."
+  },
+  {
+    "nummer": 22,
+    "id": "F2",
+    "phase": 6,
+    "titel": "Wohngeldreform 2023 an unabhängigen Ergebnissen überprüfen",
+    "weiter": "Eine unbenutzte Prüfung mit vorab begründeten Toleranzen vereinbaren. Den bekannten Rückblick getrennt halten."
+  },
+  {
+    "nummer": 23,
+    "id": "F3",
+    "phase": 6,
+    "titel": "Betreuungsstudie nachzeichnen und Übertragbarkeit prüfen",
+    "weiter": null
+  },
+  {
+    "nummer": 24,
+    "id": "F4",
+    "phase": 6,
+    "titel": "Vergleichbare Teilpakete der sieben Programme zusammenstellen",
+    "weiter": null
+  },
+  {
+    "nummer": 25,
+    "id": "F5",
+    "phase": 6,
+    "titel": "Erste Fassung extern replizieren und Veröffentlichung bewerten",
+    "weiter": "Historische Fälle extern prüfen. Die spätere Vorhersage und den genauen Freigabeumfang dokumentieren."
+  },
+  {
+    "nummer": 43,
+    "id": "F6",
+    "phase": 6,
+    "titel": "Mindestlohnerhöhung 2022 als zweiten historischen Reformtest prüfen",
+    "weiter": "Datenstand, Vortrends, Abgänge und die Überlagerung der beiden Reformstufen prüfen."
+  },
+  {
+    "nummer": 26,
+    "id": "G1",
+    "phase": 7,
+    "titel": "Bevölkerung und Migration bis 2035 und 2045 in Varianten fortschreiben",
+    "weiter": null
+  },
+  {
+    "nummer": 27,
+    "id": "G2",
+    "phase": 7,
+    "titel": "Rente, Altersarmut und Pflegezeit nach Kohorten untersuchen",
+    "weiter": "Unabhängige Prüfung der Lebensläufe und Sterblichkeitsvarianten einholen."
+  },
+  {
+    "nummer": 28,
+    "id": "G3",
+    "phase": 7,
+    "titel": "Zeitdruck, Teilhabe und subjektives Wohlbefinden differenziert auswerten",
+    "weiter": "Den Übergang von Kitazugang zu längerer Betreuung für die betroffenen Gruppen unabhängig prüfen."
+  },
+  {
+    "nummer": 29,
+    "id": "G4",
+    "phase": 7,
+    "titel": "Energie, Mobilität und Erreichbarkeit auf Machbarkeit prüfen",
+    "weiter": "Teilwirkungen und mögliche Kopplung fachlich beurteilen lassen."
+  },
+  {
+    "nummer": 30,
+    "id": "G5",
+    "phase": 7,
+    "titel": "Gesamtwirtschaftliche Rückwirkungen testen und über Kopplung entscheiden",
+    "weiter": "Über zulässige Rückwirkungen und Grenzen bis 2045 unabhängig befinden."
+  },
+  {
+    "nummer": 44,
+    "id": "G6",
+    "phase": 7,
+    "titel": "Außenwirtschaftliche Rückwirkungen unter gemeinsamen Schocks prüfen",
+    "weiter": "Eine externe Bewertung von Strukturbrüchen und Kopplungsgrenzen einholen."
+  },
+  {
+    "nummer": 45,
+    "id": "G7",
+    "phase": 7,
+    "titel": "Verhaltensentscheidungen und knappe Kapazitäten gegen einfache Modelle testen",
+    "weiter": "Wartezeiten bei Verlängerungen in unabhängigen Daten prüfen. Über die Auswahl des Verfahrens entscheiden."
+  },
+  {
+    "nummer": 46,
+    "id": "H1",
+    "phase": 8,
+    "titel": "Modellvergleich durch ein unabhängiges Team reproduzieren",
+    "weiter": "Eine unabhängige zweite Gruppe muss Referenz und Alternative selbst nachrechnen."
+  },
+  {
+    "nummer": 47,
+    "id": "H2",
+    "phase": 8,
+    "titel": "Datierte Vorhersagen gegen neue Beobachtungen auswerten",
+    "weiter": "Originaldaten und Prognose 2028 sichern. Mit den ersten Beobachtungen 2029 und späteren Revisionen vergleichen."
+  },
+  {
+    "nummer": 48,
+    "id": "H3",
+    "phase": 8,
+    "titel": "Betrieb, begrenzte Forschungsfassung oder Archivierung entscheiden",
+    "weiter": "Verantwortung, Ressourcen und ausstehende Prüfungen klären. Die Leitung entscheidet über Betrieb oder Archivierung."
+  }
+]

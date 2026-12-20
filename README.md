@@ -32,7 +32,7 @@ Der Pro-Kopf-Ausgleich ist ein eigenes Gedankenexperiment. Er stammt weder aus d
 
 ## Stand der Forschung
 
-**Arbeitsfassung 0.2 · Phase 0** — Das [Konzept](konzept/Konzept.md), die Rechenbeispiele und die historische Demo liegen vor. Die eigene bundesweite Simulation steht noch aus. Für eine kausale Prognose ist bislang keine der Hypothesen freigegeben.
+**Arbeitsfassung 0.2 · Phase 0** — Zum [Konzept](konzept/Konzept.md) und zur historischen Demo gibt es jetzt [fünf lokale Forschungsbeispiele und einen Überblick über alle 48 Aufgaben](pilot/stand/README.md). Die eigene bundesweite Simulation steht noch aus. Für eine kausale Prognose ist bislang keine der Hypothesen freigegeben.
 
 | Etappe | Was wir prüfen wollen |
 | --- | --- |
@@ -46,7 +46,7 @@ Die Zeitangaben sind Planwerte. Der Pilot beginnt nach der Freigabe der Grundlag
 
 Eine bessere Datenquelle, eine andere Erklärung oder ein Gegenbeispiel gefunden? Im [Arbeitsregister](forschung/README.md) stehen die vermuteten Zusammenhänge und die Tests, an denen sie scheitern können. Am hilfreichsten ist ein [Issue](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues) mit der betroffenen Aussage, einer Fundstelle und einem Vorschlag, wie sich der Einwand prüfen lässt.
 
-Zum Einstieg wollen wir [den Forschungsauftrag festlegen](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/31), [bestehende Modelle vergleichen](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/32) und [verfügbare Daten prüfen](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/33).
+Offen sind unter anderem die [getrennte Sichtung der Studien](forschung/p05/README.md), die [Messung sozialer Folgen](forschung/p07/README.md) und die [unabhängige Prüfung des Forschungsdesigns](forschung/p11/README.md). Die [Vorarbeiten zum Pilotversuch](pilot/README.md) zeigen, welche Rechnungen schon funktionieren und wo eine fachliche Entscheidung fehlt.
 
 [Alle zwölf Forschungsaufträge](https://github.com/kaispriestersbach/deutschland-durchgerechnet/milestone/8) · [Meilensteine](https://github.com/kaispriestersbach/deutschland-durchgerechnet/milestones) · [48 Quellen](konzept/quellen.json)
 

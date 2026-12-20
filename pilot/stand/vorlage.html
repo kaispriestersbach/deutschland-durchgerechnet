@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deutschland durchgerechnet · Fünf Beispiele und der Stand der Forschung</title>
+<style>/*CSS*/</style></head>
+<body>
+<header><div class="wrap bar"><div class="mark"><span></span>Deutschland durchgerechnet</div><a href="#stand">Zu den Aufgaben ↓</a></div></header>
+<main class="wrap">
+<div class="intro">
+<p class="kicker">Forschungsstand · 20. Dezember 2026</p>
+<h1>Was ändert sich im Alltag?</h1>
+<p>Eine Kita öffnet länger. Wer hat dadurch mehr Zeit? Fünf Beispiele zeigen, was sich unter festen Annahmen rechnen lässt und wo Daten fehlen.</p>
+</div>
+<div class="karten"><!--KARTEN--></div>
+<p class="hinweis">Die Beispiele laufen lokal. Nur für externe Quellen und GitHub brauchst Du Internet. Die Familien sind erfunden. Aus den Beispielen lässt sich keine Wirkung eines Parteiprogramms auf Deutschland ableiten.</p>
+<section id="stand">
+<p class="kicker">Projektplan · M0 bis M8</p>
+<h2>Welche Prüfungen stehen noch aus?</h2>
+<p>Von 48 Aufgaben sind 20 erledigt und 28 offen. Der Pilot wartet auf die unabhängige Prüfung des Forschungsdesigns und die Startentscheidung. Auch ein abgeschlossenes Rechenmodul kann für Wirkungsprognosen gesperrt sein.</p>
+<p class="hinweis">Die Liste zeigt den datierten Stand. Die Links führen zum aktuellen Issue und zu den Unterlagen auf GitHub.</p>
+<div id="filter" hidden>
+<label>Status<select id="status"><option>Offen</option><option>Erledigt</option><option>Alle</option></select></label>
+<label>Meilenstein<select id="phase"><option value="">Alle Meilensteine</option><!--PHASEN--></select></label>
+<label>Suche<input type="search" id="suche" placeholder="Thema, Kürzel oder #Nummer"></label>
+<button type="button">Alle zeigen</button>
+</div>
+<p id="zahl" role="status"></p>
+<ul><!--AUFGABEN--></ul>
+</section>
+</main>
+<footer><div class="wrap">Deutschland durchgerechnet · Forschungsbeispiele ohne wissenschaftliche Freigabe</div></footer>
+<script>
+const auswahl=document.querySelector('#filter'), zeilen=[...document.querySelectorAll('li')]
+const stand=document.querySelector('#status'), phase=document.querySelector('#phase'), suche=document.querySelector('#suche')
+function zeige(){
+ const s=suche.value.trim().toLocaleLowerCase('de')
+ let n=0
+ for(const z of zeilen){
+  const treffer=/^#\d+$/.test(s)?z.querySelector('a').textContent===s:z.textContent.toLocaleLowerCase('de').includes(s)
+  z.hidden=!(treffer&&(!phase.value||z.dataset.phase===phase.value)&&(stand.value==='Alle'||z.dataset.status===stand.value))
+  if(!z.hidden)n++
+ }
+ document.querySelector('#zahl').textContent=n?n+' von '+zeilen.length+' Aufgaben':'Keine Treffer. Wähle einen anderen Filter.'
+}
+auswahl.oninput=zeige
+auswahl.onchange=zeige
+auswahl.querySelector('button').onclick=()=>{stand.value='Alle';phase.value='';suche.value='';zeige()}
+auswahl.hidden=false
+zeige()
+</script></body></html>
