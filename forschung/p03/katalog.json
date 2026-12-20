@@ -1,0 +1,449 @@
+{
+  "fassung": "0.1",
+  "stand": "2026-12-20",
+  "historischer_stichtag": "2025-02-22",
+  "quellen": {
+    "VE": {
+      "quelle": "Verdiensterhebung, EVAS 62361",
+      "welle": "April 2022, SUF 10.21242/62361.2022.04.00.3.1.0",
+      "veroeffentlichung": "Produktbericht 06/2024. Auslieferungsdatum unbestätigt. Zitiervorschlag im Bericht nennt abweichend 2023, daher Produktseite und Lieferung abgleichen.",
+      "historisch": "ungeklärt",
+      "zugang": "beantragbar",
+      "nutzungsrecht": "Forschungsdatenzentren der Statistischen Ämter, wissenschaftliche Einrichtung in der EU und zugelassene Räume vorausgesetzt.",
+      "freigabe": "Antrag, Vertrag und zugelassene Personen prüfen. Nur geprüfte Aggregate nach den Bedingungen des FDZ.",
+      "belege": [
+        "https://www.forschungsdatenzentrum.de/de/10-21242-62361-2022-04-00-3-1-0",
+        "https://www.forschungsdatenzentrum.de/sites/default/files/ve_2022_mdr_suf_teil2_produkt%20neu.pdf#page=25",
+        "https://www.forschungsdatenzentrum.de/de/scientific-use-files"
+      ],
+      "verfuegbar_ab": null
+    },
+    "SOEP": {
+      "quelle": "SOEP-Core v40 EU",
+      "welle": "2021 und 2023, 10.5684/soep.core.v40eu",
+      "veroeffentlichung": "2025-06-27 für v40. Laufende Metadaten auf paneldata.org vor Nutzung am gelieferten Codebuch prüfen.",
+      "historisch": "später",
+      "zugang": "beantragbar",
+      "nutzungsrecht": "DIW Berlin, wissenschaftliche Nutzung nach Datenweitergabevertrag. Institution und Personenkreis offen.",
+      "freigabe": "Vertrag, Bestellung und Prüfung der zulässigen Ableitungen über SOEP. Keine Fallausgabe.",
+      "belege": [
+        "https://www.diw.de/en/diw_01.c.965286.en/nachrichten/soep-core-daten_1984___2023__v40__ab_jetzt_erhaeltlich.html",
+        "https://www.diw.de/documents/dokumentenarchiv/17/diw_01.c.55673.de/soep_antrag_datenweitergabevertrag.pdf#page=1",
+        "https://companion.soep.de/Working%20with%20SOEP%20Data/Fixed%20Effects%20Estimation.html",
+        "https://paneldata.org/soep-core/datasets/pgen/pglabgro",
+        "https://paneldata.org/soep-core/datasets/pgen/pgemplst",
+        "https://paneldata.org/soep-core/datasets/pgen/pgtatzeit",
+        "https://paneldata.org/soep-core/datasets/pl/plb0607",
+        "https://www.diw.de/documents/publikationen/73/diw_01.c.882549.de/diw_ssp1276.pdf#page=59",
+        "https://www.diw.de/documents/publikationen/73/diw_01.c.970614.de/diw_ssp1525.pdf#page=174"
+      ],
+      "verfuegbar_ab": "2025-06-27"
+    },
+    "PASS": {
+      "quelle": "IAB Panel Arbeitsmarkt und soziale Sicherung",
+      "welle": "Welle 17 (2023), SUF 0623 v2, 10.5164/IAB.PASS-SUF0623.de.en.v2",
+      "veroeffentlichung": "2025-06-05 für v2. Codebuch v1 vom 13.11.2024, v2 korrigiert Übersetzungsfehler. Gewichte aus Leitfaden 2026 vor Nutzung in v2 prüfen.",
+      "historisch": "später",
+      "zugang": "beantragbar",
+      "nutzungsrecht": "FDZ der BA im IAB, wissenschaftliches Projekt mit SUF-Antrag. Verfügbarkeit der Archivfassung bestätigen lassen.",
+      "freigabe": "Vertrag und Publikationspflichten versionsbezogen prüfen. Nur geprüfte Aggregate.",
+      "belege": [
+        "https://fdz.iab.de/unsere-datenprodukte/personen-und-haushaltsdaten/pass/",
+        "https://fdz.iab.de/pd_hd/panel-arbeitsmarkt-und-soziale-sicherung-pass-version-0623-v1/",
+        "https://doku.iab.de/fdz/reporte/2024/DR_07-24.pdf#page=54",
+        "https://doku.iab.de/fdz/reporte/2026/UserGuide/ch3.html"
+      ],
+      "verfuegbar_ab": "2025-06-05"
+    },
+    "KIBS": {
+      "quelle": "DJI-Kinderbetreuungsstudie",
+      "welle": "Welle 12 (2023), Längsschnitt 2012–2023 v1",
+      "veroeffentlichung": "2025 laut Zitation, Monat und Tag offen. Auch der Zeitpunkt der Verfügbarkeit des Berichts ist für den Rücktest zu belegen.",
+      "historisch": "ungeklärt",
+      "zugang": "beantragbar",
+      "nutzungsrecht": "DJI, wissenschaftliche Anbindung, Projektskizze und schriftlicher Nutzungsvertrag.",
+      "freigabe": "Vertragsfassung beim DJI für 10.17621/kibs2023 prüfen. Nur geprüfte Aggregate nach Vertragsprüfung.",
+      "belege": [
+        "https://surveys.dji.de/?m=msw%2C0&sID=145",
+        "https://doi.org/10.17621/kibs2023",
+        "https://www.dji.de/fileadmin/user_upload/dasdji/publikationen/Broschueren_2025/DJI-Kinderbetreuungsreport_2024_Studie3_Passung.pdf#page=19"
+      ],
+      "verfuegbar_ab": null
+    },
+    "ZVE": {
+      "quelle": "Zeitverwendungserhebung",
+      "welle": "2022, SUF 10.21242/63911.2022.00.00.3.1.1",
+      "veroeffentlichung": "Produktbericht erstmals 09/2024, verwendete Aktualisierung 06/2025. Deckblatt Version 3, Zitiervorschlag abweichend Version 2. Datei vor Einsatz abgleichen.",
+      "historisch": "später",
+      "zugang": "beantragbar",
+      "nutzungsrecht": "Forschungsdatenzentren der Statistischen Ämter, wissenschaftliche Einrichtung in der EU und zugelassene Räume vorausgesetzt.",
+      "freigabe": "Antrag, Vertrag und zugelassene Personen prüfen. Nur geprüfte Aggregate nach den Bedingungen des FDZ.",
+      "belege": [
+        "https://www.forschungsdatenzentrum.de/de/10-21242-63911-2022-00-00-3-1-1",
+        "https://www.forschungsdatenzentrum.de/sites/default/files/zve_2022_suf_mdr-produkt_v3.pdf",
+        "https://www.forschungsdatenzentrum.de/sites/default/files/ZVE_Kodelisten_Aktivitaeten_0.pdf",
+        "https://www.forschungsdatenzentrum.de/de/scientific-use-files"
+      ],
+      "verfuegbar_ab": null
+    },
+    "KITA": {
+      "quelle": "Destatis Personal-Kind-Schlüssel",
+      "welle": "1. März 2022, nach Land und Gruppenform",
+      "veroeffentlichung": "Datum der konkreten Tabellenfassung offen. Stichtag bezeichnet die Erhebung.",
+      "historisch": "ungeklärt",
+      "zugang": "öffentlich",
+      "nutzungsrecht": "Nur veröffentlichte Werte mit Quellenangabe als Referenz. Keine Mikrodaten oder Nachnutzungslizenz abgeleitet.",
+      "freigabe": "Quellenstand und Bezugsgruppe vor Zitat kontrollieren. Keine eigene Hochrechnung.",
+      "belege": [
+        "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Soziales/Kindertagesbetreuung/Tabellen/personal-kind-schluessel-2022.html?view=main%5BPrint%5D"
+      ],
+      "verfuegbar_ab": null
+    },
+    "SEE": {
+      "quelle": "Schuleingangsuntersuchungen Schleswig-Holstein",
+      "welle": "2004–2011, Studienkontext Felfe und Zierow",
+      "veroeffentlichung": "2018, Labour Economics 55, S. 259–281. Verfügbarkeit der Verwaltungsdaten ungeklärt.",
+      "historisch": "ungeklärt",
+      "zugang": "ungeklärt",
+      "nutzungsrecht": "Publikation als Methodenreferenz. Kein Zugang zu Untersuchungsdaten nachgewiesen.",
+      "freigabe": "Für Originaldaten zuständige Landesstelle, Rechte und Prüfumgebung erst klären. Keine Datenausgabe.",
+      "belege": [
+        "https://www.sciencedirect.com/science/article/pii/S0927537118301106",
+        "https://www.christinafelfe.com/from-dusk-till-dawn"
+      ],
+      "verfuegbar_ab": null
+    },
+    "WG": {
+      "quelle": "Destatis Wohngeldstatistik",
+      "welle": "31.12.2023, Pressemitteilung 373",
+      "veroeffentlichung": "2024-09-30",
+      "historisch": "vorher",
+      "zugang": "öffentlich",
+      "nutzungsrecht": "Nur veröffentlichte Werte mit Quellenangabe als Referenz. Keine Mikrodaten oder Nachnutzungslizenz abgeleitet.",
+      "freigabe": "Quellenstand und Bezugsgruppe vor Zitat kontrollieren. Keine eigene Hochrechnung.",
+      "belege": [
+        "https://www.destatis.de/DE/Presse/Pressemitteilungen/2024/09/PD24_373_22311.html"
+      ],
+      "verfuegbar_ab": "2024-09-30"
+    },
+    "SILC": {
+      "quelle": "Destatis EU-SILC",
+      "welle": "Erhebung 2023, Erstergebnisse, Pressemitteilung 147",
+      "veroeffentlichung": "2024-04-10. Spätere Endergebnisse separat führen.",
+      "historisch": "vorher",
+      "zugang": "öffentlich",
+      "nutzungsrecht": "Nur veröffentlichte Werte mit Quellenangabe als Referenz. Keine Mikrodaten oder Nachnutzungslizenz abgeleitet.",
+      "freigabe": "Quellenstand und Bezugsgruppe vor Zitat kontrollieren. Keine eigene Hochrechnung.",
+      "belege": [
+        "https://www.destatis.de/DE/Presse/Pressemitteilungen/2024/04/PD24_147_63.html",
+        "https://www.destatis.de/Europa/DE/Thema/Bevoelkerung-Arbeit-Soziales/Soziales-Lebensbedingungen/Armutsgefaehrdung-Definition.html",
+        "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Glossar/materielle-und-soziale-entbehrung.html?nn=210056"
+      ],
+      "verfuegbar_ab": "2024-04-10"
+    },
+    "GEDA": {
+      "quelle": "RKI GEDA 2019/2020",
+      "welle": "04/2019–01/2020 und 04/2020–01/2021, Analyse in Journal of Health Monitoring 7(4)",
+      "veroeffentlichung": "2022-12-20, Heft 4/2022",
+      "historisch": "vorher",
+      "zugang": "öffentlich",
+      "nutzungsrecht": "Nur veröffentlichte Werte mit Quellenangabe als Referenz. Keine Mikrodaten oder Nachnutzungslizenz abgeleitet.",
+      "freigabe": "Quellenstand und Bezugsgruppe vor Zitat kontrollieren. Keine eigene Hochrechnung.",
+      "belege": [
+        "https://edoc.rki.de/bitstream/handle/176904/10531/JHealthMonit_2022_04_Depressivitaet_COVID-19_GEDA_2019_2020.pdf?isAllowed=y&sequence=1#page=4"
+      ],
+      "verfuegbar_ab": "2022-12-20"
+    },
+    "OECD": {
+      "quelle": "OECD Trust Survey, Deutschland",
+      "welle": "2023, Deutschlandbericht Abb. 1 und 2",
+      "veroeffentlichung": "2024-07-10",
+      "historisch": "vorher",
+      "zugang": "öffentlich",
+      "nutzungsrecht": "Nur veröffentlichte Werte mit Quellenangabe als Referenz. Keine Mikrodaten oder Nachnutzungslizenz abgeleitet.",
+      "freigabe": "Quellenstand und Bezugsgruppe vor Zitat kontrollieren. Keine eigene Hochrechnung.",
+      "belege": [
+        "https://www.oecd.org/en/publications/oecd-survey-on-drivers-of-trust-in-public-institutions-2024-results-country-notes_a8004759-en/germany_9f727e4a-en.html",
+        "https://www.oecd.org/content/dam/oecd/en/publications/support-materials/2024/07/oecd-survey-on-drivers-of-trust-in-public-institutions-2024-results_eeb36452/2023%20Trust%20Survey%20-%20Technical%20annex.pdf#page=12"
+      ],
+      "verfuegbar_ab": "2024-07-10"
+    },
+    "SCP": {
+      "quelle": "German Social Cohesion Panel",
+      "welle": "Welle 1 (2021), Teil 2, Ankerpersonen, Papierinstrument. Paket W1–2, 10.60532/scp.2021-22.w1-2.v1",
+      "veroeffentlichung": "2026-01-26 für dieses Paket. Frühere Einzelfassungen gesondert untersuchen.",
+      "historisch": "später",
+      "zugang": "beantragbar",
+      "nutzungsrecht": "FDZ des FGZ, ausschließlich wissenschaftliche Nutzung.",
+      "freigabe": "Nutzerkonto und Bestellung beim FGZ. Sekundärnutzende dokumentieren und Datenschutz erklären lassen. Nur geprüfte Aggregate.",
+      "belege": [
+        "https://www.diw.de/de/diw_01.c.996747.de/nachrichten/der_scientific_use_file_der_welle_2_des_german_social_cohesion_panel__scp__ist_verfuegbar.html",
+        "https://fgz-risc-data.de/f/e/source/Datenportal/Documentation%20SCP%20W1/Supplement/SCP_W1_PAPI_T2_AP_de.pdf#page=8",
+        "https://fgz-risc-data.de/f/e/source/Datenportal/Documentation%20SCP%20W1/Codebooks/SCP_W1_C_PHRF_en.pdf#page=7"
+      ],
+      "verfuegbar_ab": "2026-01-26"
+    }
+  },
+  "felder": [
+    {
+      "id": "L1-VE",
+      "indikator": "L1",
+      "quelle": "VE",
+      "variable": "F21 Gesamtbrutto, darin F22 sonstige Bezüge",
+      "population": "Beschäftigungsverhältnisse in der VE, Mindestlohnberechtigung separat filtern.",
+      "bezug": "April 2022",
+      "einheit": "Euro je Job und Monat",
+      "gewicht": "F9 gebunden. Abweichungen zwischen SUF und On-Site-Material durch Anonymisierung besonders bei absoluten Häufigkeiten prüfen.",
+      "unsicherheit": "Imputation, Kappung hoher Einkommen und Sonderzahlungen.",
+      "luecke": "Keine Ausgangsperson über alle Jobs und Abgänge. Anspruch und anrechenbare Lohnbestandteile nicht aus F21 allein bestimmbar.",
+      "alternative": "Je Job mehrere vorgegebene Stundenvarianten, keine Hochrechnung."
+    },
+    {
+      "id": "L1-SOEP",
+      "indikator": "L1",
+      "quelle": "SOEP",
+      "variable": "pgen.pglabgro, pid und syear als Verknüpfungskandidaten innerhalb der Studie",
+      "population": "Befragte mit Haupttätigkeit",
+      "bezug": "2023, Vormonat des Interviews",
+      "einheit": "Euro je Person und Monat im Hauptjob",
+      "gewicht": "phrf als Personenquerschnitt prüfen. Für die Ausgangskohorte Längsschnittgewicht und Ausfallmodell offen.",
+      "unsicherheit": "Auch imputierte Werte, Mehrarbeit und keine irregulären Einmalzahlungen.",
+      "luecke": "Nebenjobs, Übergänge und exaktes 12-Monats-Fenster offen. Kein direktes Gegenstück zu F21.",
+      "alternative": "Ein Job pro Beispiel, Wechsel in einen zweiten Job als eigener Fall."
+    },
+    {
+      "id": "L2-VE",
+      "indikator": "L2",
+      "quelle": "VE",
+      "variable": "F19 bezahlte Stunden ohne Überstunden, F20 bezahlte Überstunden",
+      "population": "Beschäftigungsverhältnisse in der VE, Mindestlohnberechtigung separat filtern.",
+      "bezug": "April 2022",
+      "einheit": "Stunden je Job und Monat, (F19 + F20) × 60 Minuten",
+      "gewicht": "F9 gebunden. Abweichungen zwischen SUF und On-Site-Material durch Anonymisierung besonders bei absoluten Häufigkeiten prüfen.",
+      "unsicherheit": "Bei Gehalt kann Vertragszeit zugrunde liegen. Freizeitausgleich und unbezahlte Arbeit fehlen.",
+      "luecke": "Keine Personensumme und keine kausale Anpassung im Folgemonat.",
+      "alternative": "Je Job mehrere vorgegebene Stundenvarianten, keine Hochrechnung."
+    },
+    {
+      "id": "L2-SOEP",
+      "indikator": "L2",
+      "quelle": "SOEP",
+      "variable": "pgen.pgtatzeit und pgvebzeit, tatsächliche und vereinbarte Wochenzeit",
+      "population": "Erwerbstätige mit einschlägiger Frage",
+      "bezug": "2023, Woche laut Selbstauskunft",
+      "einheit": "Stunden pro Woche",
+      "gewicht": "phrf als Personenquerschnitt prüfen. Für die Ausgangskohorte Längsschnittgewicht und Ausfallmodell offen.",
+      "unsicherheit": "Selbstbericht, Überstunden und variable Wochen.",
+      "luecke": "Keine bezahlten Monatsminuten. Kalender und Abrechnung fehlen.",
+      "alternative": "Arbeitszeitarten getrennt zeigen, keine Umrechnung in bezahlte Mehrarbeit."
+    },
+    {
+      "id": "L3-SOEP",
+      "indikator": "L3",
+      "quelle": "SOEP",
+      "variable": "pl.plb0607, 2021 Frage 83 Item 7, Zeitdruck durch Arbeitsaufkommen",
+      "population": "Befragte mit Arbeitsfrage, Filter je Stichprobe prüfen",
+      "bezug": "2021, Beurteilung der Arbeitssituation",
+      "einheit": "Zustimmung 1–4 je Person",
+      "gewicht": "phrf als Personenquerschnitt prüfen. Für die Ausgangskohorte Längsschnittgewicht und Ausfallmodell offen.",
+      "unsicherheit": "Auswahl der Verbleibenden, subjektive Skala. Negative Codes getrennt behandeln.",
+      "luecke": "Messung im passenden Folgejahr und Vergleichbarkeit der Frage nicht bestätigt.",
+      "alternative": "Nur Item beschreiben, keine Reformwirkung oder Diagnose ableiten."
+    },
+    {
+      "id": "L4-SOEP",
+      "indikator": "L4",
+      "quelle": "SOEP",
+      "variable": "pgen.pgemplst, Erwerbsstatus",
+      "population": "Alle Mitglieder der definierten Ausgangsgruppe mit Personenbeobachtung",
+      "bezug": "2023, Interviewzeitpunkt",
+      "einheit": "Status je Person",
+      "gewicht": "phrf als Personenquerschnitt prüfen. Für die Ausgangskohorte Längsschnittgewicht und Ausfallmodell offen.",
+      "unsicherheit": "Code 5 umfasst u. a. Mutterschutz. Fehlende Wiederbefragung separat zählen.",
+      "luecke": "Status am Interviewtag belegt keine vollständige Erwerbslosigkeit im Verdienstmonat.",
+      "alternative": "Beispiel mit belegter Erwerbslosigkeit getrennt vom unbekannten Verlauf."
+    },
+    {
+      "id": "K1-KIBS",
+      "indikator": "K1",
+      "quelle": "KIBS",
+      "variable": "Bedarf, genutzter Wochenumfang und subjektive Passung, Kinderbetreuungsreport 2024 Studie 3 Kap. 1. Feldkennungen offen.",
+      "population": "Eltern mit Kind vor Schuleintritt in formeller Betreuung.",
+      "bezug": "Welle 2023, Wochenumfang und Häufigkeit von Passungsproblemen",
+      "einheit": "Stunden bzw. Antwortkategorie je Kind",
+      "gewicht": "KiBS-Gewichtung laut Bericht. Variablenname und Eignung für Verlaufsanalysen offen.",
+      "unsicherheit": "Selbstbericht, Nutzerauswahl. Ein gedeckter Wochenumfang kann zeitlich unpassend sein.",
+      "luecke": "Bedarf, Vertrag, Öffnung, tatsächliche Inanspruchnahme und Ersatz je Tag einschließlich Ausfällen nach sechs Monaten nicht gemeinsam verifiziert.",
+      "alternative": "Zwei gleich lange, zeitlich versetzte Wochenpläne vergleichen."
+    },
+    {
+      "id": "K1-KITA",
+      "indikator": "K1",
+      "quelle": "KITA",
+      "variable": "Personal-Kind-Schlüssel nach Gruppenform und Land, Fußnote 2",
+      "population": "Erfasste Gruppen nach Tabellenabgrenzung",
+      "bezug": "01.03.2022",
+      "einheit": "Kinder je pädagogisch tätiger Person auf Basis vertraglicher Stunden",
+      "gewicht": "Veröffentlichte Verhältniszahl. Nur mit passenden Nennern zusammenfassen.",
+      "unsicherheit": "Verträge enthalten keine tatsächliche Anwesenheit.",
+      "luecke": "Schicht, Vertretung und Ausfall einzelner Gruppen fehlen.",
+      "alternative": "Nur Strukturvergleich, keine Minuten oder neuen Plätze ableiten."
+    },
+    {
+      "id": "K1-ZVE",
+      "indikator": "K1",
+      "quelle": "ZVE",
+      "variable": "tb1_1 bis tb1_144, Weg 947 Kinderbetreuung und Wegegruppe 92 Erwerbstätigkeit. t1_fehlt bis t3_fehlt prüfen.",
+      "population": "Tagebuchführende ab 10 Jahren aus Privathaushalten",
+      "bezug": "Tagebuchtag von 04 bis 04 Uhr",
+      "einheit": "10-Minuten-Intervalle je Person und Tag",
+      "gewicht": "hrf_t95 für Tagebuchdaten",
+      "unsicherheit": "Rundung, Tagesauswahl und fehlende Tage.",
+      "luecke": "Keine eindeutige Person-Kind-Kita-Beziehung zu KiBS. Wegezeit belegt keine Betreuung.",
+      "alternative": "Wegpuffer je Richtung im Schichtbeispiel vorgeben, K1 unverändert ausweisen."
+    },
+    {
+      "id": "K2-ZVE",
+      "indikator": "K2",
+      "quelle": "ZVE",
+      "variable": "ph362bx Wochenstunden für nicht eigene Kinder. Tagebuch getrennt über tb1_* und tb2_*, Code 524 für Kinderbetreuung für anderen Haushalt.",
+      "population": "Helfende im jeweiligen Fragefilter, Tagebuch ab 10 Jahren",
+      "bezug": "Wochenangabe bzw. einzelne Tagebuchtage",
+      "einheit": "Stunden je Woche bzw. Minuten je Person und Tag",
+      "gewicht": "hrf_p95 für Personen ab 10 Jahren, hrf_t95 für Tagebuchzeiten",
+      "unsicherheit": "Anonymisierung und Überschneidungen von Haupt- und Nebenaktivität.",
+      "luecke": "Nicht eigene Kinder und anderer Haushalt sind verschiedene Abgrenzungen. Bezahlung und Zuordnung zum Zielkind prüfen.",
+      "alternative": "Für dieselbe helfende Person überlappende Intervalle vereinigen. Keine Umrechnung einer Beobachtung in eine typische Woche."
+    },
+    {
+      "id": "K3-SEE",
+      "indikator": "K3",
+      "quelle": "SEE",
+      "variable": "Schulreife, Motorik und sozioemotionale Reife in der Publikation. Originalinstrument und Feldnummern offen.",
+      "population": "Kinder in Schuleingangsuntersuchungen in Schleswig-Holstein",
+      "bezug": "2004–2011 vor Schulbeginn",
+      "einheit": "Ärztliche Beurteilung je Kind, Skalen offen",
+      "gewicht": "Untersuchte Kohorten laut Publikation, kein Bundesgewicht.",
+      "unsicherheit": "Altersmischung, regionale Erfassung und historische Messpraxis.",
+      "luecke": "Ganztagsausbau und verlässlichere Zeitfenster sind verschiedene Eingriffe. Keine gleichartige Messung in der Zielgruppe belegt.",
+      "alternative": "Als historische Fragestellung beibehalten, kein simulierter Wert."
+    },
+    {
+      "id": "K4-KIBS",
+      "indikator": "K4",
+      "quelle": "KIBS",
+      "variable": "Ungeplante Schließtage, Kinderbetreuungsreport 2024 Studie 3 Abb. 2.1. Feldkennung offen.",
+      "population": "Eltern mit Kind vor Schuleintritt in formeller Betreuung.",
+      "bezug": "Laufendes Kitajahr bis Interview 2023",
+      "einheit": "Elternbericht, gruppiert in keine, bis zu einer Woche, bis zu zwei Wochen, über zwei Wochen.",
+      "gewicht": "KiBS-Gewichtung laut Bericht. Variablenname und Eignung für Verlaufsanalysen offen.",
+      "unsicherheit": "Unterschiedliche Beobachtungsdauer, Erinnerung und Mehrfachberichte je Einrichtung.",
+      "luecke": "Keine vollständige Jahreszahl je Einrichtung, keine Uhrzeiten der Teil- und Ersatzausfälle.",
+      "alternative": "Vorgegebener Ausfalltag mit und ohne Ersatz, keine Addition von Elternberichten."
+    },
+    {
+      "id": "S1-SOEP",
+      "indikator": "S1",
+      "quelle": "SOEP",
+      "variable": "pl.plh0182, 2023 Frage 214 zur allgemeinen Lebenszufriedenheit",
+      "population": "Erwachsene mit gültigem Personeninterview",
+      "bezug": "2023, gegenwärtige Einschätzung",
+      "einheit": "0–10 je Person",
+      "gewicht": "phrf als Personenquerschnitt prüfen. Für die Ausgangskohorte Längsschnittgewicht und Ausfallmodell offen.",
+      "unsicherheit": "Antwortmodus und selektive Teilnahme. Null ist ein gültiger Wert.",
+      "luecke": "Elternrolle, vergleichbarer Folgezeitpunkt und Reformexposition nicht gesichert.",
+      "alternative": "Messskala erklären, keine Umrechnung von Euro oder Zeit in Zufriedenheit."
+    },
+    {
+      "id": "S2-PASS",
+      "indikator": "S2",
+      "quelle": "PASS",
+      "variable": "HHENDDAT.hhincome aus HEK0600–HEK1100, integriertes Haushaltsnettoeinkommen",
+      "population": "Haushalte der kombinierten PASS-Stichprobe",
+      "bezug": "Welle 17, monatliche Angabe",
+      "einheit": "Euro je Haushalt und Monat",
+      "gewicht": "wqhh für gesamten Haushaltsquerschnitt prüfen. Kein ungeprüfter Einsatz im Längsschnitt.",
+      "unsicherheit": "Kategorien und offene Beträge zusammengeführt, Stichprobenmix und Sprachfassungen beachten.",
+      "luecke": "Tatsächliche Transferzahlung, Warmmiete, notwendige Wege und Betreuungskosten im selben Monat fehlen als geprüfter Satz.",
+      "alternative": "Budgetbeispiel mit getrennten Kosten und nur einmal erfasstem Transfer."
+    },
+    {
+      "id": "S2-WG",
+      "indikator": "S2",
+      "quelle": "WG",
+      "variable": "Bestand der Wohngeldhaushalte sowie durchschnittlicher Monatsanspruch reiner Haushalte",
+      "population": "Reine Wohngeldhaushalte für den Mittelwert, Teilhaushalte nur im Gesamtbestand",
+      "bezug": "31.12.2023",
+      "einheit": "Haushalte bzw. Euro je reinem Haushalt und Monat",
+      "gewicht": "Veröffentlichte Bestandsstatistik ohne eigenes Gewicht.",
+      "unsicherheit": "Stichtag, Rundung und abweichender Nenner bei Anteilen.",
+      "luecke": "Kein beobachteter Zahlungseingang eines PASS-Haushalts, keine Quote aller Berechtigten.",
+      "alternative": "Bestand separat vergleichen. Musterfall mit und ohne Zahlung."
+    },
+    {
+      "id": "S3-GEDA",
+      "indikator": "S3",
+      "quelle": "GEDA",
+      "variable": "PHQ-8, RKI Tabelle 1. Einzelfelder für neue Berechnung nicht gesichert.",
+      "population": "Analysierte Befragte von 15 bis 101 Jahren",
+      "bezug": "Zwei Wochen vor Befragung in den beiden Vergleichszeiträumen",
+      "einheit": "Veröffentlichter Anteil mit depressiver Symptomatik",
+      "gewicht": "Telefonisches Designgewicht mit Kalibrierung, veröffentlichte Schätzung übernehmen.",
+      "unsicherheit": "Saison, Pandemiephase und Selbstbericht. Konfidenzintervalle der Studie beachten.",
+      "luecke": "Keine allgemeine Stressmessung, Diagnose oder individuelle Wiederholungsmessung nach Reform.",
+      "alternative": "Historischer Kontext, keine Aussage zum Effekt von Arbeitsdruck."
+    },
+    {
+      "id": "S4-OECD",
+      "indikator": "S4",
+      "quelle": "OECD",
+      "variable": "Vertrauen in die Bundesregierung, Abb. 1. Antwort 6–10 als obere Gruppe.",
+      "population": "Befragte ab 18 Jahren im deutschen Onlinepanel",
+      "bezug": "2023, Befragungszeitpunkt",
+      "einheit": "0–10 je Person und Institution, publizierter Anteil",
+      "gewicht": "RIM-Gewichtung nach Geschlecht, Alter, Region und Bildung, siehe technischen Anhang. Keine Neugewichtung.",
+      "unsicherheit": "Antwortmodus, institutioneller Bezug und Umgang mit unentschiedenen Antworten.",
+      "luecke": "Kein Längsschnitt mit Arbeitszeit oder Betreuungsdaten.",
+      "alternative": "Institutionen separat beschreiben, keine Wahl- oder Parteienwirkung."
+    },
+    {
+      "id": "S5-SCP",
+      "indikator": "S5",
+      "quelle": "SCP",
+      "variable": "W1 T2 Ankerpersonen, Papierfragebogen F2 Einsamkeit und F48 gegenseitige Besuche. Variablenkennungen der Einzelitems offen.",
+      "population": "Ankerpersonen im jeweiligen Fragefilter",
+      "bezug": "2021, Einsamkeit letzte vier Wochen, Besuche als übliche Häufigkeit",
+      "einheit": "Je fünf geordnete Kategorien pro Person und Item",
+      "gewicht": "PHRF.phrf für Individualantworten. Eignung für Ankerpersonen in Teil 2 und für dieses Datenpaket offen.",
+      "unsicherheit": "Modus, Ausfall in Teil 2 und unterschiedliche Bezugszeiten.",
+      "luecke": "Besuche bilden digitale Kontakte nicht vollständig ab. Beide Items können auseinanderlaufen.",
+      "alternative": "Beide getrennt darstellen. Kein gemeinsamer Index und kein synthetischer Verlauf."
+    },
+    {
+      "id": "S6-SILC",
+      "indikator": "S6",
+      "quelle": "SILC",
+      "variable": "Armutsgefährdungsquote, unter 60 % des Medians der Nettoäquivalenzeinkommen",
+      "population": "Personen in Privathaushalten in Deutschland",
+      "bezug": "Einkommensjahr 2022 in Erhebung 2023",
+      "einheit": "Anteil der Personen",
+      "gewicht": "Veröffentlichtes Aggregat, keine zweite Gewichtung. Kennung des Personengewichts offen.",
+      "unsicherheit": "Stichprobenfehler, Einkommensimputation und Revision.",
+      "luecke": "Verteilung im Reformszenario fehlt. Bewegliche Schwelle aus einem veröffentlichten Anteil nicht bestimmbar.",
+      "alternative": "Historische Schwelle nur für passende Beispieljahre. Feste und neu berechnete Schwelle getrennt planen."
+    },
+    {
+      "id": "S7-SILC",
+      "indikator": "S7",
+      "quelle": "SILC",
+      "variable": "Erhebliche materielle und soziale Entbehrung, mindestens sieben von 13 Kriterien",
+      "population": "Personen in Privathaushalten in Deutschland",
+      "bezug": "Erhebungsjahr 2023 mit kriterienspezifischem Rückblick",
+      "einheit": "Anteil der Personen",
+      "gewicht": "Veröffentlichtes Aggregat, keine zweite Gewichtung. Kennung des Personengewichts offen.",
+      "unsicherheit": "Selbstauskunft, fehlende Angaben und Revision.",
+      "luecke": "Einzelmerkmale, Alterszuordnung und Ausfallcodes nicht geprüft. Keine Ableitung aus Einkommen allein.",
+      "alternative": "Nur veröffentlichten Anteil einordnen, fehlende Antworten nie als erfülltes Kriterium zählen."
+    }
+  ]
+}

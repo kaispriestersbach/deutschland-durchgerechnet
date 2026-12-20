@@ -9,7 +9,7 @@
       "rolle": "Komponente prüfen",
       "pruefung": "Regelabdeckung am Stichtag",
       "quelle": "Q09",
-      "zugang": "ungeklärt"
+      "zugang": "GETTSIM 1.4.0 mit künstlichen Jobs ausgeführt, einzelne Regeln geprüft"
     },
     {
       "name": "EUROMOD",
@@ -17,7 +17,7 @@
       "rolle": "Referenzvergleich",
       "pruefung": "Gleicher Bezugszeitraum und Leistungsbegriff",
       "quelle": "Q10",
-      "zugang": "ungeklärt"
+      "zugang": "Downloadweg dokumentiert, kein Modelllauf und kein Mikrodatenzugang"
     },
     {
       "name": "ZEW-EviSTA",
@@ -25,7 +25,7 @@
       "rolle": "Publikationsvergleich",
       "pruefung": "Abgrenzung und angenommene Regeln nachvollziehen",
       "quelle": "Q03",
-      "zugang": "ungeklärt"
+      "zugang": "Publikationsvergleich, Zugriff auf den konkreten Modelllauf ungeklärt"
     },
     {
       "name": "ifo",
@@ -33,7 +33,7 @@
       "rolle": "Vergleich",
       "pruefung": "Verhaltensparameter und Zugang getrennt prüfen",
       "quelle": "Q46",
-      "zugang": "ungeklärt"
+      "zugang": "Methodenvergleich, Zugriff auf den konkreten Modelllauf ungeklärt"
     },
     {
       "name": "QUEST",
@@ -41,7 +41,7 @@
       "rolle": "Strukturvergleich",
       "pruefung": "Gemeinsame geldpolitische Reaktion",
       "quelle": "Q43",
-      "zugang": "ungeklärt"
+      "zugang": "Modellbeschreibung, kein offener Code für die geprüfte Variante"
     },
     {
       "name": "ENV-Linkages",
@@ -49,7 +49,7 @@
       "rolle": "Strukturvergleich",
       "pruefung": "Aggregation der Länder und Handelsbeziehungen",
       "quelle": "Q44",
-      "zugang": "ungeklärt"
+      "zugang": "Methodenanhang, Zugriff auf den konkreten Modelllauf ungeklärt"
     },
     {
       "name": "PANTA RHEI",
@@ -57,7 +57,7 @@
       "rolle": "Strukturvergleich",
       "pruefung": "Preisjahr und Kopplung an Mikrodaten",
       "quelle": "Q45",
-      "zugang": "ungeklärt"
+      "zugang": "Abschlussbericht, Zugriff auf den konkreten Modelllauf ungeklärt"
     }
   ],
   "indikatoren": [

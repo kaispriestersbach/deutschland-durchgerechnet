@@ -1,0 +1,140 @@
+[
+  {
+    "name": "GETTSIM",
+    "anbieter": "ttsim-dev",
+    "version": "1.4.0 (PyPI, 26.11.2026), ttsim-backend 1.4.0",
+    "lizenz": "GNU AGPL v3 laut METADATA der geprüften Distribution. Bedingungen vor Integration oder Serverbetrieb gesondert klären.",
+    "zugang": "Paket öffentlich. Lokal in isolierter Umgebung ausgeführt, ausschließlich künstliche Jobs.",
+    "daten": "Keine Stichprobe enthalten, die wir für Hochrechnungen nutzen. Eigene monatliche Bruttoeingaben in Euro.",
+    "rechtsstand": "01.07.2024 und 22.02.2025 im Paket aufgerufen. Grundfreibetrag im ersten Lauf rückwirkend aktualisiert. Nur die beiden Minijobgrenzen gezielt getestet.",
+    "aufloesung": "Im Test eine Beschäftigung je Person und Monat. Andere Regeln benötigen Haushalts- und Steuermerkmale.",
+    "annahmen": "Statische Regelanwendung. Lohn und Arbeitszeit vorgeben. Keine Arbeitsnachfrage oder Markträumung.",
+    "pruefung": "Sechs Testfälle gegen externe Grenzwerte der Minijob-Zentrale. Tarifstand gegen BMF abgeglichen. Eigene Probe, keine unabhängige Freigabe.",
+    "aufwand": "Gering für Wiederholung der Probe, hoch für vollständige Nettofälle mit versionierten Rechtsständen.",
+    "anschluss": "Kandidat für Teilregeln nach L1 und vor S2. Pro Regel Referenzfall und Informationsdatum dokumentieren.",
+    "grenze": "Keine Prognose von Beschäftigung, Stunden oder Ausfällen. Historischen Tarif erst nach Abgleich der damals bekannten Parameter übernehmen.",
+    "quellen": [
+      "https://pypi.org/project/gettsim/1.4.0/",
+      "https://pypi.org/pypi/gettsim/1.4.0/json",
+      "https://www.minijob-zentrale.de/SharedDocs/Downloads/DE/Rundschreiben/Geringf%C3%BCgigkeitsrichtlinien-2023.pdf?__blob=publicationFile&v=3#page=3",
+      "https://www.bundesfinanzministerium.de/Content/DE/Standardartikel/Themen/Steuern/das-aendert-sich-2025.html",
+      "https://www.recht.bund.de/bgbl/1/2024/386/VO.html",
+      "https://www.gesetze-im-internet.de/sgb_4/__8.html"
+    ]
+  },
+  {
+    "name": "EUROMOD",
+    "anbieter": "Europäische Kommission, JRC und nationales Team Deutschland",
+    "version": "Paket 2026Q1, Modell J2.0+, Software 3.8.6",
+    "lizenz": "Regeldateien CC BY 4.0, Quellcode EUPL-1.2, Installer mit eigener Endnutzerlizenz, Forschungsdaten gesondert.",
+    "zugang": "Dokumentation und Downloadweg geprüft. HHoT erzeugt synthetische Haushalte. Kein eigener Modelllauf, keine beantragten Mikrodaten.",
+    "daten": "Länderbericht Tabelle 3.1, DE_2024_b1 aus EU-SILC 2024, Einkommensjahr 2023. Für verknüpfte Konsumdaten zusätzlich HBS beachten.",
+    "rechtsstand": "Politiksysteme bis 2025 im gewählten Paket. Für Juli 2024 und Februar 2025 jede Regel einzeln abgleichen.",
+    "aufloesung": "Personen in Privathaushalten, Einkommen und Leistungen in vergleichbare Monatsbeträge überführen.",
+    "annahmen": "Statisch. Mindestlohnanpassung MWA im Basisszenario aus. Bei Aktivierung kann sie das eingegebene Einkommen ersetzen. Kein Arbeitsmarktgleichgewicht.",
+    "pruefung": "Länderbericht dokumentiert Vergleich mit amtlichen Statistiken. Offen bleibt der Vergleich gleicher Testhaushalte gegen die eigene Rechnung.",
+    "aufwand": "Mittel für synthetischen Test auf kompatibler Laufzeit, hoch bei Nutzung von Erhebungsdaten.",
+    "anschluss": "Zweitrechnung für S2. Bei bereits erhöhtem Brutto MWA ausschalten. Haushaltsdefinition, Leistungsbezug und Zeitraum angleichen.",
+    "grenze": "Keine minutengenaue Betreuung. Ergebnisse des Pakets 2026Q1 sind nachträgliche Vergleichswerte.",
+    "quellen": [
+      "https://euromod-web.jrc.ec.europa.eu/news-and-events/news/new-euromod-stable-release-2026q1",
+      "https://euromod-web.jrc.ec.europa.eu/download-euromod",
+      "https://euromod-web.jrc.ec.europa.eu/sites/default/files/2026-02/Y16_CR_DE.pdf"
+    ]
+  },
+  {
+    "name": "ZEW-EviSTA",
+    "anbieter": "ZEW Mannheim",
+    "version": "Anwendung zur Bundestagswahl 2025, S. 11–14. Keine ausführbare Versionsnummer belegt.",
+    "lizenz": "Keine Softwarelizenz für diesen Lauf im geprüften Bericht ausgewiesen. SOEP-Rechte separat.",
+    "zugang": "Bericht öffentlich, ausführbares Paket und Laufdaten hier unbestätigt.",
+    "daten": "SOEP v36, Welle 2019, retrospektives Einkommen 2018, nominal fortgeschrieben bis 2024. Gesonderte Annahmen für Beispielhaushalte.",
+    "rechtsstand": "Juli 2024 laut Studie. Die 15-Euro-Forderung wird auf S. 11 als Anstieg von 12,41 auf 14,59 Euro abgebildet.",
+    "aufloesung": "Beispielhaushalte, Einkommensgruppen, Dezile und fiskalische Aggregate.",
+    "annahmen": "Für den Vergleich direkte Budgetwirkungen bei gesetzten Haushaltseigenschaften verwenden. Keine Arbeitsmarktreaktion aus der Differenz ableiten.",
+    "pruefung": "Abgleich mit veröffentlichten Fallwerten vorgesehen. Haushaltsmerkmale und Lohnänderung zuerst rekonstruieren. Keine externe Replikation des Laufes belegt.",
+    "aufwand": "Gering für Tabellenabgleich, hoch für Replikation mit geschützten Daten.",
+    "anschluss": "Publikationsvergleich für die Demonstration und spätere S2-Fälle. Den Vergleichen Paket und Bezugsjahr mitgeben.",
+    "grenze": "Eine Differenz des gesamten Reformpakets identifiziert keinen isolierten Mindestlohneffekt.",
+    "quellen": [
+      "https://www.zew.de/fileadmin/FTP/gutachten/Bundestagswahlprogramme_ZEW_2025.pdf#page=12",
+      "https://www.zew.de/en/publications/zew-evista-a-microsimulation-model-of-the-german-tax-and-transfer-system"
+    ]
+  },
+  {
+    "name": "ifo",
+    "anbieter": "ifo Institut",
+    "version": "Verhaltensmodell, Forschungsbericht 145, Kap. 2–3. Technische Referenz ifo-MSM-TTL, Working Paper 335. Konkrete Codeversion offen.",
+    "lizenz": "Keine Nutzungsfreigabe für den Modellcode aus den beiden Publikationen ableitbar. SOEP separat.",
+    "zugang": "Bericht und Modellspezifikation öffentlich. Zugang zum konkreten ausführbaren Lauf ungeklärt.",
+    "daten": "SOEP 2019, bis 2023 fortgeschrieben, mit simulierter Anpassung des Arbeitsangebots.",
+    "rechtsstand": "Vergleich im Bericht für Juli 2023 einschließlich hypothetischer Kindergrundsicherung. Eigene Basis erforderlich.",
+    "aufloesung": "Haushalte nach Konstellation, diskrete Arbeitszeitoptionen und Leistungsbezug.",
+    "annahmen": "Wahl zwischen Alternativen nach geschätztem Nutzen, mit Kosten der Inanspruchnahme. Realisierte Arbeitsnachfrage bleibt separat zu prüfen.",
+    "pruefung": "Bericht vergleicht Varianten. Working Paper 335, Einleitung, nennt gemeinsame Codewurzeln mit ZEW. Unabhängigkeit dieses Vergleichs offen.",
+    "aufwand": "Gering für Methodenvergleich, hoch für Neuschätzung mit Stundenoptionen und Gewichten.",
+    "anschluss": "Alternativhypothese zu L2 und zum Transferbezug. Erst statische Effekte isolieren, dann Verhaltensänderung separat ausweisen.",
+    "grenze": "Parameter aus Transferreformen vor einer Übertragung auf Lohn oder Betreuung neu identifizieren. Zusätzliche gewünschte Stunden garantieren keine Stelle.",
+    "quellen": [
+      "https://www.ifo.de/DocDL/ifo_Forschungsbericht_145_Transferentzug.pdf#page=15",
+      "https://www.ifo.de/DocDL/wp-2020-335-bloemer-peichl-ifo-microsimulation-model.pdf#page=4"
+    ]
+  },
+  {
+    "name": "QUEST",
+    "anbieter": "EU-Kommission, DG ECFIN mit JRC",
+    "version": "QUEST III, Varianten im JRC-Modellverzeichnis. Kein konkreter deutscher Lauf bestimmt.",
+    "lizenz": "JRC klassifiziert die Software als nicht frei.",
+    "zugang": "Beschreibung öffentlich. JRC verneint offenen Code und Zugang auf Anfrage für diesen Eintrag.",
+    "daten": "JRC nennt Schätzzeiträume 1985–2013 für den Euroraum und 1995–2013 für einzelne Länder. Volkswirtschaftliche Gesamtrechnungen, Arbeit, Handel, Geldmarkt.",
+    "rechtsstand": "Keine deutschen Einzelfallregeln für die Stichtage belegt. Fiskal- und Geldpolitik wären je Variante festzulegen.",
+    "aufloesung": "Quartale, Länder und Ländergruppen, je nach Variante ein oder mehrere Sektoren.",
+    "annahmen": "Dynamisches stochastisches Gleichgewicht mit optimierenden Haushalten und Firmen sowie Friktionen. Geldpolitische Reaktion und Finanzierung beeinflussen den Verlauf.",
+    "pruefung": "JRC dokumentiert historische Mehrperiodenvergleiche. Übertragbarkeit auf beide Pilotfragen offen.",
+    "aufwand": "Hoch für eigenes Szenario. Variante, Schock, Reaktionsregeln und externer Lauf erforderlich.",
+    "anschluss": "Späterer Strukturvergleich europäischer Zins- und Nachfragepfade auf gesamtwirtschaftlicher Ebene.",
+    "grenze": "Weder einzelne Jobgrenzen noch Kita-Zeitfenster aus regionalen Quartalswerten ableiten.",
+    "quellen": [
+      "https://web.jrc.ec.europa.eu/policy-model-inventory/explore/models/model-quest/",
+      "https://web.jrc.ec.europa.eu/policy-model-inventory/explore/models/model-quest-print/"
+    ]
+  },
+  {
+    "name": "ENV-Linkages",
+    "anbieter": "OECD",
+    "version": "Anwendung in Investing in Climate for Growth and Development (2025), Anhang A. Methodenreferenz Version 3 (2014), konkrete Softwareversion des Laufs offen.",
+    "lizenz": "Nutzungsrecht für das Modell aus dem Bericht ungeklärt. GTAP-Daten getrennt prüfen.",
+    "zugang": "Methodenanhang und Bericht öffentlich, kein ausführbarer Lauf im Projekt.",
+    "daten": "GTAP 11 mit Basisjahr 2017, kurzfristige Aktualisierung durch OECD und IWF. Weitere Kalibrierung mit NiGEM.",
+    "rechtsstand": "Internationale Klimaszenarien. Kein deutscher Steuer- oder Betreuungsrechtsstand belegt.",
+    "aufloesung": "12 Einzelländer einschließlich Deutschland und 13 Regionen, 42 Sektoren im beschriebenen Lauf. Veröffentlichung teils stärker aggregiert.",
+    "annahmen": "Dynamisches berechenbares allgemeines Gleichgewicht. Preise, Handel, Produktion und Energieeinsatz hängen zusammen. Kurzfristige Investitionswirkungen zusätzlich kalibriert.",
+    "pruefung": "OECD beschreibt Mikrokopplung für Frankreich und die Türkei. Keine entsprechende externe Prüfung für deutsche Pilotfälle nachgewiesen.",
+    "aufwand": "Hoch. Länder- und Sektorzuordnung, Datenrechte, Basispfad und Preisüberleitung erforderlich.",
+    "anschluss": "Später als Vergleich für Handels- und Preisszenarien. Gewichte und Überleitung auf Konsumgruppen separat prüfen.",
+    "grenze": "Sektorpreise und mittlere Löhne erlauben keine direkte Zuordnung zu Familien, Betreuungszeiten oder einzelnen Jobs.",
+    "quellen": [
+      "https://www.oecd.org/en/publications/investing-in-climate-for-growth-and-development_16b7cbc7-en/full-report/modelling-framework-for-the-oecd_e403ed47.html",
+      "https://www.oecd.org/en/publications/an-overview-of-the-oecd-env-linkages-model_5jz2qck2b2vd-en.html"
+    ]
+  },
+  {
+    "name": "PANTA RHEI",
+    "anbieter": "Gesellschaft für Wirtschaftliche Strukturforschung (GWS)",
+    "version": "Studienfassung UBA Climate Change 43/2020, Kap. 3 und 6.1. Genauer Softwarestand ungeklärt.",
+    "lizenz": "Aus dem Bericht geht für uns keine Lizenz für Modellcode oder Kalibrierungsdaten hervor.",
+    "zugang": "Abschlussbericht öffentlich. Kein bestätigter Zugang zum ausführbaren Modell.",
+    "daten": "Historische Reihen aus Gesamtrechnungen, Input-Output-Tabellen, Preisen, Energie und Emissionen. Datenende und einheitliches Preisbasisjahr für die Übernahme offen.",
+    "rechtsstand": "Studie zur Klimaanpassung. Deutsche Einzelfallregeln zum Lohn und zur Betreuung an beiden Stichtagen ungeprüft.",
+    "aufloesung": "Deutschland, 63 Sektoren im beschriebenen Kern INFORGE, 41 Konsumzwecke.",
+    "annahmen": "Simultan gelöstes makroökonometrisches Modell mit historischen Verhaltensmustern und teilweise starren Preisen. Preisbildung über Kosten und Aufschläge, keine vollständige Markträumung vorausgesetzt.",
+    "pruefung": "Bericht beschreibt frühere Anwendungen und Extremereignisse. Eine unabhängige Prognoseprüfung für die Pilotfragen ist offen.",
+    "aufwand": "Hoch. Preisjahr, Zeitraster, Sektorüberleitung und externe Modellrechnung erforderlich.",
+    "anschluss": "Später als alternative Struktur für Nachfrage-, Kosten- und Energiepfade gegenüber Gleichgewichtsmodellen.",
+    "grenze": "Vorleistungsverflechtungen liefern keine individuellen Betreuungspläne oder Reaktionen auf Lohnschwellen.",
+    "quellen": [
+      "https://downloads.gws-os.com/2020_11_27_cc_43_2020_politikinstrumente-klimaanpassung.pdf#page=59",
+      "https://downloads.gws-os.com/2020_11_27_cc_43_2020_politikinstrumente-klimaanpassung.pdf#page=94"
+    ]
+  }
+]

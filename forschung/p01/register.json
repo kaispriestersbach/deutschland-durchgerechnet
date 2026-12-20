@@ -1,0 +1,31 @@
+{
+  "fassung": 1,
+  "stand": "2026-12-20",
+  "status": "Entwurf",
+  "historischer_stichtag": "2025-02-22",
+  "auswahl_veroeffentlicht": "2025-03-14",
+  "programme": ["AfD", "BSW", "CDU/CSU", "Die Linke", "FDP", "Grüne", "SPD"],
+  "themen": ["Arbeit", "Familie", "Wohnen"],
+  "vorschlag_antwortfrist_kalendertage": 14,
+  "auftrag_abgezeichnet": null,
+  "finanzierung": {
+    "status": "ungeklärt",
+    "auftraggeber": null,
+    "geldmittel": null,
+    "sachmittel": null,
+    "bedingungen": null,
+    "geprueft_am": null
+  },
+  "rollen": {
+    "L": {"rolle": "Forschungsleitung", "besetzung": null, "vertretung": null},
+    "A": {"rolle": "Analyse und Erstsichtung", "besetzung": null, "vertretung": null},
+    "B": {"rolle": "Unabhängige Zweitsichtung", "besetzung": null, "vertretung": null},
+    "D": {"rolle": "Dritte Fachperson", "besetzung": null, "vertretung": null},
+    "T": {"rolle": "Technische Verantwortung", "besetzung": null, "vertretung": null},
+    "Z": {"rolle": "Datenverantwortung", "besetzung": null, "vertretung": null},
+    "U": {"rolle": "Unabhängige Fachprüfung", "besetzung": null, "vertretung": null}
+  },
+  "interessenerklaerungen": [],
+  "entscheidungen": [],
+  "korrekturen": []
+}
