@@ -1,0 +1,83 @@
+{
+  "fassung": 1,
+  "stand": "2026-12-20",
+  "paar": "P09-01",
+  "status": "künstlicher Prüffall",
+  "informationsschluss": "2025-02-22",
+  "preisjahr": 2025,
+  "start": "2026-01-01",
+  "monatsabstaende": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "geltungsbereich": "Ein Modelljob, 20 Kinder im Ausbauort und vier im Nachbarort. Keine Bevölkerungsgewichte.",
+  "quelle": "Konstruiert aus P06 Kapazitätsprobe und P08 Lohn- und Zeitbeispiel. Dienstbeginn und Zuschuss nur Rechenannahmen.",
+  "gemeinsam": {
+    "kinder": 20,
+    "nachbarplaetze": 4,
+    "losstart": 37,
+    "bedarf_minuten": [480, 900],
+    "alt_minuten": [420, 840],
+    "neu_minuten": [480, 900],
+    "stundenlohn_cent": 1350,
+    "bezahlte_minuten": 6000,
+    "etat_cent": 120000,
+    "aussenpfad": {
+      "exportnachfrage_index": 100,
+      "importpreis_index": 100,
+      "energiepreis_index": 100,
+      "zinsveraenderung_basispunkte": 0,
+      "partnerreaktion": "aus"
+    }
+  },
+  "regeln": {
+    "basis": {
+      "untergrenze_cent": null,
+      "zusagen": 0,
+      "zuschuss_cent": 0,
+      "dienstantritte": []
+    },
+    "reform": {
+      "untergrenze_cent": 1500,
+      "zusagen": 20,
+      "zuschuss_cent": 10000,
+      "dienstantritte": [
+        {"monat": 0, "plaetze": 8, "aus_nachbarort": 0},
+        {"monat": 4, "plaetze": 4, "aus_nachbarort": 4}
+      ]
+    }
+  },
+  "varianten": {
+    "einfach": "Kapazität direkt aus fälligen Ereignissen und Reihenfolge nach Kennung",
+    "bestand": "Monatliche Fortschreibung beider Orte und Reihenfolge nach Kennung",
+    "odd": "Monatliche Fortschreibung, Platzangebot per Los, Annahme bei passendem Fenster",
+    "nachfrage": "gesperrt",
+    "gleichgewicht": "gesperrt"
+  },
+  "rueckkopplung": {"aktiv": false, "toleranz_cent": 1, "max_schritte": 20},
+  "marktprobe": {
+    "status": "isolierter Rechentest",
+    "cent_pro_impuls": 10000,
+    "cent_pro_verdraengter_einheit": 100,
+    "reserven": [12, 4]
+  },
+  "schnittstellen": {
+    "angebot": ["Regelprüfung", "Zusagen je Ort", "zum Start"],
+    "bestand": ["Personalplanung", "nutzbare Plätze je Ort", "ab Dienstantritt"],
+    "zuteilung": ["Vergabe", "Kind und Platz", "nach Bestandsprüfung"],
+    "satz": ["Lohnabrechnung", "Cent je Stunde und Job", "ab erstem Geltungsmonat"],
+    "zeit": ["Arbeitszeit", "bezahlte Minuten je Job", "monatlich vor Abrechnung"],
+    "L1": ["Verdienst", "Cent je Ausgangsperson und Monat", "T+12"],
+    "K1": ["Zeitbilanz", "Minuten je Ausgangskind und Woche", "Zielwoche T+6"],
+    "dritte": ["Zeitbilanz", "zusätzliche Minuten Lücke im Nachbarort insgesamt", "Zielwoche T+6"],
+    "netto_plaetze": ["Kapazitätsbilanz", "zusätzliche passende Plätze im Verbund", "T+6"],
+    "offen": ["Vergabe", "Kinder ohne neues Fenster im Ausbauort", "T+6"],
+    "zuschuss": ["Förderstelle", "Cent je Träger und Monat", "ab Zuteilung"],
+    "restetat": ["Haushaltsplanung", "Cent je Alternativanbieter und Monat", "nach Förderung"],
+    "staat": ["Staatskonto", "Saldo in Cent je Monat im Ausschnitt", "nach Auszahlungen"],
+    "bilanz": ["Kontenabgleich", "Rest in Cent je Monat", "nach allen Buchungen"],
+    "alternativmenge": ["Marktprobe", "entfallene Auftragsmenge beim Alternativanbieter", "isoliert in T+6"],
+    "marktmenge": ["Marktprobe", "zusätzliche Gütereinheiten", "isoliert in T+6"],
+    "marktpreis": ["Marktprobe", "Preisänderung in Cent je Einheit", "isoliert in T+6"],
+    "ueberhang": ["Marktprobe", "unbediente Einheiten", "isoliert in T+6"],
+    "verdraengt": ["Marktprobe", "verdrängte Einheiten", "isoliert in T+6"],
+    "aussenpfad": ["Ausland", "Indizes 2025 = 100 und Zinsänderung in Basispunkten", "exogen konstant T bis T+12"]
+  }
+}
