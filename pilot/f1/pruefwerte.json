@@ -1,0 +1,41 @@
+{
+  "zweck": "Nur zur Gegenprüfung nach Zuteilung. Erfundene Verläufe und getrennte Literaturwerte.",
+  "kunstziel": "2016-01",
+  "kunstverlauf": {
+    "N1":[850,100,7], "N2":[null,0,4], "N3":[870,100,6], "N4":[910,100,6], "N5":[970,100,6],
+    "S1":[850,95,7], "S2":[850,90,7], "S3":[880,100,6], "S4":[930,100,6], "S5":[980,100,6]
+  },
+  "studien": {
+    "Q25": {
+      "quelle": "https://www.diw.de/documents/publikationen/73/diw_01.c.584177.de/diw_sp0969.pdf",
+      "fassung": "SOEPpapers 969 (2018)",
+      "tab_A2_mittelwerte_betroffen_vergleich_2014_dann_2015": {
+        "euro_pro_stunde": [6.457,10.651,8.436,11.525],
+        "leben_punkte": [6.954,7.236,7.191,7.323]
+      },
+      "einheit": "Standardabweichungen je Zufriedenheitsmaß",
+      "wert_und_standardfehler": {
+        "Tab. 2 Leben": [0.098,0.039],
+        "Tab. 2 Arbeit": [0.138,0.042],
+        "Tab. 2 persönliches Einkommen": [0.162,0.039],
+        "Tab. 5 Sp. 1 Leben einschließlich Abgängen": [0.080,0.038],
+        "Tab. A3 Leben 2013–14": [0.025,0.053],
+        "Tab. A4 Leben 2012–13": [-0.098,0.058]
+      },
+      "parameter": null
+    },
+    "Q26": {
+      "quelle": "https://doku.iab.de/discussionpapers/2016/dp1516.pdf",
+      "fassung": "IAB Discussion Paper 15/2016, Vorfassung",
+      "tab_4_sp_1_log_lohn_und_standardfehler": [0.204,0.030],
+      "einheit": "Punkte der jeweiligen Skala 0 bis 10",
+      "wert_und_standardfehler": {
+        "Tab. 2 Sp. 2 Lohn": [0.731,0.258],
+        "Tab. 2 Sp. 4 Arbeit": [0.169,0.211],
+        "Tab. 6 A Lohn": [0.725,0.259],
+        "Tab. 6 A Arbeit": [0.196,0.212]
+      },
+      "parameter": null
+    }
+  }
+}

@@ -24,6 +24,9 @@ Die [Entscheidung über den Pilotversuch](../forschung/p12/README.md) steht aus.
 | [D3 · Auswertung](d3/README.md) | Stand je Teilmodell, Aufwand und Entscheidungsvorlage | Ergebnisse mit Menschen und gesonderter Beschluss |
 | [E1 · Datenzugang](e1/README.md) | Quellen, Ersatzwege und Prüfungen auf Rückschlüsse | Besetzung und Genehmigungen |
 | [E2 · Gewichte](e2/README.md) | Künstliche Prüfzellen, getrennte [Mikrozensus-Referenzen](elternquoten.md) | Empirische gemeinsame Verteilung und unabhängige Gewichtskontrolle |
+| [E3 · Wohngeld](e3/README.md) | Anspruchsprobe, tatsächliche Zahlung und Wohnkosten | Vollständige Anspruchsprüfung und beobachteter Bezug |
+| [E4 · Verteilung](e4/README.md) | Fallbeispiele, Ausgangsgruppen und zwei Armutsgrenzen | Reale Gewichte und unabhängige Freigabe |
+| [F1 · Mindestlohn 2015](f1/README.md) | Historischer Vergleich und [Zusammensetzung der Jobs](lohnstruktur.md) | Zulässiges Personenpanel mit geeigneter Vergleichsgruppe |
 
 **Direkt ausprobieren.** [Lohn und Kita im Vergleich](c3/vergleich.html) herunterladen und lokal öffnen. Wähle für Kita A einen geschlossenen Mittwoch. Wie viele zusätzliche Stunden müsste die Verwandte gegenüber der bisherigen Betreuung übernehmen? Die Ansicht enthält die Antwort und den genauen Rechenweg.
 
@@ -42,6 +45,20 @@ python3 pilot/pruefen.py --json
 Der [gemeinsame Abgleich](pruefen.py) hält den Informationsschluss am 22.02.2025, die Programmauswahl und die Messzeiträume zusammen. Die JSON-Ausgabe ordnet den beiden Hauptfragen die betroffenen Programmfelder und die benötigten Dateneingänge zu. Für jeden Eingang bleiben die Messgrenze und der mögliche Ersatz sichtbar. Der empirische Wert bleibt leer. Die Prüfsummen beziehen sich auf die Dateien der Zuordnung. Für die Volltexte gibt es einen getrennten [Quellenabgleich](a2/README.md).
 
 Ein Beispiel für den Unterschied zwischen einer Messlücke und einer Null findet sich bei der [Betreuungszeit](a1/betreuung.md). Ist die Einrichtung am Mittwoch sicher geschlossen, fallen an diesem Tag alle sieben benötigten Stunden aus. Fehlt im früher beginnenden Betreuungsangebot die Meldung für Mittwoch, bleiben für die ganze Woche vier bis elf Stunden ungedeckt. Das ist eine Spannweite möglicher Werte. Beide Fälle brauchen unterschiedliche Einträge.
+
+## Wenn das Wohngeld erst im April kommt
+
+Im [Modellhaushalt E3](e3/README.md) bleiben ohne Beihilfe 560 Euro pro Monat nach Wohn-, Betreuungs- und Fahrtkosten. Es geht nur um eine Zahlung von 200 Euro für Februar. Gehen wir probeweise von monatlich 620 Euro an weiteren Ausgaben aus. Die [Kassenrechnung](reserve.py) startet ohne Ersparnisse und zeigt den kumulierten Saldo jeweils zum Monatsende.
+
+| Eingang | Februar | März | April | Zusätzlich benötigte Anfangsreserve |
+|---|---:|---:|---:|---:|
+| Februar | 140 € | 80 € | 20 € | 0 € |
+| April | −60 € | −120 € | 20 € | 120 € |
+| Keine Zahlung bis April bei vollständigen Belegen | −60 € | −120 € | −180 € | 180 € |
+
+Sofortige Zahlung und Nachzahlung ergeben im April denselben Saldo. Dazwischen unterscheiden sie sich erheblich. Die Reserve ist der kleinste Anfangsbetrag, mit dem kein Monatsende negativ wäre. Innerhalb des Monats können weitere Engpässe auftreten. Die Rechnung unterstellt feste Ausgaben, keine Zinsen und keine weiteren Leistungen. Sie sagt nichts darüber, ob jemand einen Kredit bekommt, Ausgaben verschiebt oder sich stärker belastet fühlt. Fehlt ein Beleg, bleibt der weitere Verlauf offen.
+
+Mit `python3 pilot/reserve.py` zusätzlich 560 und 650 Euro je Monat prüfen. Diese Beträge sind frei gewählte Annahmen und keine Bedarfsgrenzen. Die E4-Verteilungsrechnung nutzt eigene Fälle. Sie erhält keine Konten dieser Person.
 
 ## Warum zwei passende Zahlen keine gemeinsame Statistik ergeben
 
