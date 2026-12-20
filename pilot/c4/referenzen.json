@@ -1,0 +1,19 @@
+{
+  "fassung": 1,
+  "brutto_cent": {"85": 127500, "90": 135000, "95": 142500, "100": 150000, "110": 165000},
+  "basis_cent": 135000,
+  "tageswerte": {
+    "Basis": {"von": 8, "bis": 13, "offen": 300, "passend": 300},
+    "A": {"von": 7, "bis": 14, "offen": 420, "passend": 360},
+    "B": {"von": 8, "bis": 15, "offen": 420, "passend": 420},
+    "C": {"von": 8, "bis": 13, "offen": 300, "passend": 300},
+    "D": {"von": 10, "bis": 17, "offen": 420, "passend": 300}
+  },
+  "struktur_luecke_minuten": {"ausfall": 660, "ersatz": 345, "unbekannt": [240, 660]},
+  "finanzierung_delta_cent": {
+    "basis": [0, 0, 0, 0],
+    "offen": [19998, -13998, -6000, 0],
+    "abgabe": [19998, 0, -19998, 0],
+    "kuerzung": [19998, 0, -6000, -13998]
+  }
+}
