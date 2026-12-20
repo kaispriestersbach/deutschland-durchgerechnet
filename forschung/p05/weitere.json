@@ -6,13 +6,14 @@
     "jahr": "2020",
     "links": [
       "https://doi.org/10.1515/jbnst-2018-0081",
-      "https://ideas.repec.org/a/jns/jbstat/v240y2020i2-3p233-267n6.html"
+      "https://ideas.repec.org/a/jns/jbstat/v240y2020i2-3p233-267n6.html",
+      "https://www.degruyterbrill.com/document/doi/10.1515/jbnst-2018-0081/html"
     ],
     "zugang": "Volltextauszug",
     "fundstelle": "Journal of Economics and Statistics 240, 233–267, Abstract und Tab. 10 im Anhang, Zeile Total sample.",
     "eingriff": "Deutsche Mindestlohneinführung 2015.",
     "vergleich": "Beschäftigte unter der Lohnschwelle gegenüber höher Entlohnten. Genaue Vergleichsgrenzen vor Verwendung prüfen.",
-    "population": "SOEP, sozialversicherungspflichtige Beschäftigte in der Längsschnittanalyse.",
+    "population": "SOEP v33, sozialversicherungspflichtige Beschäftigte in der Längsschnittanalyse. Tab. 10 verwendet keine Gewichte.",
     "zeitraum": "2014–2015 mit Vorvergleich 2013–2014 und Erweiterung bis 2016.",
     "design": "Differenz von Veränderungen der Arbeitszeit mit Kontrollen.",
     "ziel": "Vertragliche Wochenstunden und tatsächlich geleistete Arbeit als Vergleich zu L2.",
@@ -22,7 +23,7 @@
     "gegenprobe": "Vorvergleich −1,55 (SE 1,34). Tatsächliche Stunden weniger präzise. Bis 2016 kein signifikanter Unterschied beider Maße, einzelne Spezifikationen verletzen den gemeinsamen Trend.",
     "risiken": "Verbleib in Beschäftigung, Stundenmessung und Vortrends können die Schätzung beeinflussen.",
     "ueberschneidung": "SOEP und Reformjahre mit Q25 und N02 gemeinsam. Überlappende Autoren mit N02.",
-    "finanzierung": "In den geprüften Teilen offen.",
+    "finanzierung": "Der Artikelhinweis nennt Kapitel 4 des Berichts von Bonin et al. (2018) im Auftrag der Mindestlohnkommission als Grundlage. Eigene Finanzierung des Artikels ungeklärt.",
     "uebertragung": "Vertragsstunden sind keine bezahlten Stunden über alle Jobs. Keine Umrechnung in L1.",
     "parameter": null
   },
@@ -34,23 +35,24 @@
     "links": [
       "https://doi.org/10.18723/diw_wb:2018-27-3",
       "https://www.diw.de/de/diw_01.c.593468.de/publikationen/wochenberichte/2018_27_3/mindestlohn__stundenloehne_steigen__aber_monatsentgelte_stagnieren.html",
-      "https://www.diw.de/documents/publikationen/73/diw_01.c.593455.de/18-27-3.pdf"
+      "https://www.diw.de/documents/publikationen/73/diw_01.c.593455.de/18-27-3.pdf",
+      "https://www.diw.de/documents/publikationen/73/diw_01.c.575535.de/diw_sp0948.pdf"
     ],
     "zugang": "Volltextauszug",
-    "fundstelle": "DIW Wochenbericht 27/2018, 599–608, Abb. 5 und 6 mit Text, Fußnote 6.",
+    "fundstelle": "DIW Wochenbericht 27/2018, 599–608, Abb. 6 und Fußnoten 4 und 6. Zahlen zur Reform aus der dort zitierten Arbeit Caliendo, Fedorets, Preuss, Schröder und Wittbrodt (2017), SOEPpapers 948, Tab. 4–6 und A.4.",
     "eingriff": "Deutsche Mindestlohneinführung 2015.",
     "vergleich": "Regionen mit unterschiedlichem Anteil der Beschäftigten unter 8,50 Euro im Jahr 2013. Ergebnisse für eine Region mit durchschnittlicher Betroffenheit.",
     "population": "SOEP v32, anspruchsberechtigte Beschäftigte im unteren Fünftel der regionalen Stundenlohnverteilungen.",
     "zeitraum": "2014–2015 im Wirkungsvergleich. Zusätzlich deskriptive Angaben bis 2016.",
     "design": "Regionaler Vergleich der Veränderungen nach Eingriffsintensität, getrennt nach Quintil und mit bzw. ohne feste Effekte.",
     "ziel": "Stundenlohn aus Vertragszeit, Arbeitszeit und Bruttomonatsverdienst.",
-    "schaetzer": "Für den vertraglichen Stundenlohn im untersten regionalen Quintil +5,8 % bzw. 56 Cent mit festen Effekten. Monatsbrutto deskriptiv 1.166 auf 1.193 Euro. Die Differenz von 27 Euro ist kein Reformschätzer.",
-    "unsicherheit": "Kein signifikanter Effekt auf Monatsverdienste in Abb. 6, selbst auf dem dort markierten 10-%-Niveau. Exakter Koeffizient und Standardfehler zum Monatsbrutto noch zu extrahieren.",
-    "fallzahl": "Fallzahl der einzelnen Regressionen in Abb. 6 nicht angegeben. Ursprungsarbeit Caliendo et al. (2017) prüfen.",
-    "gegenprobe": "Stundenlohn ohne feste Effekte +6,5 %. Vertragszeit im unteren Segment von 27,39 auf 26,43 Stunden je Woche gesunken. Tatsächliche Stunden von 29,39 auf 28,48.",
+    "schaetzer": "Unterstes regionales Fünftel nach Vertragsstundenlohn 2013 bei mittlerer regionaler Betroffenheit, mit individuellen festen Effekten. Tab. 4 und 5 ergeben +0,058 für den logarithmierten Stundenlohn, −0,035 für die logarithmierte Vertragszeit und +0,023 für den logarithmierten Bruttomonatsverdienst.",
+    "unsicherheit": "Berichtete p-Werte in derselben Reihenfolge 0,004, 0,031 und 0,242. Tab. 5 veröffentlicht keinen Standardfehler des Monatswerts. Aus gerundeten p-Werten wurde keiner rekonstruiert.",
+    "fallzahl": "Tab. A.4 führt für das erste Fünftel nach Vertragsstundenlohn 953 Beobachtungen in Sample 2. Die exakte Fallzahl der einzelnen Monatslohnregression fehlt in Tab. 5.",
+    "gegenprobe": "Gepoolte Regression ohne individuelle feste Effekte +0,003 (p = 0,927) für den logarithmierten Monatsverdienst. Placebo 2013–2014 mit festen Effekten −0,030 (p = 0,200). Die deskriptive Monatsdifferenz von 27 € ist kein Reformschätzer.",
     "risiken": "Veränderte Zusammensetzung und regional unterschiedliche Trends. Der Monatsbefund ist kein gesicherter Nulleffekt.",
-    "ueberschneidung": "EL-062 und EL-063 mit gleichem DOI. Mögliche Datenüberschneidung mit Q25 und N01.",
-    "finanzierung": "Fußnote 6 nennt die Förderung des Projekts EVA-MIN durch die Leibniz-Gemeinschaft. Zuordnung zur konkreten Schätzung offen.",
+    "ueberschneidung": "EL-062 und EL-063 mit gleichem DOI. Der Wochenbericht greift auf SOEPpapers 948 zurück. Q25, N01 und N05 können dieselben Personen enthalten. Die spätere Erweiterung EL-061 separat auf Überschneidungen prüfen.",
+    "finanzierung": "SOEPpapers 948 bestätigt in der Danksagung die Finanzierung im Rahmen von EVA-MIN durch die Leibniz-Gemeinschaft.",
     "uebertragung": "Wichtige Gegenprobe für den Schluss vom Stundenlohn auf das Monatseinkommen. Abgänge und L1-Zielmonat ungeklärt.",
     "parameter": null
   },
@@ -61,7 +63,8 @@
     "jahr": "2025",
     "links": [
       "https://www.dji.de/fileadmin/user_upload/KiBS/Publikationen2025/Kinderbetreuungsreport_2024_Studie3_Passgenauigkeit.pdf",
-      "https://doi.org/10.36189/DJI202529"
+      "https://doi.org/10.36189/DJI202529",
+      "https://www.dji.de/fileadmin/user_upload/dasdji/publikationen/Broschueren_2025/DJI-Kinderbetreuungsreport_2024_Studie3_Passung.pdf"
     ],
     "zugang": "Volltextauszug",
     "fundstelle": "DJI-Kinderbetreuungsreport 2024, Studie 3, Abschnitt 1, Abb. 1.1 und Begleittext.",
@@ -76,7 +79,7 @@
     "fallzahl": "15.290 bei U3 und U6 zusammen, Grundschulgruppe separat.",
     "gegenprobe": "Bei Grundschulkindern Ost 3 %, West 8 %. Andere Grundgesamtheit.",
     "risiken": "Nichtnutzende fehlen. Aus Häufigkeiten folgen weder genaue Minuten noch angebotene Tagesfenster.",
-    "ueberschneidung": "KiBS 2023 auch in Q38. W10-004 und W10-006 tragen denselben Titel an verschiedenen Adressen. Fassungen prüfen und nicht als Replikation zählen.",
+    "ueberschneidung": "KiBS 2023 auch in Q38. W10-004 und W10-006 lieferten identische PDF-Dateien am 20.12.2026. Nur einmal als Bericht führen.",
     "finanzierung": "DJI nennt Bundes- und Landesmittel auf Institutsebene. Projektförderung separat zu prüfen.",
     "uebertragung": "Direkter Hinweis für die Messung der Passung. Keine vorab festgelegte Gruppe mit Zeitlücke und keine K1-Wirkung.",
     "parameter": null
@@ -105,6 +108,59 @@
     "ueberschneidung": "EK-074 und EK-075 mit demselben DOI.",
     "finanzierung": "In geprüften Abschnitten offen.",
     "uebertragung": "Als Schätzung für K1 zurückstellen. Weder der individuell ungedeckte Bedarf noch ein zugeteilter Angebotswechsel wurden hier gemessen. Veröffentlichung nach dem 22.02.2025.",
+    "parameter": null
+  },
+  {
+    "id": "N05",
+    "titel": "The Impact of the German Minimum Wage on Individual Wages and Monthly Earnings",
+    "autoren": "Patrick Burauel, Marco Caliendo, Markus M. Grabka, Cosima Obst, Malte Preuss, Carsten Schröder und Cortnie Shupe",
+    "jahr": "2020",
+    "links": [
+      "https://doi.org/10.1515/jbnst-2018-0077",
+      "https://www.degruyterbrill.com/document/doi/10.1515/jbnst-2018-0077/html"
+    ],
+    "zugang": "Volltextauszug",
+    "fundstelle": "Jahrbücher für Nationalökonomie und Statistik 240, 201–231, Tab. 1 und 7 (Sp. 2 und 4), Abschnitt 5.1 und Artikelhinweis.",
+    "eingriff": "Einführung des deutschen Mindestlohns von 8,50 €/h im Januar 2015.",
+    "vergleich": "Anspruchsberechtigte mit einem Stundenlohn unter 8,50 € gegenüber 8,50 bis unter 10 € im jeweiligen Ausgangsjahr. Unterschiedliche frühere Wachstumsraten der beiden Gruppen werden berücksichtigt.",
+    "population": "SOEP v33. Auswertbare Lohnangaben und Beschäftigung an beiden Enden des jeweiligen Panelvergleichs. Beschäftigte mit brancheneigenem Mindestlohn sowie ausgenommene Tätigkeiten sind ausgeschlossen.",
+    "zeitraum": "Hauptkontraste 2014–2015 und 2014–2016, Vorperioden ab 2010.",
+    "design": "Vergleich von Wachstumsunterschieden unter Berücksichtigung vorbestehender gruppenspezifischer Trends (DTADD). Varianten mit und ohne Kontrollen für Person und Beschäftigung.",
+    "ziel": "Relative Änderung des monatlichen Bruttoverdienstes unter den weiter beobachteten Beschäftigten.",
+    "schaetzer": "Tab. 7, kontrollierte Interaktion. Für 2014–2015 +1,09, für 2014–2016 +6,58 auf der Skala 100 × Änderung des logarithmierten Monatsverdienstes. Die erste Tabellenzeile von +10,54 in Sp. 2 erfasst vorbestehende Wachstumsunterschiede.",
+    "unsicherheit": "Robuste, auf Personenebene gruppierte Standardfehler 2,63 bzw. 3,40. Der Zweijahreswert erreicht in der kontrollierten Variante nur die 10-%-Schwelle. Die beiden Schätzungen beruhen auf unterschiedlichen Stichproben.",
+    "fallzahl": "3.523 Beobachtungen in Tab. 7, Sp. 2, und 2.874 in Sp. 4. Wiederholte Beobachtungen einer Person möglich.",
+    "gegenprobe": "Ohne zusätzliche Personen- und Beschäftigungskontrollen +1,39 (SE 2,69) bzw. +8,70 (SE 3,54). Placebo im kontrollierten Einjahresmodell 2012–2013 −3,63 (SE 2,64).",
+    "risiken": "Arbeitslos gewordene Personen fehlen im Lohnvergleich. Rückkehr zum mittleren Lohn, Ausstrahlung in die Vergleichsgruppe, Selbstberichte und selektive Panelausfälle können das Ergebnis beeinflussen. Kontrollierte Beschäftigungsänderungen können selbst Reformfolgen sein.",
+    "ueberschneidung": "EL-035 und EL-051 tragen denselben DOI. Mögliche gemeinsame SOEP-Personen mit N01, N02 und Q25 trotz unterschiedlicher Wellenkombinationen. N01 hat sechs gemeinsame Autoren.",
+    "finanzierung": "Der Artikel nennt als Grundlage einen 2018 der Mindestlohnkommission übergebenen Forschungsbericht. Eine eigene Finanzierungszusage für die Artikelauswertung ist damit nicht belegt.",
+    "uebertragung": "Einjahresvergleich als Sensitivitätsprüfung für L1. Die Befragungsjahre fixieren keinen einheitlichen T+12-Monat. Ohne Abgänge und Lohnsumme über alle Jobs lässt sich kein Centbetrag für die Ausgangsgruppe ableiten.",
+    "parameter": null
+  },
+  {
+    "id": "N06",
+    "titel": "Kindertagesbetreuung Kompakt – Ausbaustand und Bedarf 2024",
+    "autoren": "Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend (Herausgeber)",
+    "jahr": "2025",
+    "links": [
+      "https://www.dji.de/fileadmin/user_upload/KiBS/Publikationen2025/kindertagesbetreuung-kompakt-2025.pdf"
+    ],
+    "zugang": "Volltextauszug",
+    "fundstelle": "Stand August 2025, methodischer Hinweis zum elterlichen Bedarf S. 22, Abschnitte 3.1–3.2, Abb. 22–23 und Begleittext S. 46–48.",
+    "eingriff": "Bestehende Öffnungszeiten und Betreuungsverträge. Keine Zuteilung zusätzlicher Stunden untersucht.",
+    "vergleich": "Einrichtungen in Ostdeutschland einschließlich Berlin und Westdeutschland, zu verschiedenen Uhrzeiten. Getrennter Vergleich von vertraglichem und gewünschtem Umfang auf Bundesebene.",
+    "population": "Einrichtungen für Kinder vor Schuleintritt in der Kinder- und Jugendhilfestatistik. Für den Umfang getrennte Daten zu betreuten Kindern und zu Eltern mit angegebenem Bedarf aus KiBS 2024.",
+    "zeitraum": "2024, amtliche Daten zum 1. März, Befragung KiBS 2024.",
+    "design": "Deskriptive Anteile. KiBS-Bedarfsangaben nach Land und Alter gewichtet und an amtliche Betreuungsanteile angepasst. Ohne gemeinsame Zuordnung von Einrichtung, Kind und Bedarf.",
+    "ziel": "Anteil noch geöffneter Einrichtungen je Uhrzeit. Separat Anteile bei Verträgen und Wünschen über 35 Wochenstunden.",
+    "schaetzer": "Um 16 Uhr sind laut Bericht in Ostdeutschland 95 % und in Westdeutschland 52 % der Einrichtungen noch geöffnet, um 16.30 Uhr 72 % bzw. 26 %. Bezugsgröße sind Einrichtungen, unabhängig von ihrer Platzzahl.",
+    "unsicherheit": "Gerundete Anteile. In den geprüften Darstellungen fehlen Intervalle zum Befragungsanteil. Die amtlichen Öffnungszeiten enthalten keine Aussage über kurzfristige Abweichungen für das einzelne Kind.",
+    "fallzahl": "Anzahl der Einrichtungen für diesen Zeitvergleich und Zahl der Eltern in der Teilgruppe von Abb. 22 aus den geprüften Seiten nicht bestimmbar.",
+    "gegenprobe": "Bei Kindern von drei Jahren bis Schuleintritt liegen 52,0 % der vereinbarten Umfänge über 35 Wochenstunden. 42,3 % der Eltern mit Bedarf wünschen einen solchen Umfang. Wegen verschiedener Nenner lässt sich daraus keine Quote falsch zugeteilter Plätze bilden.",
+    "risiken": "Öffnung garantiert weder Zugang noch einen gebuchten Platz. Angebot, Personalausfall, Weg und tatsächliche Nutzung können auseinanderfallen. Regionale Unterschiede spiegeln auch andere Familien- und Erwerbsstrukturen wider.",
+    "ueberschneidung": "W10-001 und W10-009 sind derselbe Bericht. KiBS 2024 folgt auf KiBS 2023 in N03 und Q38. Eine individuelle Panelüberschneidung ist ungeklärt. Bericht und zugrunde liegende Erhebungen sind keine getrennten Bestätigungen.",
+    "finanzierung": "Veröffentlichung des Bundesministeriums. Die Finanzierung der einzelnen Auswertungen ist im geprüften Impressum nicht aufgeschlüsselt.",
+    "uebertragung": "Plausibilitätsprüfung für konstruierte Uhrzeiten in K1. Die Einrichtungsanteile sind keine individuellen Wahrscheinlichkeiten für einen Platz. Keine Wirkung nach sechs Monaten. Dieser Bericht erschien nach dem 22.02.2025.",
     "parameter": null
   }
 ]

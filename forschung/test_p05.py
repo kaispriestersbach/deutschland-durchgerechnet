@@ -17,11 +17,13 @@ class TestSuche(unittest.TestCase):
     def test_auswahlfluss(self):
         verify(self.records, self.cards, self.links)
         self.assertEqual((len(self.records), len(self.dupes), len(self.similar)), (468, 32, 68))
-        self.assertEqual(len(self.cards), 12)
+        self.assertEqual(len(self.cards), 14)
         self.assertEqual(self.dupes["EL-063"], "EL-062")
         self.assertEqual(self.dupes["W02-001"], "EK-053")
         self.assertEqual(self.dupes["W10-009"], "W10-001")
         self.assertIn(["W10-004", "W10-006"], self.similar)
+        self.assertEqual(self.dupes["EL-051"], self.links["N05"]["treffer"])
+        self.assertEqual(self.dupes["W10-009"], self.links["N06"]["treffer"])
         self.assertIn("EL-024", self.records)
         self.assertIn("EL-025", self.records)
 

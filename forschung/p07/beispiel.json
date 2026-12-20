@@ -1,0 +1,17 @@
+{
+  "hinweis": "Künstliches Beispiel. Positive Antwort = Hilfe im Notfall verfügbar (G2). Keine realen Fälle.",
+  "raster": {
+    "gruppe": ["A", "B"],
+    "sprache": ["X", "Y"],
+    "modus": ["Papier", "Online"],
+    "welle": ["1"]
+  },
+  "zellen": [
+    {"gruppe": "A", "sprache": "X", "modus": "Papier", "welle": "1", "berechtigt": 10, "erreicht": 8, "gueltig": 7, "positiv": 3},
+    {"gruppe": "B", "sprache": "X", "modus": "Papier", "welle": "1", "berechtigt": 10, "erreicht": 10, "gueltig": 10, "positiv": 5},
+    {"gruppe": "A", "sprache": "Y", "modus": "Papier", "welle": "1", "berechtigt": 10, "erreicht": 9, "gueltig": 8, "positiv": 4},
+    {"gruppe": "A", "sprache": "X", "modus": "Online", "welle": "1", "berechtigt": 10, "erreicht": 7, "gueltig": 5, "positiv": 4},
+    {"gruppe": "B", "sprache": "X", "modus": "Online", "welle": "1", "berechtigt": 10, "erreicht": 3, "gueltig": 0, "positiv": 0},
+    {"gruppe": "B", "sprache": "Y", "modus": "Papier", "welle": "1", "berechtigt": 0, "erreicht": 0, "gueltig": 0, "positiv": 0}
+  ]
+}
