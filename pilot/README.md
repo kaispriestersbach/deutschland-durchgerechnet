@@ -12,6 +12,9 @@ Die [Entscheidung über den Pilotversuch](../forschung/p12/README.md) steht aus.
 | [A4 · Rechenkern](a4/README.md) | Zwei identische Ausgangslagen mit Quellen- und Einheitenprüfung, YAML-Beispielen und JSON-Schemata | Wirkungsparameter und reale Haushalte bleiben ausgeschlossen |
 | [B1 · Lohn und Zeit](b1/README.md) | Beide Tabellen aus dem Konzept, ein gemeinsamer Haushalt und die getrennten Rollen von Kind, Angehöriger, Einrichtung und Mutter | Keine Ableitung von Mehrarbeit, Nettoverdienst oder Zufriedenheit |
 | [B2 · Regeltests](b2/README.md) | Unabhängig hergeleitete Sollwerte und ein technischer Abgleich mit GETTSIM | Vollständige Haushaltsrechnung, historische Rechtsprüfung und unabhängige Freigabe |
+| [B3 · Evidenzkarten](b3/README.md) | Vergleich von Intervention, Zielgruppe, Zeitraum und Messgröße. [Zusatzprüfung zu Q27](q27.md) für beide Elternteile | Unabhängige Sichtung und Nachweise zur Übertragbarkeit |
+| [B4 · 24 Haushalte](b4/README.md) | Arbeitsverhältnisse, Betreuungsaufgaben und Kosten. Bekannter Nullverdienst und fehlender Nachweis bleiben getrennt | Ausschließlich konstruierte Fälle, keine Gewichte für Deutschland |
+| [C1 · Haushaltskonto und öffentlicher Saldo](c1/README.md) | Monatliche Gegenbuchungen, verschiedene Deckungen und eine absichtlich doppelt erfasste Zahlung | Vollständiger Nettolohn und tatsächlich verfügbares Budget |
 
 ## Die Unterlagen gemeinsam prüfen
 
@@ -49,6 +52,24 @@ uv run --locked --project pilot/a4 python pilot/abgleich.py
 Die [Übergabetests](test_uebergabe.py) vergleichen das Zusammenführen von Zeitintervallen mit dem Minutenzählen in P04 für 504 Kombinationen. Im [Verbund aus P09](../forschung/p09/README.md) gilt für die 20 Kinder im Ausbauort ein anderes Ausgangsangebot von 7 bis 14 Uhr. Für jedes zugeteilte und jedes verbleibende Kind wird die Lücke neu berechnet. Die Minuten im Nachbarort bleiben separat. Die 24 Lohnproben prüfen exakte Centbeträge und lehnen ungeklärte Centbruchteile ab.
 
 Für den [erneuten GETTSIM-Lauf](b2/README.md) die getrennte Umgebung von B2 verwenden. Der Offline-Test prüft die gesicherten Vergleiche. Eine Übereinstimmung bei einem Stichtag erlaubt keine automatische Übertragung auf die anderen Zeitpunkte.
+
+## Vom einzelnen Haushalt zur Gegenbuchung
+
+Der Abgleich kontrolliert zusätzlich die Haushalts-, Personen- und Jobschlüssel für die 24 konstruierten Fälle. Er vergleicht den Zeitstand, die Beschäftigung und alle drei Kostenpositionen mit den Eingaben der Kontenrechnung. Diese Fallliste bildet keine Bevölkerungsstichprobe. Ein höherer Geldbetrag erhält keine automatische Übersetzung in Zufriedenheit oder weniger Arbeitsdruck.
+
+| Prüffall | Separater Rechenweg | Welcher Schluss ist zulässig? |
+|---|---|---|
+| H01 | 100 Stunden × 1,50 € mehr = 150 € mehr brutto. Bisher fehlen täglich 120 Minuten. Bei voller Abdeckung an fünf Tagen entfällt die formelle Lücke von 600 Minuten. | Zwei vorgegebene Änderungen. Kein zusätzlicher Freizeitgewinn für die Mutter belegt. |
+| H02 | 110 × 15 € abzüglich 100 × 13,50 € ergibt 300 € mehr brutto. Vier bekannte Tage mit je 60 Minuten Lücke, dazu 0 bis 420 Minuten am Mittwoch. | Trotz vorgegebener Mehrarbeit kann sich die Lücke gegenüber bisher 600 Minuten um 360 Minuten verringern oder um 60 Minuten vergrößern. |
+| H04 | Der konstruierte Zuschuss ab Juli beträgt ein Drittel von höchstens 100 € pro Monat. Sechs einzeln gerundete Beträge ergeben 199,98 €. Bei sechs Beiträgen zu je 10 € verbleiben 139,98 € Mehrbedarf. | Die offene Finanzierung, eine Zusatzabgabe und eine Kürzung anderer Ausgaben werden getrennt geführt. Ein interner Zuschuss zwischen Gebietskörperschaften hebt sich in der konsolidierten Rechnung auf. |
+
+Die Beispiele sind Kontrollen der Rechenwege. Die ersten beiden beziehen sich auf die [vor der Implementierung festgehaltenen Handwerte](a1/README.md). Eine unabhängige menschliche Prüfung ist noch ausstehend.
+
+```sh
+python3 pilot/q27.py
+python3 pilot/b4/pruefen.py --csv
+python3 pilot/c1/pruefen.py --json
+```
 
 ## Nachvollziehbarkeit und Grenzen
 
