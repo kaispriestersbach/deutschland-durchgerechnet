@@ -6,6 +6,8 @@ Die [Entscheidung über den Pilotversuch](../forschung/p12/README.md) steht aus.
 
 **[Fünf interaktive Beispiele und alle 48 Aufgaben](stand/README.md)** · Die [Startdatei](stand/index.html) lokal aus dem entpackten Projekt öffnen.
 
+**[Nachrechnungen mit veröffentlichten Daten](pruefungen/README.md)** · Die Vergleichsgruppe für 2015, getrennte Lohnfenster 2022, zwölf Quartalsberichte zu Minijobs und die Vergleichbarkeit von Befragungen. Die zusätzlichen Belege dienen der rückblickenden Prüfung.
+
 | Arbeitsauftrag | Was sich prüfen lässt | Was noch fehlt |
 |---|---|---|
 | [A1 · Testdefinitionen](a1/README.md) | [Lohn](a1/lohn.md) im Januar 2027 und [Betreuung](a1/betreuung.md) in der Woche vom 6. bis 12. Juli 2026. Die [Handrechnungen](a1/referenzen.json) stehen vor der Implementierung fest. | Empirische Grenzen und Stichproben, Entscheidung über die tatsächliche Durchführung |
