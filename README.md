@@ -66,4 +66,6 @@ python3 konzept/werkzeuge/bauen.py
 node konzept/werkzeuge/druck.cjs
 ```
 
+Die drei Open-Graph-Bilder für geteilte Links lassen sich mit `node konzept/werkzeuge/vorschau.cjs` aus den Seitenmotiven neu erzeugen. Das Skript nutzt dieselbe Playwright- und Chrome-Installation wie der PDF-Export.
+
 </details>

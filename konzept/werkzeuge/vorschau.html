@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<title>Deutschland durchgerechnet · Linkvorschauen</title>
+<link rel="stylesheet" href="../../assets/projekt.css">
+<link rel="stylesheet" href="../../assets/start.css">
+<style>
+  article:not(:target) { display: none }
+  article {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    width: 1200px;
+    height: 627px;
+    background: var(--ink);
+    padding: 72px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font: bold 24px/1.3 Arial, sans-serif;
+    letter-spacing: .14em;
+    color: #b9e8d5;
+    text-transform: uppercase;
+  }
+  .brand::before { width: 44px; height: 38px }
+  h1 { margin: 86px 0 0 -4px; font-size: 94px; line-height: 1.04 }
+  #demo h1 { font-size: 112px; margin-top: 69px }
+  #konzept h1 { font-size: 88px }
+  .author {
+    position: absolute;
+    bottom: 76px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    color: var(--paper);
+    font: 500 31px/1.3 system-ui, sans-serif;
+  }
+  .author::before { content: ''; width: 50px; height: 4px; background: var(--orange) }
+  .art, img { z-index: -1; position: absolute; bottom: 0 }
+  .art { width: 614px; right: 0 }
+  img {
+    width: 696px;
+    right: -25px;
+    mask-image: linear-gradient(transparent, black 8%), linear-gradient(to right, transparent, black 9%);
+    mask-composite: intersect;
+  }
+  #konzept img { width: 622px; right: -10px }
+</style>
+<article id="start">
+  <p class="brand">Forschungsprojekt</p>
+  <h1>Deutschland <span>durchgerechnet</span></h1>
+  <p class="author">Kai Spriestersbach</p>
+  <div class="art"></div>
+</article>
+<article id="demo">
+  <p class="brand">Wahldemo 2025</p>
+  <h1>Was bleibt <span>übrig?</span></h1>
+  <p class="author">Kai Spriestersbach</p>
+  <img src="../../assets/wahl.svg" alt="">
+</article>
+<article id="konzept">
+  <p class="brand">Forschungskonzept</p>
+  <h1>Wie wirkt Politik <span>im Alltag?</span></h1>
+  <p class="author">Kai Spriestersbach</p>
+  <img src="../../assets/konzept.svg" alt="">
+</article>
+</html>
