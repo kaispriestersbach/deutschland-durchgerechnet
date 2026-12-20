@@ -1,0 +1,54 @@
+{
+  "fassungen": [
+    {
+      "fassung": 1,
+      "datum": "2026-12-20",
+      "vorgaenger": null,
+      "anlass": "P04 vor Auswahl der Prüfdaten für Mindestlohn und Betreuung.",
+      "aenderung": "Erstfassung mit zwei Hauptfragen, Vergleichsgruppen, Ausfallregeln und Präzisionsplanung.",
+      "erwartete_folge": "Feste Ausgangsgruppen. Keine Gleichsetzung von fehlendem Einkommen mit null oder von Zuteilung mit Nutzung.",
+      "vorwissen": "Bekannte Vorbefunde aus dem Konzept, insbesondere Q27 und Q35–Q39, öffentliche Metadaten und künstliche Fälle.",
+      "pruefdaten_eingesehen": false,
+      "neue_pruefdatenkennung": null,
+      "pruefnachweis": null,
+      "analyseart": "vorab geplant",
+      "auswertung": "gesperrt",
+      "protokolle": {
+        "L1": {
+          "horizont_monate": 12,
+          "einheit": "Cent/Monat",
+          "freigabe": "offen",
+          "kleinste_relevante_aenderung": null,
+          "mindestfallzahl": null,
+          "hindernisse": [
+            "konkreter Rechts- und Zeitpfad",
+            "Verknüpfung aller Jobs und Statuswechsel",
+            "unbeeinflusster Vergleich",
+            "Relevanz und Präzision",
+            "unabhängige Prüfung und Zugang"
+          ]
+        },
+        "K1": {
+          "horizont_monate": 6,
+          "einheit": "Minuten/Woche",
+          "freigabe": "offen",
+          "kleinste_relevante_aenderung": null,
+          "mindestfallzahl": null,
+          "hindernisse": [
+            "datierter Vergabeplan",
+            "gemeinsame Beobachtung der Kinderwoche",
+            "vergleichbare Einführungsgebiete",
+            "Relevanz und Präzision",
+            "unabhängige Prüfung und Zugang"
+          ]
+        }
+      },
+      "sha256": {
+        "README.md": "d207fb9103a1327f2cf7aec5668babe0451addcb4d5a9eef0e80184df897e0a5",
+        "lohn.md": "52b85ad3d2e9ae3b053f6eee52f4a9d7f2c8d9466dfd4e8bd79583c998007b16",
+        "betreuung.md": "6a55da43c5b227f536817c4e7b429661e255b747bc6dcbca8614527ff963f01c",
+        "messung.py": "cb76b14e1b72ada0b8b4d1d1b11a1602fd41e648a3890a2cf0c89b69977d8572"
+      }
+    }
+  ]
+}
