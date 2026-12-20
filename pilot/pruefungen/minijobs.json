@@ -1,0 +1,626 @@
+{
+  "2019-2": {
+    "url": "https://www.minijob-zentrale.de/SharedDocs/Downloads/DE/Quartalsbericht/2019/Quartalsbericht_2019_2.pdf?__blob=publicationFile",
+    "sha256": "e0ab7ef6bb41ebbf7a695a7abd4ecf4c3282e60205b0f0dc641db5ecba74a466",
+    "pdf_seiten": [
+      4,
+      5
+    ],
+    "gewerbe": {
+      "personen": [
+        6740066,
+        6597665,
+        6762958
+      ],
+      "jobs": [
+        6907550,
+        6758608,
+        6943860
+      ],
+      "maenner": [
+        2785267,
+        2717402,
+        2764349
+      ],
+      "frauen": [
+        3954799,
+        3880263,
+        3998609
+      ]
+    },
+    "privat": {
+      "personen": [
+        307488,
+        300350,
+        310680
+      ],
+      "jobs": [
+        360658,
+        352209,
+        364151
+      ],
+      "maenner": [
+        30879,
+        28204,
+        30677
+      ],
+      "frauen": [
+        276609,
+        272146,
+        280003
+      ]
+    }
+  },
+  "2019-3": {
+    "url": "https://www.minijob-zentrale.de/SharedDocs/Downloads/DE/Quartalsbericht/2019/Quartalsbericht_2019_3.pdf?__blob=publicationFile",
+    "sha256": "4b2cf1e1e8a1047efac770b64fa90f45656e36698ab9b77116d308c22c7b13a5",
+    "pdf_seiten": [
+      5,
+      6
+    ],
+    "gewerbe": {
+      "personen": [
+        6669232,
+        6740066,
+        6684408
+      ],
+      "jobs": [
+        6829116,
+        6907550,
+        6858820
+      ],
+      "maenner": [
+        2768945,
+        2785267,
+        2745225
+      ],
+      "frauen": [
+        3900287,
+        3954799,
+        3939183
+      ]
+    },
+    "privat": {
+      "personen": [
+        300236,
+        307488,
+        304073
+      ],
+      "jobs": [
+        351956,
+        360658,
+        356154
+      ],
+      "maenner": [
+        30819,
+        30879,
+        30635
+      ],
+      "frauen": [
+        269417,
+        276609,
+        273438
+      ]
+    }
+  },
+  "2019-4": {
+    "url": "https://www.minijob-zentrale.de/SharedDocs/Downloads/DE/Quartalsbericht/2019/Quartalsbericht_2019_4.pdf?__blob=publicationFile",
+    "sha256": "ac14c2b43f15b784b6c5721a949beca66e1f897eab5c5bccb174e49b06806a11",
+    "pdf_seiten": [
+      4,
+      5
+    ],
+    "gewerbe": {
+      "personen": [
+        6680731,
+        6669232,
+        6664608
+      ],
+      "jobs": [
+        6836113,
+        6829116,
+        6830457
+      ],
+      "maenner": [
+        2774925,
+        2768945,
+        2737157
+      ],
+      "frauen": [
+        3905806,
+        3900287,
+        3927451
+      ]
+    },
+    "privat": {
+      "personen": [
+        304624,
+        300236,
+        306873
+      ],
+      "jobs": [
+        357370,
+        351956,
+        359505
+      ],
+      "maenner": [
+        29890,
+        30819,
+        29581
+      ],
+      "frauen": [
+        274734,
+        269417,
+        277292
+      ]
+    }
+  },
+  "2020-2": {
+    "url": "https://www.minijob-zentrale.de/SharedDocs/Downloads/DE/Quartalsbericht/2020/Quartalsbericht_2020_2.pdf?__blob=publicationFile",
+    "sha256": "2f7538ccec880dea07e2b255d2ddb95768a5bcc7dfbc298e4f1f225d68f4b9fb",
+    "pdf_seiten": [
+      4,
+      5
+    ],
+    "gewerbe": {
+      "personen": [
+        5903064,
+        6378538,
+        6740066
+      ],
+      "jobs": [
+        6028020,
+        6520003,
+        6907550
+      ],
+      "maenner": [
+        2466797,
+        2655006,
+        2785267
+      ],
+      "frauen": [
+        3436267,
+        3723532,
+        3954799
+      ]
+    },
+    "privat": {
+      "personen": [
+        297049,
+        295424,
+        307488
+      ],
+      "jobs": [
+        347556,
+        346469,
+        360658
+      ],
+      "maenner": [
+        31309,
+        28741,
+        30879
+      ],
+      "frauen": [
+        265740,
+        266683,
+        276609
+      ]
+    }
+  },
+  "2020-3": {
+    "url": "https://www.minijob-zentrale.de/SharedDocs/Downloads/DE/Quartalsbericht/2020/Quartalsbericht_2020_3.pdf?__blob=publicationFile",
+    "sha256": "260c6a062386b83ffbe5e933d61341cdbeac74089d8be9e960056a8daa7458af",
+    "pdf_seiten": [
+      5,
+      6
+    ],
+    "gewerbe": {
+      "personen": [
+        6154368,
+        5903064,
+        6669232
+      ],
+      "jobs": [
+        6288440,
+        6028020,
+        6829116
+      ],
+      "maenner": [
+        2579414,
+        2466797,
+        2768945
+      ],
+      "frauen": [
+        3574954,
+        3436267,
+        3900287
+      ]
+    },
+    "privat": {
+      "personen": [
+        287557,
+        297049,
+        300236
+      ],
+      "jobs": [
+        336232,
+        347556,
+        351956
+      ],
+      "maenner": [
+        30987,
+        31309,
+        30819
+      ],
+      "frauen": [
+        256570,
+        265740,
+        269417
+      ]
+    }
+  },
+  "2020-4": {
+    "url": "https://www.minijob-zentrale.de/SharedDocs/Downloads/DE/Quartalsbericht/2020/Quartalsbericht_2020_4.pdf?__blob=publicationFile",
+    "sha256": "20eadb08669f468642af5fdf699631e22956c99c085a4306a133b63b24746847",
+    "pdf_seiten": [
+      4,
+      5
+    ],
+    "gewerbe": {
+      "personen": [
+        5822007,
+        6154368,
+        6680731
+      ],
+      "jobs": [
+        5935392,
+        6288440,
+        6836113
+      ],
+      "maenner": [
+        2472620,
+        2579414,
+        2774925
+      ],
+      "frauen": [
+        3349387,
+        3574954,
+        3905806
+      ]
+    },
+    "privat": {
+      "personen": [
+        293055,
+        287557,
+        304624
+      ],
+      "jobs": [
+        343003,
+        336232,
+        357370
+      ],
+      "maenner": [
+        30256,
+        30987,
+        29890
+      ],
+      "frauen": [
+        262799,
+        256570,
+        274734
+      ]
+    }
+  },
+  "2021-2": {
+    "url": "https://www.minijob-zentrale.de/SharedDocs/Downloads/DE/Quartalsbericht/2021/Quartalsbericht_2021_2.pdf?__blob=publicationFile",
+    "sha256": "f48a00a13ac156424b0f6d7a74c631da5954baf53f5b21eb346688d8b4eed3c6",
+    "pdf_seiten": [
+      5,
+      6
+    ],
+    "gewerbe": {
+      "personen": [
+        6046819,
+        5567771,
+        5903064
+      ],
+      "jobs": [
+        6176489,
+        5671482,
+        6028020
+      ],
+      "maenner": [
+        2570249,
+        2387799,
+        2466797
+      ],
+      "frauen": [
+        3476570,
+        3179972,
+        3436267
+      ]
+    },
+    "privat": {
+      "personen": [
+        291103,
+        284282,
+        297049
+      ],
+      "jobs": [
+        340438,
+        332779,
+        347556
+      ],
+      "maenner": [
+        31548,
+        28970,
+        31309
+      ],
+      "frauen": [
+        259555,
+        255312,
+        265740
+      ]
+    }
+  },
+  "2021-3": {
+    "url": "https://www.minijob-zentrale.de/SharedDocs/Downloads/DE/Quartalsbericht/2021/Quartalsbericht_2021_3.pdf?__blob=publicationFile",
+    "sha256": "781ed1a0c3a4b1224521e0b5b0466d69d672bbec546a700b6e96966f60c186ec",
+    "pdf_seiten": [
+      4,
+      5
+    ],
+    "gewerbe": {
+      "personen": [
+        6242048,
+        6046819,
+        6154368
+      ],
+      "jobs": [
+        6375647,
+        6176489,
+        6288440
+      ],
+      "maenner": [
+        2659113,
+        2570249,
+        2579414
+      ],
+      "frauen": [
+        3582935,
+        3476570,
+        3574954
+      ]
+    },
+    "privat": {
+      "personen": [
+        281526,
+        291103,
+        287557
+      ],
+      "jobs": [
+        328811,
+        340438,
+        336232
+      ],
+      "maenner": [
+        31292,
+        31548,
+        30987
+      ],
+      "frauen": [
+        250234,
+        259555,
+        256570
+      ]
+    }
+  },
+  "2021-4": {
+    "url": "https://www.minijob-zentrale.de/SharedDocs/Downloads/DE/Quartalsbericht/2021/Quartalsbericht_2021_4.pdf?__blob=publicationFile",
+    "sha256": "92f1c6d2ffcf158fb435ca368bc9f9bead9ce8354713b0260951189c99812fd4",
+    "pdf_seiten": [
+      4,
+      5
+    ],
+    "gewerbe": {
+      "personen": [
+        6255319,
+        6242048,
+        5822007
+      ],
+      "jobs": [
+        6389549,
+        6375647,
+        5935392
+      ],
+      "maenner": [
+        2666514,
+        2659113,
+        2472620
+      ],
+      "frauen": [
+        3588805,
+        3582935,
+        3349387
+      ]
+    },
+    "privat": {
+      "personen": [
+        284170,
+        281526,
+        293055
+      ],
+      "jobs": [
+        332090,
+        328811,
+        343003
+      ],
+      "maenner": [
+        30464,
+        31292,
+        30256
+      ],
+      "frauen": [
+        253706,
+        250234,
+        262799
+      ]
+    }
+  },
+  "2022-2": {
+    "url": "https://www.minijob-zentrale.de/SharedDocs/Downloads/DE/Quartalsbericht/2022/Quartalsbericht_2022_2.pdf?__blob=publicationFile",
+    "sha256": "bd41e3ad30ed2b0dde899acbdad051fc4527a3354de07eaaf22e8e904d26de6b",
+    "pdf_seiten": [
+      5,
+      6
+    ],
+    "gewerbe": {
+      "personen": [
+        6461224,
+        6192894,
+        6046819
+      ],
+      "jobs": [
+        6597808,
+        6317361,
+        6176489
+      ],
+      "maenner": [
+        2764457,
+        2641251,
+        2570249
+      ],
+      "frauen": [
+        3696767,
+        3551643,
+        3476570
+      ]
+    },
+    "privat": {
+      "personen": [
+        279800,
+        273629,
+        291103
+      ],
+      "jobs": [
+        326547,
+        319682,
+        340438
+      ],
+      "maenner": [
+        31354,
+        28844,
+        31548
+      ],
+      "frauen": [
+        248446,
+        244785,
+        259555
+      ]
+    }
+  },
+  "2022-3": {
+    "url": "https://www.minijob-zentrale.de/SharedDocs/Downloads/DE/Quartalsbericht/2022/Quartalsbericht_2022_3.pdf?__blob=publicationFile",
+    "sha256": "67d6323c7951f6676901c2f83525dc16227a5b18eb9b418ba9122dd6a83ea864",
+    "pdf_seiten": [
+      4,
+      5
+    ],
+    "gewerbe": {
+      "personen": [
+        6495570,
+        6461224,
+        6242048
+      ],
+      "jobs": [
+        6625707,
+        6597808,
+        6375647
+      ],
+      "maenner": [
+        2793324,
+        2764457,
+        2659113
+      ],
+      "frauen": [
+        3702246,
+        3696767,
+        3582935
+      ]
+    },
+    "privat": {
+      "personen": [
+        266509,
+        279800,
+        281526
+      ],
+      "jobs": [
+        308162,
+        326547,
+        328811
+      ],
+      "maenner": [
+        31362,
+        31354,
+        31292
+      ],
+      "frauen": [
+        235147,
+        248446,
+        250234
+      ]
+    }
+  },
+  "2022-4": {
+    "url": "https://www.minijob-zentrale.de/SharedDocs/Downloads/DE/Quartalsbericht/2022/Quartalsbericht_2022_4.pdf?__blob=publicationFile",
+    "sha256": "83e739773c52b31302da75fddc68a365be495293217aaccaa0a6ca3711b696eb",
+    "pdf_seiten": [
+      4,
+      5
+    ],
+    "gewerbe": {
+      "personen": [
+        6552253,
+        6495570,
+        6255319
+      ],
+      "jobs": [
+        6684226,
+        6625707,
+        6389549
+      ],
+      "maenner": [
+        2815060,
+        2793324,
+        2666514
+      ],
+      "frauen": [
+        3737193,
+        3702246,
+        3588805
+      ]
+    },
+    "privat": {
+      "personen": [
+        276502,
+        266509,
+        284170
+      ],
+      "jobs": [
+        322165,
+        308162,
+        332090
+      ],
+      "maenner": [
+        31341,
+        31362,
+        30464
+      ],
+      "frauen": [
+        245161,
+        235147,
+        253706
+      ]
+    }
+  }
+}
