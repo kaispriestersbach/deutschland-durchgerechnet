@@ -8,7 +8,7 @@ Was würde sich im Alltag der Menschen ändern, wenn Deutschland die Vorschläge
 
 ## Das Vorhaben auf einen Blick
 
-Wir entwickeln einen öffentlichen, quelloffenen Szenariorechner für Deutschland. Er verbindet die Regeln für Einkommen und Transfers mit den Bedingungen, unter denen Menschen arbeiten, wohnen, für andere sorgen und am gesellschaftlichen Leben teilnehmen.
+Unser Ziel ist ein öffentlicher, quelloffener Szenariorechner für Deutschland. Er verbindet die Regeln für Einkommen und Transfers mit den Bedingungen, unter denen Menschen arbeiten, wohnen, für andere sorgen und am gesellschaftlichen Leben teilnehmen.
 
 Der erste Praxistest folgt zwei Entscheidungen durch einen Haushalt. Was bringt ein höherer Stundenlohn? Was ändert sich, wenn zur passenden Zeit verlässliche Kinderbetreuung verfügbar ist? Die Fälle zeigen auch, welche Fragen eine Rechnung offenlässt.
 
@@ -16,11 +16,13 @@ Der erste Praxistest folgt zwei Entscheidungen durch einen Haushalt. Was bringt 
 |---|---|
 | Auftrag, Vergleich und Wahlprogramme | 2–4 |
 | Zwei durchgerechnete Fälle und soziale Wirkungen | 5–10 |
-| Daten, Modellgrenzen und wissenschaftliche Prüfung | 11–15 |
-| Entwicklung, Abnahme, Aufwand und Betrieb | 16–22 |
-| Kommentierte Quellen | 23–26 |
+| Daten, Modellgrenzen und wissenschaftliche Prüfung | 11–18 |
+| Phase 0 · Zwölf Forschungsaufträge | 19–30 |
+| Entwicklung, Abnahme, Aufwand und Betrieb | 31–40 |
+| Kommentierte Quellen | 41–46 |
 
-**Arbeitsfassung 0.1 · 20. Dezember 2026**  
+**Arbeitsfassung 0.2 · 20. Dezember 2026**
+
 Projektvorschlag. Die Beispiele zeigen Rechenwege. Sie sind keine Prognosen oder Ergebnisse einer abgeschlossenen Evaluation.
 
 # Was der Rechner leisten soll
@@ -44,7 +46,7 @@ Eine Alleinerziehende möchte ihre Arbeitszeit ausweiten. Mehr Lohn hilft ihr we
 
 **Status heute.** Die vorhandene Demo visualisiert ausgewählte ZEW-Ergebnisse. Der Regler zur pro Kopf verteilten Finanzierung ist ein eigenes Gedankenexperiment. Wir erhalten diese Demo als historischen Vergleich. Der neue Rechenkern braucht unabhängige Tests. [Q03]
 
-> Erste Entscheidung nach zwölf Wochen. Trägt die Verbindung zwischen Regeln, Lebenslage und Evidenz, lohnt sich der Ausbau. Eine gesperrte Wirkung ist ein sinnvolles Ergebnis, wenn dafür die Belege fehlen.
+> In Phase 0 prüfen wir zwölf Wochen lang, welche Aussagen sich verantworten lassen. Erst danach beginnt der 17-wöchige Pilot mit eigener externer Abnahme.
 
 # Welches Deutschland vergleichen wir?
 
@@ -313,7 +315,7 @@ Mit zurückgehaltenen Daten Median, Quantile, Empfängerzahlen, Ausgaben und Unt
 
 ## 3 · Stimmt der geschätzte Reformeffekt?
 
-- **Mindestlohn 2015.** Historische Zielgruppe und Ausnahmen rekonstruieren. Vortrends, Scheinreform vor dem Eingriff und alternative Vergleichsgruppen prüfen. Ausgeschiedene Beschäftigte nicht stillschweigend entfernen. [Q07] [Q25]
+- **Mindestlohn 2015 und 2022.** Einführung und zweistufige Anhebung getrennt testen. [Q35] [Q36] Historische Zielgruppe und Ausnahmen rekonstruieren. Vortrends, Scheinreform vor dem Eingriff und alternative Vergleichsgruppen prüfen. Ausgeschiedene Beschäftigte nicht stillschweigend entfernen. [Q07] [Q25]
 - **Wohngeld 2023.** Anspruch und Bezug trennen. Preisentwicklung, parallele Reformen und Bearbeitungsrückstände berücksichtigen. Der reine Vorher-nachher-Vergleich identifiziert keinen kausalen Effekt.
 - **Betreuung.** Eine glaubwürdige Stichtagsstudie nachzeichnen. Vergleichbarkeit nahe der Grenze, andere Stichtagseffekte und Reichweite des lokalen Befunds prüfen. [Q27]
 
@@ -323,6 +325,65 @@ Mit zurückgehaltenen Daten Median, Quantile, Empfängerzahlen, Ausgaben und Unt
 
 > Bei Misserfolg die betroffene Aussage zurückstufen. Nach einer Korrektur entscheidet ein neuer, bisher unbenutzter Test über die Freigabe.
 
+# Wenn eine Reform den Alltag verändert
+
+Bei einem höheren Mindestlohn kann ein Betrieb Arbeitsstunden reduzieren, Preise verändern oder Abläufe verdichten. Eine Familie erlebt womöglich mehr Geld und mehr Stress zugleich. Wir betrachten deshalb drei Entscheidungen getrennt. Wer erhält das Angebot? Wer nutzt es? Was verändert sich danach für die Beteiligten?
+
+## Zwei Reformen als Prüfstein
+
+**Einführung 2015.** Lohnzufriedenheit und Arbeitszufriedenheit sind verschiedene Ergebnisse. Ein neueres Arbeitspapier prüft auch den Arbeitsdruck in unterschiedlich stark betroffenen Berufen. Es liefert eine konkurrierende Erklärung für Veränderungen im Alltag und noch keinen allgemein übertragbaren Parameter. [Q25] [Q26] [Q37]
+
+**Erhöhung 2022.** Die Schritte im Juli und Oktober liefern einen zweiten Prüfstein. Studien zur Stundenreaktion geben Anlass, Minijobs und andere Beschäftigung gesondert zu betrachten. Wir vergleichen Ausgangslohn, Monatsverdienst, bezahlte Zeit und Verbleib im Job. Für den rückblickenden Test trennen wir die beiden Eingriffe und dokumentieren gleichzeitig geänderte Regeln. [Q35] [Q36]
+
+## Die Familie besteht aus mehreren Personen
+
+| Perspektive | Eigenes Ergebnis | Fehlschluss, den wir vermeiden |
+|---|---|---|
+| Eltern und Angehörige | Verlässlichkeit, freie Zeit, Erwerbsumfang und Zeitdruck | Eine zusätzliche Stunde Kita steht allen Familienmitgliedern gleichzeitig zur Verfügung. |
+| Kinder | Tatsächliche Betreuungsdauer, Entwicklung und Wohlbefinden | Die Zufriedenheit eines Elternteils misst die Wirkung auf das Kind. |
+| Personal | Ausfalltage, Besetzung und Arbeitslast | Vertragliche Plätze sind jeden Tag nutzbar. |
+
+Die DJI-Auswertung verbindet unerwartete Schließungen mit Qualitätsbedenken. Eine deutsche Studie untersucht Entwicklungsfolgen längerer Betreuung. Beide Befunde begründen getrennte Prüfungen. Sie rechtfertigen keinen bundesweiten Zu- oder Abschlag pro Kitastunde. [Q38] [Q39]
+
+> Späteres Wissen ist im aktuellen Forschungsstand willkommen. Bei einer Rechnung mit Informationsschluss Februar 2025 bleibt es außerhalb der damaligen Eingaben und wird als spätere Gegenprüfung kenntlich gemacht.
+
+# Welche Entscheidungen wir modellieren
+
+Ein Beschäftigter würde gern länger arbeiten, sein Betrieb bietet aber nur eine kurze Schicht an. Selbst bei passender Kita entstehen in diesem Fall keine zusätzlichen Erwerbsstunden. Für jede Entscheidung dokumentieren wir daher Wahlmöglichkeiten, Beschränkungen und beobachtbares Verhalten.
+
+| Akteur | Mögliche Entscheidung | Prüfdaten und Gegenprobe |
+|---|---|---|
+| Person oder Haushalt | Stunden anbieten, Leistung beantragen, umziehen, konsumieren | Erwerbsverläufe und tatsächlicher Bezug. Angebotene und bezahlte Stunden getrennt prüfen. |
+| Betrieb | Stellen, Preise, Schichten oder Investitionen ändern | Löhne, Beschäftigung und Stunden nach Betriebsgröße. Schließungen in der Grundgesamtheit belassen. |
+| Einrichtung | Personal einsetzen, Plätze zuteilen, Zeiten kürzen | Vorher festgelegte Kapazität gegen Belegung und Ausfälle testen. Wartelisten auf Mehrfachmeldungen prüfen. |
+| Staat | Instrument finanzieren, Anträge bearbeiten, Leistung auszahlen | Bewilligungen, Bearbeitungsdauer und Saldo je Ebene. Verdrängung anderer Leistungen explizit rechnen. |
+
+## Stufenweise mehr Verhaltensannahmen
+
+**Grundrechnung.** Konstante Stunden und Preise, bekannte Inanspruchnahme. Erst nach dieser Rechnung folgen geschätzte Übergänge zwischen Beschäftigungszuständen und Varianten zu Informationskosten, Unsicherheit oder wahrgenommenen Verlusten. Ein beobachteter Nichtbezug allein identifiziert das Motiv nicht. [Q12] [Q46]
+
+**Interaktionstest.** Wenn knappe Plätze umverteilt werden, kann eine Familie gewinnen, während eine andere länger wartet. Ein agentenbasiertes Modell darf diese Zuteilung nachbilden, sobald Eingaben und Regeln prüfbar sind. Für den Vergleich reicht zunächst eine Warteschlange mit derselben Kapazität. [Q41]
+
+> Die komplexere Variante muss vorab definierte Ergebnisse wie Wartezeiten nach Gruppe in unabhängigen Daten besser abbilden oder eine sonst unbeantwortbare Frage klären. Bleibt beides aus, verwenden wir die einfachere Rechnung.
+
+# Vom Wahlversprechen zum umsetzbaren Paket
+
+Für jede politische Forderung legen wir zwei getrennte Datensätze an. Der erste enthält Wortlaut, Zielgruppe, Datum und politische Absicht. Der zweite beschreibt ein überprüfbares Umsetzungsszenario. Beides bleibt in jeder Ansicht unterscheidbar.
+
+## Vier aufeinander aufbauende Rechnungen
+
+1. **Vollständige Umsetzung.** Wie groß wäre der Effekt, wenn alle hinreichend bestimmten Regeln wie angekündigt gelten? Offene Beträge und widersprüchliche Forderungen bleiben sichtbar.
+2. **Institutionen.** Welche Ebene entscheidet? Wer muss zustimmen? Welche europäische Regel, Zuständigkeitsfrage oder Finanzierung ist für diese konkrete Variante relevant? Beleg, Rechtsstand und fachlichen Prüfstatus angeben. Offene Rechtsfragen erhalten getrennte Varianten.
+3. **Vollzug.** Budget, Personal, Bearbeitungszeiten und Investitionsvorlauf beschränken den erreichbaren Umfang. Bei einer Kita bestimmen etwa nutzbare Räume und tatsächlich besetzbare Schichten das Angebot.
+4. **Politische Einigung.** Für eine verhandelte Fassung einzelne Regelversionen auswählen. Eine Teilumsetzung bekommt einen Zeitplan und überprüfbare Auslöser. Historische Zusagen, Beschlüsse, Inkrafttreten und tatsächlichen Vollzug getrennt erfassen.
+
+## Deutschland als offene Volkswirtschaft
+
+Ein Strompreisschock verändert Kosten im Inland und die Wettbewerbsposition gegenüber dem Ausland. Wir legen gemeinsame Pfade für Energieimportpreise, Auslandsnachfrage, Finanzierungskosten und europäische Rahmenbedingungen an. Zusätzlich testen wir unterschiedliche Reaktionen von Handelspartnern, Investoren und Zulieferern.
+
+Bei tiefgreifenden Änderungen am Binnenmarkt oder am Währungsrahmen kann der historische Zusammenhang seine Gültigkeit verlieren. Dann veröffentlichen wir Annahmen, betroffene Kanäle und belastbare Teilwirkungen. Einen Gesamteffekt geben wir nur mit eigenständig geprüftem Außenwirtschaftsmodell an. [Q43] [Q44]
+
+> Wer den Einfluss politischer Unsicherheit zeigen will, kann die vier Rechnungen nebeneinanderstellen. Eine historische Erfüllungsquote allein liefert keine Wahrscheinlichkeit dafür, dass eine bestimmte Maßnahme kommt.
 
 [Q01]: https://www.bundeswahlleiterin.de/info/presse/mitteilungen/bundestagswahl-2025/29_25_endgueltiges-ergebnis.html
 [Q02]: https://www.cpb.nl/sites/default/files/omnidownload/Keuzes-in-Kaart-2025-2028-H1-hoofdlijnen.pdf#page=2
@@ -355,3 +416,12 @@ Mit zurückgehaltenen Daten Median, Quantile, Empfängerzahlen, Ausgaben und Unt
 [Q30]: https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsvorausberechnung/annahmen_ergebnisse_16te_kBv.html
 [Q31]: https://www.umweltbundesamt.de/publikationen/instrumente-fuer-die-treibhausgas-projektionen-2025
 [Q32]: https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Glossar/armut-soziale-ausgrenzung.html
+[Q35]: https://iab.de/publikationen/publikation/?id=16081308
+[Q36]: https://www.sciencedirect.com/science/article/pii/S0047272725002397
+[Q37]: https://www.iza.org/publications/dp/18398/minimum-wages-and-work-pressure
+[Q38]: https://www.dji.de/veroeffentlichungen/pressemitteilungen/detailansicht/article/1730-unerwartete-kita-schliessungen-gehen-mit-verstaerkten-zweifeln-an-der-qualitaet-einher.html?cHash=8a9c12371ef218bdb32d51da8d8ebabc&no_cache=1&print=1
+[Q39]: https://www.sciencedirect.com/science/article/pii/S0927537118301106
+[Q41]: https://www.jasss.org/23/2/7/7.pdf#page=1
+[Q43]: https://web.jrc.ec.europa.eu/policy-model-inventory/explore/models/model-quest/
+[Q44]: https://www.oecd.org/en/publications/investing-in-climate-for-growth-and-development_16b7cbc7-en/full-report/modelling-framework-for-the-oecd_e403ed47.html
+[Q46]: https://www.ifo.de/DocDL/ifo_Forschungsbericht_145_Transferentzug.pdf#page=13

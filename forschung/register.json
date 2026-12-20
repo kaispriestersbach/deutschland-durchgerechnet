@@ -1,0 +1,429 @@
+{
+  "fassung": "0.2",
+  "status": "Entwurf",
+  "historischer_stichtag": "2025-02-22",
+  "modelle": [
+    {
+      "name": "GETTSIM",
+      "zweck": "Steuern und Transfers",
+      "rolle": "Komponente prüfen",
+      "pruefung": "Regelabdeckung am Stichtag",
+      "quelle": "Q09",
+      "zugang": "ungeklärt"
+    },
+    {
+      "name": "EUROMOD",
+      "zweck": "Statische Mikrosimulation",
+      "rolle": "Referenzvergleich",
+      "pruefung": "Gleicher Bezugszeitraum und Leistungsbegriff",
+      "quelle": "Q10",
+      "zugang": "ungeklärt"
+    },
+    {
+      "name": "ZEW-EviSTA",
+      "zweck": "Reformpakete",
+      "rolle": "Publikationsvergleich",
+      "pruefung": "Abgrenzung und angenommene Regeln nachvollziehen",
+      "quelle": "Q03",
+      "zugang": "ungeklärt"
+    },
+    {
+      "name": "ifo",
+      "zweck": "Arbeitsangebot",
+      "rolle": "Vergleich",
+      "pruefung": "Verhaltensparameter und Zugang getrennt prüfen",
+      "quelle": "Q46",
+      "zugang": "ungeklärt"
+    },
+    {
+      "name": "QUEST",
+      "zweck": "EU-Konjunktur",
+      "rolle": "Strukturvergleich",
+      "pruefung": "Gemeinsame geldpolitische Reaktion",
+      "quelle": "Q43",
+      "zugang": "ungeklärt"
+    },
+    {
+      "name": "ENV-Linkages",
+      "zweck": "Außenhandel",
+      "rolle": "Strukturvergleich",
+      "pruefung": "Aggregation der Länder und Handelsbeziehungen",
+      "quelle": "Q44",
+      "zugang": "ungeklärt"
+    },
+    {
+      "name": "PANTA RHEI",
+      "zweck": "Sektorale Nachfrage",
+      "rolle": "Strukturvergleich",
+      "pruefung": "Preisjahr und Kopplung an Mikrodaten",
+      "quelle": "Q45",
+      "zugang": "ungeklärt"
+    }
+  ],
+  "indikatoren": [
+    {
+      "id": "L1",
+      "name": "Bruttolohn",
+      "einheit": "Ausgangsperson",
+      "skala": "Cent/Monat",
+      "horizont": "12 Monate",
+      "pruefung": "Basisgruppe mit Abgängen, fehlend ≠ erwerbslos",
+      "quellen": [
+        "Q08",
+        "Q35",
+        "Q36"
+      ],
+      "freigabe": "offen"
+    },
+    {
+      "id": "L2",
+      "name": "Bezahlte Zeit",
+      "einheit": "Job",
+      "skala": "Minuten/Monat",
+      "horizont": "12 Monate",
+      "pruefung": "Mehrfachjobs über Personenschlüssel abstimmen",
+      "quellen": [
+        "Q08",
+        "Q36"
+      ],
+      "freigabe": "offen"
+    },
+    {
+      "id": "L3",
+      "name": "Arbeitsdruck",
+      "einheit": "Beschäftigte",
+      "skala": "Originalskala",
+      "horizont": "12 Monate",
+      "pruefung": "Skala, Abgänge und Zusammensetzung prüfen",
+      "quellen": [
+        "Q37"
+      ],
+      "freigabe": "offen"
+    },
+    {
+      "id": "L4",
+      "name": "Erwerbsstatus",
+      "einheit": "Ausgangsperson",
+      "skala": "Anteil beschäftigt",
+      "horizont": "12 Monate",
+      "pruefung": "Statuswechsel und fehlende Antworten trennen",
+      "quellen": [
+        "Q35"
+      ],
+      "freigabe": "offen"
+    },
+    {
+      "id": "K1",
+      "name": "Formelle Betreuungslücke",
+      "einheit": "Kind",
+      "skala": "Minuten/Woche",
+      "horizont": "6 Monate",
+      "pruefung": "Tatsächliche Zeitfenster und Ausfälle erforderlich",
+      "quellen": [
+        "Q17",
+        "Q18",
+        "Q38"
+      ],
+      "freigabe": "offen"
+    },
+    {
+      "id": "K2",
+      "name": "Unbezahlte Hilfe",
+      "einheit": "helfende Person",
+      "skala": "Minuten/Woche",
+      "horizont": "6 Monate",
+      "pruefung": "Gleichzeitige Betreuung einmal zählen",
+      "quellen": [
+        "Q19"
+      ],
+      "freigabe": "offen"
+    },
+    {
+      "id": "K3",
+      "name": "Entwicklung des Kindes",
+      "einheit": "Kind",
+      "skala": "Altersbezogene Skala",
+      "horizont": "vor Schuleintritt",
+      "pruefung": "Instrument und Alterskohorte angleichen",
+      "quellen": [
+        "Q39"
+      ],
+      "freigabe": "offen"
+    },
+    {
+      "id": "K4",
+      "name": "Ungeplante Schließungen",
+      "einheit": "Einrichtung",
+      "skala": "Tage/Betreuungsjahr",
+      "horizont": "12 Monate",
+      "pruefung": "Elternberichte und Verwaltungsangabe trennen",
+      "quellen": [
+        "Q38"
+      ],
+      "freigabe": "offen"
+    },
+    {
+      "id": "S1",
+      "name": "Lebenszufriedenheit",
+      "einheit": "erwachsene Person",
+      "skala": "0–10",
+      "horizont": "12 Monate",
+      "pruefung": "plh0182 und Erhebungswelle prüfen",
+      "quellen": [
+        "Q20",
+        "Q21",
+        "Q25",
+        "Q27"
+      ],
+      "freigabe": "offen"
+    },
+    {
+      "id": "S2",
+      "name": "Budget nach Fixkosten",
+      "einheit": "Haushalt",
+      "skala": "Cent/Monat",
+      "horizont": "12 Monate",
+      "pruefung": "Wohnen, notwendige Wege, Betreuung abgrenzen",
+      "quellen": [
+        "Q12",
+        "Q15",
+        "Q16"
+      ],
+      "freigabe": "offen"
+    },
+    {
+      "id": "S3",
+      "name": "Psychische Belastung",
+      "einheit": "Person",
+      "skala": "Originalinstrument",
+      "horizont": "Erhebungswelle",
+      "pruefung": "Bezugsdauer vor Vergleich angleichen",
+      "quellen": [
+        "Q24"
+      ],
+      "freigabe": "offen"
+    },
+    {
+      "id": "S4",
+      "name": "Vertrauen",
+      "einheit": "Person je Institution",
+      "skala": "Originalskala",
+      "horizont": "Erhebungswelle",
+      "pruefung": "Institution, Wortlaut und Modus konstant",
+      "quellen": [
+        "Q22"
+      ],
+      "freigabe": "offen"
+    },
+    {
+      "id": "S5",
+      "name": "Soziale Einbindung",
+      "einheit": "Person",
+      "skala": "Einzelitem",
+      "horizont": "Erhebungswelle",
+      "pruefung": "Kontakte und Einsamkeit getrennt ausweisen",
+      "quellen": [
+        "Q23"
+      ],
+      "freigabe": "offen"
+    },
+    {
+      "id": "S6",
+      "name": "Armutsgefährdung",
+      "einheit": "Person",
+      "skala": "Anteil",
+      "horizont": "Einkommensjahr",
+      "pruefung": "Fixe und bewegliche Schwelle separat",
+      "quellen": [
+        "Q13"
+      ],
+      "freigabe": "offen"
+    },
+    {
+      "id": "S7",
+      "name": "Erhebliche Entbehrung",
+      "einheit": "Person",
+      "skala": "Anteil",
+      "horizont": "Erhebungswelle",
+      "pruefung": "Alle Kriterien und Ausfallcodes prüfen",
+      "quellen": [
+        "Q14",
+        "Q32"
+      ],
+      "freigabe": "offen"
+    }
+  ],
+  "pfade": [
+    {
+      "von": "Lohnregel",
+      "nach": "L2",
+      "hypothese": "Betrieb passt Schicht statt Stundenlohn an",
+      "gegenprobe": "Minijobgrenze und Konjunktur",
+      "suchhinweise": [
+        "Q35",
+        "Q36"
+      ],
+      "parameter": null,
+      "freigabe": "offen"
+    },
+    {
+      "von": "Lohnregel",
+      "nach": "L3",
+      "hypothese": "Höhere Arbeitsintensität",
+      "gegenprobe": "Branchenmix statt Reform",
+      "suchhinweise": [
+        "Q37"
+      ],
+      "parameter": null,
+      "freigabe": "offen"
+    },
+    {
+      "von": "Lohnregel",
+      "nach": "L4",
+      "hypothese": "Stellenabbau oder neue Nachfrage",
+      "gegenprobe": "Abgang aus Panel statt Arbeitsplatzverlust",
+      "suchhinweise": [
+        "Q35"
+      ],
+      "parameter": null,
+      "freigabe": "offen"
+    },
+    {
+      "von": "L2",
+      "nach": "L1",
+      "hypothese": "Direkte Lohnrechnung bei festem Satz",
+      "gegenprobe": "Unbezahlte Mehrarbeit",
+      "suchhinweise": [
+        "Q08"
+      ],
+      "parameter": null,
+      "freigabe": "offen"
+    },
+    {
+      "von": "L1",
+      "nach": "S2",
+      "hypothese": "Brutto fließt nach Steuern, Transfers und Kosten ins Budget",
+      "gegenprobe": "Transferentzug und Mehrkosten",
+      "suchhinweise": [
+        "Q03",
+        "Q46"
+      ],
+      "parameter": null,
+      "freigabe": "offen"
+    },
+    {
+      "von": "S2",
+      "nach": "S1",
+      "hypothese": "Weniger finanzielle Sorgen",
+      "gegenprobe": "Erwartungen und parallele Belastungen",
+      "suchhinweise": [
+        "Q20",
+        "Q25"
+      ],
+      "parameter": null,
+      "freigabe": "offen"
+    },
+    {
+      "von": "L3",
+      "nach": "S3",
+      "hypothese": "Arbeitsverdichtung belastet",
+      "gegenprobe": "Selektion nach Arbeitsplatzwechsel",
+      "suchhinweise": [
+        "Q24",
+        "Q37"
+      ],
+      "parameter": null,
+      "freigabe": "offen"
+    },
+    {
+      "von": "Kitaangebot",
+      "nach": "K1",
+      "hypothese": "Mehr passende Stunden",
+      "gegenprobe": "Schichten oder Bedarf verschieben sich",
+      "suchhinweise": [
+        "Q17"
+      ],
+      "parameter": null,
+      "freigabe": "offen"
+    },
+    {
+      "von": "K4",
+      "nach": "K1",
+      "hypothese": "Weniger verlässliche Stunden",
+      "gegenprobe": "Ersatzangebote kompensieren Ausfall",
+      "suchhinweise": [
+        "Q38"
+      ],
+      "parameter": null,
+      "freigabe": "offen"
+    },
+    {
+      "von": "K1",
+      "nach": "K2",
+      "hypothese": "Weniger Hilfe nötig",
+      "gegenprobe": "Hilfe verlagert sich auf andere Tage",
+      "suchhinweise": [
+        "Q19"
+      ],
+      "parameter": null,
+      "freigabe": "offen"
+    },
+    {
+      "von": "K1",
+      "nach": "L2",
+      "hypothese": "Passende Betreuung ermöglicht mehr Erwerbsstunden",
+      "gegenprobe": "Betrieb bietet keine längere Schicht",
+      "suchhinweise": [
+        "Q27"
+      ],
+      "parameter": null,
+      "freigabe": "offen"
+    },
+    {
+      "von": "Kitaangebot",
+      "nach": "K3",
+      "hypothese": "Veränderte genutzte Dauer und Qualität",
+      "gegenprobe": "Unterschiedliche Betreuung zu Hause",
+      "suchhinweise": [
+        "Q39"
+      ],
+      "parameter": null,
+      "freigabe": "offen"
+    },
+    {
+      "von": "Kitaangebot",
+      "nach": "S1",
+      "hypothese": "Gesamteffekt auf elterliches Wohlbefinden",
+      "gegenprobe": "Anderer Zugang und heutige Versorgung",
+      "suchhinweise": [
+        "Q27"
+      ],
+      "parameter": null,
+      "freigabe": "offen"
+    },
+    {
+      "von": "Stundenlohn",
+      "nach": "L1",
+      "hypothese": "Bruttorechnung für die bezahlte Zeit",
+      "gegenprobe": "Prämien und Zuschläge trennen",
+      "suchhinweise": [
+        "Q08",
+        "Q35"
+      ],
+      "parameter": null,
+      "freigabe": "offen"
+    },
+    {
+      "von": "L4",
+      "nach": "L1",
+      "hypothese": "Bei nachgewiesener Erwerbslosigkeit entfällt der Lohn",
+      "gegenprobe": "Anschlussjob oder Status unbekannt",
+      "suchhinweise": [
+        "Q08",
+        "Q35"
+      ],
+      "parameter": null,
+      "freigabe": "offen"
+    }
+  ]
+}

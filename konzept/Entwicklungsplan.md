@@ -1,37 +1,39 @@
-# In zwölf Wochen zur Entscheidung
+# Vom Forschungsauftrag zur Plattform
 
-Die erste Etappe endet mit einer überprüfbaren Forschungsdemo. Als Ausgangslage gelten der vorhandene Szenariorechner und öffentlich zugängliche Quellen. Ein Forschungsdatenzugang, ein Fachteam, eine Finanzierung oder eine Partnerschaft sind bisher nicht zugesagt.
+**Gesamtkalender.** Phase 0 dauert zwölf Projektwochen. Der Pilot startet nach der Freigabe mit einer eigenen Zählung. Pilotwoche 1 ist bei planmäßigem Verlauf Projektwoche 13. Die erste Demo liegt dann in Projektwoche 22 vor. Eine externe Prüfung folgt separat. Es gibt keine zugesagten Zugänge, Teams oder Budgets.
 
-| Etappe ab Start | Lieferumfang | Entscheidung am Ende |
+| Etappe ab Projektbeginn | Ergebnis | Entscheidung |
 |---|---|---|
-| **Woche 1–2** | Quellenarchiv, sieben Programme im Register, Stichtag, Datenanfragen vorbereitet, Prüfprotokoll und zwei unabhängig gelöste Rechenfälle | Sind die Fragen, Zuständigkeiten und Grenzen eindeutig? |
-| **Woche 3–6** | Lohn- und Zeitrechnung, 24 konstruierte Haushalte, technischer Vergleich von GETTSIM mit unabhängigen Fällen, erste Studienkarten | Welche Regeln bestehen den Vergleich? Ungeprüfte Nettoangaben bleiben aus. |
-| **Woche 7–10** | Gemeinsamer Fall, Gegenfinanzierung, alternative Annahmen, Oberfläche, Quellenansicht, externe Gegenprüfung | Zeigt die Anwendung fehlende Evidenz und widersprüchliche Regeln zuverlässig? |
-| **Woche 11–12** | Testbericht, Reproduktionspaket, Verständlichkeitstest, offene Fehler, Entscheidungsvorlage | Fallrechner ausbauen, teilweise nacharbeiten oder den betreffenden Ansatz beenden. |
-| **Monat 4–6** | Falls Zugang vorliegt, gewichtete Ausgangspopulation, Wohngeld, Inanspruchnahme und unabhängiger Strukturvergleich | Freigabe je Kennzahl und Gruppe. Ersatzweg ohne geschützte Daten auf Seite 22. |
-| **Monat 7–12** | Historische Reformtests, externe Replikation, vergleichbare Teilpakete der sieben Programme und erste öffentliche Fassung nach Prüfung | Nur tragfähige Vergleiche freischalten. |
-| **Monat 13–24** | Demografie und Rente, Ausbau der sozialen Studien, danach Energie und gesamtwirtschaftliche Kopplung nach Machbarkeit | Jedes zusätzliche Modell braucht unabhängige Evidenz und eine eigene Abnahme. |
+| M0 · Wochen 1–12 | Forschungsdesign, Evidenz, Messplan und externe Prüfung. Einzelaufträge auf Seiten 19–30. | Für welche Aussagen starten wir? |
+| M1 · Wochen 13–14 | Pilotwochen 1–2. Sieben Programme, Prüffälle, Datenwege, Leerlauf. | Sind die Fälle umsetzbar? |
+| M2 · Wochen 15–18 | Pilotwochen 3–6. Grenzfälle, 24 Haushalte und Evidenzkarten. | Welche Regeln bestehen? |
+| M3 · Wochen 19–22 | Pilotwochen 7–10. Demo mit Finanzierung, Quellenweg und Szenarien. | Welche Vergleiche sind zulässig? |
+| M4 · Wochen 22–29 | Pilotwochen 10–17. Nutzertest ab Woche 10. Danach Reproduktion, Fachprüfung und Beschluss. | Ausbau, Nacharbeit oder Stopp je Aussage |
+| M5 · Monate 8–12 | Gewichte, Leistungsbezug und Wohngeld | Welche Gruppen tragen eine Hochrechnung? |
+| M6 · Monate 13–24 | Historische Tests, Replikation und Teilpakete | Erste Fassung verantwortbar? |
+| M7 · Monate 25–36 | Demografie, soziale Folgen, Umwelt, Außenhandel und Kopplung | Was verbessert die Erklärung? |
+| M8 · Monate 37–48 | Modellvergleich, neue Messdaten und Betrieb | Fortführen oder archivieren? |
 
-> Der kritische Pfad zur nationalen Aussage führt über Zugang, Datenqualität und unabhängige Tests. Der Fallrechner, die Zeitrechnung und die Quellenarbeit können sofort beginnen.
+> Auf Seite 38 stehen die Aufgaben für den sofortigen Start. Abhängigkeiten bestimmen die Reihenfolge. Die späteren Zeitfenster verschieben sich, wenn Personal, Zugänge oder Freigaben fehlen.
 
-# Die ersten sechs Wochen
+# Die ersten sechs Pilotwochen
 
 **Arbeitsplan für das Kernteam.** Die Kürzel benennen Arbeitspakete. Personentage sind Aufwandsschätzungen für die Umsetzung ohne externe Prüfung. Rechenbeispiele und Studienprüfung beginnen parallel.
 
 | Paket | Zuständig · Aufwand | Ergebnis und prüfbarer Abschluss |
 |---|---|---|
-| A1 · W1 | Forschung · 3 Tage | Eine Seite Untersuchungsplan je Fall mit Zielgruppe, Gegenwelt, Hauptgröße, Messzeitpunkt und Abbruchregel. Prüfgrößen vor Ergebniszugriff festlegen. |
-| A2 · W1–2 | Redaktion · 6 Tage | Sieben Endfassungen mit Herkunft und Prüfsumme. Je Programm drei Themen prüfen, inklusive ausdrücklicher Leermeldungen. Doppelcodierung zuerst für Lohn und Betreuung. |
-| A3 · W1–2 | Daten · 4 Tage | Variablenliste und Zugangsprüfung für SOEP, PASS und KiBS. Fehlende Stundenfenster markieren. Ersatzdaten und Zuständigkeit für jede Lücke benennen. |
-| A4 · W1–2 | Entwicklung · 5 Tage | Versionsverwaltung, Schema für Maßnahmen und Läufe, isolierte Testdaten und ein reproduzierbarer Leerlauf. Ungültige Einheiten und fehlende Quellen ablehnen. |
+| A1 · W1 | Forschung · 3 Tage | Nach P12 die freigegebenen Protokolle in Fall- und Testdefinitionen überführen. Stichtag, fehlende Werte und unabhängige Sollwerte fixieren. |
+| A2 · W1–2 | Redaktion · 6 Tage | Nach P12 sieben Endfassungen mit Herkunft und Prüfsumme. Je Programm drei Themen prüfen, inklusive ausdrücklicher Leermeldungen. Doppelcodierung zuerst für Lohn und Betreuung. |
+| A3 · W1–2 | Daten · 4 Tage | Nach P12 den Katalog aus P03 auf konkrete Wellen und Pilotfelder abbilden. Ersatzdaten und Zugangsstände prüfen. |
+| A4 · W1–2 | Entwicklung · 5 Tage | Nach P12 Schema für Maßnahmen und Läufe, isolierte Testdaten und ein reproduzierbarer Leerlauf. Ungültige Einheiten und fehlende Quellen ablehnen. |
 | B1 · W3–4 | Entwicklung · 8 Tage | Nach A1 und A4 die Fälle von Seite 5 und 6 automatisieren. Alle Tabellenwerte, der Schwellenwert und der gemeinsame Effekt müssen exakt stimmen. |
 | B2 · W3–5 | Ökonomie · 9 Tage | Nach A3 und A4 GETTSIM für konkrete Stichtage testen. Mindestens zwölf unabhängig gelöste Grenzfälle. Je Regel dokumentierte Freigabe oder Lücke. [Q09] |
-| B3 · W3–6 | Sozialforschung · 9 Tage | Nach A1 Suchprotokoll, zwei doppelt geprüfte Evidenzkarten, dokumentierte Gegenbefunde und Datenbedarf. Einschlussentscheidung je Wirkung. |
+| B3 · W3–6 | Sozialforschung · 9 Tage | Nach A1 die Suche aus P05 aktualisieren. Zwei doppelt geprüfte Evidenzkarten und Sperren in das Laufmodell übertragen. |
 | B4 · W5–6 | Daten · 8 Tage | Nach B1 und der Abdeckungsprüfung 24 Haushalte mit Sollwerten und Negativtests. Offen markierte Felder dürfen beim Export keine Null werden. |
 
 **Zwischenstand nach 52 Personentagen.** Eine unabhängige Person kann beide Kernbeispiele von Hand nachrechnen. Das Team kennt die Grenzen der Nettorechnung und den Status jeder Datenanfrage.
 
-# Von der Rechnung zur Forschungsdemo
+# Pilotwochen 7 bis 17
 
 | Paket | Zuständig · Aufwand | Ergebnis und prüfbarer Abschluss |
 |---|---|---|
@@ -40,8 +42,9 @@ Die erste Etappe endet mit einer überprüfbaren Forschungsdemo. Als Ausgangslag
 | C3 · W7–9 | Entwicklung · 9 Tage | Nach B1 und B3 eine barrierearme Ansicht für Haushalt, Zeit und Evidenz bauen. Mindestens zwei Pakete nebeneinander, vollständiger Quellenweg, CSV und Druckansicht. |
 | C4 · W9–10 | Daten · 7 Tage | Nach C1 und C2 die Annahmen systematisch variieren. Schließtag, Zeitlage, Arbeitsstunden und ausbleibende Inanspruchnahme prüfen. Rechenfehler und nicht vergleichbare Läufe blockieren. |
 | D1 · W10–11 | Produkt · 5 Tage | Nach C3 zwei moderierte Testrunden mit je fünf Personen, darunter Menschen mit Betreuungsverantwortung. Beobachtete Fehlinterpretationen dokumentieren und beheben. |
-| D2 · W11–12 | Entwicklung · 7 Tage | Nach C4 Reproduktion in frischer Umgebung, Tastatur- und Mobiltest, Datenschutzprüfung, Fehlerbehebung. Externe Prüfer erhalten die eingefrorene Version. |
-| D3 · W12 | Forschungsleitung · 6 Tage | Nach D1, D2 und Fachprüfung Prüfbericht, offene Risiken, erlaubte Aussagen, korrigierten Aufwand und Folgeentscheidung vorlegen. |
+| D2 · W12–13 | Entwicklung · 7 Tage | Nach C3, C4 und D1 Reproduktion, Barrierefreiheit, Datenschutz und Korrekturen prüfen. Version einfrieren. |
+| D-P · W14–15 | Extern · 8 Tage | Nach D2 zwei Wochen für unabhängige Replikation und schriftliche Prüfung der eingefrorenen Version reservieren. |
+| D3 · W16–17 | Forschungsleitung · 6 Tage | Nach D1, D2 und Fachprüfung Prüfbericht, offene Risiken, erlaubte Aussagen, korrigierten Aufwand und Folgeentscheidung vorlegen. |
 
 ## Was die Testpersonen beantworten sollen
 
@@ -116,7 +119,7 @@ Finanzierung, Interessenbindungen, Prüfprotokolle und abweichende Voten veröff
 
 # Aufwand, Risiken und Startentscheidung
 
-**Kalkulationsannahme.** Für zwölf Wochen sind 100 interne Personentage vorgesehen, 52 bis Woche sechs und weitere 48 bis Woche zwölf. Hinzu kommen acht unabhängige Prüftage. Alle Beträge dienen der Planung und sind keine Angebote.
+**Kalkulationsannahme.** Für 17 Pilotwochen sind 100 interne Personentage vorgesehen, 52 bis Woche sechs und weitere 48 bis Woche 17. Hinzu kommen acht unabhängige Prüftage. Alle Beträge dienen der Planung und sind keine Angebote.
 
 | Kostenblock | Annahme | Korridor |
 |---|---|---:|
@@ -124,11 +127,11 @@ Finanzierung, Interessenbindungen, Prüfprotokolle und abweichende Voten veröff
 | Fachprüfung | 8 Tage zu 800–1.200 € | 6.400–9.600 € |
 | Sachmittel | Testpersonen, sichere Umgebung, Infrastruktur | 2.000–5.000 € |
 | Reserve | 15 % auf die Zwischensumme, gerundet | 11.000–16.400 € |
-| **Pilot gesamt** | **Planwerte vor etwaiger Umsatzsteuer** | **84.400–126.000 €** |
+| **Nur Pilot** | **Planwerte vor etwaiger Umsatzsteuer** | **84.400–126.000 €** |
 
-Der Aufwand entspricht rund 1,7 Vollzeitkräften bei 60 verfügbaren Arbeitstagen je Person. Er verteilt sich auf Entwicklung, Ökonomie, empirische Sozialforschung, Datenarbeit und Redaktion. Die Rollen können Personen kombinieren. Die unabhängige Prüfung bleibt getrennt.
+Im Pilot entsprechen 100 interne Tage im Mittel rund 1,2 Vollzeitkräften bei 85 Arbeitstagen je Person. Er verteilt sich auf Entwicklung, Ökonomie, empirische Sozialforschung, Datenarbeit und Redaktion. Die Rollen können Personen kombinieren. Die unabhängige Prüfung bleibt getrennt.
 
-**Kleiner Start.** Die Pakete A1–A4 ergeben 18 interne Tage. Bei denselben Sätzen sind das 11.700–17.100 Euro interner Aufwand vor Nebenkosten. Damit lässt sich entscheiden, ob ein größerer Pilot begründet ist. Eigene Mitarbeit kann den Geldbedarf senken. Zeit und notwendige Fachprüfung bleiben bestehen.
+**Zusätzlich vor dem Pilot.** Phase 0 benötigt geschätzt 65 interne und fünf externe Tage. Zusammen ergeben beide Abschnitte 165 interne und 13 unabhängige Tage. Sachmittel und Reserve der Phase 0 sowie spätere Ausbaustufen sind separat zu schätzen.
 
 ## Wenn wichtige Voraussetzungen fehlen
 
@@ -137,8 +140,77 @@ Der Aufwand entspricht rund 1,7 Vollzeitkräften bei 60 verfügbaren Arbeitstage
 - **Keine Betreuung zu passenden Zeiten messbar.** Zeitfenster als frei gewählte Fälle demonstrieren. Keine bundesweite Lücke aus Stundenmitteln ableiten.
 - **Kein dauerhaftes Team.** Versionierte Momentaufnahme mit Stand und Ablaufhinweis archivieren. Bei laufendem Betrieb monatlich Quellen prüfen und vierteljährlich eine geprüfte Version planen.
 
-> Empfehlung für den Start. Zuerst die vier Arbeitspakete der ersten beiden Wochen umsetzen. Über das weitere Budget erst anhand des Quellenregisters, der Datenlage und der unabhängigen Rechenproben entscheiden.
+> Die Planung trennt Forschungsdesign und Implementierung. Vor dem Pilot mit den Ist-Werten aus Phase 0 nachkalkulieren. Bei Nacharbeit neue Zeit einplanen.
 
+# Phase 0 im Kalender
+
+**M0 · Projektwochen 1–12.** Drei Pakete können sofort beginnen. Die Reihenfolge unten berücksichtigt die Übergaben. Die Forschenden legen die Untersuchungsregeln vor der Auswertung fest. Eine abgeschlossene Phase 0 ersetzt keine fachliche Abnahme der späteren Anwendung.
+
+| Paket · Woche | Aufwand | Prüfergebnis für die Übergabe |
+|---|---:|---|
+| P01 · 1 | 4 Tage | Unabhängigkeit, Auftrag, Konflikte und Korrekturen |
+| P02 · 1–2 | 6 Tage | Modellinventar mit Zugang, Eignung und Alternative |
+| P03 · 1–2 | 6 Tage | Variablen, Datenrechte und Ersatzwege |
+| P04 · 2–3 | 5 Tage | Nach P01 zwei datierte Untersuchungsprotokolle |
+| P05 · 4–6 | 10 Tage | Nach P04 Studienauswahl, Gegenbefunde und Lücken |
+| P06 · 4–5 | 6 Tage | Nach P04 zwei Wirkungsdiagramme mit Störfaktoren |
+| P07 · 4–5 | 6 Tage | Nach P03 und P04 Messplan für Lebenslagen |
+| P08 · 2–3 | 4 Tage | Nach P01 Vollzugsvarianten und Zuständigkeiten |
+| P09 · 6–7 | 8 Tage | Nach P02, P06, P07 und P08 Modellgrenzen und Übergaben |
+| P10 · 8–9 | 6 Tage | Nach P05 und P09 Prüfmatrix und Vergleichsmodelle |
+| P11 · 10 | 5 extern | Nach P10 unabhängige Gegenprüfung des Designs |
+| P12 · 11–12 | 4 Tage | Nach P11 dokumentierte Startentscheidung je Aussage |
+
+**Planungsrahmen.** 65 interne und fünf externe Tage. Bei den Sätzen auf Seite 37 liegen die reinen Personalkosten zwischen 46.250 und 67.750 Euro vor weiteren Kosten. Die Schätzung setzt verfügbare Personen und parallele Arbeit voraus. In den Wochen 4 und 5 laufen drei wissenschaftliche Aufgaben parallel. Bei fehlender Zweitbesetzung verschieben wir den Termin.
+
+**Erste Arbeitsprobe.** Nach zwei Wochen liegen Forschungsauftrag, erste Modellauswahl und Datenlücken vor. Offene Zugänge dokumentieren und eine unabhängige Fachprüfung einplanen, bevor der nächste Abschnitt beginnt.
+
+# Nach dem Pilot bis Monat 36
+
+**Alle Monate zählen ab Beginn der Phase 0.** Die Zeitfenster sind Planungskorridore. Der Aufwand der folgenden Pakete wird nach der Pilotentscheidung anhand des Datenzugangs und der benötigten Expertisen neu geschätzt.
+
+## M5 · Monate 8–12
+
+**E1** klärt genehmigte Verarbeitung und öffentlichen Ersatzweg. **E2** prüft anschließend Stichprobengewichte und zurückgehaltene Gruppen. Parallel modelliert **E3** den Weg vom Wohngeldanspruch zum Bezug. **E4** entscheidet je Gruppe über die Hochrechnung. Ohne geeignete Mikrodaten endet diese Stufe mit einem Fallrechner und getrennten Referenzwerten.
+
+## M6 · Monate 13–24
+
+**F1** prüft 2015 als historischen Entwicklungsfall. **F6** testet unabhängig davon die Erhöhung 2022 mit vorab fixierten Regeln, getrennten Schritten und Beschäftigungsformen. Beide Auswertungen dokumentieren bekannte Vorbefunde. **F2** untersucht Wohngeld 2023, **F3** die Effekte der Betreuung für unterschiedliche Personen, **F4** die sieben vergleichbaren Teilpakete. **F5** prüft nach allen fünf Arbeiten externe Replikation, Sperren und die Voraussetzungen einer ersten öffentlichen Fassung.
+
+## M7 · Monate 25–36
+
+| Arbeit | Abnahme |
+|---|---|
+| G1 und G2 | Bevölkerung und Migration, danach Erwerbsbiografien, Renten und Pflege. Kohortenbilanz und Varianten prüfen. |
+| G3 | Soziale Messungen, mindestens ein extern überprüfter Wirkungspfad und begründete Übertragungsgrenzen. |
+| G4 und G6 | Energie und Mobilität sowie internationale Reaktionen unter gemeinsamen externen Pfaden. |
+| G7 | Kapazitätsgrenzen, Interaktionen und Verhaltensregeln gegen ein einfacheres Modell testen. |
+| G5 | Rückkopplungen erst nach den Einzelprüfungen. Nicht tragfähige Module aus der Kopplung ausschließen. |
+
+> Ein nicht bestandenes Modul hat einen dokumentierten Abschluss. Die betroffene Wirkung bleibt gesperrt, bis neue Evidenz und eine erneute Prüfung vorliegen.
+
+# Wann eine Forschungsplattform tragfähig ist
+
+**M8 · Monate 37–48.** Wir setzen die Weiterentwicklung nur fort, wenn die zusätzlichen Modelle überprüfbare Erkenntnisse liefern und die Pflege finanziert und personell abgesichert ist. Der Zeitraum reserviert Platz für echte Vorhersageprüfungen. Fehlende Messzeitpunkte lassen sich nicht durch weitere Simulationen ersetzen.
+
+## H1 · Zwei Teams vergleichen Modelle
+
+Das zweite Team erhält eingefrorene Definitionen, erlaubte Daten und dieselben Schocks. Es dokumentiert unabhängig ein einfaches Referenzmodell und mindestens eine alternative Struktur. Vor dem Vergleich werden Zielgrößen und Regeln für den Umgang mit abweichenden Ergebnissen festgelegt. Wo Modelle verschiedene Vorzeichen liefern, benennen wir die verantwortlichen Annahmen.
+
+## H2 · Vorhersagen gegen neue Daten testen
+
+Eine in M6 datierte Vorhersage wird mit den inzwischen verfügbaren Daten verglichen. Ursprüngliche und revidierte Statistik getrennt halten. Für jede Zielgruppe Fehler, Unsicherheit und Abweichung von der einfachen Fortschreibung zeigen. Eine zeitgleich eingeführte andere Reform kann einen Prognosefehler erklären. Sie beweist nicht automatisch eine falsche oder richtige Kausalschätzung.
+
+## H3 · Betrieb und Korrekturen beschließen
+
+| Aufgabe | Nachweis vor einer Freigabe |
+|---|---|
+| Verantwortung | Fachlich und technisch Zuständige, Vertretung, Budget, Lizenzprüfung und erneuter Prüftermin |
+| Korrekturen | Probelauf mit fehlerhaftem Parameter, Liste aller betroffenen Ergebnisse, Warnhinweis und korrigierte Ausgabe |
+| Wartung | Quellenbeobachtung, Archiv und reproduzierbare Versionswechsel. Neuer Rechtsstand erfordert neue Regeltests. |
+| Entscheidung | Betrieb, begrenzte Forschungsfassung oder datierte Archivfassung. Öffentliche Bereitstellung separat beschließen. |
+
+> Die politischen Prioritäten liegen bei den Nutzern. Das Projekt legt offen, bei welchen Wirkungen verschiedene Modelle übereinstimmen, wo Meinungsverschiedenheiten aus Annahmen entstehen und welche Fragen empirisch unbeantwortet bleiben.
 
 [Q05]: https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=23
 [Q09]: https://github.com/ttsim-dev/gettsim/blob/main/README.md

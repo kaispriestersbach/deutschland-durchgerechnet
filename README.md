@@ -4,6 +4,14 @@ Wie verändern politische Maßnahmen das Einkommen, die verfügbare Zeit und die
 
 Das Projekt entwickelt einen wissenschaftlich überprüfbaren Szenariorechner. Der aktuelle Stand umfasst das Forschungskonzept, den Entwicklungsplan und eine erste Demo. Eine eigenständige bundesweite Simulation steht noch aus.
 
+## Start mit Phase 0
+
+[Die zwölf Forschungsaufträge](konzept/Phase-0.md) beginnen mit dem Forschungsauftrag, dem Modellinventar und der Datenprüfung. Das [Arbeitsregister mit Wirkungsdiagrammen und Prüfmatrix](forschung/README.md) enthält erste Hypothesen. Noch keine davon ist für eine kausale Prognose freigegeben.
+
+[Meilensteine auf GitHub](https://github.com/kaispriestersbach/deutschland-durchgerechnet/milestones) · [Offene Aufgaben](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues)
+
+Für die Grundlagen sind zwölf Wochen geplant. Der anschließende Pilot hat eine eigene Wochenzählung und dauert einschließlich unabhängiger Prüfung 17 Wochen. Der Horizont bis Monat 48 beschreibt einen möglichen Ausbau.
+
 ## Einstieg
 
 - [Forschungskonzept](konzept/Konzept.md) mit den ersten Rechenbeispielen zu Mindestlohn und Kinderbetreuung
@@ -22,6 +30,7 @@ Das [Originalgutachten](https://www.zew.de/fileadmin/FTP/gutachten/Bundestagswah
 Für die HTML-Fassung werden Python 3 und Pandoc benötigt. Der PDF-Export nutzt Node.js, das Paket Playwright und eine lokale Chrome-Installation. Beide Befehle im Projektstamm ausführen.
 
 ```sh
+python3 forschung/pruefen.py
 python3 konzept/werkzeuge/bauen.py
 node konzept/werkzeuge/druck.cjs
 ```

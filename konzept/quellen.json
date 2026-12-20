@@ -158,5 +158,85 @@
     "name": "Destatis · AROPE",
     "note": "Abgrenzung von Armutsrisiko, erheblicher Entbehrung und sehr geringer Erwerbsintensität.",
     "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Glossar/armut-soziale-ausgrenzung.html"
+  },
+  {
+    "name": "PRISMA-P · Studienprotokolle",
+    "note": "Vorab festlegen, wie eine systematische Übersicht gesucht, ausgewählt und ausgewertet wird.",
+    "url": "https://www.prisma-statement.org/protocols"
+  },
+  {
+    "name": "PRISMA 2020 · Berichterstattung",
+    "note": "Checklisten und Flussdiagramme zur nachvollziehbaren Darstellung der Studienauswahl.",
+    "url": "https://www.prisma-statement.org/prisma-2020"
+  },
+  {
+    "name": "Bossler, Chittka & Schank · Mindestlohn 2022",
+    "note": "Stunden- und Monatslöhne, Arbeitszeiten und Beschäftigung nach der zweistufigen Erhöhung.",
+    "url": "https://iab.de/publikationen/publikation/?id=16081308"
+  },
+  {
+    "name": "Journal of Public Economics · Arbeitsstunden",
+    "note": "Unterschiedliche Arbeitszeitreaktionen nach Beschäftigungsform bei den Reformen 2015 und 2022.",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0047272725002397"
+  },
+  {
+    "name": "Nagler & Winkler · Arbeitsdruck",
+    "note": "IZA Discussion Paper 18398, 2026. Hinweise auf veränderten Arbeitsdruck in stärker betroffenen Berufen.",
+    "url": "https://www.iza.org/publications/dp/18398/minimum-wages-and-work-pressure"
+  },
+  {
+    "name": "DJI · Ungeplante Schließungen",
+    "note": "KiBS-Auswertung vom März 2026. Zusammenhang zwischen Ausfällen und Qualitätsbedenken.",
+    "url": "https://www.dji.de/veroeffentlichungen/pressemitteilungen/detailansicht/article/1730-unerwartete-kita-schliessungen-gehen-mit-verstaerkten-zweifeln-an-der-qualitaet-einher.html?cHash=8a9c12371ef218bdb32d51da8d8ebabc&no_cache=1&print=1"
+  },
+  {
+    "name": "Felfe & Zierow · Ganztagsbetreuung",
+    "note": "Entwicklung von Kindern im Vergleich ganzer und halber Betreuungstage in einem westdeutschen Land.",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0927537118301106"
+  },
+  {
+    "name": "Rambachan & Roth · Parallele Trends",
+    "note": "Sensitivität kausaler Differenzenschätzungen bei Abweichungen von parallelen Trends. Korrektur mitprüfen.",
+    "url": "https://academic.oup.com/restud/article-abstract/90/5/2555/7039335?login=false"
+  },
+  {
+    "name": "Grimm et al. · ODD-Protokoll",
+    "note": "Modellbeschreibung, Entscheidungslogik, Eingaben und Replikation agentenbasierter Modelle.",
+    "url": "https://www.jasss.org/23/2/7/7.pdf#page=1"
+  },
+  {
+    "name": "Gelman et al. · Bayesian Workflow",
+    "note": "Methodenpapier zu Modellbildung, Prüfung von Vorannahmen und Vorhersagekontrollen.",
+    "url": "https://arxiv.org/abs/2011.01808"
+  },
+  {
+    "name": "EU-Kommission · QUEST",
+    "note": "Neukeynesianisches dynamisches Gleichgewichtsmodell als Referenz für europäische Szenarien.",
+    "url": "https://web.jrc.ec.europa.eu/policy-model-inventory/explore/models/model-quest/"
+  },
+  {
+    "name": "OECD · ENV-Linkages",
+    "note": "Handel, Preise und internationale Verflechtung in einem dynamischen Gleichgewichtsmodell.",
+    "url": "https://www.oecd.org/en/publications/investing-in-climate-for-growth-and-development_16b7cbc7-en/full-report/modelling-framework-for-the-oecd_e403ed47.html"
+  },
+  {
+    "name": "GWS · PANTA RHEI",
+    "note": "Modellbeschreibung in einer Studie zur Klimaanpassung. Sektorale makroökonometrische Perspektive.",
+    "url": "https://downloads.gws-os.com/2020_11_27_cc_43_2020_politikinstrumente-klimaanpassung.pdf#page=59"
+  },
+  {
+    "name": "ifo · Transferentzug und Arbeitsangebot",
+    "note": "Beispiel für eine verhaltensbasierte Mikrosimulation des deutschen Steuer- und Transfersystems.",
+    "url": "https://www.ifo.de/DocDL/ifo_Forschungsbericht_145_Transferentzug.pdf#page=13"
+  },
+  {
+    "name": "AQuA Book · Qualitätssicherung",
+    "note": "Leitfaden für die Prüfung von Modellen und Analysen. Orientierung für die unabhängige Abnahme.",
+    "url": "https://www.gov.uk/guidance/the-aqua-book"
+  },
+  {
+    "name": "Übertragung auf andere Populationen",
+    "note": "Methodenbeispiel zur Rolle von Effektmodifikatoren bei der Übertragung von Studienergebnissen.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32253789/"
   }
 ]
