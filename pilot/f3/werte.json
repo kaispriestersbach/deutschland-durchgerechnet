@@ -1,0 +1,47 @@
+{
+  "fassung": "F3.1",
+  "q27": {
+    "quelle": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7113341/",
+    "tabellen_3_4": {
+      "Mütter": {
+        "beobachtungen": 7897, "paare": 1743,
+        "ohne": [["0.167", "0.025"], ["0.088", "0.040"], ["0.528", "0.222"]],
+        "mit": [["0.168", "0.025"], ["0.087", "0.039"], ["0.518", "0.220"]]
+      },
+      "Väter": {
+        "beobachtungen": 6833, "paare": 1593,
+        "ohne": [["0.171", "0.027"], ["0.038", "0.043"], ["0.221", "0.218"]],
+        "mit": [["0.173", "0.027"], ["0.039", "0.041"], ["0.223", "0.216"]]
+      }
+    },
+    "tabelle_2_spalten_3_bis_6": {
+      "West": ["0.212", "0.029"], "Ost": ["0.018", "0.042"],
+      "niedrige Versorgungsquote": ["0.241", "0.039"], "hohe Versorgungsquote": ["0.110", "0.034"]
+    },
+    "f_im_text": "319.09"
+  },
+  "q38": {
+    "quelle": "https://www.dji.de/fileadmin/user_upload/dasdji/publikationen/Broschueren_2026/DJI_Preprint_1-2026_Qualitaetskrise.pdf#page=23",
+    "strukturqualitaet": {
+      "Krippe": {"abb_3_z": ["0.41", "0.09", "-0.49"], "d": ["-0.40", "-1.07"], "text_z": ["0.42", "0.09", "-0.49"]},
+      "Kindergarten": {"abb_3_z": ["0.21", "-0.23", "-0.83"], "d": ["-0.48", "-1.12"], "text_z": null}
+    }
+  },
+  "q39": {
+    "quelle": "https://kops.uni-konstanz.de/bitstreams/fd3ee4af-596b-4ffe-aac6-e8a49319e01d/download",
+    "anstieg_prozentpunkte_fussnote_20": 20,
+    "ziele": ["Schulfähigkeit", "Motorik", "sozial-emotionale Reife"],
+    "gruppen": {
+      "gesamt": {
+        "kinder_tab_6": 86901,
+        "tab_6": [["0.043","0.065"], ["0.044","0.120"], ["-0.268","0.125"]],
+        "tab_7a": [["-0.015","0.054"], ["-0.016","0.091"], ["-0.087","0.071"]]
+      },
+      "Teilgruppe": {
+        "kinder_tab_6": 7304,
+        "tab_6": [["0.370","0.173"], ["0.208","0.211"], ["-0.469","0.328"]],
+        "tab_7a": [["0.188","0.134"], ["0.131","0.208"], ["-0.203","0.207"]]
+      }
+    }
+  }
+}
