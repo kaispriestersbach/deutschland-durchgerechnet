@@ -1,0 +1,12 @@
+[
+  {"fall":"M01","alter_basis":[30],"gewicht":2,"basis_cent":900000,"folge_cent":990000},
+  {"fall":"M02","alter_basis":[35,8],"gewicht":1,"basis_cent":1430000,"folge_cent":1716000},
+  {"fall":"M03","alter_basis":[47],"gewicht":1,"basis_cent":1200000,"folge_cent":1375000},
+  {"fall":"M04","alter_basis":[44,14],"gewicht":1,"basis_cent":2025000,"folge_cent":1897500},
+  {"fall":"M05","alter_basis":[25],"gewicht":1,"basis_cent":1600000,"folge_cent":2530000},
+  {"fall":"M06","alter_basis":[41,40],"gewicht":1,"basis_cent":3000000,"folge_cent":3630000},
+  {"fall":"M07","alter_basis":[39],"gewicht":1,"basis_cent":2100000,"folge_cent":2200000},
+  {"fall":"M08","alter_basis":[66,65],"gewicht":1,"basis_cent":3600000,"folge_cent":3960000},
+  {"fall":"M09","alter_basis":[34],"gewicht":1,"basis_cent":3000000,"folge_cent":3190000},
+  {"fall":"M10","alter_basis":[58,54],"gewicht":2,"basis_cent":6000000,"folge_cent":6600000}
+]

@@ -1,0 +1,40 @@
+{
+  "fassung": "E4.1",
+  "stand": "2026-12-20",
+  "art": "getrennte Kunstpopulation",
+  "einkommensjahre": [2024, 2025],
+  "preisindex_annahme": [100, 110],
+  "quantile_prozent": [10, 50, 90],
+  "schwelle_prozent": 60,
+  "gruppenbildung": "unter bzw. ab dem personenbezogenen Median im Ausgangsjahr",
+  "testgrenzen": {"minimum_haushalte": 3, "minimum_n_eff": 3, "maximum_anteil_gewicht_prozent": 50, "abweichung": 0},
+  "empirische_toleranz": null,
+  "hochrechnung": false,
+  "schwellen_soll_cent": {"basis": 1200000, "beweglich": 1452000, "fest": 1320000},
+  "soll": {
+    "alle": {
+      "personenmasse": 18,
+      "basis_cent": [900000, 2000000, 4000000],
+      "folge_cent": [990000, 2420000, 4400000],
+      "aenderung_real_cent": [-200000, 0, 200000],
+      "gewinn": 6, "gleich": 8, "verlust": 4,
+      "armutsgefaehrdet": {"basis": 4, "beweglich": 7, "fest": 4}
+    },
+    "unter": {
+      "personenmasse": 8,
+      "basis_cent": [900000, 1100000, 1600000],
+      "folge_cent": [990000, 1265000, 2530000],
+      "aenderung_real_cent": [-200000, 0, 700000],
+      "gewinn": 4, "gleich": 2, "verlust": 2,
+      "armutsgefaehrdet": {"basis": 4, "beweglich": 7, "fest": 4}
+    },
+    "ab": {
+      "personenmasse": 10,
+      "basis_cent": [2000000, 2400000, 4000000],
+      "folge_cent": [2200000, 2640000, 4400000],
+      "aenderung_real_cent": [-100000, 0, 200000],
+      "gewinn": 2, "gleich": 6, "verlust": 2,
+      "armutsgefaehrdet": {"basis": 0, "beweglich": 0, "fest": 0}
+    }
+  }
+}
