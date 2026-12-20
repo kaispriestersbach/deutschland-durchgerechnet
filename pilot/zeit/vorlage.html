@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wer hat eine Stunde mehr? · Deutschland durchgerechnet</title>
+<style>/*CSS*/</style></head>
+<body>
+<header><div class="wrap bar"><div class="mark"><span></span>Deutschland durchgerechnet</div></div></header>
+<main class="wrap">
+<div class="intro">
+<p class="kicker">Ein erfundenes Tagebuch · 6. bis 7. Juli 2026</p>
+<h1>Wer hat eine Stunde mehr?</h1>
+<p>Ein Kind braucht ab 14 Uhr Betreuung, das andere ab 14.15 Uhr. Beide bis 15 Uhr. Zusammen sind das 105 Minuten für die Kinder. Eine Person kann beide gleichzeitig betreuen und ist dafür 60 Minuten im Einsatz.</p>
+</div>
+<fieldset id="wahl" hidden><legend>Wer übernimmt die Betreuung am Nachmittag?</legend>
+<div class="wahl">
+<label><input type="radio" name="fall" value="basis" checked><span><strong>Die Großmutter</strong><small>Bisherige Aufteilung</small></span></label>
+<label><input type="radio" name="fall" value="wechsel"><span><strong>Die Mutter</strong><small>Die Familie teilt neu auf</small></span></label>
+<label><input type="radio" name="fall" value="kita"><span><strong>Die Kita</strong><small>Beide Kinder bleiben länger</small></span></label>
+</div></fieldset>
+<noscript>Alle drei Varianten stehen untereinander.</noscript>
+<div id="meldungen" aria-live="polite" aria-atomic="true"><!--ERGEBNIS--></div>
+<!--VERLAEUFE-->
+<div class="kontext">
+<section><p class="kicker">Beobachtet · Deutschland</p>
+<h3>Unbezahlte Arbeit in einer Woche</h3>
+<p>Die <a href="https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Zeitverwendung/Tabellen/erwerbsarbeit-unbezahlte-arbeit-geschlecht-zve.html?nn=210184">Zeitverwendungserhebung 2022</a> weist für Frauen ab 18 Jahren im Schnitt 29 Stunden und 18 Minuten aus, für Männer 20 Stunden und 26 Minuten. Dazu zählen auch Hausarbeit und Wege.</p>
+<p>Das entspricht <b>76 Minuten Unterschied am Tag</b>. Der Vergleich beschreibt Gruppen und sagt nichts über die Aufgabenverteilung in dieser Familie aus.</p>
+<p>Für denselben Erhebungszeitraum lag die veröffentlichte relative Differenz <a href="https://www.destatis.de/DE/Presse/Pressemitteilungen/2024/02/PD24_073_63991.html">im März 2024 bei 44,3 %</a>. Die <a href="https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Zeitverwendung/Ergebnisse/_inhalt.html">neue Hochrechnung vom Juni 2025</a> ergibt 43,4 %. Die Revision erschien nach der Wahl.</p></section>
+<section><p class="kicker">Geschätzt · frühere Untersuchung</p>
+<h3>Was wissen wir über das Befinden?</h3>
+<p>Eine <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7113341/">Studie zum Kitazugang</a> fand nahe einer Altersgrenze Hinweise auf höhere Lebenszufriedenheit bei Müttern. Für Väter blieb die Schätzung unsicher.</p>
+<p>In unserem Beispiel sind die Kinder schon in der Kita. Eine längere Öffnung lässt sich mit dem erstmaligen Zugang nur begrenzt vergleichen.</p>
+<h3>Offen · Wirkung im Beispiel</h3>
+<p>Zeitdruck, Teilhabe und Zufriedenheit bleiben offen. Dazu müsste jede Person getrennt befragt werden. Auch wie es den Kindern geht und ob die Kita genug Personal hat, muss eigens geprüft werden.</p></section>
+</div>
+</main><footer><div class="wrap">Forschungsbeispiel · 20. Dezember 2026 · Keine Hochrechnung oder Wirkungsfreigabe</div></footer>
+<script>
+const auswahl=document.getElementById('wahl')
+const zeige=()=>{
+ const id=auswahl.querySelector(':checked').value
+ for(const block of document.querySelectorAll('[data-fall]'))block.hidden=block.dataset.fall!==id
+}
+auswahl.onchange=zeige
+auswahl.hidden=false
+zeige()
+let alt
+window.addEventListener('beforeprint',()=>{if(!alt){alt=[...document.querySelectorAll('details')].map(e=>e.open);document.querySelectorAll('details').forEach(e=>e.open=true)}})
+window.addEventListener('afterprint',()=>{if(alt)document.querySelectorAll('details').forEach((e,i)=>e.open=alt[i]);alt=null})
+</script></body></html>

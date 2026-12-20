@@ -2,7 +2,9 @@
 
 [Auftrag #17](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/17) · [Zugangsprotokoll](protokoll.json) · [Vergleichswerte](referenzen.json) · [Ausgabeprobe](ausgabe.py) · [Tests](../test_e1.py)
 
-**E1.1 vom 20.12.2026.** Vorarbeit ohne Entscheidung aus [#16](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/16). Es gibt keinen Vertrag, keinen genehmigten Speicherort für Forschungsdaten und keine benannte verantwortliche Person. Der öffentliche Weg berechnet künstliche Fälle. Veröffentlichte Statistiken bleiben getrennte Referenzen. Eigene nationale Ergebnisse, Verknüpfungen und die Verarbeitung von Einzeldaten sind gesperrt.
+**E1.2 vom 20.12.2026.** Vorarbeit ohne Entscheidung aus [#16](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/16). Es gibt keinen Vertrag, keinen genehmigten Speicherort für Forschungsdaten und keine benannte verantwortliche Person. Der öffentliche Weg berechnet künstliche Fälle. Veröffentlichte Statistiken bleiben getrennte Referenzen. Eigene nationale Ergebnisse, Verknüpfungen und die Verarbeitung von Einzeldaten sind gesperrt.
+
+**Korrektur vom 20.12.2026.** [E1.1](https://github.com/kaispriestersbach/deutschland-durchgerechnet/tree/e36e5449749713d0e30efe016ff80e508875c49b/pilot/e1) bezeichnete die Befragten beider GEDA-Zeiträume fälschlich als Erwachsene. Die erste Altersgruppe in Tabelle 1 umfasst 15- bis 29-Jährige. Beide Gesamtanteile gelten ab 15 Jahren. Für einen Vergleich nur ab 18 Jahren brauchen wir eine gesonderte Auswertung. Die Prozentsätze bleiben gleich. Alte Exporte sind für diese Gruppenangabe zurückzuziehen und neu zu erzeugen. [F5.2](../f5/README.md) prüft den korrigierten Stand.
 
 ## Den Ersatzweg ausführen
 
@@ -28,7 +30,7 @@ python3 -B -m unittest discover -s pilot -p test_e1.py
 ## Öffentliche Referenzen prüfen
 
 - [Destatis, Wohngeld 2023](https://www.destatis.de/DE/Presse/Pressemitteilungen/2024/09/PD24_373_22311.html) nennt zum Jahresende 1.173.550 Haushalte insgesamt. Die durchschnittlich 297 Euro je Monat betreffen nur reine Wohngeldhaushalte. Diese beiden Größen dürfen nicht zum Ausgabenvolumen multipliziert werden.
-- [RKI, GEDA, Tabelle 1](https://edoc.rki.de/bitstream/handle/176904/10531/JHealthMonit_2022_04_Depressivitaet_COVID-19_GEDA_2019_2020.pdf?isAllowed=y&sequence=1#page=4) berichtet 9,2 und 7,6 Prozent mit depressiver Symptomatik in den beiden Zeiträumen. Das sind Befragungswerte, keine Einzeldiagnosen.
+- [RKI, GEDA, Tabelle 1](https://edoc.rki.de/bitstream/handle/176904/10531/JHealthMonit_2022_04_Depressivitaet_COVID-19_GEDA_2019_2020.pdf?isAllowed=y&sequence=1#page=4) berichtet 9,2 und 7,6 Prozent der Befragten ab 15 Jahren mit depressiver Symptomatik in den beiden Zeiträumen. Das sind Befragungswerte, keine Einzeldiagnosen.
 - [OECD, Deutschland, Abb. 1](https://www.oecd.org/en/publications/oecd-survey-on-drivers-of-trust-in-public-institutions-2024-results-country-notes_a8004759-en/germany_9f727e4a-en.html) fasst für 2023 die Antworten 6 bis 10 beim Vertrauen in die Bundesregierung zusammen. Der Anteil beträgt 36 Prozent.
 - [Destatis, EU-SILC 2023, Erstergebnisse](https://www.destatis.de/DE/Presse/Pressemitteilungen/2024/04/PD24_147_63.html) berichtet 14,3 Prozent Armutsgefährdung und 6,9 Prozent erhebliche materielle und soziale Entbehrung. Für die Armutsgefährdung gilt das Einkommensjahr 2022.
 

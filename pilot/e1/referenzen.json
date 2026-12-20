@@ -20,14 +20,14 @@
       "feld": "symptomatik_anteil",
       "wert": 9.2,
       "einheit": "Prozent",
-      "bezug": "04/2019 bis 01/2020, PHQ-8, Erwachsene",
+      "bezug": "04/2019 bis 01/2020, PHQ-8, ab 15 Jahren",
       "stelle": "RKI, Journal of Health Monitoring 7(4), Tab. 1"
     },
     {
       "feld": "symptomatik_anteil",
       "wert": 7.6,
       "einheit": "Prozent",
-      "bezug": "04/2020 bis 01/2021, PHQ-8, Erwachsene",
+      "bezug": "04/2020 bis 01/2021, PHQ-8, ab 15 Jahren",
       "stelle": "RKI, Journal of Health Monitoring 7(4), Tab. 1"
     }
   ],

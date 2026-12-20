@@ -16,6 +16,13 @@ class Rechte(TestCase):
         cls.ausgabe = bericht()
         cls.protokoll = json.loads(lade("pilot/e1/protokoll.json"))
 
+    def test_geda_beide_wellen_ab_15(self):
+        belege = oeffentliche_referenzen(self.ausgabe["felder"])
+        self.assertEqual([(b["wert"], b["bezug"]) for b in belege
+                          if b["schluessel"].startswith("S3-GEDA/")],
+                         [(9.2, "04/2019 bis 01/2020, PHQ-8, ab 15 Jahren"),
+                          (7.6, "04/2020 bis 01/2021, PHQ-8, ab 15 Jahren")])
+
     def test_jede_eingabe_einmal(self):
         katalog = a3.katalog()
         erwartet = {k + "/" + feld for k, f in katalog.items() for feld in f["eingaben"]}

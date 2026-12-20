@@ -1,5 +1,6 @@
 {
   "quellstand": "6ff7bac9c3859b3fca43b522bce110e2ed272361",
+  "nachtrag": "E1.2 · S3-GEDA ab 15 Jahren · referenzen.json, protokoll.json und pruefen.py in pilot/e1",
   "sha256_dateien": {
     "forschung/p01/protokoll.md": "6558b2ca2c462eea3d3a954e374e6d4b1d8fe59f6397814743c424c3f61f92b6",
     "forschung/p01/register.json": "a63336313bb45d33d57c6aeac309f32c0a96083d24e2c81a02ba2ada7d371620",
@@ -34,9 +35,9 @@
     "pilot/b4/faelle.py": "cd03067a568efc007f1c0007899618c85ed7bf50c111299b56ebc8c6e6057baa",
     "pilot/dp/auftrag.json": "fd5d5938280377ef4b606369091eec5cf40d9a25148ca0d2279958005ff7373d",
     "pilot/e1/ausgabe.py": "4b0c38ff3c789f0c340f50314b7aa837d5cab8de94fda063b69f1736ad610b8a",
-    "pilot/e1/protokoll.json": "f977d5f5df39f0657fdea7d0615d0ac689c9cf5a24bee8ae7b7412fe233310d9",
-    "pilot/e1/pruefen.py": "c396029bde213819b885dea0472c23664badd37d48b284a1687de0a58f13cdda",
-    "pilot/e1/referenzen.json": "b1efe6993a0f784636fc5636e1ee45147ded5279d8a614d4be2ef42aabc947ba",
+    "pilot/e1/protokoll.json": "49485d67d820c13d95c19c44eb83007339252a2e4f5bc37c86dcc9b0c394a90d",
+    "pilot/e1/pruefen.py": "95654b9971fe6c7c79bc8866874df974735a8dbd055764b990206c81a73c3113",
+    "pilot/e1/referenzen.json": "2c4727d24c586470d20401feb40e5588337f34051f120dc403a03681747efc85",
     "pilot/e2/muster.json": "d0435e53fe11b8bb694cd96ffdff33855a815c8e892c401fb064d268e2e31253",
     "pilot/e2/plan.json": "cf446b0f00703f49b605951c21bc66e4322001ec508cc1790aea5c7214fae2f0",
     "pilot/e2/pruefen.py": "fb10a6f57f115180a215eb1607392051e3ac6099104d79c5c6cadfd9187b8ea1",

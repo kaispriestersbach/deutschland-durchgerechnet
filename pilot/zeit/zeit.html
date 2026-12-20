@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wer hat eine Stunde mehr? · Deutschland durchgerechnet</title>
+<style>:root{--ink:#102e36;--paper:#fcfaf2;--sea:#08675f;--line:#b6cac3;--muted:#415b5f;--mint:#9ae2c8;--orange:#ffb16b;color:var(--ink);background:var(--paper);font:17px/1.46 system-ui,sans-serif}
+*{box-sizing:border-box}
+body,h1,h2,h3,p{margin:0}
+.wrap{width:min(1030px,91%);margin:auto}
+header,footer{background:var(--ink);color:var(--paper)}
+.bar,.mark,.tools{display:flex;align-items:center;gap:12px}
+.bar{min-height:74px;padding:12px 0;justify-content:space-between}
+.mark{font-weight:690;letter-spacing:-.02em}
+.mark span{width:30px;height:26px;flex-shrink:0;background:linear-gradient(to top,var(--mint) 42%,transparent 42%) 0 0/7px 100%,linear-gradient(to top,var(--orange) 100%,transparent 100%) 11px 0/7px 100%,linear-gradient(to top,var(--mint) 70%,transparent 70%) 22px 0/7px 100%;background-repeat:no-repeat}
+a{color:var(--sea);text-underline-offset:.2em}
+:focus-visible{outline:3px solid #ca5e14;outline-offset:3px}
+h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.08;letter-spacing:-.035em}
+h1{font-size:clamp(2rem,4.8vw,3.8rem);margin:.35em 0}
+h2{font-size:clamp(1.65rem,3vw,2.4rem)}
+.intro{padding:42px 0 32px}
+.intro p{max-width:76ch}
+.kicker{font-size:.77rem;letter-spacing:.11em;text-transform:uppercase;font-weight:720;color:var(--sea)}
+button,select{border:1px solid var(--sea);border-radius:5px;font:inherit;padding:.57em .8em;cursor:pointer;background:#fff;color:var(--ink)}
+button{font-weight:650}
+button:hover{background:#e5f4ed}
+footer{padding:24px 0;font-size:.88rem}
+
+.intro{padding:32px 0 23px}.intro p{max-width:79ch}
+fieldset{padding:0;margin:0;border:0;min-width:0}
+legend{font-weight:690;margin-bottom:12px}
+.wahl{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+label{cursor:pointer;display:flex;align-items:center;gap:12px;border:1px solid var(--sea);border-radius:8px;padding:13px 15px;background:white;line-height:1.28}
+label:has(input:checked){background:var(--ink);color:#fff}
+label:focus-within{outline:3px solid #c8591a;outline-offset:3px}
+input{accent-color:var(--sea);width:18px;height:18px;flex-shrink:0;margin:0}
+label strong{display:block;font-size:1.02rem}label small{display:block;margin-top:.25em}
+.ergebnis{background:#e2f0e9;border-left:5px solid var(--sea);padding:16px 21px;margin:18px 0 25px}
+.ergebnis p{max-width:87ch}
+.ergebnis strong{font-size:1.1rem;display:block;margin-bottom:3px}
+.kopf{display:flex;align-items:baseline;gap:10px;justify-content:space-between;flex-wrap:wrap}
+.kopf p{color:var(--muted);font-size:.87rem}
+.spur{margin:18px 0}
+h3{font-size:1.1rem;margin:0}
+.bilanz{display:flex;align-items:baseline;gap:8px;justify-content:space-between;flex-wrap:wrap}
+.bilanz span{font-size:.93rem}
+.zeit{display:flex;height:42px;width:100%;margin-top:5px;position:relative;overflow:hidden;border-radius:4px}
+.zeit b{box-shadow:inset -1px 0 #fcfaf2}
+.Z1{background:#1b4653}.Z2{background:#a6bbc8}.Z3{background:#ed924a}.Z4{background:#5e548e}.Z5{background:#13736a}.Z6{background:#d7cba8}
+.zeit .neben{position:absolute;height:34%;bottom:0;background:repeating-linear-gradient(45deg,#71360b 0 3px,#ffd49e 3px 6px)}
+.skala{display:flex;justify-content:space-between;font-size:.81rem;font-variant-numeric:tabular-nums;color:var(--muted)}
+table{font-variant-numeric:tabular-nums;border-spacing:0;border-collapse:collapse;line-height:1.3;width:100%;font-size:.97rem}
+th,td{text-align:right;border-bottom:1px solid var(--line);padding:.45em .35em}
+th[scope=row]{font-weight:500}th:first-child{text-align:left}
+i{border-radius:2px;display:inline-block;width:.78em;height:.78em;margin-right:.5em}
+caption{text-align:left;font-weight:bold;margin:10px 0}
+.hilfe{margin-top:12px;font-size:.94rem;color:var(--muted);max-width:88ch}
+details{border-block:1px solid var(--line);padding:13px 0;margin-top:22px}
+summary{cursor:pointer;font-weight:650;color:var(--sea)}
+.plaene,.kontext{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.plaene{margin-top:16px}.plaene li{margin:.36em 0;list-style-type:none;font-size:.93rem}
+ul{padding:0}.plaene ul{font-variant-numeric:tabular-nums}
+.kontext{margin:28px 0 34px}.kontext section{background:white;border:1px solid var(--line);padding:1.3em;border-radius:8px}
+.kontext h3{margin:.44em 0}.kontext p{margin:.7em 0;font-size:.93rem}
+.kontext .kicker{font-size:.77rem}
+@media(max-width:680px){.wahl,.plaene,.kontext{grid-template-columns:1fr;gap:9px}
+label{padding:10px 12px}.bar{min-height:60px;font-size:.85rem}.intro{padding-top:22px}
+table{font-size:clamp(12px,3.8vw,16px)}td,th{padding:.52em .2em}.bilanz{gap:1px}
+.bilanz span{font-size:.83rem}.ergebnis{padding:13px 15px}.zeit{height:34px}}
+@page{size:A4;margin:13mm}
+@media print{html{font-size:10pt;line-height:1.25;print-color-adjust:exact}
+.kontext{display:grid;grid-template-columns:1fr 1fr}
+.wrap{width:100%}.bar{min-height:0}footer{display:none}.intro{padding:10pt 0}
+h1{font-size:23pt;margin:.25em 0}h2{font-size:15pt}
+fieldset{display:none}.ergebnis{margin:7pt 0 11pt;padding:8pt}
+.zeit{height:25px}.spur{margin:8px 0}td,th{padding:.3em}
+details{break-before:page;padding:4px 0}.plaene li{margin:2px 0;line-height:1.28}.plaene{margin-top:5px}
+.kontext{margin:12px 0 0}.kontext section{padding:9pt}.kontext p{line-height:1.38}.plaene{grid-template-columns:1fr 1fr}
+}</style></head>
+<body>
+<header><div class="wrap bar"><div class="mark"><span></span>Deutschland durchgerechnet</div></div></header>
+<main class="wrap">
+<div class="intro">
+<p class="kicker">Ein erfundenes Tagebuch · 6. bis 7. Juli 2026</p>
+<h1>Wer hat eine Stunde mehr?</h1>
+<p>Ein Kind braucht ab 14 Uhr Betreuung, das andere ab 14.15 Uhr. Beide bis 15 Uhr. Zusammen sind das 105 Minuten für die Kinder. Eine Person kann beide gleichzeitig betreuen und ist dafür 60 Minuten im Einsatz.</p>
+</div>
+<fieldset id="wahl" hidden><legend>Wer übernimmt die Betreuung am Nachmittag?</legend>
+<div class="wahl">
+<label><input type="radio" name="fall" value="basis" checked><span><strong>Die Großmutter</strong><small>Bisherige Aufteilung</small></span></label>
+<label><input type="radio" name="fall" value="wechsel"><span><strong>Die Mutter</strong><small>Die Familie teilt neu auf</small></span></label>
+<label><input type="radio" name="fall" value="kita"><span><strong>Die Kita</strong><small>Beide Kinder bleiben länger</small></span></label>
+</div></fieldset>
+<noscript>Alle drei Varianten stehen untereinander.</noscript>
+<div id="meldungen" aria-live="polite" aria-atomic="true"><div class="ergebnis" data-fall="basis"><strong>Bisher hilft die Großmutter eine Stunde.</strong><p>Um 15 Uhr übernimmt die Mutter. Alle weiteren Betreuungszeiten im Tagesplan bleiben in den anderen Varianten gleich.</p></div><div class="ergebnis" data-fall="wechsel"><strong>Die Mutter übernimmt die Stunde von der Großmutter.</strong><p>Die freie Zeit der Mutter sinkt im Modell um eine Stunde. Die Großmutter hat eine Stunde mehr. Für beide zusammen bleibt die Betreuung gleich lang.</p></div><div class="ergebnis" data-fall="kita"><strong>Die Großmutter hat im Modell eine Stunde mehr freie Zeit.</strong><p>Für die Mutter ändert sich gegenüber dem bisherigen Plan nichts. Wir nehmen an, dass beide Kinder bleiben können und die Großmutter die Stunde frei nutzt.</p></div></div>
+<section data-fall="basis"><div class="kopf"><h2>Tagesablauf · Großmutter übernimmt</h2><p>Von 4 Uhr bis 4 Uhr am Folgetag</p></div>
+<div class="spur"><div class="bilanz"><h3>Mutter</h3>
+<span>210 Min. Sorgezeit inklusive paralleler Hilfe</span></div>
+<div class="zeit" aria-hidden="true"><b class="Z4" style="width:8.333333%"></b><b class="Z6" style="width:4.166667%"></b><b class="Z3" style="width:4.166667%"></b><b class="Z2" style="width:2.083333%"></b><b class="Z1" style="width:20.833333%"></b><b class="Z2" style="width:2.083333%"></b><b class="Z5" style="width:4.166667%"></b><b class="Z3" style="width:8.333333%"></b><b class="Z6" style="width:8.333333%"></b><b class="Z5" style="width:12.500000%"></b><b class="Z4" style="width:8.333333%"></b><b class="Z4" style="width:16.666667%"></b><b class="neben" style="left:54.166667%;width:2.083333%"></b></div>
+<div class="skala" aria-hidden="true"><span>04</span><span>08</span><span>12</span><span>16</span><span>20</span><span>00</span><span>04</span></div></div><div class="spur"><div class="bilanz"><h3>Großmutter</h3>
+<span>60 Min. Sorgezeit inklusive paralleler Hilfe</span></div>
+<div class="zeit" aria-hidden="true"><b class="Z4" style="width:12.500000%"></b><b class="Z6" style="width:8.333333%"></b><b class="Z5" style="width:12.500000%"></b><b class="Z6" style="width:8.333333%"></b><b class="Z3" style="width:4.166667%"></b><b class="Z5" style="width:12.500000%"></b><b class="Z6" style="width:8.333333%"></b><b class="Z5" style="width:12.500000%"></b><b class="Z4" style="width:4.166667%"></b><b class="Z4" style="width:16.666667%"></b></div>
+<div class="skala" aria-hidden="true"><span>04</span><span>08</span><span>12</span><span>16</span><span>20</span><span>00</span><span>04</span></div></div>
+<table><caption>Haupttätigkeiten in Stunden und Minuten</caption>
+<thead><tr><th scope="col">Tätigkeit</th><th scope="col">Mutter</th><th scope="col">Großmutter</th></tr></thead>
+<tbody><tr><th scope="row"><i class="Z1"></i>Erwerb</th><td>05:00</td><td>00:00</td></tr><tr><th scope="row"><i class="Z2"></i>Wege</th><td>01:00</td><td>00:00</td></tr><tr><th scope="row"><i class="Z3"></i>Sorgearbeit</th><td>03:00</td><td>01:00</td></tr><tr><th scope="row"><i class="Z4"></i>Schlaf</th><td>08:00</td><td>08:00</td></tr><tr><th scope="row"><i class="Z5"></i>Freie Zeit</th><td>04:00</td><td>09:00</td></tr><tr><th scope="row"><i class="Z6"></i>Übriges</th><td>03:00</td><td>06:00</td></tr></tbody><tfoot><tr><th scope="row">Gesamt</th><td>24:00</td><td>24:00</td></tr></tfoot></table>
+<p class="hilfe">Der schraffierte Abschnitt zeigt, wann die Mutter gleichzeitig betreut und etwas anderes tut. Von 17 bis 17.30 Uhr zählt die Betreuung zur Sorgezeit. Im Tagesbudget sind die 30 Minuten aber schon unter »Übriges« enthalten.</p>
+<details><summary>Alle Anfangs- und Endzeiten</summary><div class="plaene">
+<div><h3>Mutter</h3><ul><li>04:00–06:00 · Schlaf</li><li>06:00–07:00 · Übriges</li><li>07:00–08:00 · Sorgearbeit</li><li>08:00–08:30 · Wege</li><li>08:30–13:30 · Erwerb</li><li>13:30–14:00 · Wege</li><li>14:00–15:00 · Freie Zeit</li><li>15:00–17:00 · Sorgearbeit</li><li>17:00–19:00 · Übriges</li><li>19:00–22:00 · Freie Zeit</li><li>22:00–00:00 · Schlaf</li><li>00:00–04:00 · Schlaf</li><li>Parallel 17:00–17:30 · Sorgearbeit</li></ul></div><div><h3>Großmutter</h3><ul><li>04:00–07:00 · Schlaf</li><li>07:00–09:00 · Übriges</li><li>09:00–12:00 · Freie Zeit</li><li>12:00–14:00 · Übriges</li><li>14:00–15:00 · Sorgearbeit</li><li>15:00–18:00 · Freie Zeit</li><li>18:00–20:00 · Übriges</li><li>20:00–23:00 · Freie Zeit</li><li>23:00–00:00 · Schlaf</li><li>00:00–04:00 · Schlaf</li></ul></div></div></details></section><section data-fall="wechsel"><div class="kopf"><h2>Tagesablauf · Mutter übernimmt</h2><p>Von 4 Uhr bis 4 Uhr am Folgetag</p></div>
+<div class="spur"><div class="bilanz"><h3>Mutter</h3>
+<span>270 Min. Sorgezeit inklusive paralleler Hilfe</span></div>
+<div class="zeit" aria-hidden="true"><b class="Z4" style="width:8.333333%"></b><b class="Z6" style="width:4.166667%"></b><b class="Z3" style="width:4.166667%"></b><b class="Z2" style="width:2.083333%"></b><b class="Z1" style="width:20.833333%"></b><b class="Z2" style="width:2.083333%"></b><b class="Z3" style="width:4.166667%"></b><b class="Z3" style="width:8.333333%"></b><b class="Z6" style="width:8.333333%"></b><b class="Z5" style="width:12.500000%"></b><b class="Z4" style="width:8.333333%"></b><b class="Z4" style="width:16.666667%"></b><b class="neben" style="left:54.166667%;width:2.083333%"></b></div>
+<div class="skala" aria-hidden="true"><span>04</span><span>08</span><span>12</span><span>16</span><span>20</span><span>00</span><span>04</span></div></div><div class="spur"><div class="bilanz"><h3>Großmutter</h3>
+<span>0 Min. Sorgezeit inklusive paralleler Hilfe</span></div>
+<div class="zeit" aria-hidden="true"><b class="Z4" style="width:12.500000%"></b><b class="Z6" style="width:8.333333%"></b><b class="Z5" style="width:12.500000%"></b><b class="Z6" style="width:8.333333%"></b><b class="Z5" style="width:4.166667%"></b><b class="Z5" style="width:12.500000%"></b><b class="Z6" style="width:8.333333%"></b><b class="Z5" style="width:12.500000%"></b><b class="Z4" style="width:4.166667%"></b><b class="Z4" style="width:16.666667%"></b></div>
+<div class="skala" aria-hidden="true"><span>04</span><span>08</span><span>12</span><span>16</span><span>20</span><span>00</span><span>04</span></div></div>
+<table><caption>Haupttätigkeiten in Stunden und Minuten</caption>
+<thead><tr><th scope="col">Tätigkeit</th><th scope="col">Mutter</th><th scope="col">Großmutter</th></tr></thead>
+<tbody><tr><th scope="row"><i class="Z1"></i>Erwerb</th><td>05:00</td><td>00:00</td></tr><tr><th scope="row"><i class="Z2"></i>Wege</th><td>01:00</td><td>00:00</td></tr><tr><th scope="row"><i class="Z3"></i>Sorgearbeit</th><td>04:00</td><td>00:00</td></tr><tr><th scope="row"><i class="Z4"></i>Schlaf</th><td>08:00</td><td>08:00</td></tr><tr><th scope="row"><i class="Z5"></i>Freie Zeit</th><td>03:00</td><td>10:00</td></tr><tr><th scope="row"><i class="Z6"></i>Übriges</th><td>03:00</td><td>06:00</td></tr></tbody><tfoot><tr><th scope="row">Gesamt</th><td>24:00</td><td>24:00</td></tr></tfoot></table>
+<p class="hilfe">Der schraffierte Abschnitt zeigt, wann die Mutter gleichzeitig betreut und etwas anderes tut. Von 17 bis 17.30 Uhr zählt die Betreuung zur Sorgezeit. Im Tagesbudget sind die 30 Minuten aber schon unter »Übriges« enthalten.</p>
+<details><summary>Alle Anfangs- und Endzeiten</summary><div class="plaene">
+<div><h3>Mutter</h3><ul><li>04:00–06:00 · Schlaf</li><li>06:00–07:00 · Übriges</li><li>07:00–08:00 · Sorgearbeit</li><li>08:00–08:30 · Wege</li><li>08:30–13:30 · Erwerb</li><li>13:30–14:00 · Wege</li><li>14:00–15:00 · Sorgearbeit</li><li>15:00–17:00 · Sorgearbeit</li><li>17:00–19:00 · Übriges</li><li>19:00–22:00 · Freie Zeit</li><li>22:00–00:00 · Schlaf</li><li>00:00–04:00 · Schlaf</li><li>Parallel 17:00–17:30 · Sorgearbeit</li></ul></div><div><h3>Großmutter</h3><ul><li>04:00–07:00 · Schlaf</li><li>07:00–09:00 · Übriges</li><li>09:00–12:00 · Freie Zeit</li><li>12:00–14:00 · Übriges</li><li>14:00–15:00 · Freie Zeit</li><li>15:00–18:00 · Freie Zeit</li><li>18:00–20:00 · Übriges</li><li>20:00–23:00 · Freie Zeit</li><li>23:00–00:00 · Schlaf</li><li>00:00–04:00 · Schlaf</li></ul></div></div></details></section><section data-fall="kita"><div class="kopf"><h2>Tagesablauf · Kita übernimmt</h2><p>Von 4 Uhr bis 4 Uhr am Folgetag</p></div>
+<div class="spur"><div class="bilanz"><h3>Mutter</h3>
+<span>210 Min. Sorgezeit inklusive paralleler Hilfe</span></div>
+<div class="zeit" aria-hidden="true"><b class="Z4" style="width:8.333333%"></b><b class="Z6" style="width:4.166667%"></b><b class="Z3" style="width:4.166667%"></b><b class="Z2" style="width:2.083333%"></b><b class="Z1" style="width:20.833333%"></b><b class="Z2" style="width:2.083333%"></b><b class="Z5" style="width:4.166667%"></b><b class="Z3" style="width:8.333333%"></b><b class="Z6" style="width:8.333333%"></b><b class="Z5" style="width:12.500000%"></b><b class="Z4" style="width:8.333333%"></b><b class="Z4" style="width:16.666667%"></b><b class="neben" style="left:54.166667%;width:2.083333%"></b></div>
+<div class="skala" aria-hidden="true"><span>04</span><span>08</span><span>12</span><span>16</span><span>20</span><span>00</span><span>04</span></div></div><div class="spur"><div class="bilanz"><h3>Großmutter</h3>
+<span>0 Min. Sorgezeit inklusive paralleler Hilfe</span></div>
+<div class="zeit" aria-hidden="true"><b class="Z4" style="width:12.500000%"></b><b class="Z6" style="width:8.333333%"></b><b class="Z5" style="width:12.500000%"></b><b class="Z6" style="width:8.333333%"></b><b class="Z5" style="width:4.166667%"></b><b class="Z5" style="width:12.500000%"></b><b class="Z6" style="width:8.333333%"></b><b class="Z5" style="width:12.500000%"></b><b class="Z4" style="width:4.166667%"></b><b class="Z4" style="width:16.666667%"></b></div>
+<div class="skala" aria-hidden="true"><span>04</span><span>08</span><span>12</span><span>16</span><span>20</span><span>00</span><span>04</span></div></div>
+<table><caption>Haupttätigkeiten in Stunden und Minuten</caption>
+<thead><tr><th scope="col">Tätigkeit</th><th scope="col">Mutter</th><th scope="col">Großmutter</th></tr></thead>
+<tbody><tr><th scope="row"><i class="Z1"></i>Erwerb</th><td>05:00</td><td>00:00</td></tr><tr><th scope="row"><i class="Z2"></i>Wege</th><td>01:00</td><td>00:00</td></tr><tr><th scope="row"><i class="Z3"></i>Sorgearbeit</th><td>03:00</td><td>00:00</td></tr><tr><th scope="row"><i class="Z4"></i>Schlaf</th><td>08:00</td><td>08:00</td></tr><tr><th scope="row"><i class="Z5"></i>Freie Zeit</th><td>04:00</td><td>10:00</td></tr><tr><th scope="row"><i class="Z6"></i>Übriges</th><td>03:00</td><td>06:00</td></tr></tbody><tfoot><tr><th scope="row">Gesamt</th><td>24:00</td><td>24:00</td></tr></tfoot></table>
+<p class="hilfe">Der schraffierte Abschnitt zeigt, wann die Mutter gleichzeitig betreut und etwas anderes tut. Von 17 bis 17.30 Uhr zählt die Betreuung zur Sorgezeit. Im Tagesbudget sind die 30 Minuten aber schon unter »Übriges« enthalten.</p>
+<details><summary>Alle Anfangs- und Endzeiten</summary><div class="plaene">
+<div><h3>Mutter</h3><ul><li>04:00–06:00 · Schlaf</li><li>06:00–07:00 · Übriges</li><li>07:00–08:00 · Sorgearbeit</li><li>08:00–08:30 · Wege</li><li>08:30–13:30 · Erwerb</li><li>13:30–14:00 · Wege</li><li>14:00–15:00 · Freie Zeit</li><li>15:00–17:00 · Sorgearbeit</li><li>17:00–19:00 · Übriges</li><li>19:00–22:00 · Freie Zeit</li><li>22:00–00:00 · Schlaf</li><li>00:00–04:00 · Schlaf</li><li>Parallel 17:00–17:30 · Sorgearbeit</li></ul></div><div><h3>Großmutter</h3><ul><li>04:00–07:00 · Schlaf</li><li>07:00–09:00 · Übriges</li><li>09:00–12:00 · Freie Zeit</li><li>12:00–14:00 · Übriges</li><li>14:00–15:00 · Freie Zeit</li><li>15:00–18:00 · Freie Zeit</li><li>18:00–20:00 · Übriges</li><li>20:00–23:00 · Freie Zeit</li><li>23:00–00:00 · Schlaf</li><li>00:00–04:00 · Schlaf</li></ul></div></div></details></section>
+<div class="kontext">
+<section><p class="kicker">Beobachtet · Deutschland</p>
+<h3>Unbezahlte Arbeit in einer Woche</h3>
+<p>Die <a href="https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Zeitverwendung/Tabellen/erwerbsarbeit-unbezahlte-arbeit-geschlecht-zve.html?nn=210184">Zeitverwendungserhebung 2022</a> weist für Frauen ab 18 Jahren im Schnitt 29 Stunden und 18 Minuten aus, für Männer 20 Stunden und 26 Minuten. Dazu zählen auch Hausarbeit und Wege.</p>
+<p>Das entspricht <b>76 Minuten Unterschied am Tag</b>. Der Vergleich beschreibt Gruppen und sagt nichts über die Aufgabenverteilung in dieser Familie aus.</p>
+<p>Für denselben Erhebungszeitraum lag die veröffentlichte relative Differenz <a href="https://www.destatis.de/DE/Presse/Pressemitteilungen/2024/02/PD24_073_63991.html">im März 2024 bei 44,3 %</a>. Die <a href="https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Zeitverwendung/Ergebnisse/_inhalt.html">neue Hochrechnung vom Juni 2025</a> ergibt 43,4 %. Die Revision erschien nach der Wahl.</p></section>
+<section><p class="kicker">Geschätzt · frühere Untersuchung</p>
+<h3>Was wissen wir über das Befinden?</h3>
+<p>Eine <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7113341/">Studie zum Kitazugang</a> fand nahe einer Altersgrenze Hinweise auf höhere Lebenszufriedenheit bei Müttern. Für Väter blieb die Schätzung unsicher.</p>
+<p>In unserem Beispiel sind die Kinder schon in der Kita. Eine längere Öffnung lässt sich mit dem erstmaligen Zugang nur begrenzt vergleichen.</p>
+<h3>Offen · Wirkung im Beispiel</h3>
+<p>Zeitdruck, Teilhabe und Zufriedenheit bleiben offen. Dazu müsste jede Person getrennt befragt werden. Auch wie es den Kindern geht und ob die Kita genug Personal hat, muss eigens geprüft werden.</p></section>
+</div>
+</main><footer><div class="wrap">Forschungsbeispiel · 20. Dezember 2026 · Keine Hochrechnung oder Wirkungsfreigabe</div></footer>
+<script>
+const auswahl=document.getElementById('wahl')
+const zeige=()=>{
+ const id=auswahl.querySelector(':checked').value
+ for(const block of document.querySelectorAll('[data-fall]'))block.hidden=block.dataset.fall!==id
+}
+auswahl.onchange=zeige
+auswahl.hidden=false
+zeige()
+let alt
+window.addEventListener('beforeprint',()=>{if(!alt){alt=[...document.querySelectorAll('details')].map(e=>e.open);document.querySelectorAll('details').forEach(e=>e.open=true)}})
+window.addEventListener('afterprint',()=>{if(alt)document.querySelectorAll('details').forEach((e,i)=>e.open=alt[i]);alt=null})
+</script></body></html>
