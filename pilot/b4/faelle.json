@@ -1,0 +1,1361 @@
+[
+  {
+    "eingaben": {
+      "id": "H01",
+      "name": "A1 Basis und Lohnschritt",
+      "monat": "2027-01",
+      "rechtsdatum": "2027-01-01",
+      "wissensgrenze": "2025-02-22",
+      "erwachsene": 1,
+      "alter": 34,
+      "kinder": [
+        4
+      ],
+      "kg_ansprueche": null,
+      "sorge": "Angehörige",
+      "status": "beschaeftigt",
+      "jobs": [
+        {
+          "id": "H01-J1",
+          "person": "H01-P1",
+          "art": "gewerblich",
+          "regelmaessig": true,
+          "brutto_cent": 135000
+        }
+      ],
+      "kosten_cent": {
+        "wohnen": 80000,
+        "betreuung": 12000,
+        "fahrt": 5000
+      },
+      "b2": [],
+      "muster_eingaben": {
+        "stundensatz_cent": 1350,
+        "minuten": 6000,
+        "neu_stundensatz_cent": 1500,
+        "neu_minuten": 6000,
+        "wochenbeginn": "2026-07-06",
+        "bedarf": [
+          [
+            480,
+            900
+          ]
+        ],
+        "angebot": [
+          [
+            480,
+            780
+          ]
+        ],
+        "neu_angebot": [
+          [
+            480,
+            900
+          ]
+        ]
+      }
+    },
+    "soll": {
+      "brutto_cent": 135000,
+      "kosten_summe_cent": 97000,
+      "muster": {
+        "alt_cent": 135000,
+        "neu_cent": 150000,
+        "differenz_cent": 15000,
+        "alt_luecke": 600,
+        "neu_luecke": 0,
+        "neu_grenzen": [
+          0,
+          0
+        ],
+        "aenderung": [
+          -600,
+          -600
+        ]
+      }
+    }
+  },
+  {
+    "eingaben": {
+      "id": "H02",
+      "name": "A1 Mehrstunden und fehlender Mittwoch",
+      "monat": "2027-01",
+      "rechtsdatum": "2027-01-01",
+      "wissensgrenze": "2025-02-22",
+      "erwachsene": 1,
+      "alter": 36,
+      "kinder": [
+        5
+      ],
+      "kg_ansprueche": null,
+      "sorge": "ohne Hilfsplan",
+      "status": "beschaeftigt",
+      "jobs": [
+        {
+          "id": "H02-J1",
+          "person": "H02-P1",
+          "art": "gewerblich",
+          "regelmaessig": true,
+          "brutto_cent": 165000
+        }
+      ],
+      "kosten_cent": {
+        "wohnen": 92000,
+        "betreuung": 16000,
+        "fahrt": 6000
+      },
+      "b2": [],
+      "muster_eingaben": {
+        "stundensatz_cent": 1350,
+        "minuten": 6000,
+        "neu_stundensatz_cent": 1500,
+        "neu_minuten": 6600,
+        "wochenbeginn": "2026-07-06",
+        "bedarf": [
+          [
+            480,
+            900
+          ]
+        ],
+        "angebot": [
+          [
+            480,
+            780
+          ]
+        ],
+        "neu_angebot": [
+          [
+            420,
+            840
+          ]
+        ],
+        "neu_mittwoch": null
+      }
+    },
+    "soll": {
+      "brutto_cent": 165000,
+      "kosten_summe_cent": 114000,
+      "muster": {
+        "alt_cent": 135000,
+        "neu_cent": 165000,
+        "differenz_cent": 30000,
+        "alt_luecke": 600,
+        "neu_luecke": null,
+        "neu_grenzen": [
+          240,
+          660
+        ],
+        "aenderung": [
+          -360,
+          60
+        ]
+      }
+    }
+  },
+  {
+    "eingaben": {
+      "id": "H03",
+      "name": "Regulär ohne Kinder",
+      "monat": "2025-02",
+      "rechtsdatum": "2025-02-22",
+      "wissensgrenze": "2025-02-22",
+      "erwachsene": 1,
+      "alter": 30,
+      "kinder": [],
+      "kg_ansprueche": 0,
+      "sorge": "keine",
+      "status": "beschaeftigt",
+      "jobs": [
+        {
+          "id": "H03-J1",
+          "person": "H03-P1",
+          "art": "gewerblich",
+          "regelmaessig": true,
+          "brutto_cent": 320000
+        }
+      ],
+      "kosten_cent": {
+        "wohnen": 65000,
+        "betreuung": 0,
+        "fahrt": 4900
+      },
+      "sv": {
+        "gruppe": "Regulär",
+        "vollmonat": true,
+        "rv_pflicht": true,
+        "av_pflicht": true,
+        "gkv": true,
+        "zusatz_bp": 250,
+        "sachsen": false,
+        "kinderlosenzuschlag": true,
+        "altersbefreit": false
+      },
+      "b2": [
+        {
+          "regel": "RV",
+          "eingabe": "3200"
+        },
+        {
+          "regel": "AV",
+          "eingabe": "3200"
+        },
+        {
+          "regel": "KV",
+          "eingabe": "3200"
+        },
+        {
+          "regel": "PV",
+          "eingabe": "0"
+        },
+        {
+          "regel": "KG",
+          "eingabe": "0"
+        }
+      ]
+    },
+    "soll": {
+      "brutto_cent": 320000,
+      "kosten_summe_cent": 69900
+    }
+  },
+  {
+    "eingaben": {
+      "id": "H04",
+      "name": "Regulär mit Kitakind",
+      "monat": "2025-02",
+      "rechtsdatum": "2025-02-22",
+      "wissensgrenze": "2025-02-22",
+      "erwachsene": 1,
+      "alter": 30,
+      "kinder": [
+        4
+      ],
+      "kg_ansprueche": 1,
+      "sorge": "Kita",
+      "status": "beschaeftigt",
+      "jobs": [
+        {
+          "id": "H04-J1",
+          "person": "H04-P1",
+          "art": "gewerblich",
+          "regelmaessig": true,
+          "brutto_cent": 320000
+        }
+      ],
+      "kosten_cent": {
+        "wohnen": 85000,
+        "betreuung": 18000,
+        "fahrt": 6000
+      },
+      "sv": {
+        "gruppe": "Regulär",
+        "vollmonat": true,
+        "rv_pflicht": true,
+        "av_pflicht": true,
+        "gkv": true,
+        "zusatz_bp": 250,
+        "sachsen": false,
+        "kinderlosenzuschlag": false,
+        "altersbefreit": false
+      },
+      "b2": [
+        {
+          "regel": "RV",
+          "eingabe": "3200"
+        },
+        {
+          "regel": "AV",
+          "eingabe": "3200"
+        },
+        {
+          "regel": "KV",
+          "eingabe": "3200"
+        },
+        {
+          "regel": "PV",
+          "eingabe": "1"
+        },
+        {
+          "regel": "KG",
+          "eingabe": "1"
+        }
+      ]
+    },
+    "soll": {
+      "brutto_cent": 320000,
+      "kosten_summe_cent": 109000
+    }
+  },
+  {
+    "eingaben": {
+      "id": "H05",
+      "name": "Regulär mit Geschwistern",
+      "monat": "2025-02",
+      "rechtsdatum": "2025-02-22",
+      "wissensgrenze": "2025-02-22",
+      "erwachsene": 1,
+      "alter": 30,
+      "kinder": [
+        3,
+        7
+      ],
+      "kg_ansprueche": 2,
+      "sorge": "gemeinsame Hilfe",
+      "status": "beschaeftigt",
+      "jobs": [
+        {
+          "id": "H05-J1",
+          "person": "H05-P1",
+          "art": "gewerblich",
+          "regelmaessig": true,
+          "brutto_cent": 320000
+        }
+      ],
+      "kosten_cent": {
+        "wohnen": 105000,
+        "betreuung": 21000,
+        "fahrt": 9000
+      },
+      "sv": {
+        "gruppe": "Regulär",
+        "vollmonat": true,
+        "rv_pflicht": true,
+        "av_pflicht": true,
+        "gkv": true,
+        "zusatz_bp": 250,
+        "sachsen": false,
+        "kinderlosenzuschlag": false,
+        "altersbefreit": false
+      },
+      "b2": [
+        {
+          "regel": "RV",
+          "eingabe": "3200"
+        },
+        {
+          "regel": "AV",
+          "eingabe": "3200"
+        },
+        {
+          "regel": "KV",
+          "eingabe": "3200"
+        },
+        {
+          "regel": "PV",
+          "eingabe": "2"
+        },
+        {
+          "regel": "KG",
+          "eingabe": "2"
+        }
+      ],
+      "hilfe_eingaben": {
+        "V": {
+          "Kind A": [
+            [
+              780,
+              900
+            ]
+          ],
+          "Kind B": [
+            [
+              780,
+              900
+            ]
+          ]
+        }
+      }
+    },
+    "soll": {
+      "brutto_cent": 320000,
+      "kosten_summe_cent": 135000,
+      "hilfe": {
+        "personenminuten": 120,
+        "kindminuten": 240
+      }
+    }
+  },
+  {
+    "eingaben": {
+      "id": "H06",
+      "name": "Cent unter Minigrenze",
+      "monat": "2025-02",
+      "rechtsdatum": "2025-02-22",
+      "wissensgrenze": "2025-02-22",
+      "erwachsene": 1,
+      "alter": 52,
+      "kinder": [],
+      "kg_ansprueche": 0,
+      "sorge": "Elternpflege",
+      "status": "beschaeftigt",
+      "jobs": [
+        {
+          "id": "H06-J1",
+          "person": "H06-P1",
+          "art": "gewerblich",
+          "regelmaessig": true,
+          "brutto_cent": 55599
+        }
+      ],
+      "kosten_cent": {
+        "wohnen": 36000,
+        "betreuung": 0,
+        "fahrt": 0
+      },
+      "b2": [
+        {
+          "regel": "Mini",
+          "eingabe": "555.99"
+        },
+        {
+          "regel": "Midi",
+          "eingabe": "555.99"
+        },
+        {
+          "regel": "KG",
+          "eingabe": "0"
+        }
+      ]
+    },
+    "soll": {
+      "brutto_cent": 55599,
+      "kosten_summe_cent": 36000
+    }
+  },
+  {
+    "eingaben": {
+      "id": "H07",
+      "name": "Genau Minigrenze",
+      "monat": "2025-02",
+      "rechtsdatum": "2025-02-22",
+      "wissensgrenze": "2025-02-22",
+      "erwachsene": 1,
+      "alter": 41,
+      "kinder": [
+        9
+      ],
+      "kg_ansprueche": 1,
+      "sorge": "Hort",
+      "status": "beschaeftigt",
+      "jobs": [
+        {
+          "id": "H07-J1",
+          "person": "H07-P1",
+          "art": "gewerblich",
+          "regelmaessig": true,
+          "brutto_cent": 55600
+        }
+      ],
+      "kosten_cent": {
+        "wohnen": 60500,
+        "betreuung": 3200,
+        "fahrt": 0
+      },
+      "sv": {
+        "gruppe": "Mini",
+        "vollmonat": true,
+        "rv_pflicht": true,
+        "av_pflicht": false,
+        "gkv": true,
+        "zusatz_bp": 250,
+        "sachsen": false,
+        "kinderlosenzuschlag": false,
+        "altersbefreit": false
+      },
+      "b2": [
+        {
+          "regel": "Mini",
+          "eingabe": "556"
+        },
+        {
+          "regel": "Midi",
+          "eingabe": "556"
+        },
+        {
+          "regel": "RV",
+          "eingabe": "556"
+        },
+        {
+          "regel": "KG",
+          "eingabe": "1"
+        }
+      ]
+    },
+    "soll": {
+      "brutto_cent": 55600,
+      "kosten_summe_cent": 63700
+    }
+  },
+  {
+    "eingaben": {
+      "id": "H08",
+      "name": "Erster Cent im Übergang",
+      "monat": "2025-02",
+      "rechtsdatum": "2025-02-22",
+      "wissensgrenze": "2025-02-22",
+      "erwachsene": 1,
+      "alter": 32,
+      "kinder": [
+        6
+      ],
+      "kg_ansprueche": 1,
+      "sorge": "Hort",
+      "status": "beschaeftigt",
+      "jobs": [
+        {
+          "id": "H08-J1",
+          "person": "H08-P1",
+          "art": "gewerblich",
+          "regelmaessig": true,
+          "brutto_cent": 55601
+        }
+      ],
+      "kosten_cent": {
+        "wohnen": 64500,
+        "betreuung": 4500,
+        "fahrt": 2800
+      },
+      "sv": {
+        "gruppe": "Midi",
+        "vollmonat": true,
+        "rv_pflicht": true,
+        "av_pflicht": true,
+        "gkv": true,
+        "zusatz_bp": 250,
+        "sachsen": false,
+        "kinderlosenzuschlag": false,
+        "altersbefreit": false
+      },
+      "b2": [
+        {
+          "regel": "Mini",
+          "eingabe": "556.01"
+        },
+        {
+          "regel": "Midi",
+          "eingabe": "556.01"
+        },
+        {
+          "regel": "RV",
+          "eingabe": "556.01"
+        },
+        {
+          "regel": "KG",
+          "eingabe": "1"
+        }
+      ]
+    },
+    "soll": {
+      "brutto_cent": 55601,
+      "kosten_summe_cent": 71800
+    }
+  },
+  {
+    "eingaben": {
+      "id": "H09",
+      "name": "RV-Rundung darunter",
+      "monat": "2025-02",
+      "rechtsdatum": "2025-02-22",
+      "wissensgrenze": "2025-02-22",
+      "erwachsene": 1,
+      "alter": 27,
+      "kinder": [],
+      "kg_ansprueche": 0,
+      "sorge": "keine",
+      "status": "beschaeftigt",
+      "jobs": [
+        {
+          "id": "H09-J1",
+          "person": "H09-P1",
+          "art": "gewerblich",
+          "regelmaessig": true,
+          "brutto_cent": 134915
+        }
+      ],
+      "kosten_cent": {
+        "wohnen": 53000,
+        "betreuung": 0,
+        "fahrt": 4100
+      },
+      "sv": {
+        "gruppe": "Midi",
+        "vollmonat": true,
+        "rv_pflicht": true,
+        "av_pflicht": true,
+        "gkv": true,
+        "zusatz_bp": 250,
+        "sachsen": false,
+        "kinderlosenzuschlag": true,
+        "altersbefreit": false
+      },
+      "b2": [
+        {
+          "regel": "RV",
+          "eingabe": "1349.15"
+        },
+        {
+          "regel": "KG",
+          "eingabe": "0"
+        }
+      ]
+    },
+    "soll": {
+      "brutto_cent": 134915,
+      "kosten_summe_cent": 57100
+    }
+  },
+  {
+    "eingaben": {
+      "id": "H10",
+      "name": "RV-Rundung darüber",
+      "monat": "2025-02",
+      "rechtsdatum": "2025-02-22",
+      "wissensgrenze": "2025-02-22",
+      "erwachsene": 1,
+      "alter": 31,
+      "kinder": [
+        2
+      ],
+      "kg_ansprueche": 1,
+      "sorge": "Tagespflege",
+      "status": "beschaeftigt",
+      "jobs": [
+        {
+          "id": "H10-J1",
+          "person": "H10-P1",
+          "art": "gewerblich",
+          "regelmaessig": true,
+          "brutto_cent": 135055
+        }
+      ],
+      "kosten_cent": {
+        "wohnen": 68000,
+        "betreuung": 12500,
+        "fahrt": 3000
+      },
+      "sv": {
+        "gruppe": "Midi",
+        "vollmonat": true,
+        "rv_pflicht": true,
+        "av_pflicht": true,
+        "gkv": true,
+        "zusatz_bp": 250,
+        "sachsen": false,
+        "kinderlosenzuschlag": false,
+        "altersbefreit": false
+      },
+      "b2": [
+        {
+          "regel": "RV",
+          "eingabe": "1350.55"
+        },
+        {
+          "regel": "KG",
+          "eingabe": "1"
+        }
+      ]
+    },
+    "soll": {
+      "brutto_cent": 135055,
+      "kosten_summe_cent": 83500
+    }
+  },
+  {
+    "eingaben": {
+      "id": "H11",
+      "name": "Cent unter Midiende",
+      "monat": "2025-02",
+      "rechtsdatum": "2025-02-22",
+      "wissensgrenze": "2025-02-22",
+      "erwachsene": 1,
+      "alter": 38,
+      "kinder": [
+        4,
+        6
+      ],
+      "kg_ansprueche": 2,
+      "sorge": "Kita und Hort",
+      "status": "beschaeftigt",
+      "jobs": [
+        {
+          "id": "H11-J1",
+          "person": "H11-P1",
+          "art": "gewerblich",
+          "regelmaessig": true,
+          "brutto_cent": 199999
+        }
+      ],
+      "kosten_cent": {
+        "wohnen": 89000,
+        "betreuung": 11300,
+        "fahrt": 1200
+      },
+      "sv": {
+        "gruppe": "Midi",
+        "vollmonat": true,
+        "rv_pflicht": true,
+        "av_pflicht": true,
+        "gkv": true,
+        "zusatz_bp": 250,
+        "sachsen": false,
+        "kinderlosenzuschlag": false,
+        "altersbefreit": false
+      },
+      "b2": [
+        {
+          "regel": "Midi",
+          "eingabe": "1999.99"
+        },
+        {
+          "regel": "RV",
+          "eingabe": "1999.99"
+        },
+        {
+          "regel": "KG",
+          "eingabe": "2"
+        }
+      ]
+    },
+    "soll": {
+      "brutto_cent": 199999,
+      "kosten_summe_cent": 101500
+    }
+  },
+  {
+    "eingaben": {
+      "id": "H12",
+      "name": "Genau Midiende",
+      "monat": "2025-02",
+      "rechtsdatum": "2025-02-22",
+      "wissensgrenze": "2025-02-22",
+      "erwachsene": 1,
+      "alter": 55,
+      "kinder": [],
+      "kg_ansprueche": 0,
+      "sorge": "Partnerpflege außer Haus",
+      "status": "beschaeftigt",
+      "jobs": [
+        {
+          "id": "H12-J1",
+          "person": "H12-P1",
+          "art": "gewerblich",
+          "regelmaessig": true,
+          "brutto_cent": 200000
+        }
+      ],
+      "kosten_cent": {
+        "wohnen": 74000,
+        "betreuung": 0,
+        "fahrt": 5800
+      },
+      "sv": {
+        "gruppe": "Midi",
+        "vollmonat": true,
+        "rv_pflicht": true,
+        "av_pflicht": true,
+        "gkv": true,
+        "zusatz_bp": 250,
+        "sachsen": false,
+        "kinderlosenzuschlag": true,
+        "altersbefreit": false
+      },
+      "b2": [
+        {
+          "regel": "Midi",
+          "eingabe": "2000"
+        },
+        {
+          "regel": "RV",
+          "eingabe": "2000"
+        },
+        {
+          "regel": "KG",
+          "eingabe": "0"
+        }
+      ]
+    },
+    "soll": {
+      "brutto_cent": 200000,
+      "kosten_summe_cent": 79800
+    }
+  },
+  {
+    "eingaben": {
+      "id": "H13",
+      "name": "Erster Cent regulär",
+      "monat": "2025-02",
+      "rechtsdatum": "2025-02-22",
+      "wissensgrenze": "2025-02-22",
+      "erwachsene": 1,
+      "alter": 43,
+      "kinder": [
+        12
+      ],
+      "kg_ansprueche": 1,
+      "sorge": "Angehörige",
+      "status": "beschaeftigt",
+      "jobs": [
+        {
+          "id": "H13-J1",
+          "person": "H13-P1",
+          "art": "gewerblich",
+          "regelmaessig": true,
+          "brutto_cent": 200001
+        }
+      ],
+      "kosten_cent": {
+        "wohnen": 79800,
+        "betreuung": 0,
+        "fahrt": 8400
+      },
+      "sv": {
+        "gruppe": "Regulär",
+        "vollmonat": true,
+        "rv_pflicht": true,
+        "av_pflicht": true,
+        "gkv": true,
+        "zusatz_bp": 250,
+        "sachsen": false,
+        "kinderlosenzuschlag": false,
+        "altersbefreit": false
+      },
+      "b2": [
+        {
+          "regel": "Midi",
+          "eingabe": "2000.01"
+        },
+        {
+          "regel": "RV",
+          "eingabe": "2000.01"
+        },
+        {
+          "regel": "AV",
+          "eingabe": "2000.01"
+        },
+        {
+          "regel": "KG",
+          "eingabe": "1"
+        }
+      ]
+    },
+    "soll": {
+      "brutto_cent": 200001,
+      "kosten_summe_cent": 88200
+    }
+  },
+  {
+    "eingaben": {
+      "id": "H14",
+      "name": "Cent unter KV-Grenze",
+      "monat": "2025-02",
+      "rechtsdatum": "2025-02-22",
+      "wissensgrenze": "2025-02-22",
+      "erwachsene": 1,
+      "alter": 47,
+      "kinder": [],
+      "kg_ansprueche": 0,
+      "sorge": "keine",
+      "status": "beschaeftigt",
+      "jobs": [
+        {
+          "id": "H14-J1",
+          "person": "H14-P1",
+          "art": "gewerblich",
+          "regelmaessig": true,
+          "brutto_cent": 551249
+        }
+      ],
+      "kosten_cent": {
+        "wohnen": 137000,
+        "betreuung": 0,
+        "fahrt": 11500
+      },
+      "sv": {
+        "gruppe": "Regulär",
+        "vollmonat": true,
+        "rv_pflicht": true,
+        "av_pflicht": true,
+        "gkv": true,
+        "zusatz_bp": 250,
+        "sachsen": false,
+        "kinderlosenzuschlag": true,
+        "altersbefreit": false
+      },
+      "b2": [
+        {
+          "regel": "KV",
+          "eingabe": "5512.49"
+        },
+        {
+          "regel": "KG",
+          "eingabe": "0"
+        }
+      ]
+    },
+    "soll": {
+      "brutto_cent": 551249,
+      "kosten_summe_cent": 148500
+    }
+  },
+  {
+    "eingaben": {
+      "id": "H15",
+      "name": "Genau KV-Grenze",
+      "monat": "2025-02",
+      "rechtsdatum": "2025-02-22",
+      "wissensgrenze": "2025-02-22",
+      "erwachsene": 1,
+      "alter": 39,
+      "kinder": [
+        8,
+        11
+      ],
+      "kg_ansprueche": 2,
+      "sorge": "Hort",
+      "status": "beschaeftigt",
+      "jobs": [
+        {
+          "id": "H15-J1",
+          "person": "H15-P1",
+          "art": "gewerblich",
+          "regelmaessig": true,
+          "brutto_cent": 551250
+        }
+      ],
+      "kosten_cent": {
+        "wohnen": 162000,
+        "betreuung": 12500,
+        "fahrt": 7900
+      },
+      "sv": {
+        "gruppe": "Regulär",
+        "vollmonat": true,
+        "rv_pflicht": true,
+        "av_pflicht": true,
+        "gkv": true,
+        "zusatz_bp": 250,
+        "sachsen": false,
+        "kinderlosenzuschlag": false,
+        "altersbefreit": false
+      },
+      "b2": [
+        {
+          "regel": "KV",
+          "eingabe": "5512.50"
+        },
+        {
+          "regel": "KG",
+          "eingabe": "2"
+        }
+      ]
+    },
+    "soll": {
+      "brutto_cent": 551250,
+      "kosten_summe_cent": 182400
+    }
+  },
+  {
+    "eingaben": {
+      "id": "H16",
+      "name": "Oberhalb RV- und AV-Grenze",
+      "monat": "2025-02",
+      "rechtsdatum": "2025-02-22",
+      "wissensgrenze": "2025-02-22",
+      "erwachsene": 1,
+      "alter": 50,
+      "kinder": [
+        15
+      ],
+      "kg_ansprueche": 1,
+      "sorge": "keine",
+      "status": "beschaeftigt",
+      "jobs": [
+        {
+          "id": "H16-J1",
+          "person": "H16-P1",
+          "art": "gewerblich",
+          "regelmaessig": true,
+          "brutto_cent": 805050
+        }
+      ],
+      "kosten_cent": {
+        "wohnen": 189000,
+        "betreuung": 0,
+        "fahrt": 18500
+      },
+      "sv": {
+        "gruppe": "Regulär",
+        "vollmonat": true,
+        "rv_pflicht": true,
+        "av_pflicht": true,
+        "gkv": true,
+        "zusatz_bp": 250,
+        "sachsen": false,
+        "kinderlosenzuschlag": false,
+        "altersbefreit": false
+      },
+      "b2": [
+        {
+          "regel": "RV",
+          "eingabe": "8050.50"
+        },
+        {
+          "regel": "AV",
+          "eingabe": "8050.50"
+        },
+        {
+          "regel": "KG",
+          "eingabe": "1"
+        }
+      ]
+    },
+    "soll": {
+      "brutto_cent": 805050,
+      "kosten_summe_cent": 207500
+    }
+  },
+  {
+    "eingaben": {
+      "id": "H17",
+      "name": "Wohngeldbasis mit Antrag",
+      "monat": "2025-02",
+      "rechtsdatum": "2025-02-22",
+      "wissensgrenze": "2025-02-22",
+      "erwachsene": 1,
+      "alter": 36,
+      "kinder": [],
+      "kg_ansprueche": 0,
+      "sorge": "keine",
+      "status": "beschaeftigt",
+      "jobs": [
+        {
+          "id": "H17-J1",
+          "person": "H17-P1",
+          "art": "gewerblich",
+          "regelmaessig": true,
+          "brutto_cent": 100000
+        }
+      ],
+      "kosten_cent": {
+        "wohnen": 65000,
+        "betreuung": 0,
+        "fahrt": 4000
+      },
+      "wg": {
+        "m_euro": 500,
+        "y_euro": 604,
+        "beantragt": true
+      },
+      "b2": [
+        {
+          "regel": "WG",
+          "eingabe": "604"
+        },
+        {
+          "regel": "BG",
+          "eingabe": "1000"
+        },
+        {
+          "regel": "KG",
+          "eingabe": "0"
+        }
+      ],
+      "bg": {
+        "nur_lohn": true,
+        "hoehere_absetzungen": false
+      }
+    },
+    "soll": {
+      "brutto_cent": 100000,
+      "kosten_summe_cent": 69000
+    }
+  },
+  {
+    "eingaben": {
+      "id": "H18",
+      "name": "Wohngeldbasis ohne Antrag",
+      "monat": "2025-02",
+      "rechtsdatum": "2025-02-22",
+      "wissensgrenze": "2025-02-22",
+      "erwachsene": 1,
+      "alter": 40,
+      "kinder": [],
+      "kg_ansprueche": 0,
+      "sorge": "Elternpflege",
+      "status": "beschaeftigt",
+      "jobs": [
+        {
+          "id": "H18-J1",
+          "person": "H18-P1",
+          "art": "gewerblich",
+          "regelmaessig": true,
+          "brutto_cent": 120000
+        }
+      ],
+      "kosten_cent": {
+        "wohnen": 70000,
+        "betreuung": 0,
+        "fahrt": 3600
+      },
+      "wg": {
+        "m_euro": 500,
+        "y_euro": 734,
+        "beantragt": false
+      },
+      "b2": [
+        {
+          "regel": "WG",
+          "eingabe": "734"
+        },
+        {
+          "regel": "BG",
+          "eingabe": "1200"
+        },
+        {
+          "regel": "KG",
+          "eingabe": "0"
+        }
+      ],
+      "bg": {
+        "nur_lohn": true,
+        "hoehere_absetzungen": false
+      }
+    },
+    "soll": {
+      "brutto_cent": 120000,
+      "kosten_summe_cent": 73600
+    }
+  },
+  {
+    "eingaben": {
+      "id": "H19",
+      "name": "Haupt- und Nebenjob",
+      "monat": "2025-02",
+      "rechtsdatum": "2025-02-22",
+      "wissensgrenze": "2025-02-22",
+      "erwachsene": 1,
+      "alter": 35,
+      "kinder": [
+        6,
+        9
+      ],
+      "kg_ansprueche": 2,
+      "sorge": "geteilte Abholung",
+      "status": "beschaeftigt",
+      "jobs": [
+        {
+          "id": "H19-J1",
+          "person": "H19-P1",
+          "art": "gewerblich",
+          "regelmaessig": true,
+          "brutto_cent": 152000
+        },
+        {
+          "id": "H19-J2",
+          "person": "H19-P1",
+          "art": "gewerblich",
+          "regelmaessig": false,
+          "brutto_cent": 30000
+        }
+      ],
+      "kosten_cent": {
+        "wohnen": 90000,
+        "betreuung": 13000,
+        "fahrt": 8300
+      },
+      "b2": [
+        {
+          "regel": "KG",
+          "eingabe": "2"
+        }
+      ]
+    },
+    "soll": {
+      "brutto_cent": 182000,
+      "kosten_summe_cent": 111300
+    }
+  },
+  {
+    "eingaben": {
+      "id": "H20",
+      "name": "Zweiter Job ohne Beleg",
+      "monat": "2025-02",
+      "rechtsdatum": "2025-02-22",
+      "wissensgrenze": "2025-02-22",
+      "erwachsene": 1,
+      "alter": 46,
+      "kinder": [
+        10
+      ],
+      "kg_ansprueche": 1,
+      "sorge": "Hort",
+      "status": "beschaeftigt",
+      "jobs": [
+        {
+          "id": "H20-J1",
+          "person": "H20-P1",
+          "art": "gewerblich",
+          "regelmaessig": true,
+          "brutto_cent": 168000
+        },
+        {
+          "id": "H20-J2",
+          "person": "H20-P1",
+          "art": "gewerblich",
+          "regelmaessig": false,
+          "brutto_cent": null
+        }
+      ],
+      "kosten_cent": {
+        "wohnen": 83000,
+        "betreuung": 5000,
+        "fahrt": null
+      },
+      "b2": [
+        {
+          "regel": "KG",
+          "eingabe": "1"
+        }
+      ]
+    },
+    "soll": {
+      "brutto_cent": null,
+      "kosten_summe_cent": null
+    }
+  },
+  {
+    "eingaben": {
+      "id": "H21",
+      "name": "Belegter Abgang",
+      "monat": "2025-02",
+      "rechtsdatum": "2025-02-22",
+      "wissensgrenze": "2025-02-22",
+      "erwachsene": 1,
+      "alter": 29,
+      "kinder": [
+        1
+      ],
+      "kg_ansprueche": 1,
+      "sorge": "eigene Betreuung",
+      "status": "ohne_verdienst",
+      "jobs": [],
+      "kosten_cent": {
+        "wohnen": 81000,
+        "betreuung": 0,
+        "fahrt": 0
+      },
+      "nullbeleg": true,
+      "b2": [
+        {
+          "regel": "KG",
+          "eingabe": "1"
+        }
+      ]
+    },
+    "soll": {
+      "brutto_cent": 0,
+      "kosten_summe_cent": 81000
+    }
+  },
+  {
+    "eingaben": {
+      "id": "H22",
+      "name": "Status unbekannt",
+      "monat": "2025-02",
+      "rechtsdatum": "2025-02-22",
+      "wissensgrenze": "2025-02-22",
+      "erwachsene": 1,
+      "alter": 44,
+      "kinder": [
+        8
+      ],
+      "kg_ansprueche": null,
+      "sorge": "ungeklärt",
+      "status": "unbekannt",
+      "jobs": [],
+      "kosten_cent": {
+        "wohnen": 67000,
+        "betreuung": null,
+        "fahrt": 0
+      },
+      "b2": []
+    },
+    "soll": {
+      "brutto_cent": null,
+      "kosten_summe_cent": null
+    }
+  },
+  {
+    "eingaben": {
+      "id": "H23",
+      "name": "Allein selbstständig",
+      "monat": "2025-02",
+      "rechtsdatum": "2025-02-22",
+      "wissensgrenze": "2025-02-22",
+      "erwachsene": 1,
+      "alter": 53,
+      "kinder": [],
+      "kg_ansprueche": null,
+      "sorge": "Angehörigenpflege",
+      "status": "selbststaendig",
+      "jobs": [],
+      "kosten_cent": {
+        "wohnen": 94000,
+        "betreuung": 0,
+        "fahrt": 9000
+      },
+      "gewinn_cent": 210000,
+      "b2": []
+    },
+    "soll": {
+      "brutto_cent": null,
+      "kosten_summe_cent": 103000
+    }
+  },
+  {
+    "eingaben": {
+      "id": "H24",
+      "name": "Archivgrenze Juli 2024",
+      "monat": "2024-07",
+      "rechtsdatum": "2024-07-01",
+      "wissensgrenze": "2024-07-01",
+      "erwachsene": 1,
+      "alter": 37,
+      "kinder": [
+        5,
+        8
+      ],
+      "kg_ansprueche": 2,
+      "sorge": "Kita und Hort",
+      "status": "beschaeftigt",
+      "jobs": [
+        {
+          "id": "H24-J1",
+          "person": "H24-P1",
+          "art": "gewerblich",
+          "regelmaessig": true,
+          "brutto_cent": 53800
+        }
+      ],
+      "kosten_cent": {
+        "wohnen": 68000,
+        "betreuung": 6500,
+        "fahrt": 3000
+      },
+      "b2": [
+        {
+          "regel": "Mini",
+          "eingabe": "538"
+        },
+        {
+          "regel": "KG",
+          "eingabe": "2"
+        }
+      ]
+    },
+    "soll": {
+      "brutto_cent": 53800,
+      "kosten_summe_cent": 77500
+    }
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "fassung": 1,
+  "stand": "2026-12-20",
+  "suchplan": "4f6ba437547b75fcf3d5f5dc8e0425b8f555d533",
+  "von": "2000-01-01",
+  "bis": "2026-12-20",
+  "sprachen": ["de", "en"],
+  "verfahren": "Gezielte Websuche, danach Abgleich mit P05 und Nachschlagen in Originaltabellen. Dokumentiert sind vertiefte Fassungen, keine vollständigen Trefferlisten.",
+  "abfragen": [
+    "Germany 2022 minimum wage increase life satisfaction job satisfaction minimum wage hike 12 euros SOEP work stress 2026",
+    "Germany childcare extended opening hours parental well being maternal mental health childcare slots stress hours Germany study outcomes",
+    "Mindestlohnerhöhung 12 Euro 2022 Arbeitszufriedenheit Arbeitsbelastung 2025 site:mindestlohn-kommission.de pdf",
+    "Germany minimum wage introduction wellbeing life satisfaction no significant effect published Germany SOEP identification job satisfaction",
+    "\"Early Childcare Expansion and Maternal Health\" pdf West Germany 2026 hours childcare",
+    "site:iza.org Germany minimum wages and work pressure 2015 Nagler",
+    "site:dji.de ungeplante Schließungen Kita Eltern 2026 Qualität",
+    "site:pmc.ncbi.nlm.nih.gov publicly funded childcare Schmitz fathers life satisfaction cutoff"
+  ],
+  "neu_vertieft": [
+    {"id": "HL", "weg": "Abfrage 4, Springer und DNB, schon als EL-130 in P05 erfasst. EL-072, EL-073, EL-137 und EL-146 als mögliche Vorfassungen nicht zusätzlich zählen."},
+    {"id": "KR", "weg": "Abfragen 2 und 5, DIW SOEPpapers 1208. Nur diese Version. Spätere Fassungen mit abweichendem Titel gesondert prüfen."},
+    {"id": "BA", "weg": "Gemeinsame Ausgabe der Abfragen 1 und 2, German Economic Review, IAW-Volltext. Vergleich mit der abweichenden Messung von Q35."}
+  ],
+  "nullbefunde": ["Q26", "Q27", "BA"],
+  "gegenbefunde": ["Q37", "Q39", "KR"],
+  "auswahlgrenze": "Q25 bis Q27 als Ausgangspunkte. Q35, Q37 bis Q39 sowie N03 ergänzen die abweichenden Eingriffe und Zielgruppen. Nullbefund bedeutet fehlende statistische Trennung, keine nachgewiesene Gleichwertigkeit."
+}

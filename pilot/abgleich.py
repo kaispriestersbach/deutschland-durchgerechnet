@@ -10,15 +10,46 @@ BEISPIEL = PILOT / "a4/beispiele/v1/lauf.yaml"
 sys.path.insert(0, str(PILOT / "a4"))
 sys.path.insert(0, str(PILOT.parent))
 
-from dd_a4 import exportieren, laden, rechnen
+from dd_a4 import exportieren, laden, rechnen, pruefe_schluessel
 from pilot.b1.kern import brutto, wochenplan
 from pilot.b1.faelle import bericht
 from pilot.a1.pruefen import abgleichen
+from pilot.b4.faelle import haushalte
+from pilot.c1.pruefen import bericht as konten, pruefe as bilanztest
 
 
 def identisch(ist, soll, feld):
     if type(ist) is not type(soll) or ist != soll:
         raise ValueError(f"{feld} weicht zwischen den Rechenwegen ab")
+
+
+def haushaltsabgleich():
+    """Prüfe alle Schlüssel und den Übergang von den Modellfällen zur Kontenrechnung."""
+    faelle = haushalte()
+    ids = [fall["id"] for fall in faelle]
+    personen, jobs = [], []
+    for fall in faelle:
+        h = fall["id"]
+        personen.extend({"id": f"{h}-P{i + 1}", "haushalt": h}
+                         for i in range(fall["erwachsene"]))
+        personen.extend({"id": f"{h}-K{i + 1}", "haushalt": h}
+                         for i in range(len(fall["kinder"])))
+        jobs.extend(fall["jobs"])
+    pruefe_schluessel(ids, personen, jobs)
+    ausgabe = bilanztest(konten())
+    profile = ausgabe["haushalte"]
+    identisch([p["id"] for p in profile], ids, "Ausgangsgruppe")
+    for h, profil in zip(faelle, profile, strict=True):
+        for key in ("monat", "rechtsdatum", "wissensgrenze", "status", "brutto_cent",
+                    "kosten_cent", "kosten_summe_cent"):
+            identisch(h[key], profil[key], f"{h['id']} / {key}")
+        for key in ("netto_cent", "budget_nach_kosten_cent"):
+            identisch(profil[key], None, f"{h['id']} / {key}")
+    identisch(ausgabe["nettofreigabe"], False, "Freigabe der Nettorechnung")
+    return {"haushalte": len(ids), "personen": len(personen), "jobs": len(jobs),
+            "erfasste_regelpruefungen": sum(len(h["b2"]) for h in profile),
+            "gesperrte_regelpruefungen": sum(p["gesperrt"] for h in profile for p in h["b2"]),
+            "nettofreigabe": False, "sha256": ausgabe["sha256"]}
 
 
 def abgleich():
@@ -57,7 +88,8 @@ def abgleich():
     identisch(ergebnis.fehlend.wert, None, "S1")
     identisch(ergebnis.nachweis.pilotfreigabe, False, "A4-Prüfstand")
     return {
-        "umfang": "Ein künstlicher Job, ein Kind, zwei identische Ausgangslagen",
+        "umfang": "Leerlauf mit einem Job und einem Kind. Getrennte Prüfung der B4-Haushalte.",
+        "b4_zu_c1": haushaltsabgleich(),
         "verdienstmonat": ergebnis.L1.zeitraum,
         "messwoche": ergebnis.K1.zeitraum,
         "informationsschluss": lauf.informationsschluss,
