@@ -1,0 +1,860 @@
+{
+ "doi": "10.1007/s10680-019-09526-z",
+ "abrufe": [
+  [
+   "https://api.crossref.org/works/10.1007/s10680-019-09526-z",
+   "200",
+   "7c890bd3d68aa997cc6c345a7d456eaf7f405a47cc4debc20f679bec53c3be37"
+  ],
+  [
+   "https://api.openalex.org/works/https://doi.org/10.1007/s10680-019-09526-z",
+   "200",
+   "bfed8444875b3d4d5f468972ac43b85c4d33379d6a9922927995d48179b5253e"
+  ],
+  [
+   "https://api.openalex.org/works?filter=cites:W2943149333&per_page=100&select=id,doi,title,publication_year",
+   "200",
+   "158ea1c64e66bf59ba10e8ee78ecadad6f2555289b1b4dbb89f8c3bc674ca07d"
+  ],
+  [
+   "https://api.openalex.org/works?filter=cited_by:W2943149333&per_page=100&select=id,doi,title,publication_year",
+   "200",
+   "321990962cf868333c89bafcbbb5d5c5c1ffb8bac048401174cf609a31aa6c9c"
+  ]
+ ],
+ "crossref": {
+  "anzahl": 72,
+  "verweise": [
+   "10.1007/s10680-016-9385-1",
+   "10.1086/591908",
+   "10.1016/j.jpubeco.2014.12.013",
+   "10.1111/j.1468-0335.2012.00932.x",
+   "10.1016/j.joep.2010.10.001",
+   null,
+   "10.1257/aer.103.3.244",
+   null,
+   null,
+   null,
+   "10.1111/j.1468-0297.2007.02117.x",
+   "10.1007/s00148-012-0417-9",
+   "10.1016/j.jebo.2013.07.001",
+   "10.1007/s11150-018-9432-2",
+   "10.1111/ecoj.12269",
+   null,
+   "10.1162/REST_a_00314",
+   "10.2307/1911842",
+   "10.1111/j.1468-0297.2008.02150.x",
+   null,
+   "10.1207/s15327752jpa4901_13",
+   "10.1007/978-90-481-2350-6_5",
+   "10.1016/j.joep.2007.09.001",
+   "10.1111/j.1745-6916.2007.00030.x",
+   "10.1257/jep.27.2.109",
+   null,
+   null,
+   null,
+   "10.1111/j.1468-0297.2004.00235.x",
+   "10.1257/jel.40.2.402",
+   "10.2307/3558991",
+   null,
+   "10.1257/00028280260344560",
+   "10.1086/688892",
+   "10.1016/j.jebo.2012.01.003",
+   null,
+   null,
+   "10.1002/hec.2964",
+   null,
+   "10.1016/j.jeconom.2007.05.001",
+   "10.1257/089533006776526030",
+   "10.1257/0002828041301713",
+   "10.1126/science.1103572",
+   "10.1111/j.1468-0297.2008.02246.x",
+   "10.1111/j.1471-6402.1998.tb00153.x",
+   "10.1016/j.jpubeco.2008.03.010",
+   "10.3138/CPP.39.2.263",
+   null,
+   "10.1007/s10680-016-9388-y",
+   "10.1542/peds.2004-0341",
+   null,
+   "10.1787/9789264098732-en",
+   "10.1787/how_life-2015-en",
+   "10.1007/s10680-017-9433-5",
+   "10.1080/02664763.2014.909969",
+   null,
+   null,
+   null,
+   "10.1177/0958928716688264",
+   "10.1093/esr/jcw006",
+   "10.1016/j.euroecorev.2016.12.011",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "10.3790/schm.127.1.139",
+   "10.1080/00036840600771288",
+   "10.1007/s11150-009-9071-8"
+  ]
+ },
+ "id": "W2943149333",
+ "zitiert_von": 59,
+ "referenzen": [
+  "W47831837",
+  "W342403376",
+  "W1490735005",
+  "W1572128985",
+  "W1587465277",
+  "W1785441032",
+  "W1875305852",
+  "W1978050391",
+  "W1981197931",
+  "W1993933064",
+  "W2000989062",
+  "W2010162103",
+  "W2013545157",
+  "W2020616773",
+  "W2030007850",
+  "W2055409401",
+  "W2071083838",
+  "W2083168202",
+  "W2105853798",
+  "W2114793399",
+  "W2115465284",
+  "W2116487547",
+  "W2124222455",
+  "W2125595717",
+  "W2133147601",
+  "W2141697271",
+  "W2148112990",
+  "W2150551066",
+  "W2159885581",
+  "W2171446306",
+  "W2225541930",
+  "W2292876143",
+  "W2512129110",
+  "W2518625369",
+  "W2559840796",
+  "W2569293129",
+  "W2738605871",
+  "W2805189603",
+  "W2886890349",
+  "W2889717991",
+  "W2890297801",
+  "W2891401468",
+  "W2891536820",
+  "W2949392115",
+  "W3086214991",
+  "W3121268913",
+  "W3122260969",
+  "W3122342154",
+  "W3122522065",
+  "W3122958054",
+  "W3123446751",
+  "W3124597209",
+  "W3124600147",
+  "W3125025937",
+  "W3126083287",
+  "W4214535526",
+  "W4242389107",
+  "W4244893887",
+  "W4248824341",
+  "W4250459103"
+ ],
+ "cites": {
+  "anzahl": 54,
+  "treffer": [
+   [
+    "W3049420599",
+    "https://doi.org/10.1007/s11150-020-09529-4",
+    "Parental well-being in times of Covid-19 in Germany",
+    2021
+   ],
+   [
+    "W3049240170",
+    "https://doi.org/10.5502/ijw.v10i3.1305",
+    "COVID-19, gender inequality, and the responsibility of the state",
+    2020
+   ],
+   [
+    "W7121563422",
+    "https://doi.org/10.1016/j.euroecorev.2026.105261",
+    "The early bird gets the germs? The impact of early daycare attendance on children’s health",
+    2026
+   ],
+   [
+    "W4410498148",
+    "https://doi.org/10.1111/jomf.13116",
+    "Parenthood in Europe: Not More Life Satisfaction, but More Meaning in Life",
+    2025
+   ],
+   [
+    "W3196590149",
+    "https://doi.org/10.1016/j.labeco.2021.102053",
+    "The effect of early childhood education and care services on the integration of refugee families",
+    2021
+   ],
+   [
+    "W7221799684",
+    "https://doi.org/10.1080/15548732.2026.2745133",
+    "The impact of caregivers’ needs for re-entry among children in out-of-home care",
+    2026
+   ],
+   [
+    "W4405020288",
+    "https://doi.org/10.1016/bs.heslab.2024.11.009",
+    "Families, public policies, and the labor market",
+    2024
+   ],
+   [
+    "W4312654411",
+    "https://doi.org/10.1093/oso/9780192897046.001.0001",
+    "Policy Success in Canada: Cases, Lessons, Challenges",
+    2022
+   ],
+   [
+    "W4396510868",
+    "https://doi.org/10.3138/cpp.2023-061",
+    "Will the Increased Investment in Early Childhood Education and Care in Canada Pay off? It Depends!",
+    2024
+   ],
+   [
+    "W3171543408",
+    "https://doi.org/10.1016/j.labeco.2022.102217",
+    "Parents under stress: Evaluating emergency childcare policies during the first COVID-19 lockdown in Germany",
+    2022
+   ],
+   [
+    "W4400841839",
+    "https://doi.org/10.1093/ej/ueae070",
+    "Preventing Child Maltreatment: Beneficial Side Effects of Public Childcare",
+    2024
+   ],
+   [
+    "W4400177141",
+    "https://doi.org/10.1093/epolic/eiae033",
+    "Women in political power and school closure during COVID times",
+    2024
+   ],
+   [
+    "W3217433771",
+    "https://doi.org/10.1515/pwp-2021-0034",
+    "Kita-Ökonomik – eine Perspektive für Deutschland",
+    2022
+   ],
+   [
+    "W4411016729",
+    "https://doi.org/10.3386/w33767",
+    "Mothers and More: The Aggregate Labor Market Effects of Universal Pre-K",
+    2025
+   ],
+   [
+    "W4417419999",
+    "https://doi.org/10.1002/hec.70054",
+    "The Generational Gift: The Effects of Grandparental Care on the Next Generations' Health and Well‐Being",
+    2025
+   ],
+   [
+    "W3157198135",
+    "https://doi.org/10.1007/s11205-021-02701-y",
+    "How Family Policy Context Shapes Mental Wellbeing of Mothers and Fathers",
+    2021
+   ],
+   [
+    "W4392398327",
+    "https://doi.org/10.1177/17455057241233113",
+    "Family-friendly work conditions and well-being among Malaysian women",
+    2024
+   ],
+   [
+    "W3000072338",
+    "https://doi.org/10.2139/ssrn.3697887",
+    "The Effect of Early Childhood Education and Care Services on the Social Integration of Refugee Families",
+    2019
+   ],
+   [
+    "W4400774937",
+    "https://doi.org/10.1111/grow.12734",
+    "Effects of tourism on socio‐economic well‐being and its inter‐regional convergence: Evidence from China's 291 cities",
+    2024
+   ],
+   [
+    "W4398185855",
+    "https://doi.org/10.1093/haschl/qxae061",
+    "Childcare disruptions and maternal health during the COVID-19 pandemic",
+    2024
+   ],
+   [
+    "W4283069277",
+    "https://doi.org/10.1111/obes.12505",
+    "Centre‐Based Care and Parenting Activities",
+    2022
+   ],
+   [
+    "W4306410959",
+    "https://doi.org/10.1007/s10826-022-02432-9",
+    "Early Child-care Arrangements and Both Parents’ Subjective Well-being",
+    2022
+   ],
+   [
+    "W4311955752",
+    "https://doi.org/10.3390/su142416425",
+    "The Relationship between Childcare Services Participation and Parental Subjective Well-Being under China’s Three-Child Policy—Based on the Mediation Effect of Parenting Stress",
+    2022
+   ],
+   [
+    "W4389692057",
+    "https://doi.org/10.2139/ssrn.4647851",
+    "Building Health across Generations: Unraveling the Impact of Early Childcare on Maternal Health",
+    2023
+   ],
+   [
+    "W2916332763",
+    "https://doi.org/10.1515/bejeap-2020-0084",
+    "The Effects of a Parenting Program on Maternal Well-Being: Evidence from a Randomized Controlled Trial",
+    2020
+   ],
+   [
+    "W4412913093",
+    "https://doi.org/10.2139/ssrn.5351993",
+    "The Impact of Family Policies on Maternal Health",
+    2025
+   ],
+   [
+    "W4413014280",
+    "https://doi.org/10.5744/rhm.2025.2453",
+    "Boundaries of Science in an Online Parenting Community",
+    2025
+   ],
+   [
+    "W4414649418",
+    "https://doi.org/10.1177/00016993251379178",
+    "Schools, childcare infrastructures, and mothers’ time use and psychological well-being: Evidence from the COVID-19 pandemic in Denmark",
+    2025
+   ],
+   [
+    "W7132978616",
+    null,
+    "The Economic and Educational Impacts of Universal Early Childhood Education and Care Programs: A Meta-Analytic and Quasi-Experimental Approach",
+    2025
+   ],
+   [
+    "W3126414698",
+    "https://doi.org/10.3390/socsci10020055",
+    "The Relationship between Familizing and Individualizing Policies and Mental Health in Parents in Europe",
+    2021
+   ],
+   [
+    "W4405892463",
+    "https://doi.org/10.1007/s10902-024-00819-7",
+    "When the Burden Lifts: The Effect of School and Day Care Reopenings on Parents’ Life Satisfaction",
+    2024
+   ],
+   [
+    "W3132118668",
+    "https://doi.org/10.2139/ssrn.3692260",
+    "Center-Based Care and Parenting Activities",
+    2020
+   ],
+   [
+    "W4223937538",
+    "https://doi.org/10.12957/rqi.2022.65766",
+    "La narrativa de la política de familia en la sociedad actual",
+    2022
+   ],
+   [
+    "W4312357416",
+    "https://doi.org/10.1093/oso/9780192897046.003.0006",
+    "Québec’s Subsidized Childcare Network",
+    2022
+   ],
+   [
+    "W4376464987",
+    "https://doi.org/10.2208/jscejipm.78.5_i_289",
+    "RESIDENTIAL ENVIRONMENT AND TOTAL FERTILITY: LITERATURE REVIEW AND AN ANALYSIS",
+    2023
+   ],
+   [
+    "W4286949170",
+    "https://doi.org/10.2139/ssrn.4195498",
+    "Does Grandparenting Pay Off for the Next Generations? Intergenerational Effects of Grandparental Care",
+    2022
+   ],
+   [
+    "W3048398381",
+    "https://doi.org/10.2139/ssrn.3959833",
+    "Center-Based Care and Parenting Activities",
+    2021
+   ],
+   [
+    "W4282919087",
+    "https://doi.org/10.12765/bro-2022-01",
+    "Oma und Opa gefragt?",
+    2022
+   ],
+   [
+    "W4409148118",
+    "https://doi.org/10.1111/cch.70076",
+    "Understanding the Association Between Childcare Precarity and Emotional Distress",
+    2025
+   ],
+   [
+    "W4412677284",
+    "https://doi.org/10.1007/s11205-025-03797-2",
+    "Unequal Happiness Gains from Summer Breaks: Evidence from European Parents",
+    2026
+   ],
+   [
+    "W4412994194",
+    "https://doi.org/10.21203/rs.3.rs-7003331/v1",
+    "Understanding parental demand for early childcare in low-fertility China: A cross-sectional study of children aged 0–3 years in Huzhou",
+    2025
+   ],
+   [
+    "W4414016402",
+    "https://doi.org/10.1080/00220388.2026.2689345",
+    "Motherly Care: The Impacts of Exiting a Childcare Program on Child and Maternal Health",
+    2025
+   ],
+   [
+    "W4414137688",
+    "https://doi.org/10.1080/23748834.2025.2545585",
+    "A case study in developing a health impact assessment through the eyes of a community",
+    2025
+   ],
+   [
+    "W4416320349",
+    "https://doi.org/10.1590/1806-9304202520240239",
+    "Intenção materna e uso efetivo da creche: um estudo longitudinal da gestação aos 12 meses em um município brasileiro de médio porte",
+    2025
+   ],
+   [
+    "W4417016646",
+    "https://doi.org/10.5463/thesis.1410",
+    "Large-Scale Mining and Development in Africa: Essays on Migration, Political Participation & Women’s Livelihoods",
+    2025
+   ],
+   [
+    "W7112990004",
+    null,
+    "Why should we invest in Early Childhood Education and Care?",
+    2023
+   ],
+   [
+    "W7134994368",
+    null,
+    "Valuing Care: Policies and Practices to Advance an Equitable and High-Quality Care Economy",
+    2025
+   ],
+   [
+    "W7135099338",
+    "https://doi.org/10.1177/00207152261417272",
+    "Who looks to the government? How partner and household work hours shape support for public childcare in 26 countries",
+    2026
+   ],
+   [
+    "W7140766020",
+    "https://doi.org/10.25358/openscience-14507",
+    "Social policies, within-family investments and children’s human capital: four essays in family and education economics",
+    2026
+   ],
+   [
+    "W7164840293",
+    "https://doi.org/10.1215/00703370-12665544",
+    "Overlooked Potential? Childcare Services and Ukrainian Refugee Mothers in Germany",
+    2026
+   ],
+   [
+    "W7167074751",
+    "https://doi.org/10.1332/17598273y2026d000000066",
+    "Livelihood adequacy in comparative policy context: a multilevel institutional analysis of couple employment and welfare state design",
+    2026
+   ],
+   [
+    "W7171044228",
+    "https://doi.org/10.13023/etd.2026.325",
+    "Understanding Resilience in Children in Out-of-Home Care",
+    2026
+   ],
+   [
+    "W7221348554",
+    "https://doi.org/10.25258/ijddt.16.63s.67",
+    "Creating a Gender-Balanced Future: Reimagining Maternity at Work",
+    2026
+   ],
+   [
+    "W7242358277",
+    null,
+    "Immigrant Families' Participation in Child Care: A Mixed-Method Study",
+    2026
+   ]
+  ]
+ },
+ "cited_by": {
+  "anzahl": 60,
+  "treffer": [
+   [
+    "W2949392115",
+    "https://doi.org/10.1207/s15327752jpa4901_13",
+    "The Satisfaction With Life Scale",
+    1985
+   ],
+   [
+    "W3122958054",
+    "https://doi.org/10.1016/j.jeconom.2007.05.001",
+    "Regression discontinuity designs: A guide to practice",
+    2007
+   ],
+   [
+    "W3122260969",
+    "https://doi.org/10.1257/jel.40.2.402",
+    "What Can Economists Learn from Happiness Research?",
+    2002
+   ],
+   [
+    "W1993933064",
+    "https://doi.org/10.1126/science.1103572",
+    "A Survey Method for Characterizing Daily Life Experience: The Day Reconstruction Method",
+    2004
+   ],
+   [
+    "W2148112990",
+    "https://doi.org/10.1257/089533006776526030",
+    "Developments in the Measurement of Subjective Well-Being",
+    2006
+   ],
+   [
+    "W1978050391",
+    "https://doi.org/10.1016/j.joep.2007.09.001",
+    "Do we really know what makes us happy? A review of the economic literature on the factors associated with subjective well-being",
+    2007
+   ],
+   [
+    "W1572128985",
+    "https://doi.org/10.1111/j.1468-0297.2004.00235.x",
+    "How Important is Methodology for the Estimates of the Determinants of Happiness?",
+    2004
+   ],
+   [
+    "W2105853798",
+    "https://doi.org/10.1098/rstb.2004.1522",
+    "The social context of well–being",
+    2004
+   ],
+   [
+    "W2141697271",
+    "https://doi.org/10.3790/schm.127.1.139",
+    "The German Socio-Economic Panel Study (SOEP) - Scope, Evolution and Enhancements",
+    2007
+   ],
+   [
+    "W2020616773",
+    "https://doi.org/10.2307/1911842",
+    "Rational Household Labor Supply",
+    1988
+   ],
+   [
+    "W2030007850",
+    "https://doi.org/10.5214/ans.0972.7531.200408",
+    "Memory: A Contribution to Experimental Psychology",
+    2013
+   ],
+   [
+    "W2133147601",
+    "https://doi.org/10.1111/j.1468-0297.2008.02150.x",
+    "Lags and Leads in Life Satisfaction: A Test of the Baseline Hypothesis",
+    2008
+   ],
+   [
+    "W2891536820",
+    "https://doi.org/10.1086/591908",
+    "Universal Child Care, Maternal Labor Supply, and Family Well‐Being",
+    2008
+   ],
+   [
+    "W3125025937",
+    "https://doi.org/10.7249/rp1055",
+    "Longer-Term Effects of Head Start",
+    2002
+   ],
+   [
+    "W47831837",
+    "https://doi.org/10.1016/s0169-7218(11)02415-4",
+    "New Perspectives on Gender",
+    2011
+   ],
+   [
+    "W1785441032",
+    null,
+    "Reports of Subjective Well-Being: Judgmental Processes and Their Methodological Implications",
+    1999
+   ],
+   [
+    "W2124222455",
+    "https://doi.org/10.1257/jep.27.2.109",
+    "Investing in Preschool Programs",
+    2013
+   ],
+   [
+    "W2013545157",
+    "https://doi.org/10.1257/0002828041301713",
+    "Toward National Well-Being Accounts",
+    2004
+   ],
+   [
+    "W4248824341",
+    "https://doi.org/10.1787/9789264098732-en",
+    "Doing Better for Families",
+    2011
+   ],
+   [
+    "W3124600147",
+    "https://doi.org/10.1257/pol.1.2.190",
+    "The Paradox of Declining Female Happiness",
+    2009
+   ],
+   [
+    "W2890297801",
+    "https://doi.org/10.1162/rest_a_00314",
+    "Season of Birth and Later Outcomes: Old Questions, New Answers",
+    2012
+   ],
+   [
+    "W2150551066",
+    "https://doi.org/10.1111/j.1745-6916.2007.00030.x",
+    "How Can Measures of Subjective Well-Being Be Used to Inform Public Policy?",
+    2007
+   ],
+   [
+    "W4250459103",
+    "https://doi.org/10.1787/how_life-2015-en",
+    "How's Life? 2015: Measuring Well-being",
+    2015
+   ],
+   [
+    "W2010162103",
+    "https://doi.org/10.1542/peds.2004-0341",
+    "Maternal Depressive Symptoms and Children's Receipt of Health Care in the First 3 Years of Life",
+    2005
+   ],
+   [
+    "W2125595717",
+    "https://doi.org/10.1111/j.1468-0297.2007.02117.x",
+    "Job Satisfaction and Family Happiness: The Part‐Time Work Puzzle",
+    2008
+   ],
+   [
+    "W2071083838",
+    "https://doi.org/10.1016/j.jpubeco.2014.12.013",
+    "Public child care and mothers' labor supply—Evidence from two quasi-experiments",
+    2015
+   ],
+   [
+    "W3122522065",
+    "https://doi.org/10.1111/j.1468-0297.2008.02246.x",
+    "You’re Fired! the Causal Negative Effect of Entry Unemployment on Life Satisfaction",
+    2009
+   ],
+   [
+    "W2559840796",
+    "https://doi.org/10.1086/688892",
+    "Parenthood and Happiness: Effects of Work-Family Reconciliation Policies in 22 OECD Countries",
+    2016
+   ],
+   [
+    "W2116487547",
+    "https://doi.org/10.1111/ecoj.12269",
+    "Are You Happy While You Work?",
+    2016
+   ],
+   [
+    "W3126083287",
+    "https://doi.org/10.1007/978-90-481-2350-6_5",
+    "Beyond the Hedonic Treadmill: Revising the Adaptation Theory of Well-Being",
+    2009
+   ],
+   [
+    "W1875305852",
+    "https://doi.org/10.3368/jhr.xxxix.3.649",
+    "Investigating the Patterns and Determinants of Life Satisfaction in Germany Following Reunification",
+    2004
+   ],
+   [
+    "W3086214991",
+    "https://doi.org/10.1007/s00148-012-0417-9",
+    "Part-time jobs: what women want?",
+    2012
+   ],
+   [
+    "W4214535526",
+    "https://doi.org/10.5860/choice.47-2382",
+    "Society at a glance 2009: OECD social indicators",
+    2010
+   ],
+   [
+    "W2569293129",
+    "https://doi.org/10.1016/j.euroecorev.2016.12.011",
+    "Revisiting the evidence for cardinal treatment of ordinal variables",
+    2017
+   ],
+   [
+    "W2055409401",
+    "https://doi.org/10.1080/02664763.2014.909969",
+    "Keep it simple: estimation strategies for ordered response models with fixed effects",
+    2014
+   ],
+   [
+    "W2000989062",
+    "https://doi.org/10.1016/j.jpubeco.2008.03.010",
+    "Choices, situations, and happiness",
+    2008
+   ],
+   [
+    "W3122342154",
+    "https://doi.org/10.1016/j.jebo.2012.01.003",
+    "You can’t be happier than your wife. Happiness gaps and divorce",
+    2012
+   ],
+   [
+    "W1981197931",
+    "https://doi.org/10.1080/00036840600771288",
+    "The excess demand for subsidized child care in Germany",
+    2008
+   ],
+   [
+    "W2159885581",
+    "https://doi.org/10.1257/aer.103.3.244",
+    "Career, Family, and the Well-Being of College-Educated Women",
+    2013
+   ],
+   [
+    "W2115465284",
+    "https://doi.org/10.1111/j.1468-0335.2012.00932.x",
+    "Happy Working Mothers? Investigating the Effect of Maternal Employment on Life Satisfaction",
+    2012
+   ],
+   [
+    "W4242389107",
+    "https://doi.org/10.2307/352858",
+    "The Second Shift: Working Parents and the Revolution at Home",
+    1990
+   ],
+   [
+    "W3124597209",
+    "https://doi.org/10.1016/j.joep.2010.10.001",
+    "Maternal Life Satisfaction and Child Outcomes: Are They Related?",
+    2010
+   ],
+   [
+    "W2889717991",
+    "https://doi.org/10.3138/cpp.39.2.263",
+    "New Evidence on the Impacts of Access to and Attending Universal Child-Care in Canada",
+    2013
+   ],
+   [
+    "W2171446306",
+    "https://doi.org/10.1111/j.1471-6402.1998.tb00153.x",
+    "Maternity Leave, Role Quality, Work Involvement, and Mental Health One Year After Delivery",
+    1998
+   ],
+   [
+    "W3121268913",
+    "https://doi.org/10.1002/hec.2964",
+    "CHILD CARE SUBSIDIES, MATERNAL HEALTH, AND CHILD-PARENT INTERACTIONS: EVIDENCE FROM THREE NATIONALLY REPRESENTATIVE DATASETS",
+    2013
+   ],
+   [
+    "W3123446751",
+    "https://doi.org/10.1016/j.jebo.2013.07.001",
+    "Do higher child care subsidies improve parental well-being? Evidence from Quebec's family policies",
+    2013
+   ],
+   [
+    "W2891401468",
+    "https://doi.org/10.1007/s11150-018-9432-2",
+    "Grandparents in the blues. The effect of childcare on grandparents’ depression",
+    2018
+   ],
+   [
+    "W2518625369",
+    "https://doi.org/10.1007/s10680-016-9385-1",
+    "It Takes Two to Tango: Couples’ Happiness and Childbearing",
+    2016
+   ],
+   [
+    "W2738605871",
+    "https://doi.org/10.1007/s10680-017-9433-5",
+    "Parenthood and Life Satisfaction in Europe: The Role of Family Policies and Working Time Flexibility",
+    2017
+   ],
+   [
+    "W2512129110",
+    "https://doi.org/10.1007/s10680-016-9388-y",
+    "When is the Second One Coming? The Effect of Couple’s Subjective Well-Being Following the Onset of Parenthood",
+    2016
+   ],
+   [
+    "W2292876143",
+    "https://doi.org/10.1093/esr/jcw006",
+    "Expansion of Full-Day Childcare and Subjective Well-Being of Mothers: Interdependencies with Culture and Resources",
+    2016
+   ],
+   [
+    "W4244893887",
+    "https://doi.org/10.1177/0958928716688264",
+    "Day-care availability, maternal employment and satisfaction of parents: Evidence from cultural and policy variations in Germany",
+    2017
+   ],
+   [
+    "W2114793399",
+    null,
+    "Die Dauer vorschulischer Betreuungs- und Bildungserfahrungen - Ergebnisse auf der Basis von Paneldaten",
+    2007
+   ],
+   [
+    "W2083168202",
+    "https://doi.org/10.1007/s11150-009-9071-8",
+    "The availability of child care centers, perceived search costs and parental life satisfaction",
+    2009
+   ],
+   [
+    "W1490735005",
+    null,
+    "Kinderbetreuung in West- und Ostdeutschland: Sozioökonomischer Hintergrund entscheidend",
+    2002
+   ],
+   [
+    "W2805189603",
+    null,
+    "Day Care Centers: Family Expenditures Increased Significantly at Some Points between 1996 and 2015",
+    2017
+   ],
+   [
+    "W2886890349",
+    "https://doi.org/10.18356/87fb5db6-en",
+    "Overcoming Disparities and Expanding Access to Early Childhood Services in Germany: Policy Considerations and Funding Options",
+    2008
+   ],
+   [
+    "W1587465277",
+    null,
+    "Age at Preschool Entrance and Noncognitive Skills before School - An Instrumental Variable Approach",
+    2011
+   ],
+   [
+    "W342403376",
+    null,
+    "Are Childcare Subsidies Good for Parental Well-being? Empirical Evidence from Three Countries",
+    2015
+   ],
+   [
+    "W2225541930",
+    null,
+    "The Power of the Purse: New Evidence on the Distribution of Income and Expenditures within the Family from a Canadian Experiment",
+    2014
+   ]
+  ]
+ }
+}

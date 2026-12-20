@@ -1,0 +1,999 @@
+{
+ "doi": "10.1007/s10902-019-00189-5",
+ "abrufe": [
+  [
+   "https://api.crossref.org/works/10.1007/s10902-019-00189-5",
+   "200",
+   "d6a47a1019a6d3ffc6482dfe59711d18489b5ba6c09db80e4fc853f465877196"
+  ],
+  [
+   "https://api.openalex.org/works/https://doi.org/10.1007/s10902-019-00189-5",
+   "200",
+   "b87858a992bafb50d8c0127009a36175595804981ae332da7d30afe77b2afed8"
+  ],
+  [
+   "https://api.openalex.org/works?filter=cites:W2883735094&per_page=100&select=id,doi,title,publication_year",
+   "200",
+   "a628ee5beea67a3bae8ad345eb8057dc8987c504d537d0fb9e25efe766d6346e"
+  ],
+  [
+   "https://api.openalex.org/works?filter=cited_by:W2883735094&per_page=100&select=id,doi,title,publication_year",
+   "200",
+   "a71ff311b474a0b968438477e040fbda1faf32e9e5018f59ed13878a6896732c"
+  ]
+ ],
+ "crossref": {
+  "anzahl": 91,
+  "verweise": [
+   "10.1111/0034-6527.00321",
+   "10.1515/9781400829828",
+   "10.1016/j.jebo.2013.03.017",
+   "10.1016/S0047-2727(02)00168-8",
+   "10.1177/001979391206500203",
+   "10.1111/labr.12117",
+   null,
+   "10.1177/0956797610362671",
+   null,
+   "10.1111/j.1468-232X.2008.00525.x",
+   null,
+   "10.1086/209972",
+   "10.1016/S0049-089X(03)00045-0",
+   "10.2139/ssrn.3105436",
+   "10.2139/ssrn.3105410",
+   "10.1177/001979399204600103",
+   "10.1257/aer.102.6.2981",
+   "10.1016/S0167-2681(99)00031-1",
+   "10.1257/jel.46.1.95",
+   "10.1162/JEEA.2009.7.2-3.519",
+   "10.1111/j.1468-0297.2008.02236.x",
+   "10.2307/2234639",
+   "10.1016/0047-2727(95)01564-7",
+   "10.1016/j.jebo.2010.12.016",
+   null,
+   "10.1257/aer.91.1.335",
+   "10.1162/003465303772815745",
+   "10.1086/209911",
+   "10.1016/j.jebo.2017.12.010",
+   "10.1016/j.labeco.2015.09.002",
+   "10.1162/REST_a_00039",
+   null,
+   null,
+   "10.1016/0167-2681(95)00003-B",
+   "10.1111/1468-0297.00646",
+   "10.1016/j.jebo.2008.06.009",
+   null,
+   "10.2139/ssrn.3105415",
+   "10.1016/j.jpubeco.2004.06.003",
+   "10.1257/0002828041464551",
+   "10.1016/j.jhealeco.2006.08.004",
+   null,
+   "10.1177/0019793915623519",
+   "10.1016/j.jebo.2015.07.003",
+   "10.1080/135048599353410",
+   "10.1080/00036846.2016.1217311",
+   "10.2139/ssrn.289100",
+   null,
+   "10.1037/0033-2909.127.3.376",
+   "10.2307/1914185",
+   null,
+   "10.1177/001979399204600102",
+   "10.1016/j.jebo.2007.03.004",
+   "10.1515/pwp-2014-0011",
+   "10.1016/j.jebo.2011.12.005",
+   "10.1561/0800000014",
+   "10.1177/0019793916653595",
+   null,
+   "10.1177/001979399404700210",
+   "10.1162/154247603322256792",
+   "10.1016/S0167-2681(01)00145-7",
+   "10.1016/j.jebo.2010.03.002",
+   "10.3386/w18681",
+   "10.1177/001979399204600105",
+   "10.1561/0700000015",
+   "10.1111/j.1468-0297.1997.tb00085.x",
+   "10.1016/j.econlet.2007.05.032",
+   "10.1007/s10888-008-9076-1",
+   "10.1007/s00181-009-0295-5",
+   "10.1007/s10273-017-2152-z",
+   "10.1177/001979390105400407",
+   "10.1016/j.jebo.2017.03.028",
+   "10.1086/298325",
+   "10.1002/hec.3336",
+   "10.1080/00036840500427692",
+   "10.1177/0019793915610557",
+   null,
+   "10.1016/j.euroecorev.2016.12.011",
+   "10.1016/j.jebo.2009.04.019",
+   "10.1287/mnsc.24.6.612",
+   "10.1111/j.0013-0133.2003.00200.x",
+   "10.1162/154247604323015481",
+   "10.1177/0019793917741259",
+   "10.1016/j.jebo.2003.04.003",
+   "10.2307/256332",
+   "10.2307/1924716",
+   "10.2139/ssrn.302286",
+   "10.1016/j.jpubeco.2007.02.008",
+   "10.3790/schm.127.1.139",
+   "10.1111/1468-0335.00111",
+   "10.1016/S0927-5371(00)00021-X"
+  ]
+ },
+ "id": "W2883735094",
+ "zitiert_von": 35,
+ "referenzen": [
+  "W58493775",
+  "W1527306769",
+  "W1554547388",
+  "W1562734764",
+  "W1569924848",
+  "W1775147187",
+  "W1820383004",
+  "W1893711112",
+  "W1967345625",
+  "W1973068362",
+  "W1977330124",
+  "W1978815854",
+  "W1984688251",
+  "W1985860118",
+  "W1991819270",
+  "W1998653759",
+  "W2004209085",
+  "W2010245025",
+  "W2020349750",
+  "W2025747520",
+  "W2030097207",
+  "W2032095052",
+  "W2035671835",
+  "W2037063883",
+  "W2040699138",
+  "W2041540949",
+  "W2045782153",
+  "W2048923737",
+  "W2059896893",
+  "W2075089944",
+  "W2076731491",
+  "W2078205970",
+  "W2092027953",
+  "W2099122238",
+  "W2099663772",
+  "W2106421255",
+  "W2109072432",
+  "W2109895438",
+  "W2112484287",
+  "W2115371793",
+  "W2115999490",
+  "W2118254697",
+  "W2118844622",
+  "W2126792980",
+  "W2126944594",
+  "W2130774671",
+  "W2130803721",
+  "W2136267776",
+  "W2140318323",
+  "W2140608936",
+  "W2141697271",
+  "W2144110097",
+  "W2145704046",
+  "W2146919400",
+  "W2152073788",
+  "W2156152815",
+  "W2158730660",
+  "W2165528264",
+  "W2296701874",
+  "W2308543940",
+  "W2341165442",
+  "W2341315276",
+  "W2481829376",
+  "W2485812747",
+  "W2518167863",
+  "W2528717374",
+  "W2562237782",
+  "W2569293129",
+  "W2571495779",
+  "W2577227262",
+  "W2603469490",
+  "W2618421812",
+  "W2683779112",
+  "W2767758180",
+  "W2782771969",
+  "W2784760276",
+  "W2784826941",
+  "W2890059293",
+  "W2890545289",
+  "W2911752419",
+  "W2943391472",
+  "W2947636146",
+  "W3011865677",
+  "W3023589790",
+  "W3023870743",
+  "W3024446321",
+  "W3121516253",
+  "W3121742762",
+  "W3122017862",
+  "W3123301152",
+  "W3123770030",
+  "W3123916737",
+  "W3124128996",
+  "W4205641472",
+  "W4230865396",
+  "W6982403513"
+ ],
+ "cites": {
+  "anzahl": 33,
+  "treffer": [
+   [
+    "W4281933605",
+    "https://doi.org/10.1016/s2468-2667(22)00058-5",
+    "How do income changes impact on mental health and wellbeing for working-age adults? A systematic review and meta-analysis",
+    2022
+   ],
+   [
+    "W4327957497",
+    "https://doi.org/10.3390/su15065435",
+    "Companies Could Benefit When They Focus on Employee Wellbeing and the Environment: A Systematic Review of Sustainable Human Resource Management",
+    2023
+   ],
+   [
+    "W2918658499",
+    "https://doi.org/10.1111/geer.12191",
+    "The Causal Effects of the Minimum Wage Introduction in Germany – An Overview",
+    2019
+   ],
+   [
+    "W4405020287",
+    "https://doi.org/10.1016/bs.heslab.2024.11.004",
+    "Minimum wages in the 21st century",
+    2024
+   ],
+   [
+    "W4409000375",
+    "https://doi.org/10.1007/s10902-025-00883-7",
+    "Detach to Thrive: Psychological Detachment from Work and Employee Well-Being",
+    2025
+   ],
+   [
+    "W4391322915",
+    "https://doi.org/10.1186/s40066-023-00451-3",
+    "Could the minimum wage policy reduce food insecurity among households of formal workers in Indonesia?",
+    2024
+   ],
+   [
+    "W4402559279",
+    "https://doi.org/10.3386/w32878",
+    "Minimum Wages in the 21st Century",
+    2024
+   ],
+   [
+    "W4396772255",
+    "https://doi.org/10.1515/jbnst-2023-0038",
+    "The Minimum Wage in Germany: Institutional Setting and a Systematic Review of Key Findings",
+    2024
+   ],
+   [
+    "W3033692710",
+    "https://doi.org/10.1515/ger-2020-0033",
+    "The economic research potentials of the German Socio-Economic Panel study",
+    2020
+   ],
+   [
+    "W4409351939",
+    "https://doi.org/10.1016/j.socscimed.2025.118064",
+    "The impact of minimum wages on overall health and well-being: Global evidence from the Gallup World Poll",
+    2025
+   ],
+   [
+    "W4379622083",
+    "https://doi.org/10.1016/j.jik.2023.100395",
+    "Examining the relationships between supply, demand, and environmental policies for science and technology innovation using a system simulation model",
+    2023
+   ],
+   [
+    "W3180400740",
+    "https://doi.org/10.1016/j.ehb.2021.101043",
+    "Treatment design, health outcomes, and demographic categories in the literature on minimum wages and health",
+    2021
+   ],
+   [
+    "W4394063591",
+    "https://doi.org/10.1002/pam.22592",
+    "Conflicting economic policies and mental health: Evidence from the UK national living wage and benefits freeze",
+    2024
+   ],
+   [
+    "W2931494055",
+    "https://doi.org/10.1007/s00181-021-02114-3",
+    "Do minimum wages improve self-rated health? Evidence from a natural experiment",
+    2021
+   ],
+   [
+    "W4406892164",
+    "https://doi.org/10.1007/978-3-031-80220-1_10",
+    "Integrating Sustainability into HRM: An Innovative Approach Towards Zero Carbon Industry",
+    2025
+   ],
+   [
+    "W4289444086",
+    "https://doi.org/10.1016/j.socscimed.2022.115236",
+    "The impact of the minimum wage on suicide rates in Hong Kong",
+    2022
+   ],
+   [
+    "W4393226155",
+    "https://doi.org/10.1007/s10754-024-09375-2",
+    "The introduction of a minimum wage in Germany and the effects on physical activity participation",
+    2024
+   ],
+   [
+    "W4403587595",
+    "https://doi.org/10.1016/j.socscimed.2024.117430",
+    "Chinese minimum wages and health",
+    2024
+   ],
+   [
+    "W4396939214",
+    "https://doi.org/10.1007/s12662-024-00963-5",
+    "Does the German sports system recruit coaches with a functional personality?—Attempting an answer by comparing German basketball coaches with teachers and managers",
+    2024
+   ],
+   [
+    "W3202054121",
+    "https://doi.org/10.1111/sjpe.70002",
+    "The Minimum Wage: An Effective Means to Regain the Electorate's Confidence?",
+    2025
+   ],
+   [
+    "W4405865635",
+    "https://doi.org/10.1007/978-3-031-76970-2_10",
+    "Linking People Analytics, HRM Practices and Sustainable Development Goals Reporting: An Interpretative Framework",
+    2024
+   ],
+   [
+    "W4221060149",
+    "https://doi.org/10.1155/2022/9011795",
+    "Analysis on the Differences of Combination Effects of Science and Technology Innovation Policies",
+    2022
+   ],
+   [
+    "W4389725969",
+    "https://doi.org/10.1080/00213624.2023.2273160",
+    "Minimum Wages, Employment, and the “Harmony of Illusions”",
+    2023
+   ],
+   [
+    "W7217100015",
+    null,
+    "Enhancing Employee Performance In Public Universities Through Work-Life Balance: A Review",
+    2023
+   ],
+   [
+    "W2972780255",
+    null,
+    "The spill-over effects of Germany’s first federal minimum wage",
+    2019
+   ],
+   [
+    "W3104731607",
+    null,
+    "Auswirkungen des gesetzlichen Mindestlohns auf Löhne und Arbeitszeiten: Studie im Auftrag der Mindestlohnkommission",
+    2020
+   ],
+   [
+    "W3116910044",
+    "https://doi.org/10.25932/publishup-42692",
+    "The Causal Effects of the Minimum Wage Introduction in Germany",
+    2019
+   ],
+   [
+    "W4387329059",
+    "https://doi.org/10.2139/ssrn.4567558",
+    "Comparative Constitutional Happiness in the Light of the Jurisprudence of the Turkish Constitutional Court",
+    2023
+   ],
+   [
+    "W4388456942",
+    "https://doi.org/10.59288/wug481.133",
+    "Mindestlöhne, Beschäftigung und die ‚Harmonie der Täuschungen‘",
+    2022
+   ],
+   [
+    "W7162326243",
+    "https://doi.org/10.17605/osf.io/djtuv",
+    "Can Income Increases Reduce Loneliness? Evidence from Germany's Minimum Wage Reform",
+    2026
+   ],
+   [
+    "W7207861051",
+    "https://doi.org/10.46229/bee.v8i2.1137",
+    "Dampak Upah Minimum Terhadap Pendapatan, Kesehatan Dan Pendidikan Pada Kabupaten/Kota Di Kalimantan Barat",
+    2026
+   ],
+   [
+    "W7237087639",
+    "https://doi.org/10.21203/rs.3.rs-11584999/v1",
+    "Minimum wage increases, wage growth and employment adjustments",
+    2026
+   ],
+   [
+    "W7242582740",
+    "https://doi.org/10.1080/20479700.2026.2772992",
+    "Work-related and broader well-being factors associated with life satisfaction among physical therapists in Japan: An exploratory cross-sectional study",
+    2026
+   ]
+  ]
+ },
+ "cited_by": {
+  "anzahl": 95,
+  "treffer": [
+   [
+    "W3011865677",
+    "https://doi.org/10.2307/1914185",
+    "Prospect Theory: An Analysis of Decision under Risk",
+    1979
+   ],
+   [
+    "W2577227262",
+    "https://doi.org/10.1515/9781400829828",
+    "Mostly Harmless Econometrics: An Empiricist's Companion",
+    2008
+   ],
+   [
+    "W2048923737",
+    "https://doi.org/10.1037/0033-2909.127.3.376",
+    "The job satisfaction-job performance relationship: A qualitative and quantitative review.",
+    2001
+   ],
+   [
+    "W1569924848",
+    "https://doi.org/10.1016/b978-0-12-205050-3.50008-7",
+    "Does Economic Growth Improve the Human Lot? Some Empirical Evidence",
+    1974
+   ],
+   [
+    "W2126792980",
+    "https://doi.org/10.1257/jel.46.1.95",
+    "Relative Income, Happiness, and Utility: An Explanation for the Easterlin Paradox and Other Puzzles",
+    2008
+   ],
+   [
+    "W2112484287",
+    "https://doi.org/10.1016/0167-2681(95)00003-b",
+    "Will raising the incomes of all increase the happiness of all?",
+    1995
+   ],
+   [
+    "W2571495779",
+    "https://doi.org/10.1016/0047-2727(95)01564-7",
+    "Satisfaction and comparison income",
+    1996
+   ],
+   [
+    "W3024446321",
+    "https://doi.org/10.1016/s0047-2727(02)00168-8",
+    "Well-being over time in Britain and the USA",
+    2002
+   ],
+   [
+    "W2041540949",
+    "https://doi.org/10.1111/1468-0297.00646",
+    "Income and Happiness: Towards a Unified Theory",
+    2001
+   ],
+   [
+    "W2078205970",
+    "https://doi.org/10.2307/2234639",
+    "Unhappiness and Unemployment",
+    1994
+   ],
+   [
+    "W1998653759",
+    "https://doi.org/10.1111/0034-6527.00321",
+    "Semiparametric Difference-in-Differences Estimators",
+    2005
+   ],
+   [
+    "W2141697271",
+    "https://doi.org/10.3790/schm.127.1.139",
+    "The German Socio-Economic Panel Study (SOEP) - Scope, Evolution and Enhancements",
+    2007
+   ],
+   [
+    "W2890545289",
+    "https://doi.org/10.1093/qje/120.3.963",
+    "Neighbors as Negatives: Relative Earnings and Well-Being",
+    2005
+   ],
+   [
+    "W2099663772",
+    "https://doi.org/10.1016/j.jpubeco.2004.06.003",
+    "Income and well-being: an empirical analysis of the comparison income effect",
+    2004
+   ],
+   [
+    "W2152073788",
+    "https://doi.org/10.1111/j.1468-0297.1997.tb00085.x",
+    "Happiness and Economic Performance",
+    1997
+   ],
+   [
+    "W2130774671",
+    "https://doi.org/10.1257/aer.91.1.335",
+    "Preferences over Inflation and Unemployment: Evidence from Surveys of Happiness",
+    2001
+   ],
+   [
+    "W2092027953",
+    "https://doi.org/10.1111/1468-0335.00111",
+    "Why Are the Unemployed So Unhappy?Evidence from Panel Data",
+    1998
+   ],
+   [
+    "W2911752419",
+    "https://doi.org/10.1162/003465303772815745",
+    "The Macroeconomics of Happiness",
+    2003
+   ],
+   [
+    "W4205641472",
+    "https://doi.org/10.1561/0800000014",
+    "The Estimation of Causal Effects by Difference-in-Difference Methods",
+    2011
+   ],
+   [
+    "W3124128996",
+    "https://doi.org/10.1162/rest_a_00039",
+    "Minimum Wage Effects Across State Borders: Estimates Using Contiguous Counties",
+    2010
+   ],
+   [
+    "W1820383004",
+    "https://doi.org/10.1257/aer.102.6.2981",
+    "Inequality at Work: The Effect of Peer Salaries on Job Satisfaction",
+    2012
+   ],
+   [
+    "W2115371793",
+    "https://doi.org/10.1016/j.jebo.2003.04.003",
+    "The role of income aspirations in individual happiness",
+    2004
+   ],
+   [
+    "W2035671835",
+    "https://doi.org/10.1016/s0167-2681(02)00140-3",
+    "The anatomy of subjective well-being",
+    2003
+   ],
+   [
+    "W2115999490",
+    "https://doi.org/10.1016/s0167-2681(01)00145-7",
+    "Relative-income effects on subjective well-being in the cross-section",
+    2001
+   ],
+   [
+    "W2076731491",
+    null,
+    "Planning of experiments",
+    1958
+   ],
+   [
+    "W2126944594",
+    "https://doi.org/10.1177/0956797610362671",
+    "Money and Happiness: Rank of Income, Not Income, Affects Life Satisfaction",
+    2010
+   ],
+   [
+    "W3023870743",
+    "https://doi.org/10.1177/001979399204600103",
+    "Using Regional Variation in Wages to Measure the Effects of the Federal Minimum Wage",
+    1992
+   ],
+   [
+    "W2109072432",
+    "https://doi.org/10.1177/001979399204600105",
+    "Employment Effects of Minimum and Subminimum Wages: Panel Data on State Minimum Wage Laws",
+    1992
+   ],
+   [
+    "W1978815854",
+    "https://doi.org/10.1257/0002828041464551",
+    "Money Does Matter! Evidence from Increasing Real Income and Life Satisfaction in East Germany Following Reunification",
+    2004
+   ],
+   [
+    "W2308543940",
+    null,
+    "Planning of experiments",
+    1958
+   ],
+   [
+    "W2890059293",
+    "https://doi.org/10.1177/001979399204600102",
+    "The Effect of the Minimum Wage on the Fast Food Industry",
+    1992
+   ],
+   [
+    "W1554547388",
+    "https://doi.org/10.1016/j.jhealeco.2006.08.004",
+    "Money and mental wellbeing: A longitudinal study of medium-sized lottery wins",
+    2006
+   ],
+   [
+    "W3121742762",
+    "https://doi.org/10.1177/00197939140670s307",
+    "Revisiting the Minimum Wage—Employment Debate: Throwing Out the Baby with the Bathwater?",
+    2014
+   ],
+   [
+    "W4230865396",
+    "https://doi.org/10.3368/jhr.51.2.0414-6298r1",
+    "Effects of the Minimum Wage on Employment Dynamics",
+    2015
+   ],
+   [
+    "W2165528264",
+    "https://doi.org/10.1111/j.1468-232x.2008.00525.x",
+    "Does Wage Rank Affect Employees’ Well‐being?",
+    2008
+   ],
+   [
+    "W2140608936",
+    "https://doi.org/10.1177/001979391206500203",
+    "The Job Satisfaction-Productivity Nexus: A Study Using Matched Survey and Register Data",
+    2012
+   ],
+   [
+    "W2156152815",
+    "https://doi.org/10.1561/0700000015",
+    "Minimum Wages and Employment",
+    2006
+   ],
+   [
+    "W2146919400",
+    "https://doi.org/10.1016/j.jebo.2007.03.004",
+    "Community, comparisons and subjective well-being in a divided society",
+    2007
+   ],
+   [
+    "W2075089944",
+    "https://doi.org/10.2307/1924716",
+    "The Relativity of Utility: Evidence from Panel Data",
+    1985
+   ],
+   [
+    "W2106421255",
+    "https://doi.org/10.1111/j.1468-0297.2008.02236.x",
+    "Job Satisfaction and Co‐worker Wages: Status or Signal?",
+    2009
+   ],
+   [
+    "W2045782153",
+    "https://doi.org/10.1016/j.jebo.2009.04.019",
+    "Direct evidence on income comparisons and their welfare effects",
+    2009
+   ],
+   [
+    "W3123770030",
+    "https://doi.org/10.1086/209911",
+    "The Effects of Minimum Wages on Employment: Theory and Evidence from Britain",
+    1999
+   ],
+   [
+    "W2040699138",
+    "https://doi.org/10.1016/s0167-2681(99)00031-1",
+    "Are wages habit-forming? evidence from micro data",
+    1999
+   ],
+   [
+    "W2118844622",
+    "https://doi.org/10.1177/001979399404700210",
+    "The Effects of Minimum Wages on Wage Dispersion and Employment: Evidence from the U.K. Wages Councils",
+    1994
+   ],
+   [
+    "W3121516253",
+    "https://doi.org/10.1177/001979390405700204",
+    "Minimum Wages, Labor Market Institutions, and Youth Employment: A Cross-National Analysis",
+    2004
+   ],
+   [
+    "W2004209085",
+    "https://doi.org/10.1162/154247603322256792",
+    "Where the Minimum Wage Bites Hard: Introduction of Minimum Wages to a Low Wage Sector",
+    2003
+   ],
+   [
+    "W1985860118",
+    "https://doi.org/10.1086/209972",
+    "A Reassessment of the New Economics of the Minimum Wage Literature with Monthly Data from the Current Population Survey",
+    2000
+   ],
+   [
+    "W1984688251",
+    "https://doi.org/10.1007/s00181-009-0295-5",
+    "How much does money really matter? Estimating the causal effects of income on happiness",
+    2009
+   ],
+   [
+    "W2032095052",
+    "https://doi.org/10.1016/s0927-5371(00)00021-x",
+    "The effect of the minimum wage on employment and hours",
+    2000
+   ],
+   [
+    "W2130803721",
+    "https://doi.org/10.1162/jeea.2009.7.2-3.519",
+    "Economic Satisfaction and Income Rank in Small Neighbourhoods",
+    2009
+   ],
+   [
+    "W2010245025",
+    "https://doi.org/10.2307/256332",
+    "RESEARCH NOTES. USING RELATIVE DEPRIVATION THEORY TO EXPLAIN SATISFACTION WITH INCOME AND PAY LEVEL: A MULTISTUDY EXAMINATION.",
+    1990
+   ],
+   [
+    "W1775147187",
+    "https://doi.org/10.1177/001979390105400407",
+    "The Consequences of Doubling the Minimum Wage: The Case of Indonesia",
+    2001
+   ],
+   [
+    "W3023589790",
+    "https://doi.org/10.1016/j.jebo.2013.03.017",
+    "Inequality and happiness: When perceived social mobility and economic reality do not match",
+    2013
+   ],
+   [
+    "W1527306769",
+    "https://doi.org/10.1162/154247604323015481",
+    "The Impact of the Introduction of the U.K. Minimum Wage on the Employment Probabilities of Low-Wage Workers",
+    2004
+   ],
+   [
+    "W2784826941",
+    "https://doi.org/10.1016/j.labeco.2018.07.002",
+    "The short-run employment effects of the German minimum wage reform",
+    2018
+   ],
+   [
+    "W2341315276",
+    "https://doi.org/10.1002/hec.3336",
+    "Introduction of a National Minimum Wage Reduced Depressive Symptoms in Low-Wage Workers: A Quasi-Natural Experiment in the UK",
+    2016
+   ],
+   [
+    "W2109895438",
+    "https://doi.org/10.1016/j.jpubeco.2007.02.008",
+    "Happiness and loss aversion: Is utility concave or convex in relative income?",
+    2007
+   ],
+   [
+    "W2158730660",
+    "https://doi.org/10.1016/j.jebo.2010.03.002",
+    "Money, happiness, and aspirations: An experimental study",
+    2010
+   ],
+   [
+    "W2569293129",
+    "https://doi.org/10.1016/j.euroecorev.2016.12.011",
+    "Revisiting the evidence for cardinal treatment of ordinal variables",
+    2017
+   ],
+   [
+    "W2059896893",
+    "https://doi.org/10.1016/j.jebo.2011.12.005",
+    "Income, aspirations and the Hedonic Treadmill in a poor society",
+    2011
+   ],
+   [
+    "W2341165442",
+    "https://doi.org/10.1177/0019793919889635",
+    "Employment Effects of the New German Minimum Wage: Evidence from Establishment-Level Microdata",
+    2019
+   ],
+   [
+    "W2118254697",
+    "https://doi.org/10.3386/w18681",
+    "Revisiting the Minimum Wage-Employment Debate: Throwing Out the Baby with the Bathwater?",
+    2013
+   ],
+   [
+    "W1967345625",
+    "https://doi.org/10.1111/j.0013-0133.2003.00200.x",
+    "The Employment Effects of the National Minimum Wage",
+    2004
+   ],
+   [
+    "W2030097207",
+    "https://doi.org/10.1016/j.econlet.2007.05.032",
+    "Income, working hours, and happiness",
+    2007
+   ],
+   [
+    "W1977330124",
+    "https://doi.org/10.1086/298325",
+    "The Role of Fairness in Wage Determination",
+    1993
+   ],
+   [
+    "W2140318323",
+    "https://doi.org/10.1016/j.jebo.2008.06.009",
+    "Life satisfaction and economic conditions in East and West Germany pre- and post-unification",
+    2008
+   ],
+   [
+    "W1973068362",
+    "https://doi.org/10.1086/261069",
+    "The Economic Impacts of Minimum Wage Laws: A New Look at an Old Question",
+    1982
+   ],
+   [
+    "W3123916737",
+    "https://doi.org/10.1515/pwp-2014-0011",
+    "Der flächendeckende Mindestlohn",
+    2014
+   ],
+   [
+    "W1991819270",
+    "https://doi.org/10.1016/s0049-089x(03)00045-0",
+    "Pay reference standards and pay satisfaction: what do workers evaluate their pay against?",
+    2003
+   ],
+   [
+    "W1893711112",
+    "https://doi.org/10.1016/j.labeco.2015.09.002",
+    "Identifying the employment effect of invoking and changing the minimum wage: A spatial analysis of the UK.",
+    2015
+   ],
+   [
+    "W1562734764",
+    null,
+    "Gesetzlicher Mindestlohn: Kein verteilungspolitisches Allheilmittel",
+    2013
+   ],
+   [
+    "W2485812747",
+    "https://doi.org/10.1111/labr.12117",
+    "Do minimum wages increase job satisfaction? Micro‐data evidence from the new German minimum wage",
+    2017
+   ],
+   [
+    "W3123301152",
+    "https://doi.org/10.1177/0019793915623519",
+    "Getting Handcuffs on an Octopus: Minimum Wages, Employment, and Turnover",
+    2016
+   ],
+   [
+    "W2782771969",
+    null,
+    "Mindestlohn noch längst nicht für alle: Zur Entlohnung anspruchsberechtigter Erwerbstätiger vor und nach der Mindestlohnreform aus der Perspektive Beschäftigter",
+    2017
+   ],
+   [
+    "W2025747520",
+    "https://doi.org/10.1080/00036840500427692",
+    "Effects of short- and long-term unemployment on health satisfaction: evidence from German data",
+    2006
+   ],
+   [
+    "W2020349750",
+    "https://doi.org/10.1016/j.jebo.2010.12.016",
+    "Reign in hell or serve in heaven? A cross-country journey into the relative vs absolute perceptions of wellbeing",
+    2011
+   ],
+   [
+    "W2603469490",
+    "https://doi.org/10.1016/j.jebo.2015.07.003",
+    "Wage comparisons in and out of the firm. Evidence from a matched employer–employee French database",
+    2015
+   ],
+   [
+    "W2767758180",
+    "https://doi.org/10.1177/0019793917741259",
+    "Do Minimum Wages Lead to Job Losses? Evidence from OECD Countries on Low-Skilled and Youth Employment",
+    2017
+   ],
+   [
+    "W2037063883",
+    "https://doi.org/10.1007/s10888-008-9076-1",
+    "How important is rank to individual perception of economic standing? A within-community analysis",
+    2008
+   ],
+   [
+    "W2518167863",
+    "https://doi.org/10.1016/j.jebo.2017.12.010",
+    "The anticipation and adaptation effects of intra- and interpersonal wage changes on job satisfaction",
+    2017
+   ],
+   [
+    "W2943391472",
+    "https://doi.org/10.1111/geer.12196",
+    "The Effects of Germany’s Statutory Minimum Wage on Employment and Welfare Dependency",
+    2019
+   ],
+   [
+    "W2145704046",
+    "https://doi.org/10.1177/0019793916653595",
+    "Who Benefits from a Minimum Wage Increase?",
+    2016
+   ],
+   [
+    "W2099122238",
+    "https://doi.org/10.2139/ssrn.289100",
+    "The Impact of Wage Increases on Job Satisfaction - Empirical Evidence and Theoretical Implications",
+    2001
+   ],
+   [
+    "W2683779112",
+    "https://doi.org/10.1007/s10273-017-2152-z",
+    "Positive Effekte des Mindestlohns auf Arbeitsplatzqualität und Arbeitszufriedenheit",
+    2017
+   ],
+   [
+    "W2136267776",
+    "https://doi.org/10.1287/mnsc.24.6.612",
+    "Pay Satisfaction: An Empirical Test of a Discrepancy Model",
+    1978
+   ],
+   [
+    "W58493775",
+    null,
+    "Mindestlohn in Deutschland: Wie viele sind betroffen?",
+    2013
+   ],
+   [
+    "W3122017862",
+    null,
+    "The Short-Term Distributional Effects of the German Minimum Wage Reform",
+    2017
+   ],
+   [
+    "W2562237782",
+    null,
+    "Side effects of the new German minimum wage on (un-)employment: First evidence from regional data",
+    2016
+   ],
+   [
+    "W2784760276",
+    "https://doi.org/10.2139/ssrn.3097364",
+    "The Short-Term Distributional Effects of the German Minimum Wage Reform",
+    2018
+   ],
+   [
+    "W2296701874",
+    "https://doi.org/10.1177/0019793915610557",
+    "When Good Measurement Goes Wrong: New Evidence That New York State’s Minimum Wage Reduced Employment",
+    2015
+   ],
+   [
+    "W2481829376",
+    "https://doi.org/10.1080/00036846.2016.1217311",
+    "Social comparisons of wage increases and job satisfaction",
+    2016
+   ],
+   [
+    "W2528717374",
+    "https://doi.org/10.1016/j.jebo.2017.03.028",
+    "The effect of economic cycles on job satisfaction in a two-sector economy",
+    2017
+   ],
+   [
+    "W2144110097",
+    "https://doi.org/10.1080/135048599353410",
+    "Overpayment and earnings satisfaction: an application of an ordered response Tobit Model",
+    1999
+   ],
+   [
+    "W2618421812",
+    "https://doi.org/10.2373/1864-810x.13-01-02",
+    "Mindestlohn, Einkommensverteilung und Armutsrisiko",
+    2013
+   ],
+   [
+    "W2947636146",
+    "https://doi.org/10.1628/fa-2019-0005",
+    "Economic Aspects of Subjective Attitudes towards the German Minimum-Wage Reform",
+    2019
+   ]
+  ]
+ }
+}

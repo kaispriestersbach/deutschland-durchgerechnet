@@ -1,0 +1,85 @@
+{
+ "doi": "10.18723/diw_wb:2018-27-3",
+ "abrufe": [
+  [
+   "https://api.crossref.org/works/10.18723/diw_wb:2018-27-3",
+   "404",
+   "ae8462e3af85ca7577aaa97ff22a194f9dfd7fada58cf4944b53d2fdfa7b1f92"
+  ],
+  [
+   "https://api.openalex.org/works/https://doi.org/10.18723/diw_wb:2018-27-3",
+   "200",
+   "e3209414960d9e2e833a959d7edcdba1c1fa4d17059f61429368507e53537660"
+  ],
+  [
+   "https://api.openalex.org/works?filter=cites:W2900521520&per_page=100&select=id,doi,title,publication_year",
+   "200",
+   "43789242c0642f24efed5ff9cf7bf55ccb0549e7a07a9cf9517679ec812abc59"
+  ],
+  [
+   "https://api.openalex.org/works?filter=cited_by:W2900521520&per_page=100&select=id,doi,title,publication_year",
+   "200",
+   "145a9d7a73ef94346b9f6782df18fa8a3de51b3f17b5f2749d2d63e9526bcc14"
+  ]
+ ],
+ "id": "W2900521520",
+ "zitiert_von": 11,
+ "referenzen": [],
+ "cites": {
+  "anzahl": 8,
+  "treffer": [
+   [
+    "W2918658499",
+    "https://doi.org/10.1111/geer.12191",
+    "The Causal Effects of the Minimum Wage Introduction in Germany – An Overview",
+    2019
+   ],
+   [
+    "W3093700902",
+    null,
+    "Fünf Jahre Mindestlohn - Erfahrungen und Perspektiven : Gemeinsame Stellungnahme von IMK und WSI anlässlich der schriftlichen Anhörung der Mindestlohnkommission 2020",
+    2020
+   ],
+   [
+    "W4400211248",
+    "https://doi.org/10.1515/jbnst-2023-0024",
+    "Effects of the German Minimum Wage on Wages and Household Income",
+    2024
+   ],
+   [
+    "W4380995453",
+    "https://doi.org/10.2478/wd-2023-0013",
+    "12 Euro Mindestlohn: Millionen Beschäftigte bekommen mehr Geld",
+    2023
+   ],
+   [
+    "W3034343302",
+    "https://doi.org/10.1007/s10273-020-2673-8",
+    "Effekte des Mindestlohns auf die Arbeitszeit",
+    2020
+   ],
+   [
+    "W2996293115",
+    "https://doi.org/10.1007/978-3-658-22712-8_9",
+    "Intersektionale Dynamiken der Prekarisierung: Geschlecht und soziale Lage",
+    2019
+   ],
+   [
+    "W3013096354",
+    "https://doi.org/10.3224/gwp.v69i1.02",
+    "Fünf Jahre Mindestlohn in Deutschland: Ein Zwischenfazit",
+    2020
+   ],
+   [
+    "W3116910044",
+    "https://doi.org/10.25932/publishup-42692",
+    "The Causal Effects of the Minimum Wage Introduction in Germany",
+    2019
+   ]
+  ]
+ },
+ "cited_by": {
+  "anzahl": 0,
+  "treffer": []
+ }
+}

@@ -12,6 +12,8 @@ Die [Entscheidung über den Pilotversuch](../forschung/p12/README.md) steht aus.
 
 **[Moderationsbogen für D1](moderation/README.md)** · Gemeinsame Strichlisten offline erfassen und als geprüfte Fragensummen übernehmen. Keine Einzelprofile.
 
+**[Zitationssuche zu den 14 Studienkarten](literatur/README.md)** · Zusätzliche Fundstellen, Überschneidungen mit der ersten Suche und separate Bögen für die unabhängige Sichtung.
+
 **[Nachrechnungen mit veröffentlichten Daten](pruefungen/README.md)** · Die Vergleichsgruppe für 2015, getrennte Lohnfenster 2022, zwölf Quartalsberichte zu Minijobs und die Vergleichbarkeit von Befragungen. Die zusätzlichen Belege dienen der rückblickenden Prüfung.
 
 | Arbeitsauftrag | Was sich prüfen lässt | Was noch fehlt |
