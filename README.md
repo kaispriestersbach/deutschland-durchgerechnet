@@ -6,7 +6,7 @@
 
 Mit »Deutschland durchgerechnet« wollen wir einen öffentlichen Szenariorechner entwickeln. Er soll zeigen, wie politische Maßnahmen in Deutschland Einkommen, verfügbare Zeit und Lebensqualität verändern und wie sicher sich das jeweils sagen lässt.
 
-[**Demo im Browser starten ↗**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/) · [**Konzept**](konzept/Konzept.md) · [**PDF (46 S.)**](konzept/Deutschland-durchgerechnet.pdf) · [**Mitforschen**](#mitforschen)
+[**Demo starten ↗**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/) · [**Forschungskonzept interaktiv lesen ↗**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/konzept/Deutschland-durchgerechnet.html) · [**PDF (46 S.)**](konzept/Deutschland-durchgerechnet.pdf) · [**Mitforschen**](#mitforschen)
 
 ## 35 Stunden Kita. Reicht das?
 
@@ -18,7 +18,7 @@ Die erste Kita öffnet schon um 7 Uhr. Das hilft der Mutter wenig, wenn sie erst
 
 Die Lücke lässt sich auf die Minute berechnen. Ob die Mutter mehr arbeitet, eine Verwandte seltener einspringt oder die Familie weniger Stress hat, müssen wir gesondert untersuchen.
 
-[Betreuungszeiten nachrechnen](konzept/Konzept.md#wann-hilft-ein-zusätzlicher-kitaplatz) · [Was bringt derselben Familie ein höherer Stundenlohn?](konzept/Konzept.md#was-kommt-vom-höheren-stundenlohn-an)
+[Kita-Öffnungszeiten selbst verändern](https://kaispriestersbach.github.io/deutschland-durchgerechnet/konzept/Deutschland-durchgerechnet.html#s6) · [Was bringt derselben Familie ein höherer Stundenlohn?](https://kaispriestersbach.github.io/deutschland-durchgerechnet/konzept/Deutschland-durchgerechnet.html#s5)
 
 ## Demo zur Bundestagswahl 2025
 
@@ -32,7 +32,7 @@ Der Pro-Kopf-Ausgleich ist ein eigenes Gedankenexperiment. Er stammt weder aus d
 
 ## Stand der Forschung
 
-**Arbeitsfassung 0.2 · Phase 0** — Das Konzept, die Rechenbeispiele und die historische Demo liegen vor. Die eigene bundesweite Simulation steht noch aus. Für eine kausale Prognose ist bislang keine der Hypothesen freigegeben.
+**Arbeitsfassung 0.2 · Phase 0** — Das [Konzept](konzept/Konzept.md), die Rechenbeispiele und die historische Demo liegen vor. Die eigene bundesweite Simulation steht noch aus. Für eine kausale Prognose ist bislang keine der Hypothesen freigegeben.
 
 | Etappe | Was wir prüfen wollen |
 | --- | --- |

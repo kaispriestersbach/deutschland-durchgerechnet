@@ -1,8 +1,11 @@
-# GitHub Pages zeigt die Demo. Die Forschungsunterlagen bleiben im Repository.
+# GitHub Pages zeigt die Demo und die interaktive HTML-Lesefassung.
 exclude:
   - README.md
   - assets/
   - forschung/
-  - konzept/
+  - konzept/werkzeuge/
+  - konzept/*.md
+  - konzept/*.pdf
+  - konzept/*.json
   - quellen/
   - output/

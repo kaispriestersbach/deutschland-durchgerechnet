@@ -26,7 +26,7 @@ for n,(title,body) in enumerate(pages,1):
     links+=f'<a href="#s{n}"><span>{n:02}</span>{title}</a>'
     if n in [5,6]:body+='<div class="experiment" id="e'+str(n)+'"></div>'
     content+=f'<section id="s{n}" class="p{n}"><header><b>Deutschland durchgerechnet</b><span>{label} / {n:02}</span></header><div class="body"><h1>{title}</h1>{body}</div><footer><span>Forschungskonzept · Arbeitsfassung 0.2</span><span>{n:02} / {len(pages)}</span></footer></section>\n'
-out='''<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Deutschland durchgerechnet · Konzept und Entwicklungsplan</title><style>'''+(here/'stil.css').read_text()+'''</style></head>
-<body><nav><details><summary>Kapitel auswählen</summary><div>'''+links+'''</div></details><button onclick="window.print()">Drucken</button></nav><main>'''+content+'''</main><script>'''+(here/'beispiele.js').read_text()+'''</script></body></html>'''
+out='''<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Deutschland durchgerechnet · Konzept und Entwicklungsplan</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23102e36'/%3E%3Cpath fill='%238bd9bd' d='M6 20h7v12H6zM17 7h7v25h-7z'/%3E%3Cpath fill='%23ffb16b' d='M28 13h6v19h-6z'/%3E%3C/svg%3E"><style>'''+(here/'stil.css').read_text()+'''</style></head>
+<body><nav><details><summary>Kapitel auswählen</summary><div><a href="../index.html">← Zur Wahldemo</a>'''+links+'''</div></details><button onclick="window.print()">Drucken</button></nav><main>'''+content+'''</main><script>'''+(here/'beispiele.js').read_text()+'''</script></body></html>'''
 Path('Deutschland-durchgerechnet.html').write_text(out)
 
