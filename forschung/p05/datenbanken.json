@@ -1,0 +1,2442 @@
+[
+  {
+    "id": "EL",
+    "datum": "2026-12-20",
+    "frage": "L",
+    "q": "(\"minimum wage\" OR Mindestlohn) AND (Germany OR Deutschland) AND (\"working hours\" OR \"monthly earnings\" OR \"work pressure\" OR satisfaction OR \"well-being\" OR Arbeitsdruck OR Arbeitszeit OR Monatsverdienst)",
+    "anzahl": 192,
+    "treffer": [
+      [
+        "The devil is in the details : heterogeneous effects of the German minimum wage on working hours and minijobs",
+        "https://api.econbiz.de/v1/record/10015563913",
+        "2026",
+        "10.1016/j.jpubeco.2025.105540"
+      ],
+      [
+        "Minimum wage effects on gender gaps in working hours and earnings in Germany",
+        "https://api.econbiz.de/v1/record/10014515787",
+        "2024 January",
+        ""
+      ],
+      [
+        "What does the German minimum wage do? : the impact of the introduction of the statutory minimum wage on the composition of low- and minimum-wage labour",
+        "https://api.econbiz.de/v1/record/10014514111",
+        "2023",
+        "10.1515/jbnst-2022-0070"
+      ],
+      [
+        "Gendered effects of the minimum wage",
+        "https://api.econbiz.de/v1/record/10015672850",
+        "July 2026",
+        ""
+      ],
+      [
+        "The devil is in the details : heterogeneous effects of the german minimum wage on working hours and minijobs",
+        "https://api.econbiz.de/v1/record/10014526966",
+        "April 2024",
+        ""
+      ],
+      [
+        "The minimum wage in Germany : institutional setting and a systematic review of key findings",
+        "https://api.econbiz.de/v1/record/10015332009",
+        "2025",
+        "10.1515/jbnst-2023-0038"
+      ],
+      [
+        "Revealing dynamics : the impact of minimum wage on inequality within Germany's regions",
+        "https://api.econbiz.de/v1/record/10015439254",
+        "[2025]",
+        "10.4119/unibi/3006023"
+      ],
+      [
+        "Effects of the German minimum wage on earnings and working time using establishment data",
+        "https://api.econbiz.de/v1/record/10015332019",
+        "2025",
+        "10.1515/jbnst-2024-0025"
+      ],
+      [
+        "Higher minimum wage, stagnant income? : the case of women's work hours in Japan",
+        "https://api.econbiz.de/v1/record/10015398600",
+        "[2025]",
+        ""
+      ],
+      [
+        "To redistribute or to predistribute? : the minimum wage versus income taxation when workers differ in both wages and working hours",
+        "https://api.econbiz.de/v1/record/10014414309",
+        "October 2023",
+        ""
+      ],
+      [
+        "To redistribute or to predistribute? : the minimum wage versus income taxation when workers differ in both wages and working hours",
+        "https://api.econbiz.de/v1/record/10014390442",
+        "[2023]",
+        ""
+      ],
+      [
+        "A 22 percent increase in the German minimum wage : nothing crazy!",
+        "https://api.econbiz.de/v1/record/10015163027",
+        "December 2024",
+        ""
+      ],
+      [
+        "Minimum Wage in Germany : Countering the Wage and Employment Gap between Migrants and Natives?",
+        "https://api.econbiz.de/v1/record/10014262202",
+        "2023",
+        "10.2139/ssrn.4342043"
+      ],
+      [
+        "Moonlighting and the minimum wage",
+        "https://api.econbiz.de/v1/record/10014390234",
+        "11 October 2023",
+        "10.48720/IAB.DP.2308"
+      ],
+      [
+        "Minimum wage in Germany : countering the wage and employment gap between migrants and natives?",
+        "https://api.econbiz.de/v1/record/10013479233",
+        "[2022]",
+        ""
+      ],
+      [
+        "Minimum Wage in Germany : Countering the Wage and Employment Gap between Migrants and Natives?",
+        "https://api.econbiz.de/v1/record/10014264705",
+        "2022",
+        "10.2139/ssrn.4310231"
+      ],
+      [
+        "Minimum wage in Germany : countering the wage and employment gap between migrants and natives?",
+        "https://api.econbiz.de/v1/record/10013471874",
+        "December 2022",
+        ""
+      ],
+      [
+        "Moonlighting and the minimum wage",
+        "https://api.econbiz.de/v1/record/10014433165",
+        "2023",
+        "10.48720/IAB.DP.2308"
+      ],
+      [
+        "Using Distribution Regression Difference-in-Differences to Evaluate the Effects of a Minimum Wage Introduction on the Distribution of Hourly Wages and Hours Worked",
+        "https://api.econbiz.de/v1/record/10014077016",
+        "2022",
+        "10.2139/ssrn.4219406"
+      ],
+      [
+        "Using distribution regression difference-in-differences to evaluate the effects of a minimum wage introduction on the distribution of hourly wages and hours worked",
+        "https://api.econbiz.de/v1/record/10013367531",
+        "September 2022",
+        ""
+      ],
+      [
+        "The Minimum Wage : An Effective Means to Regain the Electorate's Confidence?",
+        "https://api.econbiz.de/v1/record/10014081294",
+        "2022",
+        ""
+      ],
+      [
+        "Effekte des Mindestlohns auf die Arbeitszeit",
+        "https://api.econbiz.de/v1/record/10012270702",
+        "2020",
+        "10.1007/s10273-020-2673-8"
+      ],
+      [
+        "The causal effects of the minimum wage introduction in Germany : an overview",
+        "https://api.econbiz.de/v1/record/10011958955",
+        "December 2018",
+        ""
+      ],
+      [
+        "Minimum wages and work pressure",
+        "https://api.econbiz.de/v1/record/10015616357",
+        "February 2026",
+        ""
+      ],
+      [
+        "Minimum wages and work pressure",
+        "https://api.econbiz.de/v1/record/10015596626",
+        "Februar 2026",
+        ""
+      ],
+      [
+        "The causal effects of the minimum wage introduction in Germany : an overview",
+        "https://api.econbiz.de/v1/record/10011961942",
+        "2018",
+        ""
+      ],
+      [
+        "The effects of the new statutory minimum wage in Germany : a first assessment of the evidence",
+        "https://api.econbiz.de/v1/record/10012148996",
+        "2019",
+        "10.1186/s12651-019-0258-z"
+      ],
+      [
+        "The impact of minimum wages on well-being : evidence from a quasi-experiment in Germany",
+        "https://api.econbiz.de/v1/record/10011844512",
+        "2018",
+        ""
+      ],
+      [
+        "The Devil Is in the Details: Heterogeneous Effects of the German Minimum Wage on Working Hours and Minijobs",
+        "https://api.econbiz.de/v1/record/10014567562",
+        "2024",
+        ""
+      ],
+      [
+        "Does the German minimum wage help low income households? : evidence from observed outcomes and the simulation of potential effects",
+        "https://api.econbiz.de/v1/record/10012014238",
+        "2019",
+        ""
+      ],
+      [
+        "The Short-Term Distributional Effects of the German Minimum Wage Reform",
+        "https://api.econbiz.de/v1/record/10012929750",
+        "2018",
+        "10.2139/ssrn.3105410"
+      ],
+      [
+        "The Short-Term Distributional Effects of the German Minimum Wage Reform",
+        "https://api.econbiz.de/v1/record/10012930952",
+        "2018",
+        "10.2139/ssrn.3097364"
+      ],
+      [
+        "Revealing dynamics: The impact of minimum wage on inequality within Germany's regions",
+        "https://api.econbiz.de/v1/record/10015444414",
+        "2025",
+        "10.4119/unibi/3006023"
+      ],
+      [
+        "The minimum wage in Germany: Institutional setting and a systematic review of key findings",
+        "https://api.econbiz.de/v1/record/10015550055",
+        "2025",
+        "10.1515/jbnst-2023-0038"
+      ],
+      [
+        "The impact of the German minimum wage on individual wages and monthly earnings",
+        "https://api.econbiz.de/v1/record/10012167612",
+        "2020",
+        "10.1515/jbnst-2018-0077"
+      ],
+      [
+        "Do minimum wages increase job satisfaction? : micro data evidence from the new German minimum wage",
+        "https://api.econbiz.de/v1/record/10011471357",
+        "10 May 2016",
+        ""
+      ],
+      [
+        "The short-term distributional effects of the German minimum wage reform",
+        "https://api.econbiz.de/v1/record/10011782012",
+        "2017",
+        ""
+      ],
+      [
+        "The short-term distributional effects of the german minimum wage reform",
+        "https://api.econbiz.de/v1/record/10011785655",
+        "December 2017",
+        ""
+      ],
+      [
+        "Mindestlohn und Flüchtlingsintegration aus betrieblicher Perspektive",
+        "https://api.econbiz.de/v1/record/10011972570",
+        "[2018?]",
+        ""
+      ],
+      [
+        "Employment effect of minimum wage increase",
+        "https://api.econbiz.de/v1/record/10012107519",
+        "June 4, 2018",
+        "10.22740/kdi.focus.e.2018.90"
+      ],
+      [
+        "Effects of the German minimum wage on earnings and working time using establishment data",
+        "https://api.econbiz.de/v1/record/10015550079",
+        "2025",
+        "10.1515/jbnst-2024-0025"
+      ],
+      [
+        "The introduction of a minimum wage in Germany and the effects on physical activity participation",
+        "https://api.econbiz.de/v1/record/10015371272",
+        "2024",
+        "10.1007/s10754-024-09375-2"
+      ],
+      [
+        "A 22 Percent Increase in the German Minimum Wage: Nothing Crazy!",
+        "https://api.econbiz.de/v1/record/10015210949",
+        "2024",
+        ""
+      ],
+      [
+        "Minimum wages, spousal tax exemption, and the labor supply of married women in Japan",
+        "https://api.econbiz.de/v1/record/10014530654",
+        "[2024]",
+        ""
+      ],
+      [
+        "Building the minimum wage : the distributional impact of Germany's first sectoral minimum wage on wages and hours across different wage bargaining regimes",
+        "https://api.econbiz.de/v1/record/10010357942",
+        "2014",
+        ""
+      ],
+      [
+        "The impact of minimum wages on well-being: Evidence from a quasi-experiment in Germany",
+        "https://api.econbiz.de/v1/record/10011852751",
+        "2018",
+        ""
+      ],
+      [
+        "Employment effects of the new German minimum wage: Evidence from establishment-level micro data",
+        "https://api.econbiz.de/v1/record/10011531732",
+        "2016",
+        ""
+      ],
+      [
+        "Do minimum wages increase job satisfaction? Micro data evidence from the new German minimum wage",
+        "https://api.econbiz.de/v1/record/10011531737",
+        "2016",
+        ""
+      ],
+      [
+        "Do minimum wages increase job satisfaction? : micro-data evidence from the new German minimum wage",
+        "https://api.econbiz.de/v1/record/10011795860",
+        "December 2017",
+        "10.1111/labr.12117"
+      ],
+      [
+        "Mit administrierten Löhnen Armut bekämpfen? : warum die Debatte um den Mindestlohn in Deutschland verfehlt ist",
+        "https://api.econbiz.de/v1/record/10011721301",
+        "2014",
+        ""
+      ],
+      [
+        "The Impact of the German Minimum Wage on Individual Wages and Monthly Earnings",
+        "https://api.econbiz.de/v1/record/10012193575",
+        "2020",
+        "10.1515/jbnst-2018-0077"
+      ],
+      [
+        "Minimum wage in Germany: Countering the wage and employment gap between migrants and natives?",
+        "https://api.econbiz.de/v1/record/10013546660",
+        "2022",
+        ""
+      ],
+      [
+        "Minimum Wage in Germany: Countering the Wage and Employment Gap between Migrants and Natives?",
+        "https://api.econbiz.de/v1/record/10014296567",
+        "2022",
+        ""
+      ],
+      [
+        "Auswirkungen des gesetzlichen Mindestlohns auf Löhne und Arbeitszeiten : Studie im Auftrag der Mindestlohnkommission : Projektvergabe durch die Bundesanstalt für Arbeitsschutz und Arbeitsmedizin (BAuA) : Endbericht",
+        "https://api.econbiz.de/v1/record/10013352597",
+        "31. Januar 2022",
+        ""
+      ],
+      [
+        "Mit administrierten Löhnen Armut bekämpfen? - Warum die Debatte um den Mindestlohn in Deutschland verfehlt ist",
+        "https://api.econbiz.de/v1/record/10013437151",
+        "2014",
+        ""
+      ],
+      [
+        "Nichteinhaltung des Mindestlohns in Deutschland",
+        "https://api.econbiz.de/v1/record/10012304240",
+        "26. Oktober 2020",
+        ""
+      ],
+      [
+        "Mindestlohn : nach wie vor erhalten ihn viele anspruchsberechtigte Beschäftigte nicht",
+        "https://api.econbiz.de/v1/record/10012029021",
+        "2019",
+        "10.18723/diw_wb:2019-28-1"
+      ],
+      [
+        "Mindestlohn: Nach wie vor erhalten ihn viele anspruchsberechtigte Beschäftigte nicht",
+        "https://api.econbiz.de/v1/record/10012051503",
+        "2019",
+        "10.18723/diw_wb:2019-28-1"
+      ],
+      [
+        "Auswirkungen des gesetzlichen Mindestlohns auf Betriebe und Unternehmen",
+        "https://api.econbiz.de/v1/record/10013270822",
+        "1. Juli 2022",
+        "10.48720/IAB.FB.2209"
+      ],
+      [
+        "Auswirkungen des gesetzlichen Mindestlohns auf Betriebe und Unternehmen",
+        "https://api.econbiz.de/v1/record/10013420911",
+        "2022",
+        "10.48720/IAB.FB.2209"
+      ],
+      [
+        "The short- and medium-term distributional effects of the German minimum wage reform",
+        "https://api.econbiz.de/v1/record/10015173506",
+        "2022",
+        "10.1007/s00181-022-02288-4"
+      ],
+      [
+        "Mindestlohn : Stundenlöhne steigen, aber Monatsentgelte stagnieren",
+        "https://api.econbiz.de/v1/record/10011869444",
+        "2018",
+        "10.18723/diw_wb:2018-27-3"
+      ],
+      [
+        "Mindestlohn: Stundenlöhne steigen, aber Monatsentgelte stagnieren",
+        "https://api.econbiz.de/v1/record/10011874921",
+        "2018",
+        "10.18723/diw_wb:2018-27-3"
+      ],
+      [
+        "Using Distribution Regression Difference-in-Differences to Evaluate the Effects of a Minimum Wage Introduction on the Distribution of Hourly Wages and Hours Worked",
+        "https://api.econbiz.de/v1/record/10013426383",
+        "2022",
+        ""
+      ],
+      [
+        "Nichteinhaltung des Mindestlohns in Deutschland: Stellungnahme des IAB zur öffentlichen Anhörung des Ausschusses für Arbeit, Gesundheit und Soziales im Landtag Nordrhein-Westfalen am 9.9.2020",
+        "https://api.econbiz.de/v1/record/10012518519",
+        "2020",
+        ""
+      ],
+      [
+        "Auswirkungen des gesetzlichen Mindestlohns auf Löhne und Arbeitszeiten : Studie im Auftrag der Mindestlohnkommission : Projektvergabe durch die Bundesanstalt für Arbeitsschutz und Arbeitsmedizin (BAuA), Vergabe-Nr. 536043, Endbericht",
+        "https://api.econbiz.de/v1/record/10012258852",
+        "11. Februar 2020",
+        ""
+      ],
+      [
+        "Strategische Kommunikation von Gewerkschaften : die Kampagnen Samstags gehört Vati mir, 35-Stunden-Woche und Mindestlohn",
+        "https://api.econbiz.de/v1/record/10011724117",
+        "[2018]",
+        "10.1007/978-3-658-19583-0"
+      ],
+      [
+        "Beschäftigungswirkungen von Lohnsubventionen und Mindestlöhnen : zur Reform des Niedriglohnsektors in Deutschland (Employment effects of wage subsidies and minimum wages : the reform of the low-wage labor market in Germany)",
+        "https://api.econbiz.de/v1/record/10009144377",
+        "2013-12-30",
+        ""
+      ],
+      [
+        "Beschäftigungswirkungen von Lohnsubventionen und Mindestlöhnen : zur Reform des Niedriglohnsektors in Deutschland (Employment effects of wage subsidies and minimum wages : the reform of the low-wage labor market in Germany)",
+        "https://api.econbiz.de/v1/record/10010732117",
+        "2013-12-30",
+        ""
+      ],
+      [
+        "The effects of the new statutory minimum wage in Germany: a first assessment of the evidence",
+        "https://api.econbiz.de/v1/record/10012208428",
+        "2019",
+        "10.1186/s12651-019-0258-z"
+      ],
+      [
+        "Mindestlöhne und Lohnsubventionen: Interaktionseffekte in den USA und in Deutschland",
+        "https://api.econbiz.de/v1/record/10011252709",
+        "2015",
+        ""
+      ],
+      [
+        "Do minimum wages improve self-rated health? : evidence from a natural experiment",
+        "https://api.econbiz.de/v1/record/10011987923",
+        "[2019]",
+        ""
+      ],
+      [
+        "Do minimum wages improve self-rated health? : evidence from a natural experiment",
+        "https://api.econbiz.de/v1/record/10012052239",
+        "7 August 2019",
+        ""
+      ],
+      [
+        "The causal effects of the minimum wage introduction in Germany: An overview",
+        "https://api.econbiz.de/v1/record/10011962202",
+        "2018",
+        ""
+      ],
+      [
+        "The Causal Effects of the Minimum Wage Introduction in Germany: An Overview",
+        "https://api.econbiz.de/v1/record/10011984603",
+        "2018",
+        ""
+      ],
+      [
+        "Mindestlohneffekte des Entsendegesetzes? : eine Mikrodatenanalyse für die deutsche Bauwirtschaft (Minimum wage effects of the worker posting law? : a micro data analysis for the German construction sector)",
+        "https://api.econbiz.de/v1/record/10005537076",
+        "2008-09-04",
+        ""
+      ],
+      [
+        "Mindestlohneffekte des Entsendegesetzes? : eine Mikrodatenanalyse für die deutsche Bauwirtschaft (Minimum wage effects of the worker posting law? : a micro data analysis for the German construction sector)",
+        "https://api.econbiz.de/v1/record/10010963775",
+        "2008-09-04",
+        ""
+      ],
+      [
+        "Frankreich: ein Vorbild für Deutschland? ; ein Vergleich wirtschaftspolitischer Strategien mit und ohne Mindestlohn",
+        "https://api.econbiz.de/v1/record/10003775398",
+        "Sept. 2008",
+        ""
+      ],
+      [
+        "Mindestlohneffekte des Entsendegesetzes? : eine Mikrodatenanalyse für die deutsche Bauwirtschaft (Minimum wage effects of the worker posting law? : a micro data analysis for the German construction sector)",
+        "https://api.econbiz.de/v1/record/10010592372",
+        "2007-11-24",
+        ""
+      ],
+      [
+        "Mindestlohneffekte des Entsendegesetzes? : eine Mikrodatenanalyse für die deutsche Bauwirtschaft (Minimum wage effects of the worker posting law? : a micro data analysis for the German construction sector)",
+        "https://api.econbiz.de/v1/record/10005132555",
+        "2007-11-24",
+        ""
+      ],
+      [
+        "Effekte des gesetzlichen Mindestlohns auf die Arbeitszeit von Minijobbern",
+        "https://api.econbiz.de/v1/record/10011647399",
+        "2016",
+        ""
+      ],
+      [
+        "Auswirkungen des gesetzlichen Mindestlohns auf Beschäftigung, Arbeitszeit und Arbeitslosigkeit : Studie im Auftrag der Mindestlohnkommission",
+        "https://api.econbiz.de/v1/record/10011869041",
+        "Juni 2018",
+        ""
+      ],
+      [
+        "Does the German minimum wage help low income households? Evidence from observed outcomes and the simulation of potential effects",
+        "https://api.econbiz.de/v1/record/10012015069",
+        "2019",
+        ""
+      ],
+      [
+        "Folgen des Mindestlohns für ausländische und deutsche Beschäftigte",
+        "https://api.econbiz.de/v1/record/10015592207",
+        "2025",
+        "10.2478/wd-2025-0229"
+      ],
+      [
+        "Auswirkungen des Mindestlohns in Landwirtschaft und Gartenbau: Erfahrungen aus dem ersten Jahr und Ausblick",
+        "https://api.econbiz.de/v1/record/10011460704",
+        "2016",
+        "10.3220/WP1456999876000"
+      ],
+      [
+        "Auswirkungen des Mindestlohns in Landwirtschaft und Gartenbau : Erfahrungen aus dem ersten Jahr und Ausblick",
+        "https://api.econbiz.de/v1/record/10011453883",
+        "März 2016",
+        "10.3220/WP1456999876000"
+      ],
+      [
+        "Minimum Wages and Work Pressure",
+        "https://api.econbiz.de/v1/record/10016089041",
+        "2026",
+        ""
+      ],
+      [
+        "The short-term distributional effects of the German minimum wage reform",
+        "https://api.econbiz.de/v1/record/10011784005",
+        "2017",
+        ""
+      ],
+      [
+        "The Short-Term Distributional Effects of the German Minimum Wage Reform",
+        "https://api.econbiz.de/v1/record/10011816518",
+        "2017",
+        ""
+      ],
+      [
+        "Positive Effekte des Mindestlohns auf Arbeitsplatzqualität und Arbeitszufriedenheit",
+        "https://api.econbiz.de/v1/record/10011661643",
+        "Juni 2017",
+        "10.1007/s10273-017-2152-z"
+      ],
+      [
+        "Employment Effect of Minimum Wage Increase",
+        "https://api.econbiz.de/v1/record/10012034899",
+        "2018",
+        "10.22740/kdi.focus.e.2018.90"
+      ],
+      [
+        "La loi sur le salaire minimum en Allemagne : un bilan globalement positif, des enjeux d'application majeurs",
+        "https://api.econbiz.de/v1/record/10012618526",
+        "2020",
+        ""
+      ],
+      [
+        "Beschäftigungswirkungen von Lohnsubventionen und Mindestlöhnen - Zur Reform des Niedriglohnsektors in Deutschland",
+        "https://api.econbiz.de/v1/record/10009019618",
+        "2011",
+        ""
+      ],
+      [
+        "The effects of minimum wages in the German construction sector : reconsidering the evidence",
+        "https://api.econbiz.de/v1/record/10009671238",
+        "2012",
+        ""
+      ],
+      [
+        "Entwicklung der Zahl der Aufstocker nach Einführung des Mindestlohns im Jahr 2015",
+        "https://api.econbiz.de/v1/record/10011646844",
+        "2016",
+        ""
+      ],
+      [
+        "Employment effects of the new German minimum wage: Evidence from establishment-level micro data",
+        "https://api.econbiz.de/v1/record/10011528053",
+        "2016",
+        ""
+      ],
+      [
+        "Klimakollaps, Wohnungsnot, kriselnde EU - Alternativen der Wirtschaftspolitik",
+        "https://api.econbiz.de/v1/record/10012000332",
+        "2019",
+        ""
+      ],
+      [
+        "Auswirkungen des gesetzlichen Mindestlohns auf Betriebe und Unternehmen",
+        "https://api.econbiz.de/v1/record/10011882600",
+        "6. August 2018",
+        ""
+      ],
+      [
+        "Auswirkungen des gesetzlichen Mindestlohns auf Betriebe und Unternehmen",
+        "https://api.econbiz.de/v1/record/10011902225",
+        "2018",
+        ""
+      ],
+      [
+        "The incidence of taxation and regulation in the labor market",
+        "https://api.econbiz.de/v1/record/10009551970",
+        "2012",
+        ""
+      ],
+      [
+        "Wishing to work more? : preferences, constraints, and hours worked",
+        "https://api.econbiz.de/v1/record/10015458453",
+        "[2025]",
+        ""
+      ],
+      [
+        "Inequality in Germany : decrease in gap for gross hourly wages since 2014, but monthly and annual wages remain on plateau",
+        "https://api.econbiz.de/v1/record/10011798071",
+        "February 28, 2018",
+        ""
+      ],
+      [
+        "Schritte aus der Krise : Arbeitszeitverkürzung, Mindestlohn, Grundeinkommen - drei Projekte, die zusammengehören ; Reader der Attac AG ArbeitFairTeilen",
+        "https://api.econbiz.de/v1/record/10003885582",
+        "2009",
+        ""
+      ],
+      [
+        "Analyzing economic policies that affect supply and demand : a structural model of productivity, labor supply and rationing ; conference paper",
+        "https://api.econbiz.de/v1/record/10010486670",
+        "2014",
+        ""
+      ],
+      [
+        "Minimum Wage Incidence: The Case for Germany",
+        "https://api.econbiz.de/v1/record/10005765743",
+        "2008",
+        ""
+      ],
+      [
+        "Arbeit, Glück und Nachhaltigkeit : warum kürzere Arbeitszeiten Wohlbefinden, Gesundheit, Klimaschutz und Ressourcengerechtigkeit fördern",
+        "https://api.econbiz.de/v1/record/10009538080",
+        "2012",
+        ""
+      ],
+      [
+        "Interaktionseffekte zwischen Mindestlöhnen und Lohnsubventionen. Eine Analyse zur Beschäftigung in den USA und in Deutschland",
+        "https://api.econbiz.de/v1/record/10011266259",
+        "2015",
+        ""
+      ],
+      [
+        "Bilanz nach fünf Jahren: Was hat der gesetzliche Mindestlohn gebracht?",
+        "https://api.econbiz.de/v1/record/10012206847",
+        "2020",
+        ""
+      ],
+      [
+        "Die Grenzbelastung der Lohneinkommen im zeitlichen Vergleich : Berechnungen für verschiedene Einkommensgruppen",
+        "https://api.econbiz.de/v1/record/10012013957",
+        "07.06.2019",
+        ""
+      ],
+      [
+        "Die Grenzbelastung der Lohneinkommen im zeitlichen Vergleich: Berechnungen für verschiedene Einkommensgruppen",
+        "https://api.econbiz.de/v1/record/10012016017",
+        "2019",
+        ""
+      ],
+      [
+        "Personnel policy and employment : essays in empirical labor economics",
+        "https://api.econbiz.de/v1/record/10011443050",
+        "[2015]",
+        ""
+      ],
+      [
+        "Das neue Mindestlohngesetz : Grundlagen und Auswirkungen",
+        "https://api.econbiz.de/v1/record/10014008352",
+        "2015",
+        ""
+      ],
+      [
+        "Das Mindestlohngesetz : [eine systematische Darstellung]",
+        "https://api.econbiz.de/v1/record/10010405728",
+        "2014",
+        ""
+      ],
+      [
+        "Der flächendeckende Mindestlohn in Ost- und Westdeutschland: Erwartungen und Wirklichkeit",
+        "https://api.econbiz.de/v1/record/10011733490",
+        "2016",
+        ""
+      ],
+      [
+        "Minimum Wage Incidence: The Case for Germany",
+        "https://api.econbiz.de/v1/record/10010828335",
+        "2009",
+        ""
+      ],
+      [
+        "Mindestlohnerhöhungen zum 1. Januar 2026 und 2027: Rund jeder zehnte Job ist von der stufenweisen Anpassung des Mindestlohns betroffen",
+        "https://api.econbiz.de/v1/record/10015449242",
+        "2025",
+        "10.48720/IAB.KB.2515"
+      ],
+      [
+        "Die arbeitsmarkt- und sozialpolitische Programmatik von Bündnis 90/Die Grünen : eine ökonomische Einordnung",
+        "https://api.econbiz.de/v1/record/10012433068",
+        "17.02.2021",
+        ""
+      ],
+      [
+        "Der flächendeckende Mindestlohn",
+        "https://api.econbiz.de/v1/record/10010983197",
+        "2014",
+        ""
+      ],
+      [
+        "Inequality in Germany: Decrease in gap for gross hourly wages since 2014, but monthly and annual wages remain on plateau",
+        "https://api.econbiz.de/v1/record/10011801165",
+        "2018",
+        ""
+      ],
+      [
+        "4. Wissenschaftsworkshop zu den Auswirkungen des gesetzlichen Mindestlohns",
+        "https://api.econbiz.de/v1/record/10014283358",
+        "2023-10-19 - 2023-10-20",
+        ""
+      ],
+      [
+        "Evidence-based policy making in labor economics : the IZA world of labor guide 2015",
+        "https://api.econbiz.de/v1/record/10011294319",
+        "2015",
+        ""
+      ],
+      [
+        "Tarifpolitischer Jahresbericht 2005 : gemischte Bilanz - Reallohnverluste überwiegen",
+        "https://api.econbiz.de/v1/record/10003281930",
+        "2006",
+        ""
+      ],
+      [
+        "Auswirkungen des gesetzlichen Mindestlohns auf Löhne und Arbeitszeiten",
+        "https://api.econbiz.de/v1/record/10013363621",
+        "2022",
+        ""
+      ],
+      [
+        "Reformvorschläge der Parteien zur Bundestagswahl 2021 - finanzielle Auswirkungen : eine Berechnung für die Süddeutschen Zeitung mithilfe des Evaluationsmodells für integrierte Steuer- und Transferpolitik-Analysen (ZEWEviSTA) : aktualisiert am 19. Juli, 5. und 27. August 2021",
+        "https://api.econbiz.de/v1/record/10013488799",
+        "[2021]",
+        ""
+      ],
+      [
+        "\"Grauer Pflegemarkt\" und professioneller Pflegearbeitsmarkt in Bayern : Entwicklung der Zahl der Pflegebedürftigen und des Pflegearbeitsmarktes bis zum Jahr 2020 ; gemeinsame Anhörung der Ausschüsse für Soziales, Familie und Arbeit und für Umwelt und Gesundheit des Bayrerischen Landtags am 30. Juni 2011",
+        "https://api.econbiz.de/v1/record/10010228694",
+        "2011",
+        ""
+      ],
+      [
+        "Strategien entwickeln, Potenziale nutzen : Fachkräftebedarf: Angebot an Arbeitskräften wird knapper ; öffentliche Anhörung von Sachverständigen vor dem Ausschuss für Arbeit und Soziales des Deutschen Bundestags am 21. Februar 2011",
+        "https://api.econbiz.de/v1/record/10010228700",
+        "2011",
+        ""
+      ],
+      [
+        "Haben wir das wirklich verdient? : Billiglohnland, Arbeitszeitverlängerung und großkoalitionäre Zumutungen",
+        "https://api.econbiz.de/v1/record/10003292605",
+        "2005",
+        ""
+      ],
+      [
+        "Low-wage work in the wealthy world",
+        "https://api.econbiz.de/v1/record/10003838733",
+        "c 2010",
+        ""
+      ],
+      [
+        "Mindestlohneffekte des Entsendegesetzes? Eine Mikrodatenanalyse für die deutsche Bauwirtschaft",
+        "https://api.econbiz.de/v1/record/10011650673",
+        "2008",
+        ""
+      ],
+      [
+        "Do minimum wages improve self-rated health? Evidence from a natural experiment",
+        "https://api.econbiz.de/v1/record/10014497567",
+        "2021",
+        "10.1007/s00181-021-02114-3"
+      ],
+      [
+        "Auswirkungen des gesetzlichen Mindestlohns auf Löhne und Arbeitszeiten: Studie im Auftrag der Mindestlohnkommission",
+        "https://api.econbiz.de/v1/record/10012261567",
+        "2020",
+        ""
+      ],
+      [
+        "Operationalizing seasonal work in Germany",
+        "https://api.econbiz.de/v1/record/10011912145",
+        "September 2018",
+        ""
+      ],
+      [
+        "Operationalizing seasonal work in Germany",
+        "https://api.econbiz.de/v1/record/10012109725",
+        "2018",
+        ""
+      ],
+      [
+        "Top issues in German labour law : Deutsch/Englisch",
+        "https://api.econbiz.de/v1/record/10011431844",
+        "2016",
+        ""
+      ],
+      [
+        "Konferenz zur \"Evaluation des Mindestlohns\" / Conference on „Evaluation of Minimum Wages“",
+        "https://api.econbiz.de/v1/record/10011798068",
+        "2018-07-04 - 2018-07-05",
+        ""
+      ],
+      [
+        "Evidence-based Policy Making in Labor Economics : The IZA World of Labor Guide 2016",
+        "https://api.econbiz.de/v1/record/10013041697",
+        "2016",
+        ""
+      ],
+      [
+        "Do minimum wages improve self-rated health? Evidence from a natural experiment",
+        "https://api.econbiz.de/v1/record/10012111685",
+        "2019",
+        ""
+      ],
+      [
+        "Positive Effekte des Mindestlohns auf Arbeitsplatzqualität und Arbeitszufriedenheit",
+        "https://api.econbiz.de/v1/record/10011773957",
+        "2017",
+        "10.1007/s10273-017-2152-z"
+      ],
+      [
+        "Grauer Pflegemarkt und professioneller Pflegearbeitsmarkt in Bayern: Entwicklung der Zahl der Pflegebedürftigen und des Pflegearbeitsmarktes bis zum Jahr 2020",
+        "https://api.econbiz.de/v1/record/10010328306",
+        "2011",
+        ""
+      ],
+      [
+        "Stabilizing the Macroeconomy with Labor Market Policies",
+        "https://api.econbiz.de/v1/record/10014079221",
+        "2022",
+        "10.2139/ssrn.4182072"
+      ],
+      [
+        "Mindestlöhne, Lohnsubventionen und Einkommenssicherung im Wohlfahrtsstaat: Verteilungswirkungen von Reformalternativen für Deutschland",
+        "https://api.econbiz.de/v1/record/10008804635",
+        "2010",
+        ""
+      ],
+      [
+        "Arbeit, Glück und Nachhaltigkeit: Warum kürzere Arbeitszeiten Wohlbefinden, Gesundheit, Klimaschutz und Ressourcengerechtigkeit fördern",
+        "https://api.econbiz.de/v1/record/10010309121",
+        "2012",
+        ""
+      ],
+      [
+        "Mindestlohnerhöhungen zum 1. Januar 2026 und 2027 : rund jeder zehnte Job ist von der stufenweisen Anpassung des Mindestlohns betroffen",
+        "https://api.econbiz.de/v1/record/10015442132",
+        "[2025]",
+        "10.48720/IAB.KB.2515"
+      ],
+      [
+        "The Effects of Minimum Wages in the German Construction Sector - Reconsidering the Evidence",
+        "https://api.econbiz.de/v1/record/10010982141",
+        "2012",
+        ""
+      ],
+      [
+        "The Effects of Minimum Wages in the German Construction Sector - Reconsidering the Evidence",
+        "https://api.econbiz.de/v1/record/10010310129",
+        "2012",
+        ""
+      ],
+      [
+        "Do minimum wages improve self-rated health? Evidence from a natural experiment",
+        "https://api.econbiz.de/v1/record/10011990079",
+        "2019",
+        ""
+      ],
+      [
+        "Die arbeitsmarkt- und sozialpolitische Programmatik von Bündnis 90/Die Grünen: Eine ökonomische Einordnung",
+        "https://api.econbiz.de/v1/record/10012437519",
+        "2021",
+        ""
+      ],
+      [
+        "Inquiry into the future monetary policy framework : report of the Finance and Expenditure Committee ; Forty-eighth Parliament (Charles Chauvel MP, Chairperson)",
+        "https://api.econbiz.de/v1/record/10003784077",
+        "2008",
+        ""
+      ],
+      [
+        "Prosperity and the welfare state : the effect of benefit generosity and wage coordination on absolute poverty and prosperity in cross-national perspective",
+        "https://api.econbiz.de/v1/record/10010259922",
+        "Nov. 2005",
+        ""
+      ],
+      [
+        "Die Mittelschicht in Deutschland unter Druck",
+        "https://api.econbiz.de/v1/record/10015048526",
+        "2015",
+        "10.17185/duepublico/45724"
+      ],
+      [
+        "Personalwirtschaft : Lehr- und Übungsbuch für Human Resource Management",
+        "https://api.econbiz.de/v1/record/10011405930",
+        "Januar 2016",
+        ""
+      ],
+      [
+        "Minimum Wages and their Alternatives: A Critical Assessment",
+        "https://api.econbiz.de/v1/record/10005094296",
+        "2008",
+        ""
+      ],
+      [
+        "Workshop der Mindestlohnkommission \"Auswirkungen des gesetzlichen Mindestlohns\"",
+        "https://api.econbiz.de/v1/record/10011635202",
+        "2017-09-12 - 2017-09-13",
+        ""
+      ],
+      [
+        "Key aspects of German employment and labour law",
+        "https://api.econbiz.de/v1/record/10003806590",
+        "2010",
+        ""
+      ],
+      [
+        "Zur Berechnung Von Bruttostundenlöhnen – Verdienst(Struktur)Erhebung Und Sozio-Oekonomisches Panel Im Vergleich (The Calculation of Hourly Wages – The (Structure of) Earnings Survey and the German Socio-Economic Panel in Comparison)",
+        "https://api.econbiz.de/v1/record/10012929105",
+        "2018",
+        "10.2139/ssrn.3110780"
+      ],
+      [
+        "Kapital Macht Politik : die Zerstörung der Demokratie",
+        "https://api.econbiz.de/v1/record/10010381619",
+        "2014",
+        ""
+      ],
+      [
+        "Moderne Arbeitsmarktverfassung : wie viel Regulierung verträgt der deutsche Arbeitsmarkt?",
+        "https://api.econbiz.de/v1/record/10010457691",
+        "2014",
+        ""
+      ],
+      [
+        "Zur Berechnung von Bruttostundenlöhnen - Verdienst(struktur)erhebung und Sozio-oekonomisches Panel im Vergleich",
+        "https://api.econbiz.de/v1/record/10011663309",
+        "2017",
+        ""
+      ],
+      [
+        "Zur Berechnung von Bruttostundenlöhnen - Verdienst(struktur)erhebung und Sozio-oekonomisches Panel im Vergleich",
+        "https://api.econbiz.de/v1/record/10011665810",
+        "2017",
+        ""
+      ],
+      [
+        "Beschäftigungsförderung und Einkommenssicherung im Niedriglohnbereich: Wege und Irrwege",
+        "https://api.econbiz.de/v1/record/10005069005",
+        "2007",
+        ""
+      ],
+      [
+        "Arbeitslosigkeit, Sozialversicherungskrise, Staatsverschuldung : ein Gesamtkonzept",
+        "https://api.econbiz.de/v1/record/10008933061",
+        "2011",
+        ""
+      ],
+      [
+        "Zukunft der Zeitarbeit : 6. ZAAR-Kongress ; München, 8. Mai 2009",
+        "https://api.econbiz.de/v1/record/10003906010",
+        "2009",
+        ""
+      ],
+      [
+        "Freiheit, Wissen, Macht und Geld : eine Systemanalyse der modernen Gesellschaft mit Ziel soziale ökologische Marktwirtschaft",
+        "https://api.econbiz.de/v1/record/10003652595",
+        "2008",
+        ""
+      ],
+      [
+        "Does Wealth Influence Women’s Labor Participation Decision? : Evidence from Egypt",
+        "https://api.econbiz.de/v1/record/10013126282",
+        "2011",
+        "10.2139/ssrn.1819389"
+      ],
+      [
+        "Arbeitsrecht : Ratgeber für Beruf, Praxis und Studium",
+        "https://api.econbiz.de/v1/record/10003634878",
+        "2008",
+        ""
+      ],
+      [
+        "Analyzing economic policies that affect supply and demand: a structural model of productivity, labor supply and rationing",
+        "https://api.econbiz.de/v1/record/10011163920",
+        "2014",
+        ""
+      ],
+      [
+        "Analyzing economic policies that affect supply and demand: a structural model of productivity, labor supply and rationing",
+        "https://api.econbiz.de/v1/record/10010396708",
+        "2014",
+        ""
+      ],
+      [
+        "Impacts of minimum wages: a microdata analysis for the German construction sector",
+        "https://api.econbiz.de/v1/record/10014783349",
+        "2009",
+        "10.1108/01437720910997362"
+      ],
+      [
+        "Impacts of minimum wages: a microdata analysis for the German construction sector",
+        "https://api.econbiz.de/v1/record/10008489484",
+        "2009",
+        ""
+      ],
+      [
+        "Labor and employment law and economics",
+        "https://api.econbiz.de/v1/record/10003799165",
+        "2009",
+        ""
+      ],
+      [
+        "Working time : international trends, theory and policy perspectives",
+        "https://api.econbiz.de/v1/record/10004764988",
+        "2000",
+        ""
+      ],
+      [
+        "Economics and economic change",
+        "https://api.econbiz.de/v1/record/10003231930",
+        "2006",
+        ""
+      ],
+      [
+        "Das deutsche Rätsel",
+        "https://api.econbiz.de/v1/record/10008515866",
+        "2006",
+        ""
+      ],
+      [
+        "Compensation",
+        "https://api.econbiz.de/v1/record/10011414160",
+        "[2017]",
+        ""
+      ],
+      [
+        "Niedriglohnbeschäftigung 2016 - beachtliche Lohnzuwächse im unteren Lohnsegment, aber weiterhin hoher Anteil von Beschäftigten mit Niedriglöhnen",
+        "https://api.econbiz.de/v1/record/10015048666",
+        "2018",
+        "10.17185/duepublico/47959"
+      ],
+      [
+        "Economics",
+        "https://api.econbiz.de/v1/record/10003871060",
+        "c 2010",
+        ""
+      ],
+      [
+        "Pay and benefits",
+        "https://api.econbiz.de/v1/record/10004158648",
+        "1992",
+        ""
+      ],
+      [
+        "Compensation",
+        "https://api.econbiz.de/v1/record/10009765420",
+        "c 2014",
+        ""
+      ],
+      [
+        "Deutsche Konjunktur im Frühjahr 2014",
+        "https://api.econbiz.de/v1/record/10010980740",
+        "2014",
+        ""
+      ],
+      [
+        "Deutsche Konjunktur im Frühjahr 2014",
+        "https://api.econbiz.de/v1/record/10010335946",
+        "2014",
+        ""
+      ],
+      [
+        "The economics of gender",
+        "https://api.econbiz.de/v1/record/10003405841",
+        "2007",
+        ""
+      ],
+      [
+        "Labor markets in Latin America : combining social protection with market flexibility",
+        "https://api.econbiz.de/v1/record/10014440417",
+        "1997",
+        ""
+      ],
+      [
+        "Der niederländische Weg : durch Konsens zum Erfolg (The Dutch way: success through consensus)",
+        "https://api.econbiz.de/v1/record/10005533832",
+        "2003-09-30",
+        ""
+      ],
+      [
+        "Der niederländische Weg : durch Konsens zum Erfolg (The Dutch way: success through consensus)",
+        "https://api.econbiz.de/v1/record/10010732808",
+        "2003-09-30",
+        ""
+      ],
+      [
+        "Compensation",
+        "https://api.econbiz.de/v1/record/10003887789",
+        "2011",
+        ""
+      ],
+      [
+        "Perspectives and approaches",
+        "https://api.econbiz.de/v1/record/10009234701",
+        "2011",
+        ""
+      ],
+      [
+        "Neue Beschäftigungsformen : Teilzeitarbeit, Telearbeit, Fremdfirmenpersonal, Franchiseverhältnisse ; Handbuch",
+        "https://api.econbiz.de/v1/record/10004751518",
+        "2002",
+        ""
+      ],
+      [
+        "Evangelisches Soziallexikon",
+        "https://api.econbiz.de/v1/record/10014010846",
+        "2016",
+        ""
+      ],
+      [
+        "Nachhaltigkeit für Indien : ethisch-ökologische Bewertung indischer Unternehmen auf Basis des Frankfurt-Hohenheimer-Leitfadens und des Corporate Responsibility Ratings",
+        "https://api.econbiz.de/v1/record/10008859770",
+        "2011",
+        ""
+      ],
+      [
+        "Übungsbuch zur Einführung in die allgemeine Betriebswirtschaftslehre",
+        "https://api.econbiz.de/v1/record/10000092927",
+        "1984",
+        ""
+      ],
+      [
+        "Kompendium der Sozialpolitik : allgemeine Sozialpolitik, Lohnpolitik, Arbeitsmarktpolitik, Politik der Sozialversicherung",
+        "https://api.econbiz.de/v1/record/10000064007",
+        "1979",
+        ""
+      ],
+      [
+        "Übungsbuch zur Einführung in die Allgemeine Betriebswirtschaftslehre",
+        "https://api.econbiz.de/v1/record/10000093137",
+        "1986",
+        ""
+      ]
+    ]
+  },
+  {
+    "id": "EK",
+    "datum": "2026-12-20",
+    "frage": "K",
+    "q": "(childcare OR \"child care\" OR Kindertagesbetreuung OR Kita) AND (Germany OR Deutschland) AND (\"opening hours\" OR \"full-day\" OR eligibility OR closures OR Öffnungszeiten OR Schließungen OR Betreuungsbedarf OR \"cut-off\")",
+    "anzahl": 143,
+    "treffer": [
+      [
+        "Ganztagsbetreuung für Grundschulkinder : in Westdeutschland ist noch ein Ausbau nötig : eine Betrachtung der aktuellen Lage sowie der voraussichtlichen Ausbaubedarfe bis zum Schuljahr 2029/2030 in den einzelnen Bundesländern",
+        "https://api.econbiz.de/v1/record/10015609554",
+        "25.02.2026",
+        ""
+      ],
+      [
+        "Alleinerziehende in der Betreuungsplatzvergabe : Status quo und Handlungsempfehlungen",
+        "https://api.econbiz.de/v1/record/10014536263",
+        "2024",
+        "10.2478/wd-2024-0090"
+      ],
+      [
+        "How job attractiveness is shaped by employer-provided childcare arrangements",
+        "https://api.econbiz.de/v1/record/10015616879",
+        "March 2026",
+        ""
+      ],
+      [
+        "The short-run macro implications of school and child-care closures",
+        "https://api.econbiz.de/v1/record/10012231511",
+        "June 2020",
+        ""
+      ],
+      [
+        "The short-run macro implications of school and child-care closures",
+        "https://api.econbiz.de/v1/record/10012237738",
+        "June 2020",
+        ""
+      ],
+      [
+        "The short-run macro implications of school and child-care closures",
+        "https://api.econbiz.de/v1/record/10012269225",
+        "[2020]",
+        ""
+      ],
+      [
+        "The Short-Run Macro Implications of School and Child-Care Closures",
+        "https://api.econbiz.de/v1/record/10012269438",
+        "2020",
+        ""
+      ],
+      [
+        "The Short-Run Macro Implications of School and Child-Care Closures",
+        "https://api.econbiz.de/v1/record/10012270031",
+        "2020",
+        ""
+      ],
+      [
+        "The Short-Run Macro Implications of School and Child-Care Closures",
+        "https://api.econbiz.de/v1/record/10012290541",
+        "2020",
+        ""
+      ],
+      [
+        "The Short-Run Macro Implications of School and Child-Care Closures",
+        "https://api.econbiz.de/v1/record/10012830359",
+        "2020",
+        "10.2139/ssrn.3633652"
+      ],
+      [
+        "The Short-Run Macro Implications of School and Child-Care Closures",
+        "https://api.econbiz.de/v1/record/10012831222",
+        "2020",
+        "10.2139/ssrn.3627055"
+      ],
+      [
+        "Vereinbarkeit von Familie und Beruf bei atypischen Arbeitszeiten : Balanceakt zwischen familiären und erwerbsbezogenen Anforderungen",
+        "https://api.econbiz.de/v1/record/10012431359",
+        "2021",
+        "10.26092/elib/1578"
+      ],
+      [
+        "Dissecting the COVID19 supply shock: which role did school closures play? : lessons from unique survey data in Germany",
+        "https://api.econbiz.de/v1/record/10012436568",
+        "[2021]",
+        ""
+      ],
+      [
+        "Ausbau der ganztägigen Kindertagesbetreuung kann zur Zufriedenheit von Müttern beitragen",
+        "https://api.econbiz.de/v1/record/10011534602",
+        "2016",
+        ""
+      ],
+      [
+        "Ausbau der ganztägigen Kindertagesbetreuung kann zur Zufriedenheit von Müttern beitragen",
+        "https://api.econbiz.de/v1/record/10011536528",
+        "2016",
+        ""
+      ],
+      [
+        "Expansion of full-day childcare and subjective well-being of mothers: interdependencies with culture and resources",
+        "https://api.econbiz.de/v1/record/10011877740",
+        "2016",
+        "10.1093/esr/jcw006"
+      ],
+      [
+        "Center-Based Care and Parenting Activities",
+        "https://api.econbiz.de/v1/record/10014076770",
+        "2022",
+        "10.2139/ssrn.4225230"
+      ],
+      [
+        "Ganztagsbetreuung für Grundschulkinder: In Westdeutschland ist noch ein Ausbau nötig. Eine Betrachtung der aktuellen Lage sowie der voraussichtlichen Ausbaubedarfe bis zum Schuljahr 2029/2030 in den einzelnen Bundesländern",
+        "https://api.econbiz.de/v1/record/10015614569",
+        "2026",
+        ""
+      ],
+      [
+        "Elternbeiträge für die Ganztagsbetreuung von Grundschulkindern : eine Betrachtung der institutionellen Rahmenbedingungen in den Bundesländern und der Gebührenordnungen von Großstädten mit über 100.000 Einwohnern",
+        "https://api.econbiz.de/v1/record/10013453641",
+        "25.11.2022",
+        ""
+      ],
+      [
+        "No lasting increase in the gender care gap in Germany after the coronavirus pandemic",
+        "https://api.econbiz.de/v1/record/10014490053",
+        "2024",
+        "10.18723/diw_dwr:2024-9-1"
+      ],
+      [
+        "Center-Based Care and Parenting Activities",
+        "https://api.econbiz.de/v1/record/10013321759",
+        "[2021]",
+        "10.2139/ssrn.3959833"
+      ],
+      [
+        "Parents Under Stress Â Evaluating Emergency Childcare Policies During the First Covid-19 Lockdown in Germany",
+        "https://api.econbiz.de/v1/record/10014031145",
+        "2022",
+        "10.2139/ssrn.3851032"
+      ],
+      [
+        "Parents under stress : evaluating emergency childcare policies during the first Covid-19 lockdown in Germany",
+        "https://api.econbiz.de/v1/record/10012514517",
+        "May 2021",
+        ""
+      ],
+      [
+        "Parents under stress - evaluating emergency childcare policies during the first COVID-19 lockdown in Germany",
+        "https://api.econbiz.de/v1/record/10012518062",
+        "May 2021",
+        ""
+      ],
+      [
+        "Parents Under Stress - Evaluating Emergency Childcare Policies During the First COVID-19 Lockdown in Germany",
+        "https://api.econbiz.de/v1/record/10013227607",
+        "[2021]",
+        "10.2139/ssrn.3848339"
+      ],
+      [
+        "Ein Fair New Deal für Deutschland",
+        "https://api.econbiz.de/v1/record/10015324070",
+        "2025",
+        "10.2478/wd-2025-0013"
+      ],
+      [
+        "Well-being throughout the COVID-19 pandemic in Germany : gendered effects of daycare and school closures",
+        "https://api.econbiz.de/v1/record/10015450060",
+        "2025",
+        "10.4337/9781035302765.00018"
+      ],
+      [
+        "Expansion of Full-Day Childcare and Subjective Well-Being of Mothers: Interdependencies with Culture and Resources",
+        "https://api.econbiz.de/v1/record/10011876466",
+        "2016",
+        "10.1093/esr/jcw006"
+      ],
+      [
+        "Cash-for-Care, or Caring for Cash? The Effects of a Home Care Subsidy on Maternal Employment, Childcare Choices, and Children's Development",
+        "https://api.econbiz.de/v1/record/10012833244",
+        "2020",
+        "10.2139/ssrn.3608520"
+      ],
+      [
+        "Cash-for-care, or caring for cash? : the effects of a home care subsidy on maternal employment, childcare choices, and children's development",
+        "https://api.econbiz.de/v1/record/10012226591",
+        "May 2020",
+        ""
+      ],
+      [
+        "Cash-for-care, or caring for cash? : the effects of a home care subsidy on maternal employment, childcare choices, and children's development",
+        "https://api.econbiz.de/v1/record/10012259719",
+        "10 August 2010",
+        ""
+      ],
+      [
+        "Ein Fair New Deal für Deutschland",
+        "https://api.econbiz.de/v1/record/10015339583",
+        "2025",
+        "10.2478/wd-2025-0013"
+      ],
+      [
+        "Cracking under pressure? : gender role attitudes toward maternal employment during covid-19 in germany",
+        "https://api.econbiz.de/v1/record/10015197224",
+        "2024",
+        "10.1080/13545701.2024.2349295"
+      ],
+      [
+        "Sharing the caring? : the gender division of care work during the COVID-19 pandemic in Germany",
+        "https://api.econbiz.de/v1/record/10012550130",
+        "June 2021",
+        ""
+      ],
+      [
+        "Ihr Kinderlein kommet? : Regelungen für den Schul- und Kitabesuch in der Pandemie im Bundesländervergleich",
+        "https://api.econbiz.de/v1/record/10012302252",
+        "21.10.2020",
+        ""
+      ],
+      [
+        "Parental well-being in times of Covid-19 in Germany",
+        "https://api.econbiz.de/v1/record/10012489067",
+        "2021",
+        "10.1007/s11150-020-09529-4"
+      ],
+      [
+        "Parents under stress : evaluating emergency childcare policies during the first COVID-19 lockdown in Germany",
+        "https://api.econbiz.de/v1/record/10014233981",
+        "2022",
+        "10.1016/j.labeco.2022.102217"
+      ],
+      [
+        "Dissecting the COVID19 supply shock: Which role did school closures play? Lessons from unique survey data in Germany",
+        "https://api.econbiz.de/v1/record/10012606182",
+        "2021",
+        ""
+      ],
+      [
+        "Parental well-being in times of Covid-19 in Germany",
+        "https://api.econbiz.de/v1/record/10012257108",
+        "[2020]",
+        ""
+      ],
+      [
+        "Parental well-being in times of COVID-19 in Germany",
+        "https://api.econbiz.de/v1/record/10012257963",
+        "July 2020",
+        ""
+      ],
+      [
+        "Parental well-being in times of Covid-19 in Germany",
+        "https://api.econbiz.de/v1/record/10012260836",
+        "August 2020",
+        ""
+      ],
+      [
+        "Parental well-being in times of Covid-19 in Germany",
+        "https://api.econbiz.de/v1/record/10012486541",
+        "[2020]",
+        ""
+      ],
+      [
+        "Parental Well-Being in Times of COVID-19 in Germany",
+        "https://api.econbiz.de/v1/record/10012825395",
+        "2020",
+        "10.2139/ssrn.3676093"
+      ],
+      [
+        "Parental Well-Being in Times of Covid-19 in Germany",
+        "https://api.econbiz.de/v1/record/10012826724",
+        "2020",
+        "10.2139/ssrn.3665116"
+      ],
+      [
+        "Educational production in preschools and schools - microeconometric evidence from Germany",
+        "https://api.econbiz.de/v1/record/10013447143",
+        "2012",
+        ""
+      ],
+      [
+        "How information about inequality impacts support for school closure policies : evidence from the pandemic",
+        "https://api.econbiz.de/v1/record/10013492989",
+        "2022",
+        ""
+      ],
+      [
+        "Structural reform in Germany",
+        "https://api.econbiz.de/v1/record/10011711350",
+        "April 2016",
+        "10.5089/9781484339688.001"
+      ],
+      [
+        "Consequences of mixed provision of child care : an overview on the German market",
+        "https://api.econbiz.de/v1/record/10008647925",
+        "2010",
+        ""
+      ],
+      [
+        "Public child care and mothers' labor supply : evidence from two quasi-experiments",
+        "https://api.econbiz.de/v1/record/10009728256",
+        "2013",
+        ""
+      ],
+      [
+        "Public Child Care and Mothers' Labor Supply - Evidence from Two Quasi-Experiments",
+        "https://api.econbiz.de/v1/record/10013082974",
+        "2013",
+        "10.2139/ssrn.2255373"
+      ],
+      [
+        "No lasting increase in the gender care gap in Germany after the coronavirus pandemic",
+        "https://api.econbiz.de/v1/record/10014492564",
+        "2024",
+        "10.18723/diw_dwr:2024-9-1"
+      ],
+      [
+        "The short-run macro implications of school and childcare closures",
+        "https://api.econbiz.de/v1/record/10013535576",
+        "2020",
+        ""
+      ],
+      [
+        "Center-based care and parenting activities",
+        "https://api.econbiz.de/v1/record/10012698644",
+        "November 2021",
+        ""
+      ],
+      [
+        "Childcare and maternal labor supply : a cross-country analysis of quasi-experimental estimates from 7 countries",
+        "https://api.econbiz.de/v1/record/10011686991",
+        "June 2017",
+        ""
+      ],
+      [
+        "Der Kita-Check : Kinderbetreuung in Deutschland 2008; Ergebnisse einer DIHK-Kitabefragung",
+        "https://api.econbiz.de/v1/record/10014288798",
+        "2008",
+        ""
+      ],
+      [
+        "Center-based care and parenting activities",
+        "https://api.econbiz.de/v1/record/10012798269",
+        "[2021]",
+        ""
+      ],
+      [
+        "Cracking Under Pressure? Gender Role Attitudes Toward Maternal Employment in Times of Covid-19 in Germany",
+        "https://api.econbiz.de/v1/record/10013313408",
+        "[2022]",
+        ""
+      ],
+      [
+        "Cracking under pressure? : gender role attitudes toward maternal employment in times of a pandemic",
+        "https://api.econbiz.de/v1/record/10012581461",
+        "June 2021",
+        ""
+      ],
+      [
+        "Cracking under pressure? : gender role attitudes toward maternal employment in times of a pandemic",
+        "https://api.econbiz.de/v1/record/10012543787",
+        "2021",
+        ""
+      ],
+      [
+        "Cracking under pressure? : gender role attitudes toward maternal employment in times of a pandemic",
+        "https://api.econbiz.de/v1/record/10012546985",
+        "June 2021",
+        ""
+      ],
+      [
+        "The timing of daily demand for goods and services : microsimulation policy results of an aging society, increasing labour market flexibility and extended public childcare in Germany",
+        "https://api.econbiz.de/v1/record/10009680106",
+        "2011",
+        ""
+      ],
+      [
+        "The Timing of Daily Demand for Goods and Services - Microsimulation Policy Results of an Aging Society, Increasing Labour Market Flexibility and Extended Public Childcare in Germany",
+        "https://api.econbiz.de/v1/record/10013117939",
+        "2011",
+        ""
+      ],
+      [
+        "Improving skills and their use in Germany",
+        "https://api.econbiz.de/v1/record/10011995719",
+        "2018",
+        "10.1787/8a251b1f-en"
+      ],
+      [
+        "Structural reform in Germany",
+        "https://api.econbiz.de/v1/record/10011492191",
+        "March 2016",
+        ""
+      ],
+      [
+        "Structural reform in Germany",
+        "https://api.econbiz.de/v1/record/10011454000",
+        "March 2016",
+        ""
+      ],
+      [
+        "Structural Reform in Germany",
+        "https://api.econbiz.de/v1/record/10012996554",
+        "2016",
+        "10.2139/ssrn.2750270"
+      ],
+      [
+        "Structural Reform in Germany",
+        "https://api.econbiz.de/v1/record/10012977739",
+        "2016",
+        "10.2139/ssrn.2882692"
+      ],
+      [
+        "Childcare availability and maternal labor supply in a setting of high potential impact",
+        "https://api.econbiz.de/v1/record/10012052242",
+        "2019",
+        "10.1007/s00181-018-1423-x"
+      ],
+      [
+        "New administrative data on welfare dynamics in Germany : the Sample of Integrated Welfare Benefit Biographies (SIG)",
+        "https://api.econbiz.de/v1/record/10012404669",
+        "2020",
+        "10.1186/s12651-020-00280-y"
+      ],
+      [
+        "Parents under Stress - Evaluating Emergency Childcare Policies during the First Covid-19 Lockdown in Germany",
+        "https://api.econbiz.de/v1/record/10012582140",
+        "2021",
+        ""
+      ],
+      [
+        "Parents under Stress – Evaluating Emergency Childcare Policies during the First COVID-19 Lockdown in Germany",
+        "https://api.econbiz.de/v1/record/10012597505",
+        "2021",
+        ""
+      ],
+      [
+        "Does childcare matter for maternal labor supply? : pushing the limits of the regression discontinuity framework",
+        "https://api.econbiz.de/v1/record/10009785897",
+        "2013",
+        ""
+      ],
+      [
+        "Essays in labor economics and the economics of education",
+        "https://api.econbiz.de/v1/record/10011417963",
+        "2015",
+        ""
+      ],
+      [
+        "Zugang, Auslastung und Öffnungszeiten von Kitas : führt bessere Betreuung zu mehr Beschäftigung von Frauen?",
+        "https://api.econbiz.de/v1/record/10015634056",
+        "2025",
+        "10.1515/pwp-2025-0011"
+      ],
+      [
+        "Zugang, Auslastung und Öffnungszeiten von Kitas: Führt bessere Betreuung zu mehr Beschäftigung von Frauen?",
+        "https://api.econbiz.de/v1/record/10015637058",
+        "2025",
+        "10.1515/pwp-2025-0011"
+      ],
+      [
+        "Integration von Zeitinteressen in das Management personaler Versorgungsbetriebe",
+        "https://api.econbiz.de/v1/record/10010493962",
+        "2015",
+        ""
+      ],
+      [
+        "Erreichbarkeit von Kindergärten in Deutschland : Kennzahlen und Karten",
+        "https://api.econbiz.de/v1/record/10011956745",
+        "Januar 2019",
+        "10.3220/WP1546589028000"
+      ],
+      [
+        "Erreichbarkeit von Kindergärten in Deutschland: Kennzahlen und Karten",
+        "https://api.econbiz.de/v1/record/10011957254",
+        "2019",
+        "10.3220/WP1546589028000"
+      ],
+      [
+        "Elternbeiträge für die Ganztagsbetreuung von Grundschulkindern: Eine Betrachtung der institutionellen Rahmenbedingungen in den Bundesländern und der Gebührenordnungen von Großstädten mit über 100.000 Einwohnern",
+        "https://api.econbiz.de/v1/record/10013455500",
+        "2022",
+        ""
+      ],
+      [
+        "Duration and Intensity of Kindergarten Attendance and Secondary School Track Choice",
+        "https://api.econbiz.de/v1/record/10014224617",
+        "2008",
+        "10.2139/ssrn.1010289"
+      ],
+      [
+        "The timing of daily demand for goods and services : microsimulation policy results of an aging society, increasing labour market flexibility and extended public childcare in Germany",
+        "https://api.econbiz.de/v1/record/10013442737",
+        "2011",
+        ""
+      ],
+      [
+        "Duration and intensity of Kindergarten attendance and secondary school track choice",
+        "https://api.econbiz.de/v1/record/10003528836",
+        "31 July 2007",
+        ""
+      ],
+      [
+        "Public Child Care and Mothers' Labor Supply - Evidence from Two Quasi-Experiments",
+        "https://api.econbiz.de/v1/record/10010638847",
+        "2013",
+        ""
+      ],
+      [
+        "Public Child Care and Mothers' Labor Supply - Evidence from Two Quasi-Experiments",
+        "https://api.econbiz.de/v1/record/10010293916",
+        "2013",
+        ""
+      ],
+      [
+        "The timing of daily demand for goods and services : microsimulation policy results of an aging society, increasing labour market flexibility, and extended public childcare in Germany",
+        "https://api.econbiz.de/v1/record/10008796625",
+        "2010",
+        ""
+      ],
+      [
+        "The Timing of Daily Demand for Goods and Services - Microsimulation Policy Results of an Aging Society, Increasing Labour Market Flexibility, and Extended Public Childcare in Germany",
+        "https://api.econbiz.de/v1/record/10013140093",
+        "2010",
+        ""
+      ],
+      [
+        "Consequences of mixed provision of child care: An overview on the German market",
+        "https://api.econbiz.de/v1/record/10010301691",
+        "2010",
+        ""
+      ],
+      [
+        "Wie wirkt das Teilhabegeld und was kostet es? : Simulationsrechnungen für ein Kindergrundsicherungsmodell - Studie mit Tabellenband",
+        "https://api.econbiz.de/v1/record/10014297978",
+        "März 2022",
+        ""
+      ],
+      [
+        "Alleinerziehende in der Betreuungsplatzvergabe: Status quo und Handlungsempfehlungen",
+        "https://api.econbiz.de/v1/record/10014545948",
+        "2024",
+        "10.2478/wd-2024-0090"
+      ],
+      [
+        "Structural Reform in Germany",
+        "https://api.econbiz.de/v1/record/10011479305",
+        "2016",
+        ""
+      ],
+      [
+        "Structural Reform in Germany",
+        "https://api.econbiz.de/v1/record/10011441887",
+        "2016",
+        ""
+      ],
+      [
+        "Sharing the Caring? The Gender Division of Care Work during the COVID-19 Pandemic in Germany",
+        "https://api.econbiz.de/v1/record/10012597603",
+        "2021",
+        ""
+      ],
+      [
+        "Center-based care and parenting activities",
+        "https://api.econbiz.de/v1/record/10012801880",
+        "2021",
+        ""
+      ],
+      [
+        "Center-Based Care and Parenting Activities",
+        "https://api.econbiz.de/v1/record/10012882427",
+        "2021",
+        ""
+      ],
+      [
+        "Public child care and mothers' labor supply—Evidence from two quasi-experiments",
+        "https://api.econbiz.de/v1/record/10011264447",
+        "2015",
+        ""
+      ],
+      [
+        "Gutachten zum Reformvorschlag \"Kindergrundsicherung\" : Endbericht : Studie im Auftrag der Bundestagsfraktion Bündnis 90/Die Grünen",
+        "https://api.econbiz.de/v1/record/10014297050",
+        "Dezember 2020",
+        ""
+      ],
+      [
+        "Early Childhood Education and Care Quality in the Socio-Economic Panel (SOEP) - the K2ID-SOEP Study",
+        "https://api.econbiz.de/v1/record/10012193576",
+        "2020",
+        "10.1515/jbnst-2018-0001"
+      ],
+      [
+        "Die Verfassungsmäßigkeit eines einheitlichen und der Besteuerung unterworfenen Kindergeldes : Rechtsgutachten",
+        "https://api.econbiz.de/v1/record/10011336836",
+        "2008",
+        ""
+      ],
+      [
+        "Food security, poverty, and nutrition policy analysis : statistical methods and applications",
+        "https://api.econbiz.de/v1/record/10010388999",
+        "2014",
+        ""
+      ],
+      [
+        "Duration and Intensity of Kindergarten Attendance and Secondary School Track Choice",
+        "https://api.econbiz.de/v1/record/10010297938",
+        "2007",
+        ""
+      ],
+      [
+        "Betreuungskosten von Krippenkindern schwanken innerhalb Deutschlands stark",
+        "https://api.econbiz.de/v1/record/10015177893",
+        "2024",
+        ""
+      ],
+      [
+        "Ganztagsschule und Hort erhöhen die Erwerbsbeteiligung von Müttern mit Grundschulkindern",
+        "https://api.econbiz.de/v1/record/10011567113",
+        "2016",
+        ""
+      ],
+      [
+        "Ganztagsschule und Hort erhöhen die Erwerbsbeteiligung von Müttern mit Grundschulkindern",
+        "https://api.econbiz.de/v1/record/10011575785",
+        "2016",
+        ""
+      ],
+      [
+        "How information about inequality impacts support for school closure policies: Evidence from the pandemic",
+        "https://api.econbiz.de/v1/record/10013531827",
+        "2022",
+        ""
+      ],
+      [
+        "Universal, targeted or both : effects of different child support policies on labour supply and poverty : a simulation study",
+        "https://api.econbiz.de/v1/record/10013191880",
+        "25.04.2022",
+        "10.48720/IAB.DP.2206"
+      ],
+      [
+        "Überarbeitung der IAB-Arbeitszeitrechnung im Rahmen der VGR-Sommerrechnung 2022",
+        "https://api.econbiz.de/v1/record/10013366572",
+        "6. September 2022",
+        "10.48720/IAB.FB.2213"
+      ],
+      [
+        "Überarbeitung der IAB-Arbeitszeitrechnung im Rahmen der VGR-Sommerrechnung 2022",
+        "https://api.econbiz.de/v1/record/10013420916",
+        "2022",
+        "10.48720/IAB.FB.2213"
+      ],
+      [
+        "The Effect of Age at School Entry on Educational Attainment in Germany",
+        "https://api.econbiz.de/v1/record/10005561962",
+        "2005-04",
+        ""
+      ],
+      [
+        "Duration and Intensity of Kindergarten Attendance and Secondary School Track Choice",
+        "https://api.econbiz.de/v1/record/10005098445",
+        "2007",
+        ""
+      ],
+      [
+        "Cracking under pressure? Gender role attitudes toward maternal employment in times of a pandemic",
+        "https://api.econbiz.de/v1/record/10012545313",
+        "2021",
+        ""
+      ],
+      [
+        "Cracking under Pressure? Gender Role Attitudes toward Maternal Employment in Times of a Pandemic",
+        "https://api.econbiz.de/v1/record/10012597617",
+        "2021",
+        ""
+      ],
+      [
+        "Cracking under Pressure? Gender Role Attitudes toward Maternal Employment in Times of a Pandemic",
+        "https://api.econbiz.de/v1/record/10012599231",
+        "2021",
+        ""
+      ],
+      [
+        "Gender division of labour in unified Germany",
+        "https://api.econbiz.de/v1/record/10004763196",
+        "2001",
+        ""
+      ],
+      [
+        "Regionale Daseinsvorsorgeplanung : ein Leitfaden zur Anpassung der öffentlichen Daseinsvorsorge an den demographischen Wandel ; ein Projekt des Forschungsprogramms \"Modellvorhaben der Raumordnung (MORO)\" des Bundesministeriums für Verkehr, Bau und Stadtentwicklung (BMVBS), betreut vom Bundesinstitut für Bau-, Stadt- und Raumforschung (BBSR) im Bundesamt für Bauwesen und Raumordnung (BBR)",
+        "https://api.econbiz.de/v1/record/10003947300",
+        "2010",
+        ""
+      ],
+      [
+        "The allocation of innovation promotion programs : an empirical analysis",
+        "https://api.econbiz.de/v1/record/10011335068",
+        "2015",
+        ""
+      ],
+      [
+        "Ihr Kinderlein kommet? Regelungen für den Schul- und Kitabesuch in der Pandemie im Bundesländervergleich",
+        "https://api.econbiz.de/v1/record/10012307679",
+        "2020",
+        ""
+      ],
+      [
+        "The Effect of Age at School Entry on Educational Attainment in Germany",
+        "https://api.econbiz.de/v1/record/10005822052",
+        "2005-03",
+        ""
+      ],
+      [
+        "Die Verfassungsmäßigkeit eines einheitlichen und der Besteuerung unterworfenen Kindergeldes : Rechtsgutachten",
+        "https://api.econbiz.de/v1/record/10013430087",
+        "2008",
+        ""
+      ],
+      [
+        "Verantwortliches Regierungshandeln in Krisenzeiten : 10 Eckpfeiler für ein Reformprogramm",
+        "https://api.econbiz.de/v1/record/10008806849",
+        "2009",
+        ""
+      ],
+      [
+        "First-time mothers and the labor market effects of the earned income tax credit",
+        "https://api.econbiz.de/v1/record/10012294946",
+        "2020",
+        "10.2478/izajolp-2020-0007"
+      ],
+      [
+        "Pandemic depression : Covid-19 and the mental health of the self-employed",
+        "https://api.econbiz.de/v1/record/10013189888",
+        "[2022]",
+        "10.25932/publishup-54899"
+      ],
+      [
+        "Pandemic depression : COVID-19 and the mental health of the self-employed",
+        "https://api.econbiz.de/v1/record/10013185739",
+        "2022",
+        ""
+      ],
+      [
+        "Pandemic depression : COVID-19 and the mental health of the self-employed",
+        "https://api.econbiz.de/v1/record/10013187868",
+        "April 2022",
+        ""
+      ],
+      [
+        "Pandemic Depression : Covid-19 and the Mental Health of the Self-Employed",
+        "https://api.econbiz.de/v1/record/10014082321",
+        "2022",
+        "10.2139/ssrn.4135922"
+      ],
+      [
+        "Pandemic Depression : COVID-19 and the Mental Health of the Self-Employed",
+        "https://api.econbiz.de/v1/record/10014084237",
+        "2022",
+        "10.2139/ssrn.4112302"
+      ],
+      [
+        "Pandemic Depression: COVID-19 and the Mental Health of the Self-Employed",
+        "https://api.econbiz.de/v1/record/10013351799",
+        "2022",
+        ""
+      ],
+      [
+        "Pandemic depression: COVID-19 and the mental health of the self-employed",
+        "https://api.econbiz.de/v1/record/10013190398",
+        "2022",
+        ""
+      ],
+      [
+        "Cracking under Pressure? Gender Role Attitudes toward Maternal Employment in Times of a Pandemic",
+        "https://api.econbiz.de/v1/record/10013221642",
+        "[2021]",
+        "10.2139/ssrn.3873157"
+      ],
+      [
+        "Cracking Under Pressure? Gender Role Attitudes Toward Maternal Employment in Times of a Pandemic",
+        "https://api.econbiz.de/v1/record/10013222198",
+        "[2021]",
+        "10.2139/ssrn.3872383"
+      ],
+      [
+        "Earned Income Tax Credit Portability : Respecting the Autonomy of American Families",
+        "https://api.econbiz.de/v1/record/10012973122",
+        "2017",
+        ""
+      ],
+      [
+        "Retirement, Intergenerational Time Transfers, and Fertility",
+        "https://api.econbiz.de/v1/record/10012840452",
+        "2020",
+        "10.2139/ssrn.3546391"
+      ],
+      [
+        "Retirement, intergenerational time transfers, and fertility",
+        "https://api.econbiz.de/v1/record/10012214862",
+        "[2020]",
+        ""
+      ],
+      [
+        "Retirement, intergenerational time transfers, and fertility",
+        "https://api.econbiz.de/v1/record/10012178365",
+        "February 2020",
+        ""
+      ],
+      [
+        "Retirement, Intergenerational Time Transfers, and Fertility",
+        "https://api.econbiz.de/v1/record/10012180186",
+        "2020",
+        ""
+      ],
+      [
+        "Retirement, intergenerational time transfers, and fertility",
+        "https://api.econbiz.de/v1/record/10012227042",
+        "2020",
+        ""
+      ],
+      [
+        "Retirement, intergenerational time transfers and fertility",
+        "https://api.econbiz.de/v1/record/10011527873",
+        "2016",
+        ""
+      ],
+      [
+        "The Single Parent Law, Labor Supply and Poverty",
+        "https://api.econbiz.de/v1/record/10013097989",
+        "2012",
+        ""
+      ],
+      [
+        "Inquiry into the future monetary policy framework : report of the Finance and Expenditure Committee ; Forty-eighth Parliament (Charles Chauvel MP, Chairperson)",
+        "https://api.econbiz.de/v1/record/10003784077",
+        "2008",
+        ""
+      ],
+      [
+        "Antecedents and consequences of tightening welfare eligibility for US immigrants",
+        "https://api.econbiz.de/v1/record/10001432503",
+        "1998",
+        ""
+      ],
+      [
+        "Federal income tax : doctrine, structure, and policy ; text, cases, problems",
+        "https://api.econbiz.de/v1/record/10009517860",
+        "2012",
+        ""
+      ],
+      [
+        "Sweden: Combining childbearing and gender equality",
+        "https://api.econbiz.de/v1/record/10005700034",
+        "2008",
+        ""
+      ],
+      [
+        "Human resource management : strategies for managing a diverse and global workforce",
+        "https://api.econbiz.de/v1/record/10004731687",
+        "2000",
+        ""
+      ],
+      [
+        "Human resource management : global strategies for managing a diverse workforce",
+        "https://api.econbiz.de/v1/record/10004255049",
+        "1995",
+        ""
+      ]
+    ]
+  },
+  {
+    "id": "PL",
+    "datum": "2026-12-20",
+    "frage": "L",
+    "q": "(\"minimum wage\"[tiab] OR Mindestlohn[tiab]) AND (German*[tiab] OR Deutschland[tiab]) AND (english[lang] OR german[lang]) AND 2000/01/01:2026/12/20[dp]",
+    "anzahl": 9,
+    "treffer": [
+      [
+        "Prices and Affordability of Essential Medicines in 72 Low-, Middle-, and High-Income Markets.",
+        "https://pubmed.ncbi.nlm.nih.gov/40815523/",
+        "2025 Aug 1",
+        "10.1001/jamahealthforum.2025.2043"
+      ],
+      [
+        "First report on human T-lymphotropic virus 1 infection in a group of transgender women.",
+        "https://pubmed.ncbi.nlm.nih.gov/39540092/",
+        "2024",
+        "10.3389/fpubh.2024.1459707"
+      ],
+      [
+        "The introduction of a minimum wage in Germany and the effects on physical activity participation.",
+        "https://pubmed.ncbi.nlm.nih.gov/38536634/",
+        "2024 Jun",
+        "10.1007/s10754-024-09375-2"
+      ],
+      [
+        "Analyzing nurses' decisions to leave their profession-a duration analysis.",
+        "https://pubmed.ncbi.nlm.nih.gov/37286767/",
+        "2024 Apr",
+        "10.1007/s10198-023-01600-y"
+      ],
+      [
+        "Willingness to provide informal care to older adults in Germany: a discrete choice experiment.",
+        "https://pubmed.ncbi.nlm.nih.gov/35689744/",
+        "2023 Apr",
+        "10.1007/s10198-022-01483-5"
+      ],
+      [
+        "Do social protection programmes have a causal effect on suicide mortality? A protocol for a systematic review and meta-analysis.",
+        "https://pubmed.ncbi.nlm.nih.gov/35459667/",
+        "2022 Apr 22",
+        "10.1136/bmjopen-2021-054677"
+      ],
+      [
+        "Affordability of Different Isocaloric Healthy Diets in Germany-An Assessment of Food Prices for Seven Distinct Food Patterns.",
+        "https://pubmed.ncbi.nlm.nih.gov/34578915/",
+        "2021 Aug 30",
+        "10.3390/nu13093037"
+      ],
+      [
+        "Towards decent work in the digital age: introducing the fairwork project in Germany.",
+        "https://pubmed.ncbi.nlm.nih.gov/34121798/",
+        "2021",
+        "10.1007/s41449-021-00247-w"
+      ],
+      [
+        "Affordability of medicines in the European Union.",
+        "https://pubmed.ncbi.nlm.nih.gov/28241019/",
+        "2017",
+        "10.1371/journal.pone.0172753"
+      ]
+    ],
+    "uebersetzung": "\"minimum wage\"[Title/Abstract] AND (\"german*\"[Title/Abstract] OR \"Deutschland\"[Title/Abstract]) AND (\"english\"[Language] OR \"german\"[Language]) AND 2000/01/01:2026/12/20[Date - Publication]",
+    "warnungen": {}
+  },
+  {
+    "id": "PK",
+    "datum": "2026-12-20",
+    "frage": "K",
+    "q": "(childcare[tiab] OR \"child care\"[tiab] OR daycare[tiab] OR kindergarten[tiab] OR Kita[tiab]) AND (German*[tiab] OR Deutschland[tiab]) AND (\"opening hours\"[tiab] OR \"full day\"[tiab] OR eligib*[tiab] OR closure*[tiab] OR \"cut-off\"[tiab] OR \"parental well-being\"[tiab]) AND (english[lang] OR german[lang]) AND 2000/01/01:2026/12/20[dp]",
+    "anzahl": 56,
+    "treffer": [
+      [
+        "The Robert Koch Institute's COVID-19 lessons learned process: public health and social measures.",
+        "https://pubmed.ncbi.nlm.nih.gov/43129138/",
+        "2026",
+        "10.25646/14628"
+      ],
+      [
+        "Headaches and abdominal pain in children at preschool age: cross-sectional findings from the German KUNO-kids birth cohort study.",
+        "https://pubmed.ncbi.nlm.nih.gov/43080536/",
+        "2026",
+        "10.3389/fped.2026.1925023"
+      ],
+      [
+        "Tuberculosis exposure in a German childcare setting: contact investigation findings and considerations for preventive screening.",
+        "https://pubmed.ncbi.nlm.nih.gov/43007638/",
+        "2026 Dec",
+        "10.1007/s15010-026-03001-8"
+      ],
+      [
+        "Who Uses Services Overall and Within High-Need Families? Social Inequalities in Access to Early Support Services in Southern Germany.",
+        "https://pubmed.ncbi.nlm.nih.gov/42802368/",
+        "2026 Sep",
+        "10.1111/cch.70346"
+      ],
+      [
+        "Fertility knowledge and family planning perspectives among female physicians: a cross-sectional study.",
+        "https://pubmed.ncbi.nlm.nih.gov/42390791/",
+        "2026 Aug",
+        "10.1007/s10815-026-03947-6"
+      ],
+      [
+        "Health-related quality of life of children and adolescents with the most common ectodermal dysplasia: focus group study and item development for a condition-specific patient-reported outcome measure.",
+        "https://pubmed.ncbi.nlm.nih.gov/41652480/",
+        "2026 Feb 6",
+        "10.1186/s13023-026-04246-0"
+      ],
+      [
+        "The Generational Gift: The Effects of Grandparental Care on the Next Generations' Health and Well-Being.",
+        "https://pubmed.ncbi.nlm.nih.gov/41403268/",
+        "2026 Mar",
+        "10.1002/hec.70054"
+      ],
+      [
+        "Initiatives to Support the Homelife of Women Physicians: A Systematic Review.",
+        "https://pubmed.ncbi.nlm.nih.gov/41261336/",
+        "2026 Feb",
+        "10.1007/s11606-025-09972-y"
+      ],
+      [
+        "Poverty and the health of children and adolescents at the end of the COVID-19 pandemic. Results of the KIDA study.",
+        "https://pubmed.ncbi.nlm.nih.gov/40630767/",
+        "2025 Jun",
+        "10.25646/13185"
+      ],
+      [
+        "Clinical Trial Simulation in Diabetic Retinopathy: Insights from Patients and Site Staff.",
+        "https://pubmed.ncbi.nlm.nih.gov/40627309/",
+        "2025 Aug",
+        "10.1007/s40123-025-01164-5"
+      ],
+      [
+        "Ecological Momentary Assessment of Parental Well-Being and Time Use: Mixed Methods Compliance and Feasibility Study.",
+        "https://pubmed.ncbi.nlm.nih.gov/40267468/",
+        "2025 Apr 23",
+        "10.2196/67451"
+      ],
+      [
+        "The Impact of the COVID-19 Pandemic on the Development of Motor Skills of German 5- to 6-Year-Old Children.",
+        "https://pubmed.ncbi.nlm.nih.gov/40150248/",
+        "2025 Mar 13",
+        "10.3390/bs15030353"
+      ],
+      [
+        "[Continuous SARS-CoV-2 monitoring in day care centres: A qualitative interview study on the experiences of childcare workers and parents with different self-sampling methods in the home environment].",
+        "https://pubmed.ncbi.nlm.nih.gov/39164131/",
+        "2024 Sep",
+        "10.1016/j.zefq.2024.07.002"
+      ],
+      [
+        "SARS-CoV-2 Test-to-Stay in Daycare.",
+        "https://pubmed.ncbi.nlm.nih.gov/38596855/",
+        "2024 May 1",
+        "10.1542/peds.2023-064668"
+      ],
+      [
+        "Development and validation of a self-regulation scale within the German version of the Early Development Instrument.",
+        "https://pubmed.ncbi.nlm.nih.gov/37845613/",
+        "2023 Oct 16",
+        "10.1186/s12887-023-04334-1"
+      ],
+      [
+        "SARS-CoV-2 variants of concern in children and adolescents with COVID-19: a systematic review.",
+        "https://pubmed.ncbi.nlm.nih.gov/37813543/",
+        "2023 Oct 9",
+        "10.1136/bmjopen-2023-072280"
+      ],
+      [
+        "[Statutory provisions, aims, motives, attitudes and thinking on the outpatient operation profile of general and abdominal surgery].",
+        "https://pubmed.ncbi.nlm.nih.gov/37462682/",
+        "2023 Oct",
+        "10.1007/s00104-023-01920-y"
+      ],
+      [
+        "Changes in behavior and quality of life in German young children during the COVID-19 pandemic-results from the COVID kids bavaria study.",
+        "https://pubmed.ncbi.nlm.nih.gov/37228432/",
+        "2023",
+        "10.3389/fped.2023.1135415"
+      ],
+      [
+        "[Strengths and Difficulties of 3- to 15-Year-Old Children and Adolescents in the Second andThird Year of the Corona Pandemic - Results of a Household-Representative Survey in Germany].",
+        "https://pubmed.ncbi.nlm.nih.gov/37218566/",
+        "2023 May",
+        "10.13109/prkk.2023.72.4.323"
+      ],
+      [
+        "Familydemic Cross Country and Gender Dataset on work and family outcomes during COVID-19 pandemic.",
+        "https://pubmed.ncbi.nlm.nih.gov/36596812/",
+        "2023 Jan 3",
+        "10.1038/s41597-022-01880-8"
+      ],
+      [
+        "Mental health of working parents during the COVID-19 pandemic: can resilience buffer the impact of psychosocial work stress on depressive symptoms?",
+        "https://pubmed.ncbi.nlm.nih.gov/36567325/",
+        "2022 Dec 26",
+        "10.1186/s12889-022-14582-y"
+      ],
+      [
+        "Influence of public health and infection control interventions during the severe acute respiratory syndrome coronavirus 2 pandemic on the in-hospital epidemiology of pathogens: in hospital versus community circulating pathogens.",
+        "https://pubmed.ncbi.nlm.nih.gov/36369056/",
+        "2022 Nov 11",
+        "10.1186/s13756-022-01182-z"
+      ],
+      [
+        "Changes of working conditions and job-related challenges due to the SARS-CoV-2 pandemic for medical assistants in general practices in Germany: a qualitative study.",
+        "https://pubmed.ncbi.nlm.nih.gov/36329407/",
+        "2022 Nov 3",
+        "10.1186/s12875-022-01880-y"
+      ],
+      [
+        "Acceptance of Different Self-sampling Methods for Semiweekly SARS-CoV-2 Testing in Asymptomatic Children and Childcare Workers at German Day Care Centers: A Nonrandomized Controlled Trial.",
+        "https://pubmed.ncbi.nlm.nih.gov/36107424/",
+        "2022 Sep 1",
+        "10.1001/jamanetworkopen.2022.31798"
+      ],
+      [
+        "Birth Order, Caesarean Section, or Daycare Attendance in Relation to Child- and Adult-Onset Type 1 Diabetes: Results from the German National Cohort.",
+        "https://pubmed.ncbi.nlm.nih.gov/36078596/",
+        "2022 Aug 31",
+        "10.3390/ijerph191710880"
+      ],
+      [
+        "Acute effects of a motor coordination intervention on executive functions in kindergartners: a proof-of-concept randomized controlled trial.",
+        "https://pubmed.ncbi.nlm.nih.gov/35978405/",
+        "2022 Aug 17",
+        "10.1186/s40814-022-01125-w"
+      ],
+      [
+        "Parents under stress: Evaluating emergency childcare policies during the first COVID-19 lockdown in Germany.",
+        "https://pubmed.ncbi.nlm.nih.gov/35822079/",
+        "2022 Oct",
+        "10.1016/j.labeco.2022.102217"
+      ],
+      [
+        "The significance of occupations, family responsibilities, and gender for working from home: Lessons from COVID-19.",
+        "https://pubmed.ncbi.nlm.nih.gov/35696358/",
+        "2022",
+        "10.1371/journal.pone.0266393"
+      ],
+      [
+        "Parents' and Childcare Workers' Perspectives Toward SARS-CoV-2 Test and Surveillance Protocols in Pre-school Children Day Care Centers: A Qualitative Study Within the German Wü-KiTa-CoV Project.",
+        "https://pubmed.ncbi.nlm.nih.gov/35572986/",
+        "2022",
+        "10.3389/fmed.2022.897726"
+      ],
+      [
+        "Carrying the Burden Into the Pandemic - Effects of Social Disparities on Elementary Students' Parents' Perception of Supporting Abilities and Emotional Stress During the COVID-19 Lockdown.",
+        "https://pubmed.ncbi.nlm.nih.gov/35087445/",
+        "2021",
+        "10.3389/fpsyg.2021.750605"
+      ],
+      [
+        "Changes in Total Energy, Nutrients and Food Group Intake among Children and Adolescents during the COVID-19 Pandemic-Results of the DONALD Study.",
+        "https://pubmed.ncbi.nlm.nih.gov/35057478/",
+        "2022 Jan 11",
+        "10.3390/nu14020297"
+      ],
+      [
+        "Feasibility of SARS-CoV-2 Surveillance Testing Among Children and Childcare Workers at German Day Care Centers: A Nonrandomized Controlled Trial.",
+        "https://pubmed.ncbi.nlm.nih.gov/34982157/",
+        "2022 Jan 4",
+        "10.1001/jamanetworkopen.2021.42057"
+      ],
+      [
+        "Effectiveness of digital primary prevention interventions targeting physical activity, motor skills and nutrition in children aged 3-10 years in the setting of day care and primary school: protocol for a systematic review.",
+        "https://pubmed.ncbi.nlm.nih.gov/34949625/",
+        "2021 Dec 23",
+        "10.1136/bmjopen-2021-053628"
+      ],
+      [
+        "Reasons Given by ECEC Professionals for (Not) Being in Contact With Parents During the COVID-19 Pandemic.",
+        "https://pubmed.ncbi.nlm.nih.gov/34819893/",
+        "2021",
+        "10.3389/fpsyg.2021.701888"
+      ],
+      [
+        "[What role do children in school and kindergarten settings play in transmitting SARS-CoV-2? An evidence-based perspective].",
+        "https://pubmed.ncbi.nlm.nih.gov/34792612/",
+        "2021 Dec",
+        "10.1007/s00103-021-03454-2"
+      ],
+      [
+        "Effects of COVID-19 Lockdown on Weight, Body Composition, and Behavior of Children, Adolescents, and Young Adults with Prader-Willi Syndrome.",
+        "https://pubmed.ncbi.nlm.nih.gov/34682869/",
+        "2021 Oct 16",
+        "10.3390/jcm10204746"
+      ],
+      [
+        "Predictors of Parental Coping During the Covid-19 Pandemic: A Survey in Germany.",
+        "https://pubmed.ncbi.nlm.nih.gov/34566797/",
+        "2021",
+        "10.3389/fpsyg.2021.715327"
+      ],
+      [
+        "Changes in Parents' Home Learning Activities With Their Children During the COVID-19 Lockdown - The Role of Parental Stress, Parents' Self-Efficacy and Social Support.",
+        "https://pubmed.ncbi.nlm.nih.gov/34393909/",
+        "2021",
+        "10.3389/fpsyg.2021.682540"
+      ],
+      [
+        "Which Meso-Level Characteristics of Early Childhood Education and Care Centers Are Associated with Health, Health Behavior, and Well-Being of Young Children? Findings of a Scoping Review.",
+        "https://pubmed.ncbi.nlm.nih.gov/34067043/",
+        "2021 May 7",
+        "10.3390/ijerph18094973"
+      ],
+      [
+        "Perceived Strain Due to COVID-19-Related Restrictions Mediates the Effect of Social Needs and Fear of Missing Out on the Risk of a Problematic Use of Social Networks.",
+        "https://pubmed.ncbi.nlm.nih.gov/33967850/",
+        "2021",
+        "10.3389/fpsyt.2021.623099"
+      ],
+      [
+        "Changes in Food Consumption During the COVID-19 Pandemic: Analysis of Consumer Survey Data From the First Lockdown Period in Denmark, Germany, and Slovenia.",
+        "https://pubmed.ncbi.nlm.nih.gov/33763443/",
+        "2021",
+        "10.3389/fnut.2021.635859"
+      ],
+      [
+        "Families in the COVID-19 pandemic: parental stress, parent mental health and the occurrence of adverse childhood experiences-results of a representative survey in Germany.",
+        "https://pubmed.ncbi.nlm.nih.gov/33646416/",
+        "2022 Jul",
+        "10.1007/s00787-021-01739-0"
+      ],
+      [
+        "Prevalence of SARS-CoV-2 Infection in Children and Their Parents in Southwest Germany.",
+        "https://pubmed.ncbi.nlm.nih.gov/33480966/",
+        "2021 Jun 1",
+        "10.1001/jamapediatrics.2021.0001"
+      ],
+      [
+        "Impact of the COVID-19 pandemic and the related containment measures on the mental health of children and adolescents.",
+        "https://pubmed.ncbi.nlm.nih.gov/35146278/",
+        "2020 Dec",
+        "10.25646/7174"
+      ],
+      [
+        "COVID-19 and its impact on child and adolescent psychiatry - a German and personal perspective.",
+        "https://pubmed.ncbi.nlm.nih.gov/32404219/",
+        "2020 Sep",
+        "10.1017/ipm.2020.43"
+      ],
+      [
+        "Social developmental delays among 3 to 6 year old children in preschools in German social hotspots: results of a dynamic prospective cohort study.",
+        "https://pubmed.ncbi.nlm.nih.gov/32404078/",
+        "2020 May 13",
+        "10.1186/s12887-020-02128-3"
+      ],
+      [
+        "Indoor salt water baths followed by artificial ultraviolet B light for chronic plaque psoriasis.",
+        "https://pubmed.ncbi.nlm.nih.gov/32368795/",
+        "2020 May 5",
+        "10.1002/14651858.CD011941.pub2"
+      ],
+      [
+        "The Impact of Publicly Funded Childcare on Parental Well-Being: Evidence from Cut-Off Rules.",
+        "https://pubmed.ncbi.nlm.nih.gov/32256256/",
+        "2020 Apr",
+        "10.1007/s10680-019-09526-z"
+      ],
+      [
+        "Can brief telephone interventions reduce caregiver burden and depression in caregivers of people with cognitive impairment? - long-term results of the German day-care study (RCT).",
+        "https://pubmed.ncbi.nlm.nih.gov/31345170/",
+        "2019 Jul 25",
+        "10.1186/s12877-019-1207-y"
+      ],
+      [
+        "Fistula-tract Laser Closure (FiLaC™) for complex urethroperineal fistula.",
+        "https://pubmed.ncbi.nlm.nih.gov/30205751/",
+        "2018 Dec",
+        "10.1080/00015458.2018.1515337"
+      ],
+      [
+        "Monocyclic and bicyclic monoterpenes in air of German daycare centers and human biomonitoring in visiting children, the LUPE 3 study.",
+        "https://pubmed.ncbi.nlm.nih.gov/26115535/",
+        "2015 Oct",
+        "10.1016/j.envint.2015.06.004"
+      ],
+      [
+        "Outbreak of Cryptosporidium hominis following river flooding in the city of Halle (Saale), Germany, August 2013.",
+        "https://pubmed.ncbi.nlm.nih.gov/25879490/",
+        "2015 Feb 22",
+        "10.1186/s12879-015-0807-1"
+      ],
+      [
+        "Attention-deficit hyperactivity disorder (ADHD) in the early years: diagnostic issues and educational relevance.",
+        "https://pubmed.ncbi.nlm.nih.gov/23785052/",
+        "2014 Jul",
+        "10.1177/1359104513489979"
+      ],
+      [
+        "[Phenotyping specific language impairment in kindergarten children].",
+        "https://pubmed.ncbi.nlm.nih.gov/19998216/",
+        "2010 Apr",
+        "10.1055/s-0029-1242795"
+      ],
+      [
+        "Comparative varicella vaccine effectiveness during outbreaks in day-care centres.",
+        "https://pubmed.ncbi.nlm.nih.gov/19874924/",
+        "2010 Jan 8",
+        "10.1016/j.vaccine.2009.10.086"
+      ],
+      [
+        "Type of kindergarten and other potential determinants of overweight in pre-school children.",
+        "https://pubmed.ncbi.nlm.nih.gov/16236194/",
+        "2005 Sep",
+        "10.1079/phn2005722"
+      ]
+    ],
+    "uebersetzung": "(\"childcare\"[Title/Abstract] OR \"child care\"[Title/Abstract] OR \"daycare\"[Title/Abstract] OR \"kindergarten\"[Title/Abstract] OR \"Kita\"[Title/Abstract]) AND (\"german*\"[Title/Abstract] OR \"Deutschland\"[Title/Abstract]) AND (\"opening hours\"[Title/Abstract] OR \"full day\"[Title/Abstract] OR \"eligib*\"[Title/Abstract] OR \"closure*\"[Title/Abstract] OR \"cut-off\"[Title/Abstract] OR \"parental well-being\"[Title/Abstract]) AND (\"english\"[Language] OR \"german\"[Language]) AND 2000/01/01:2026/12/20[Date - Publication]",
+    "warnungen": {}
+  }
+]

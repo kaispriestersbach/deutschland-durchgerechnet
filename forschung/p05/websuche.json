@@ -1,0 +1,492 @@
+[
+  {
+    "id": "W01",
+    "frage": "L",
+    "q": "site:econbiz.de/Record \"minimum wage\" Germany (hours OR employment OR satisfaction OR well-being OR pressure)",
+    "anzahl": 10,
+    "treffer": [
+      [
+        "Editorial: effects of the introduction of the statutory minimum wage in Germany - More details - EconBiz",
+        "https://www.econbiz.de/Record/editorial-effects-of-the-introduction-of-the-statutory-minimum-wage-in-germany-d%C3%BCtsch-matthias/10012167610"
+      ],
+      [
+        "Mindestlohnregelungen im Maler- und Lackiererhandwerk: Eine Wirkungsanalyse - EconBiz",
+        "https://www.econbiz.de/Record/mindestlohnregelungen-im-maler-und-lackiererhandwerk-eine-wirkungsanalyse-boockmann-bernhard/10010638898"
+      ],
+      [
+        "Wage inequality in Germany after the minimum wage introduction - More details - EconBiz",
+        "https://www.econbiz.de/Record/wage-inequality-in-germany-after-the-minimum-wage-introduction-bossler-mario/10012178776"
+      ],
+      [
+        "The Short-Run Employment Effects of the German Minimum Wage Reform - More details - EconBiz",
+        "https://www.econbiz.de/Record/the-short-run-employment-effects-of-the-german-minimum-wage-reform-caliendo-marco/10012941245"
+      ],
+      [
+        "The effect of legislated minimum wage increases on employment and hours : a dynamic analysis - EconBiz",
+        "https://www.econbiz.de/Record/the-effect-of-legislated-minimum-wage-increases-on-employment-and-hours-a-dynamic-analysis-belman-dale/10003985110"
+      ],
+      [
+        "How Robust are Simulated Employment Effects of a Legal Minimum Wage in Germany? : A Comparison of Different Data Sources and Assumptions - More details - EconBiz",
+        "https://www.econbiz.de/Record/how-robust-are-simulated-employment-effects-of-a-legal-minimum-wage-in-germany-a-comparison-of-different-data-sources-and-assumptions-m%C3%BCller-kai-uwe/10014204432"
+      ],
+      [
+        "Search Results - subject_exact:\"Mindestlohn\" - EconBiz",
+        "https://www.econbiz.de/Search/Results?filter%5B%5D=~isPartOf%3A%22IZA+Discussion+Paper%22&limit=50&lookfor=subject_exact%3A%22Mindestlohn%22&matchkey=2&type=AllFields"
+      ],
+      [
+        "The Fall in German Unemployment: A Flow Analysis - EconBiz",
+        "https://www.econbiz.de/Record/the-fall-in-german-unemployment-a-flow-analysis-carrillo-tudela-carlos/10011873446"
+      ],
+      [
+        "Search Results - (\"USA\" OR \"Minimum wage\" OR \"Wage index\" OR \"Political economy\") AND NOT isPartOf - EconBiz",
+        "https://www.econbiz.de/Search/Results?filter%5B%5D=~institution%3A%22CESifo%22&lookfor=%28%22USA%22+OR+%22Minimum+wage%22+OR+%22Wage+index%22+OR+%22Political+economy%22%29+AND+NOT+isPartOf&matchkey=2&type=AllFields"
+      ],
+      [
+        "Search Results - subject_exact:\"Lohnverhandlungstheorie\" - EconBiz",
+        "https://www.econbiz.de/Search/Results?filter%5B%5D=~person%3A%22Dittrich%2C+Marcus%22&limit=50&lookfor=subject_exact%3A%22Lohnverhandlungstheorie%22&matchkey=2&type=AllFields"
+      ]
+    ],
+    "datum": "2026-12-20"
+  },
+  {
+    "id": "W02",
+    "frage": "K",
+    "q": "site:econbiz.de/Record childcare Germany (\"full-day\" OR eligibility OR \"opening hours\") (employment OR well-being OR development)",
+    "anzahl": 7,
+    "treffer": [
+      [
+        "Center-based care and parenting activities - More details - EconBiz",
+        "https://www.econbiz.de/Record/center-based-care-and-parenting-activities-jessen-jonas/10012698644"
+      ],
+      [
+        "Does more free childcare help parents work more? - More details - EconBiz",
+        "https://www.econbiz.de/Record/-/10012193564"
+      ],
+      [
+        "Similar Search Results - EconBiz",
+        "https://www.econbiz.de/similar/results?filter%5B%5D=~subject%3A%22Frauen%22&filter%5B%5D=~subject%3A%22Wirkungsanalyse%22&id=10012863366&mlt=subject"
+      ],
+      [
+        "Search Results - subject:\"kindergarten\" - EconBiz",
+        "https://www.econbiz.de/Search/Results?filter%5B%5D=~isPartOf%3A%22CESifo+Working+Paper%22&lookfor=subject%3A%22kindergarten%22&matchkey=2&type=All"
+      ],
+      [
+        "Should the earned income tax credit rise for childless adults? : the earned income tax credit raises income and work incentives among low-income parents but little goes to adults without children - More details - EconBiz",
+        "https://www.econbiz.de/Record/should-earned-income-credit-rise-childless-adults-earned-income-credit-raises-income-work-incentives-income-parents-little-goes-adults-children-holzer/10011433506"
+      ],
+      [
+        "Similar Search Results - EconBiz",
+        "https://www.econbiz.de/similar/results?id=10012193564&mlt=subject"
+      ],
+      [
+        "Search Results - subject:\"kindergarten\" - EconBiz",
+        "https://www.econbiz.de/Search/Results?filter%5B%5D=~isPartOf%3A%22Discussion+paper+series%22&lookfor=subject%3A%22kindergarten%22&matchkey=2&type=All"
+      ]
+    ],
+    "datum": "2026-12-20"
+  },
+  {
+    "id": "W03",
+    "frage": "L",
+    "q": "site:ideas.repec.org German \"minimum wage\" (working hours OR work pressure OR satisfaction OR well-being)",
+    "anzahl": 9,
+    "treffer": [
+      [
+        "The introduction of a minimum wage in Germany and the effects on physical activity participation",
+        "https://ideas.repec.org/a/kap/ijhcfe/v24y2024i2d10.1007_s10754-024-09375-2.html"
+      ],
+      [
+        "Do minimum wages increase job satisfaction? Micro-data evidence from the new German minimum wage",
+        "https://ideas.repec.org/a/bla/labour/v31y2017i4p480-493.html"
+      ],
+      [
+        "The devil is in the details: Heterogeneous effects of the German minimum wage on working hours and minijobs",
+        "https://ideas.repec.org/a/eee/pubeco/v253y2026ics0047272725002397.html"
+      ],
+      [
+        "Mindestlohn, Arbeitsqualität und Arbeitszufriedenheit",
+        "https://ideas.repec.org/a/nms/wsimit/10.5771-0342-300x-2017-7-491.html"
+      ],
+      [
+        "Minimum Wages and Work Pressure",
+        "https://ideas.repec.org/p/ces/ceswps/_12460.html"
+      ],
+      [
+        "A 22 Percent Increase in the German Minimum Wage: Nothing Crazy!",
+        "https://ideas.repec.org/p/iza/izadps/dp17575.html"
+      ],
+      [
+        "The effects of Germany's new minimum wage on employment and welfare dependency",
+        "https://ideas.repec.org/p/zbw/fubsbe/201721.html"
+      ],
+      [
+        "The Impact of the Minimum Wage on Working Hours",
+        "https://ideas.repec.org/a/jns/jbstat/v240y2020i2-3p233-267n6.html"
+      ],
+      [
+        "The Causal Effects of the Minimum Wage Introduction in Germany – An Overview",
+        "https://ideas.repec.org/a/bla/germec/v20y2019i3p257-292.html"
+      ]
+    ],
+    "datum": "2026-12-20"
+  },
+  {
+    "id": "W04",
+    "frage": "K",
+    "q": "site:ideas.repec.org Germany childcare (eligibility OR full-day OR coverage) (employment OR well-being OR development)",
+    "anzahl": 10,
+    "treffer": [
+      [
+        "Public Childcare and Maternal Employment — New Evidence for Germany",
+        "https://ideas.repec.org/a/bla/labour/v33y2019i2p212-239.html"
+      ],
+      [
+        "From dawn till dusk: Implications of full-day care for children’s development",
+        "https://ideas.repec.org/a/eee/labeco/v55y2018icp259-281.html"
+      ],
+      [
+        "The Influence of Child Care on Maternal Health and Mother-Child Interaction",
+        "https://ideas.repec.org/p/ces/ceswps/_4289.html"
+      ],
+      [
+        "Expansion of Full-Day Childcare and Subjective Well-Being of Mothers: Interdependencies with Culture and Resources",
+        "https://ideas.repec.org/a/zbw/espost/180822.html"
+      ],
+      [
+        "The early bird gets the germs? The impact of early daycare attendance on children’s health",
+        "https://ideas.repec.org/a/eee/eecrev/v184y2026ics001429212600005x.html"
+      ],
+      [
+        "Building Health across Generations: Unraveling the Impact of Early Childcare on Maternal Health",
+        "https://ideas.repec.org/p/diw/diwwpp/dp2059.html"
+      ],
+      [
+        "Helping with the Kids? How Family-Friendly Workplaces Affect Parental Well-Being and Behavior",
+        "https://ideas.repec.org/p/diw/diwwpp/dp1630.html"
+      ],
+      [
+        "The Impact of Publicly Funded Childcare on Parental Well-Being: Evidence from Cut-Off Rules",
+        "https://ideas.repec.org/a/spr/eurpop/v36y2020i2d10.1007_s10680-019-09526-z.html"
+      ],
+      [
+        "The Effects of Universal Public Childcare Provision on Cases of Child Neglect and Abuse",
+        "https://ideas.repec.org/p/hka/wpaper/2018-051.html"
+      ],
+      [
+        "How Daycare Quality Shapes Norms around Daycare Use and Parental Employment: Experimental Evidence from Germany",
+        "https://ideas.repec.org/p/iza/izadps/dp16729.html"
+      ]
+    ],
+    "datum": "2026-12-20"
+  },
+  {
+    "id": "W05",
+    "frage": "L",
+    "q": "site:iab.de Mindestlohn Deutschland Arbeitszeit Beschäftigung Verdienste",
+    "anzahl": 10,
+    "treffer": [
+      [
+        "Publikation - IAB",
+        "https://iab.de/publikationen/publikation/?id=1459248"
+      ],
+      [
+        "Auswirkungen des gesetzlichen Mindestlohns",
+        "https://doku.iab.de/stellungnahme/2018/sn0118.pdf#page=10"
+      ],
+      [
+        "Zur Stärkung der Tarifautonomie und Einführung eines allgemeinen gesetzlichen Mindestlohns",
+        "https://doku.iab.de/stellungnahme/2014/sn0314.pdf#page=8"
+      ],
+      [
+        "Moonlighting and the Minimum Wage",
+        "https://doku.iab.de/discussionpapers/2023/dp0823.pdf#page=5"
+      ],
+      [
+        "Folgen des Mindestlohns in Deutschland: Betriebe reagieren nur selten mit Entlassungen",
+        "https://doku.iab.de/kurzber/2016/kb1816.pdf#page=1"
+      ],
+      [
+        "Dossier - IAB",
+        "https://iab.de/dossier/?anzahl=100&beteiligte=&dokumententyp=Literaturhinweis&iab-beteiligte=&id=263417&q=%2A&themenIds=263731"
+      ],
+      [
+        "Nichteinhaltung des Mindestlohns in Deutschland",
+        "https://doku.iab.de/stellungnahme/2020/sn0720.pdf#page=6"
+      ],
+      [
+        "Erhöhung des gesetzlichen Mindestlohns und Änderungen im Bereich der geringfügigen Beschäftigung",
+        "https://doku.iab.de/stellungnahme/2022/sn0522.pdf#page=7"
+      ],
+      [
+        "Mindestlohn - IAB",
+        "https://iab.de/themen/sonderthemen/mindestlohn/"
+      ],
+      [
+        "Dossier - IAB",
+        "https://iab.de/dossier/?anzahl=50&dokumententyp=Literaturhinweis&iab-beteiligte=&id=263417&q=%2A&themenIds=263739"
+      ]
+    ],
+    "datum": "2026-12-20"
+  },
+  {
+    "id": "W06",
+    "frage": "K",
+    "q": "site:iab.de Kinderbetreuung Öffnungszeiten Erwerbstätigkeit Mütter",
+    "anzahl": 7,
+    "treffer": [
+      [
+        "Erwerbseintritte im Zeitverlauf bei Müttern junger Kinder im SGB II",
+        "https://doku.iab.de/forschungsbericht/2016/fb0516.pdf#page=19"
+      ],
+      [
+        "Arbeits- und Betreuungsarrangements von Familien mit kleinen Kindern: Gesellschaftliche Einstellung zu Erwerbstätigkeit von Müttern und externer Kinderbetreuung",
+        "https://doku.iab.de/kurzber/2026/kb2026-02.pdf#page=7"
+      ],
+      [
+        "Arbeits- und Betreuungsarrangements von Familien mit kleinen Kindern: Gesellschaftliche Einstellung zu Erwerbstätigkeit von Müttern und externer Kinderbetreuung",
+        "https://doku.iab.de/kurzber/2026/kb2026-02.pdf#page=8"
+      ],
+      [
+        "Arbeits- und Betreuungsarrangements von Familien mit kleinen Kindern: Gesellschaftliche Einstellung zu Erwerbstätigkeit von Müttern und externer Kinderbetreuung",
+        "https://doku.iab.de/kurzber/2026/kb2026-02.pdf#page=1"
+      ],
+      [
+        "Alleinerziehend am Arbeitsmarkt. Situationen von Alleinerziehenden in Hessen",
+        "https://doku.iab.de/regional/H/2014/regional_h_0214.pdf#page=35"
+      ],
+      [
+        "Arbeits- und Betreuungsarrangements von Familien mit kleinen Kindern: Gesellschaftliche Einstellung zu Erwerbstätigkeit von Müttern und externer Kinderbetreuung",
+        "https://doku.iab.de/kurzber/2026/kb2026-02.pdf#page=2"
+      ],
+      [
+        "Jede vierte Person hält eine Vollzeitbeschäftigung von Müttern mit Kindern unter drei Jahren für angemessen - IAB - Institut für Arbeitsmarkt- und Berufsforschung",
+        "https://iab.de/presseinfo/jede-vierte-person-haelt-eine-vollzeitbeschaeftigung-von-muettern-mit-kindern-unter-drei-jahren-fuer-angemessen/"
+      ]
+    ],
+    "datum": "2026-12-20"
+  },
+  {
+    "id": "W07",
+    "frage": "L",
+    "q": "site:diw.de Mindestlohn Deutschland Zufriedenheit Arbeitszeit Wohlbefinden",
+    "anzahl": 18,
+    "treffer": [
+      [
+        "DIW Berlin: The Impact of Minimum Wages on Well-Being : Evidence from a Quasi-Experiment in Germany",
+        "https://www.diw.de/de/diw_01.c.584193.de/publikationen/soeppapers/2018_0969/the_impact_of_minimum_wages_on_well-being__evidence_from_a_quasi-experiment_in_germany.html"
+      ],
+      [
+        "DIW Berlin: Ist ein Mindestlohn von zwölf Euro sinnvoll?",
+        "https://www.diw.de/de/diw_01.c.824335.de/nachrichten/ist_ein_mindestlohn_von_zwoelf_euro_sinnvoll.html"
+      ],
+      [
+        "DIW Berlin: Mindestlohn: Nicht nur die Höhe ist entscheidend",
+        "https://www.diw.de/de/diw_01.c.816772.de/publikationen/diw_aktuell/2021_0061/mindestlohn__nicht_nur_die_hoehe_ist_entscheidend.html"
+      ],
+      [
+        "DIW Berlin: The Impact of Minimum Wages on Well-Being: Evidence from a Quasi-Experiment in Germany",
+        "https://www.diw.de/de/diw_01.c.770408.de/s_10972.html"
+      ],
+      [
+        "DIW Berlin: Was halten Geringverdienende vom Mindestlohn?",
+        "https://www.diw.de/de/diw_01.c.834127.de/publikationen/soeppapers/2022_1158/was_halten_geringverdienende_vom_mindestlohn.html"
+      ],
+      [
+        "Einführung und Auswirkungen des gesetzlichen Mindestlohns in Deutschland –Eine qualitative Studie im Auftrag desSozio-oekonomischen Panels (SOEP)",
+        "https://www.diw.de/documents/publikationen/73/diw_01.c.572340.de/diw_ssp0474.pdf#page=39"
+      ],
+      [
+        "DIW aktuell Nr. 61",
+        "https://www.diw.de/documents/publikationen/73/diw_01.c.816747.de/diw_aktuell_61.pdf#page=2"
+      ],
+      [
+        "DIW Berlin: 15 Euro pro Stunde – und der Niedriglohnsektor wäre passé",
+        "https://www.diw.de/de/diw_01.c.903387.de/nachrichten/15_euro_pro_stunde_____und_der_niedriglohnsektor_waere_passe.html"
+      ],
+      [
+        "DIW Berlin: Allgemeiner Mindestlohn: DIW Berlin warnt vor überzogenen Erwartungen",
+        "https://www.diw.de/de/diw_01.c.428239.de/allgemeiner_mindestlohn__diw_berlin_warnt_vor_ueberzogenen_erwartungen.html"
+      ],
+      [
+        "Mindestlohn und Lohngerechtigkeit",
+        "https://www.diw.de/documents/publikationen/73/diw_01.c.612257.de/diw_sp1013.pdf#page=31"
+      ],
+      [
+        "Mindestlohn und Lohngerechtigkeit",
+        "https://www.diw.de/documents/publikationen/73/diw_01.c.612257.de/diw_sp1013.pdf#page=24"
+      ],
+      [
+        "Was halten Geringverdienende vom Mindestlohn?",
+        "https://www.diw.de/documents/publikationen/73/diw_01.c.834121.de/diw_sp1158.pdf#page=10"
+      ],
+      [
+        "DIW Berlin: Kosten und Nutzen von Mindestlöhnen",
+        "https://www.diw.de/sixcms/detail.php?id=diw_01.c.466015.de"
+      ],
+      [
+        "DIW Berlin: Kosten und Nutzen von Mindestlöhnen",
+        "https://www.diw.de/de/diw_01.c.466015.de/publikationen/roundup/2014_0022/kosten_und_nutzen_von_mindestloehnen.html"
+      ],
+      [
+        "Mindestlohn und Lohngerechtigkeit",
+        "https://www.diw.de/documents/publikationen/73/diw_01.c.612257.de/diw_sp1013.pdf#page=30"
+      ],
+      [
+        "DIW Berlin: 15 Euro Mindestlohn: Weg mit den ideologischen Scheuklappen! : Kommentar",
+        "https://www.diw.de/de/diw_01.c.902838.de/publikationen/wochenberichte/2024_21_3/15_euro_mindestlohn__weg_mit_den_ideologischen_scheuklappen__kommentar.html"
+      ],
+      [
+        "DIW Berlin: Zwölf Euro Mindestlohn – und nun?",
+        "https://www.diw.de/de/diw_01.c.837755.de/nachrichten/zwoelf_euro_mindestlohn_____und_nun.html"
+      ],
+      [
+        "DIW Berlin: Ist ein Mindestlohn von zwölf Euro sinnvoll?",
+        "https://www.diw.de/de/diw_01.c.701753.de/nachrichten/ist_ein_mindestlohn_von_zwoelf_euro_sinnvoll.html"
+      ]
+    ],
+    "datum": "2026-12-20"
+  },
+  {
+    "id": "W08",
+    "frage": "K",
+    "q": "site:diw.de Kinderbetreuung Öffnungszeiten Zufriedenheit Erwerbstätigkeit",
+    "anzahl": 8,
+    "treffer": [
+      [
+        "Pia S. Schober, C. Katharina Spieß, Juliane F. Stahl",
+        "https://www.diw.de/sixcms/detail.php?id=548257#page=12"
+      ],
+      [
+        "FRIEDRICH-EBERT-STIFTUNG",
+        "https://www.diw.de/documents/dokumentenarchiv/17/diw_01.c.548257.de/fes_gutachten_2016.pdf#page=12"
+      ],
+      [
+        "GUTE GRÜNDE FÜR GUTE KITAS!",
+        "https://www.diw.de/documents/dokumentenarchiv/17/diw_01.c.548257.de/fes_gutachten_2016.pdf#page=13"
+      ],
+      [
+        "DIW Wochenbericht",
+        "https://www.diw.de/sixcms/detail.php?id=528558#page=4"
+      ],
+      [
+        "DIW Berlin: Wohlbefinden von Familien in Zeiten von Corona: Eltern mit jungen Kindern am stärksten beeinträchtigt",
+        "https://www.diw.de/de/diw_01.c.794135.de/publikationen/wochenberichte/2020_30_1/wohlbefinden_von_familien_in_zeiten_von_corona__eltern_mit_jungen_kindern_am_staerksten_beeintraechtigt.html"
+      ],
+      [
+        "DIW Berlin: Politikberatung kompakt 73",
+        "https://www.diw.de/documents/publikationen/73/diw_01.c.423215.de/diwkompakt_2013-073.pdf#page=44"
+      ],
+      [
+        "GUTE GRÜNDE FÜR GUTE KITAS!",
+        "https://www.diw.de/documents/dokumentenarchiv/17/diw_01.c.548257.de/fes_gutachten_2016.pdf#page=23"
+      ],
+      [
+        "DIW Berlin: Erzieherinnen empfinden vielfache Belastungen und wenig Anerkennung",
+        "https://www.diw.de/de/diw_01.c.817992.de/publikationen/wochenberichte/2021_19_1/erzieherinnen_empfinden_vielfache_belastungen_und_wenig_anerkennung.html"
+      ]
+    ],
+    "datum": "2026-12-20"
+  },
+  {
+    "id": "W09",
+    "frage": "L",
+    "q": "site:dji.de Mindestlohn Arbeitszeit Beschäftigung Deutschland",
+    "anzahl": 7,
+    "treffer": [
+      [
+        "Neunter Familienbericht – Eltern sein in Deutschland",
+        "https://www.dji.de/fileadmin/user_upload/bibs2021/neunter-familienbericht-langfassung-data.pdf#page=467"
+      ],
+      [
+        "Karriereseite und Stellenangebote – Deutsches Jugendinstitut e.V.",
+        "https://jobs.dji.de/"
+      ],
+      [
+        "Im folgenden geht es um zwei Beschäftigungstypen:",
+        "https://www.dji.de/fileadmin/user_upload/bibs/Vergriffene_Buecher_Open_Access/Brock%20et%20al%20Uebergaenge%20in%20den%20Beruf.pdf#page=199"
+      ],
+      [
+        "Expertisenband_Neunter_Familienbericht",
+        "https://www.dji.de/fileadmin/user_upload/bibs2021/Expertisenband_Neunter_Familienbericht.pdf#page=72"
+      ],
+      [
+        "Expertise für den Zehnten Familienbericht",
+        "https://www.dji.de/fileadmin/user_upload/dasdji/publikationen/Broschueren_2025/DJI_Expertise_Rechtliche_Situation_von_Alleinerziehenden.pdf#page=9"
+      ],
+      [
+        "Beschäftigung und Unternehmertum",
+        "https://www.dji.de/fileadmin/user_upload/aejp/SWD_2021_287_DE%20-%20neu.pdf#page=57"
+      ],
+      [
+        "DJI - Pädagogische Teams im Umbruch",
+        "https://www.dji.de/themen/ganztagsbildung/paedagogische-teams-im-umbruch.html"
+      ]
+    ],
+    "datum": "2026-12-20"
+  },
+  {
+    "id": "W10",
+    "frage": "K",
+    "q": "site:dji.de Kita Schließungen Öffnungszeiten Betreuungsbedarf Belastung Deutschland",
+    "anzahl": 14,
+    "treffer": [
+      [
+        "Kindertagesbetreuung Kompakt – Ausbaustand und Bedarf 2024",
+        "https://www.dji.de/fileadmin/user_upload/KiBS/Publikationen2025/kindertagesbetreuung-kompakt-2025.pdf#page=48"
+      ],
+      [
+        "DJI - „Verlorenes Vertrauen in die Kita kehrt nicht mit ein paar zusätzlichen Stellen zurück\"",
+        "https://www.dji.de/veroeffentlichungen/aktuelles/news/article/1762-verlorenes-vertrauen-in-die-kita-kehrt-nicht-mit-ein-paar-zusaetzlichen-stellen-zurueck.html"
+      ],
+      [
+        "Kindertagesbetreuung Kompakt",
+        "https://www.dji.de/fileadmin/user_upload/KiBS/kindertagesbetreuung-kompakt-ausbaustand-und-bedarf-2022.pdf#page=40"
+      ],
+      [
+        "DJI-Kinderbetreuungsreport 2024 Studie 3",
+        "https://www.dji.de/fileadmin/user_upload/KiBS/Publikationen2025/Kinderbetreuungsreport_2024_Studie3_Passgenauigkeit.pdf#page=5"
+      ],
+      [
+        "DJI - Länderdisparitäten in der Kita und bei Eingliederungshilfen",
+        "https://www.dji.de/veroeffentlichungen/aktuelles/news/article/1496-laenderdisparitaeten-in-der-kita-und-bei-eingliederungshilfen.html"
+      ],
+      [
+        "DJI-Kinderbetreuungsreport 2024 Studie 3",
+        "https://www.dji.de/fileadmin/user_upload/dasdji/publikationen/Broschueren_2025/DJI-Kinderbetreuungsreport_2024_Studie3_Passung.pdf#page=6"
+      ],
+      [
+        "dipf_24 Buch.indb",
+        "https://www.dji.de/fileadmin/user_upload/bibs2024/Bildungsbericht-2024.pdf#page=130"
+      ],
+      [
+        "DJI - Ein Platz allein reicht nicht",
+        "https://www.dji.de/themen/ganztagsbildung/ein-platz-allein-reicht-nicht.html"
+      ],
+      [
+        "Kindertagesbetreuung Kompakt – Ausbaustand und Bedarf 2024",
+        "https://www.dji.de/fileadmin/user_upload/KiBS/Publikationen2025/kindertagesbetreuung-kompakt-2025.pdf#page=5"
+      ],
+      [
+        "DJI - Betreuungswünsche vieler Eltern können nicht erfüllt werden",
+        "https://www.dji.de/veroeffentlichungen/aktuelles/news/article/betreuungswuensche-vieler-eltern-koennen-nicht-erfuellt-werden.html?cHash=3121580a70bf51d5d65b3c9018e52bad&no_cache=1&print=1"
+      ],
+      [
+        "DJI - Unerwartete Kita-Schließungen gehen mit Zweifeln an der Qualität einher",
+        "https://www.dji.de/veroeffentlichungen/pressemitteilungen/detailansicht/article/1730-unerwartete-kita-schliessungen-gehen-mit-verstaerkten-zweifeln-an-der-qualitaet-einher.html?cHash=8a9c12371ef218bdb32d51da8d8ebabc&no_cache=1&print=1"
+      ],
+      [
+        "DJI - Unerwartete Kita-Schließungen gehen mit Zweifeln an der Qualität einher",
+        "https://www.dji.de/veroeffentlichungen/aktuelles/news/article/1730-unerwartete-kita-schliessungen-gehen-mit-verstaerkten-zweifeln-an-der-qualitaet-einher.html"
+      ],
+      [
+        "DJI - Ein Platz allein reicht nicht",
+        "https://www.dji.de/themen/ganztagsbildung/ein-platz-allein-reicht-nicht.html?cHash=47a256c264aca723ddd680cdadf7a091&no_cache=1&print=1"
+      ],
+      [
+        "DJI - Frühe Bildung: Es werden weiterhin Plätze benötigt",
+        "https://www.dji.de/veroeffentlichungen/pressemitteilungen/detailansicht/article/fruehe-bildung-es-werden-weiterhin-plaetze-benoetigt.html?cHash=8a9c12371ef218bdb32d51da8d8ebabc&no_cache=1&print=1"
+      ]
+    ],
+    "datum": "2026-12-20"
+  }
+]

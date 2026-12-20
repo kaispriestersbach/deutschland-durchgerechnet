@@ -12,6 +12,9 @@ Stand 0.2 ist ein Ausgangsentwurf. Die Pfeile sind zu prüfende Hypothesen. Die 
 | [P02 · Modellwahl](p02/README.md) · [sieben Steckbriefe](p02/modelle.json) | Sechs künstliche Jobs treffen die erwarteten Minijobgrenzen. Ein rückwirkend aktualisierter Steuerparameter scheidet für den Wissensstand Juli 2024 aus. | P09 und P10 müssen bei jeder Regel Geltungszeitraum und Datum der Bekanntgabe prüfen. |
 | [P03 · Daten und Lücken](p03/README.md) · [Katalog](p03/katalog.json) | Die Quellen decken verschiedene Einheiten und Zeiträume ab. Hauptjob und alle Jobs einer Person sind ebenso zu unterscheiden wie Betreuungsdauer und nutzbares Zeitfenster. | Für P07 die Varianten pro Kennzahl prüfen. Ohne gemeinsamen Nachweis und erlaubten Zugang nur getrennte Szenarien rechnen. |
 | [P04 · Untersuchungsplan](p04/README.md) · [Lohn](p04/lohn.md) · [Betreuung](p04/betreuung.md) | Wir betrachten dieselben Ausgangspersonen nach zwölf Monaten und dieselben Kinder nach sechs Monaten. Unbekannte Verdienste bleiben offen. Bei fehlenden Tagesangaben zeigen wir Grenzen der möglichen Lücke. | P05 bis P07 prüfen Studien, Wirkungswege und Messbarkeit. Relevanzgrenzen und notwendige Fallzahlen sind noch offen. |
+| [P05 · Studienauswahl](p05/README.md) · [Treffer je Karte](p05/zuordnung.json) | Von 500 Treffern bleiben 468 zur Sichtung. Die zwölf vorläufigen Karten beantworten weder L1 noch K1 vollständig. | A und B sichten unabhängig. Fehlende Fassungen beschaffen und Überschneidungen klären. |
+| [P06 · Wirkungswege](p06/README.md) · [Diagramme und Gegenproben](p06/diagramme.md) | 48 Verbindungen trennen Mechanismen, Störfaktoren, Drittwirkungen und Gesamtvergleiche. Eine Gesamtwirkung darf nicht noch einmal über Teilpfade gebucht werden. | In P09 gemeinsame Personen und Zeiträume beider Eingriffe abgleichen. |
+| [P07 · Lebenslagen](p07/README.md) · [58 Messblätter](p07/messblaetter.json) | Zwei Kinder können zusammen 105 Minuten zusätzliche Abdeckung erhalten, während eine Angehörige eine Stunde weniger betreut. | Mindestfallzahlen begründen und Vergleichbarkeit je Sprache, Gruppe und Erhebungsform belegen. |
 | [P08 · Politische Umsetzung](p08/README.md) · [Varianten und Quellen](p08/umsetzung.json) | Für beide Fälle sind vollständige, verspätete und eingeschränkte Umsetzung sowie die spätere Koalitionsvereinbarung getrennt erfasst. | P09 übernimmt die Varianten einzeln. In P10 historische Rechtsstände und tatsächlichen Vollzug prüfen. |
 
 **Beispiel für den Unterschied zwischen Umsetzung und Wirkung.** Im konstruierten Kita-Fall sind an drei von fünf Tagen die passenden Schichten besetzt. Die Lücke sinkt von 300 auf 120 Minuten. Ob ein Ausbau diesen Zeitgewinn für eine ganze Gruppe verursacht, hängt auch davon ab, was ohne ihn geschehen wäre. Die Protokolle erklären, wie sich das prüfen lässt.
@@ -30,6 +33,8 @@ python3 forschung/p04/messung.py
 Die [GETTSIM-Probe mit Python 3.12](p02/README.md#probe-wiederholen) hat eine eigene Umgebung. Die Strukturprüfung installiert keine Pakete und führt die Probe nicht aus. Eine unabhängige Fachprüfung und ein genehmigter Zugang zu Mikrodaten stehen aus.
 
 ## Mindestlohn
+
+Die beiden folgenden Kurzfassungen zeigen die ursprüngliche Idee. Für Zeitfolge, Zuordnung und Gegenproben gelten die [ausführlichen Diagramme](p06/diagramme.md). Für K1 zählen nur die tatsächlichen Ausfallfenster der Zielwoche. K4 ist eine Jahresgröße.
 
 ```mermaid
 flowchart LR
@@ -54,7 +59,7 @@ Der Bruttobetrag eines vollständig erfassten Jobs lässt sich rechnen. Die kün
 ```mermaid
 flowchart LR
   A[Kitaangebot] --> K1[Zeitlücke K1]
-  K4[Schließungen K4] --> K1
+  Ausfall[Ausfall der Zielwoche] --> K1
   K1 --> K2[Informelle Hilfe K2]
   K1 --> L2[Bezahlte Zeit L2]
   A --> K3[Entwicklung des Kindes K3]
@@ -63,7 +68,7 @@ flowchart LR
   B -.-> A
 ```
 
-Für den Gesamteffekt auf S1 dürfen Teilpfade über Arbeitszeit und Einkommen keine zweite Buchung erzeugen. Das Diagramm zeigt eine Auswahl. Die gestrichelten Pfeile markieren mögliche Störgrößen. Für die spätere Schätzung jeden Pfad datieren, die Analyseebene festlegen und konkurrierende Erklärungen dokumentieren.
+Für den Gesamteffekt auf S1 dürfen Teilpfade über Arbeitszeit und Einkommen keine zweite Buchung erzeugen. Das Diagramm zeigt eine Auswahl. Die gestrichelten Pfeile markieren mögliche Störgrößen. Die Zeitfolge aus P06 muss für jede spätere Anwendung anhand realer Daten überprüft werden.
 
 ## Welche Unterlagen das Team anlegt
 

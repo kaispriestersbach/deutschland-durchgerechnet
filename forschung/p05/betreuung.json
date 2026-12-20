@@ -1,0 +1,83 @@
+[
+  {
+    "id": "Q27",
+    "titel": "The Impact of Publicly Funded Childcare on Parental Well-Being: Evidence from Cut-Off Rules",
+    "autoren": "Sophia Schmitz",
+    "jahr": "2020",
+    "links": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7113341/",
+      "https://doi.org/10.1007/s10680-019-09526-z"
+    ],
+    "zugang": "Volltextauszug",
+    "fundstelle": "European Journal of Population 36, 171–196, online 2019. Tab. 3, Sp. 1–3 und 6, Text zu Tab. 4.",
+    "eingriff": "Altersstichtag für öffentlich geförderte Betreuung in Deutschland.",
+    "vergleich": "Kinder beiderseits der Altersgrenze. Nicht alle Berechtigten nehmen das Angebot an.",
+    "population": "SOEP v31, Eltern mit jüngstem Kind der betroffenen Geburtsjahrgänge 1992–2000.",
+    "zeitraum": "Beobachtungen um die vorübergehenden Stichtage nach Einführung des Anspruchs 1996.",
+    "design": "Unscharfe Regressionsdiskontinuität mit individuellen festen Effekten. Anspruch und lokal ausgelöste Teilnahme getrennt.",
+    "ziel": "S1, Lebenszufriedenheit auf einer Skala von 0 bis 10 für Mütter und Väter getrennt.",
+    "schaetzer": "Am Stichtag +0,167 beim Teilnahmeanteil. Für Mütter +0,088 Punkte durch Berechtigung und lokal +0,528 Punkte für die durch die Grenze zur Teilnahme bewegte Gruppe.",
+    "unsicherheit": "Robuste Standardfehler 0,025, 0,040 und 0,222 in dieser Reihenfolge.",
+    "fallzahl": "7.897 Beobachtungen von 1.743 Mutter-Kind-Paaren. 6.833 Beobachtungen von 1.593 Vater-Kind-Paaren.",
+    "gegenprobe": "Mit zusätzlichen Kontrollen +0,518 Punkte (SE 0,220). Für Väter weder Berechtigung noch lokale Teilnahme signifikant. Ein Geschlechterunterschied müsste separat getestet werden.",
+    "risiken": "Andere Änderungen am Stichtag könnten den Sprung erklären. Der lokale Teilnahmeeffekt setzt u. a. voraus, dass die Grenze nur über Teilnahme wirkt.",
+    "ueberschneidung": "PubMed und RePEc führen denselben Artikel. Wie Q25 SOEP, andere Kohorten und Fragestellung.",
+    "finanzierung": "In den geprüften Passagen offen.",
+    "uebertragung": "Berechtigung, Nutzung und passende verlässliche Zeiten sind verschiedene Eingriffe. Keine Messung der K1-Minuten und keine Übertragung auf alle Eltern.",
+    "parameter": null
+  },
+  {
+    "id": "Q38",
+    "titel": "Wenn es erst an Personal und dann an Vertrauen mangelt",
+    "autoren": "Franz Neuberger, Mariana Grgic, Kerstin Lippert und Susanne Kuger",
+    "jahr": "2026",
+    "links": [
+      "https://www.dji.de/fileadmin/user_upload/dasdji/publikationen/Broschueren_2026/DJI_Preprint_1-2026_Qualitaetskrise.pdf",
+      "https://www.dji.de/veroeffentlichungen/pressemitteilungen/detailansicht/article/1730-unerwartete-kita-schliessungen-gehen-mit-verstaerkten-zweifeln-an-der-qualitaet-einher.html?cHash=8a9c12371ef218bdb32d51da8d8ebabc&no_cache=1&print=1"
+    ],
+    "zugang": "Volltextauszug",
+    "fundstelle": "DJI Preprint 1/2026, Abb. 3 und Begleittext. Q38 ist die Nachricht zum Preprint.",
+    "eingriff": "Berichtete ungeplante Schließungen im laufenden Kita-Jahr. Keine zugeteilte Reform.",
+    "vergleich": "Keine, bis eine Woche und mehr als eine Woche Schließung, getrennt nach Altersbereich.",
+    "population": "KiBS, antwortende Familien mit Betreuung im Krippen- oder Kindergartenalter.",
+    "zeitraum": "2023 und 2024, partielles Panel.",
+    "design": "Gewichtete Gruppenvergleiche der Einschätzung, standardisierte Mittelwerte und standardisierte Differenzen gegenüber keiner Schließung.",
+    "ziel": "Elterneinschätzung der Strukturqualität. Schließungserfahrung als Bezug zu K4.",
+    "schaetzer": "Krippenalter, Strukturqualität bei keiner, kurzer und längerer Schließung +0,42, +0,09 und −0,49 auf der z-Skala. Lange gegenüber keiner Schließung d = −1,07.",
+    "unsicherheit": "p < 0,001 für den letzten Vergleich, nach Personenkennung gruppiert. Numerisches Intervall offen.",
+    "fallzahl": "8.184 Befragte in beiden Wellen laut Methodenteil. Für den Kontrast in Abb. 3 ist die genaue Zellbesetzung noch zu prüfen.",
+    "gegenprobe": "Im Kindergartenalter ebenfalls negativ (d = −1,12). Bei kurzer Schließung im Krippenalter liegt der Mittelwert noch über dem Gesamtmittel.",
+    "risiken": "Personalmangel kann Schließungen und die wahrgenommene Qualität gleichzeitig beeinflussen. Erinnerung und Auswahl der Nutzenden können verzerren.",
+    "ueberschneidung": "DJI-Nachrichten und Preprint nur einmal führen. KiBS 2023 überschneidet sich potenziell mit N03.",
+    "finanzierung": "Institutionelle Trägerschaft DJI, projektspezifische Förderung noch zu prüfen.",
+    "uebertragung": "Kontext für Ausfälle. Aus diesem Vergleich folgt keine Änderung des allgemeinen Vertrauens oder der ungedeckten Minuten. Für Februar 2025 zu spät.",
+    "parameter": null
+  },
+  {
+    "id": "Q39",
+    "titel": "From Dawn till Dusk: Implications of Full-Day Care for Children’s Development",
+    "autoren": "Christina Felfe und Larissa Zierow",
+    "jahr": "2018",
+    "links": [
+      "https://doi.org/10.1016/j.labeco.2018.10.006",
+      "https://www.ifo.de/DocDL/cesifo1_wp6490.pdf"
+    ],
+    "zugang": "Volltextauszug",
+    "fundstelle": "Labour Economics, Band 55. Zahlen ausschließlich aus CESifo Working Paper 6490 (2017), Tab. 5, Sp. 1 und 3. Verlagsvolltext hier nicht abrufbar, Abgleich ausstehend.",
+    "eingriff": "Kommunaler Ausbau des Anteils ganztägiger Betreuungsplätze.",
+    "vergleich": "Gemeinden und Kohorten mit unterschiedlich starkem Ausbau, keine individuelle Zuweisung zum Ganztag.",
+    "population": "Schuleingangsuntersuchungen in Schleswig-Holstein. Hier die Autorenkategorie Kinder aus Einwandererfamilien mit niedriger formaler Elternbildung.",
+    "zeitraum": "Schuleingang 2004–2012. Lokales Angebot gemessen im Geburtsjahr.",
+    "design": "Lineare Regression mit Gemeinde- und Kohorteneffekten sowie individuellen, regionalen und Qualitätsmerkmalen.",
+    "ziel": "K3, Schulfähigkeit und sozial-emotionale Reife nach ärztlicher Einschätzung, je binär positiv kodiert.",
+    "schaetzer": "Für diese Teilgruppe je voller Anteilseinheit +0,299 für Schulfähigkeit und −0,351 für sozial-emotionale Reife. Das sind Steigungen, keine individuellen Änderungen durch einen Platz.",
+    "unsicherheit": "Standardfehler 0,112 und 0,118 auf Gemeindeebene gruppiert.",
+    "fallzahl": "8.054 Beobachtungen in der ausgewählten Teilgruppe.",
+    "gegenprobe": "Motorik in derselben Gruppe +0,071 (SE 0,116). Für Kinder ohne Migrationshintergrund mit höherer Elternbildung bei Schulfähigkeit +0,013 (SE 0,034).",
+    "risiken": "Ausbau kann mit anderen kommunalen Änderungen zusammenfallen. Mehrere Teilgruppen und Zielgrößen. Landes- und kohortenspezifische Diagnostik.",
+    "ueberschneidung": "Arbeitspapier und Artikel bilden eine Studienfamilie. Die vier Teilgruppen stehen in derselben Analyse.",
+    "finanzierung": "Arbeitsfassung nennt Universität St. Gallen und LMU München einschließlich Mentoring und Nachwuchsförderung.",
+    "uebertragung": "Gegenläufige Entwicklungsmaße getrennt lassen. Angebotsanteil statt gesicherter Zeitfenster und andere Beobachtungsdauer als K1.",
+    "parameter": null
+  }
+]
