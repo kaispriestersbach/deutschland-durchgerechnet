@@ -79,7 +79,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--json", action="store_true", help="Prüfstand maschinenlesbar ausgeben")
     args = parser.parse_args()
-    for paket in ("a1", "a2", "a3", "b1", "b2", "b3", "b4", "c1", "c2", "c3", "c4"):
+    for paket in ("a1", "a2", "a3", "b1", "b2", "b3", "b4", "c1", "c2", "c3", "c4",
+                  "d1", "d2", "dp"):
         subprocess.run([sys.executable, ROOT / "pilot" / paket / "pruefen.py"],
                        check=True, stdout=sys.stderr if args.json else None)
     bericht = kontext(**unterlagen())
