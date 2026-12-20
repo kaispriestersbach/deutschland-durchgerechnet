@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Bundeswahlleiterin · Ergebnis 2025",
+    "note": "Auswahlregel und Zweitstimmenanteile der Parteien.",
+    "url": "https://www.bundeswahlleiterin.de/info/presse/mitteilungen/bundestagswahl-2025/29_25_endgueltiges-ergebnis.html"
+  },
+  {
+    "name": "CPB · Keuzes in Kaart 2025–2028",
+    "note": "Niederländisches Beispiel für die Auswertung von Maßnahmenpaketen gegenüber einem gemeinsamen Basispfad.",
+    "url": "https://www.cpb.nl/sites/default/files/omnidownload/Keuzes-in-Kaart-2025-2028-H1-hoofdlijnen.pdf#page=2"
+  },
+  {
+    "name": "ZEW · Bundestagswahl 2025",
+    "note": "Stichnoth und Hebsaker. Abgrenzung der simulierten Maßnahmen, Mikrosimulation und direkte Effekte.",
+    "url": "https://www.zew.de/publikationen/reformvorschlaege-der-parteien-zur-bundestagswahl-2025-finanzielle-auswirkungen"
+  },
+  {
+    "name": "DIW · Steuerreformvorschläge der Parteien",
+    "note": "DIW aktuell 106. Abweichender Umfang und unsichere Zweitrundeneffekte von Steueränderungen.",
+    "url": "https://www.diw.de/de/diw_01.c.936228.de/publikationen/diw_aktuell/2025_0106/steuerreformvorschlaege_der_parteien__ambitionierte_entlastungen_fuer_arbeitende_mitte_und_unternehmen_treiben_defizite.html"
+  },
+  {
+    "name": "SPD · Regierungsprogramm 2025",
+    "note": "Mindestlohnziel mit Betrag und zeitlicher Vorgabe. PDF-Seite 23.",
+    "url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=23"
+  },
+  {
+    "name": "CDU/CSU · Wahlprogramm 2025",
+    "note": "Verfahrensforderung zur unabhängigen Mindestlohnkommission. PDF-Seite 33.",
+    "url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=33"
+  },
+  {
+    "name": "Destatis · Gesetzlicher Mindestlohn",
+    "note": "Historische Lohnuntergrenzen und methodische Hinweise für die Abgrenzung von Jobs.",
+    "url": "https://www.destatis.de/DE/Themen/Arbeit/Verdienste/Mindestloehne/_inhalt.html"
+  },
+  {
+    "name": "Destatis · Verdiensterhebung",
+    "note": "Bezugsgröße Beschäftigungsverhältnis, Verdienste und Arbeitszeit.",
+    "url": "https://www.destatis.de/DE/Themen/Arbeit/Verdienste/Verdienste-Branche-Berufe/Methoden/Erlaeuterungen/erlaeuterung-Verdiensterhebung.html"
+  },
+  {
+    "name": "GETTSIM · Forschungssoftware",
+    "note": "Kandidat für das deutsche Steuer- und Transfersystem. Versions- und Abdeckungsprüfung steht aus.",
+    "url": "https://github.com/ttsim-dev/gettsim/blob/main/README.md"
+  },
+  {
+    "name": "JRC · EUROMOD",
+    "note": "Statische Mikrosimulation in der EU als unabhängige Vergleichsrechnung bei harmonisierter Abgrenzung.",
+    "url": "https://euromod-web.jrc.ec.europa.eu/node/3428"
+  },
+  {
+    "name": "DIW · Datenzugang SOEP",
+    "note": "Voraussetzungen und Datenweitergabevertrag für einen geschützten Forschungszugang.",
+    "url": "https://www.diw.de/de/diw_01.c.601584.de/voraussetzungen.html"
+  },
+  {
+    "name": "IAB · PASS",
+    "note": "Panel zu Transferbezug, Haushalten und sozialer Lage. Zugang je nach Produkt prüfen.",
+    "url": "https://fdz.iab.de/unsere-datenprodukte/personen-und-haushaltsdaten/pass/"
+  },
+  {
+    "name": "Destatis · Armutsgefährdung",
+    "note": "Relative Schwelle und modifizierte OECD-Skala.",
+    "url": "https://www.destatis.de/Europa/DE/Thema/Bevoelkerung-Arbeit-Soziales/Soziales-Lebensbedingungen/Armutsgefaehrdung-Definition.html"
+  },
+  {
+    "name": "Destatis · Materielle und soziale Entbehrung",
+    "note": "13 Kriterien und Schwellen der EU-SILC-Definition.",
+    "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Glossar/materielle-und-soziale-entbehrung.html?nn=210056"
+  },
+  {
+    "name": "Eurostat · Wohnkostenüberlastung",
+    "note": "40-Prozent-Grenze und Nettobehandlung von Wohnbeihilfen.",
+    "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary%3AHousing_cost_overburden_rate"
+  },
+  {
+    "name": "Destatis · Wohngeld 2023",
+    "note": "Jahresendbestand und Abgrenzung reiner Wohngeldhaushalte als externe Prüfgröße.",
+    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2024/09/PD24_373_22311.html"
+  },
+  {
+    "name": "DJI · Kinderbetreuungsstudie KiBS",
+    "note": "Betreuungsbedarf und Nutzung in einer Elternbefragung auf Länderebene.",
+    "url": "https://www.dji.de/veroeffentlichungen/pressemitteilungen/detailansicht/article/angebote-der-kindertagesbetreuung-weiter-ausbauen.html"
+  },
+  {
+    "name": "Destatis · Personalschlüssel in Kitas",
+    "note": "Vertragliche Zeiten und Grenzen der Vergleichbarkeit mit tatsächlich verfügbarer Betreuung.",
+    "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Soziales/Kindertagesbetreuung/Publikationen/Downloads-Kindertagesbetreuung/kindertageseinrichtungen-personalschluessel-5225409209004.pdf?__blob=publicationFile#page=5"
+  },
+  {
+    "name": "Destatis · Zeitverwendung 2022",
+    "note": "Erwerbsarbeit und unbezahlte Arbeit nach Geschlecht. Referenz für Zeitbudgets.",
+    "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Zeitverwendung/Tabellen/erwerbsarbeit-unbezahlte-arbeit-geschlecht-zve.html?nn=210184"
+  },
+  {
+    "name": "DIW · SOEP-Core 2023",
+    "note": "Personenfragebogen, Frage 214, plh0182. Gegenwärtige Lebenszufriedenheit auf einer Skala von 0 bis 10.",
+    "url": "https://www.diw.de/documents/publikationen/73/diw_01.c.970614.de/diw_ssp1525.pdf#page=174"
+  },
+  {
+    "name": "OECD · Subjective Well-being 2025",
+    "note": "Kern- und Zusatzmodule für die Messung subjektiven Wohlbefindens.",
+    "url": "https://www.oecd.org/en/publications/oecd-guidelines-on-measuring-subjective-well-being-2025-update_9203632a-en/full-report/core-and-extended-survey-modules_37f842ef.html"
+  },
+  {
+    "name": "OECD · Trust Survey, Deutschland",
+    "note": "Vertrauen in unterschiedliche Institutionen. Erhebungswelle und Item beachten.",
+    "url": "https://www.oecd.org/en/publications/oecd-survey-on-drivers-of-trust-in-public-institutions-2024-results-country-notes_a8004759-en/germany_9f727e4a-en.html"
+  },
+  {
+    "name": "FGZ · Zusammenhaltsbericht",
+    "note": "German Social Cohesion Panel als Datenquelle zu gesellschaftlichen Beziehungen.",
+    "url": "https://fgz-risc.de/fileadmin/media/documents/FGZ_Zusammenhaltsbericht_2023.pdf#page=17"
+  },
+  {
+    "name": "RKI · Gesundheitsmonitoring",
+    "note": "Einfluss des Studiendesigns auf ausgewählte Gesundheitsindikatoren.",
+    "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Journal-of-Health-Monitoring/GBEDownloadsJ/ConceptsMethods/JHealthMonit_2025_4_Panel_Auswirkungen_Studiendesign.pdf?__blob=publicationFile&v=4#page=6"
+  },
+  {
+    "name": "Gülal & Ayaita · SOEPpapers 969, 2018",
+    "note": "Quasiexperiment zur Mindestlohneinführung 2015. Arbeitspapier und kein allgemeiner Wirkungsparameter.",
+    "url": "https://www.diw.de/de/diw_01.c.584193.de/publikationen/soeppapers/2018_0969/the_impact_of_minimum_wages_on_well-being__evidence_from_a_quasi-experiment_in_germany.html"
+  },
+  {
+    "name": "Bossler & Broszeit · Arbeitszufriedenheit",
+    "note": "Untersuchung weiterbeschäftigter Arbeitnehmer nach der Mindestlohneinführung, DOI 10.1111/labr.12117.",
+    "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/labr.12117"
+  },
+  {
+    "name": "Schmitz · European Journal of Population, 2020",
+    "note": "Stichtagsregeln, Zugang zu Betreuung und subjektives Wohlbefinden von Eltern in Deutschland.",
+    "url": "https://www.diw.de/de/diw_01.c.785966.de/publikationen/externe_referierte_aufsaetze/2020_0002/the_impact_of_publicly_funded_childcare_on__parental_well___being__evidence_from__cut___off_rules.html"
+  },
+  {
+    "name": "Cochrane · ROBINS-I",
+    "note": "Orientierung zur Bewertung systematischer Verzerrungen in nicht randomisierten Interventionsstudien.",
+    "url": "https://methods.cochrane.org/bias/risk-bias-non-randomized-studies-interventions"
+  },
+  {
+    "name": "JRC · Uncertainty and Sensitivity Analysis",
+    "note": "Unsicherheiten systematisch untersuchen und Bedeutung einzelner Annahmen sichtbar machen.",
+    "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC122132"
+  },
+  {
+    "name": "Destatis · 16. Bevölkerungsvorausberechnung",
+    "note": "Varianten zu demografischen Annahmen für längerfristige Szenarien.",
+    "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsvorausberechnung/annahmen_ergebnisse_16te_kBv.html"
+  },
+  {
+    "name": "UBA · Treibhausgas-Projektionen",
+    "note": "Abgrenzung beschlossener und geplanter Instrumente sowie sektorale Modellierung.",
+    "url": "https://www.umweltbundesamt.de/publikationen/instrumente-fuer-die-treibhausgas-projektionen-2025"
+  },
+  {
+    "name": "Destatis · AROPE",
+    "note": "Abgrenzung von Armutsrisiko, erheblicher Entbehrung und sehr geringer Erwerbsintensität.",
+    "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Glossar/armut-soziale-ausgrenzung.html"
+  }
+]

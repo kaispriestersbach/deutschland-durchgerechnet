@@ -1,0 +1,8 @@
+.DS_Store
+/output/
+/quellen/ZEW-2025.pdf
+node_modules/
+__pycache__/
+.venv/
+.env
+.env.*
