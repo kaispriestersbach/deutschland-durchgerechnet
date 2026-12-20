@@ -3,6 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Was bleibt übrig? · Bundestagswahl 2025</title>
+<meta name="author" content="Kai Spriestersbach">
 <style>
 *{box-sizing:border-box}
 :root{--ink:#172e37;--grey:#52646b;--line:#cdd7d5;--teal:#086c66;--rust:#a44624}
@@ -89,6 +90,7 @@ footer p{max-width:850px}
 </section>
 </main>
 <footer>
+<p class="note"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet#readme">Deutschland durchgerechnet</a> · Forschung und Demo von <a href="https://github.com/kaispriestersbach">Kai Spriestersbach</a></p>
 <details><summary>Wie wird gerechnet?</summary>
 <p>Jahreseffekt für den Haushalt = ZEW-Wert + staatlicher Saldo in Euro × gewählter Anteil × Personen im Haushalt ÷ 83.577.140. Der Saldo bezeichnet hier die Veränderung durch die untersuchten Maßnahmen. Der nicht ausgeglichene Teil bleibt im Staatshaushalt offen. Die Pauschale wird weder besteuert noch auf Transfers angerechnet. Sie belastet niedrige Einkommen relativ stärker als hohe, wenn es etwas zu finanzieren gibt.</p>
 <p>Die beiden optionalen Regler ersetzen jeweils eine übernommene Einnahmeschätzung im Staatssaldo. Bei der Linken rechnen wir mit 46 − 108 + neuer Schätzung, bei den Grünen mit 4 − 6 + neuer Schätzung, jeweils in Milliarden Euro. Die Beispielhaushalte zahlen in diesem Test selbst keine der beiden Vermögensteuern. Bei 0 % Ausgleich verändern die Regler daher nur die Staatsspalte.</p>
@@ -96,11 +98,12 @@ footer p{max-width:850px}
 <details><summary>Was steckt in den Zahlen?</summary>
 <p>Das ZEW untersucht ausgewählte Änderungen bei Einkommensteuer, Solidaritätszuschlag, Vermögensteuer, Bürgergeld, Mindestlohn und Klimageld. Bei offenen Details ergänzten die Forschenden Annahmen. Die Szenarien beruhen teilweise auf Programmentwürfen und ergänzenden Anträgen. Basis ist der Rechtsstand vom Juli 2024.</p>
 <p>Für die gesamtstaatliche Rechnung verwendet das ZEW unter anderem das Sozio-oekonomische Panel von 2019 mit fortgeschriebenen Einkommen. Die Beispielhaushalte sind davon getrennt modelliert. Sie haben nur Arbeitseinkommen aus abhängiger Beschäftigung, pauschale Abzüge und wohnen in Mietstufe III.</p>
-<p>Holger Stichnoth und Michael Hebsaker, ZEW Mannheim, Januar 2025. <a href="quellen/ZEW-2025.pdf">Gutachten lokal öffnen</a> oder <a href="https://www.zew.de/fileadmin/FTP/gutachten/Bundestagswahlprogramme_ZEW_2025.pdf">Original beim ZEW abrufen</a>. Die gedruckten Seiten 4–11 dokumentieren die Vorschläge und Schätzungen, S. 12–13 die Methodik, Abb. 33–37 die Haushalte und Abb. 42 die staatlichen Effekte. Bevölkerung laut <a href="https://genesis.destatis.de/datenbank/online/url/12d98bab">Destatis am 31.12.2024</a>.</p></details>
+<p>Holger Stichnoth und Michael Hebsaker, ZEW Mannheim, Januar 2025. <span id="localSource" hidden><a href="quellen/ZEW-2025.pdf">Gutachten lokal öffnen</a> oder </span><a href="https://www.zew.de/fileadmin/FTP/gutachten/Bundestagswahlprogramme_ZEW_2025.pdf">Original beim ZEW abrufen</a>. Die gedruckten Seiten 4–11 dokumentieren die Vorschläge und Schätzungen, S. 12–13 die Methodik, Abb. 33–37 die Haushalte und Abb. 42 die staatlichen Effekte. Bevölkerung laut <a href="https://genesis.destatis.de/datenbank/online/url/12d98bab">Destatis am 31.12.2024</a>.</p></details>
 </footer>
 <script>
 'use strict';
 const el=id=>document.getElementById(id);
+if(location.protocol==='file:')el('localSource').hidden=false;
 const [family,income,share,wealth,billion]=['family','income','share','wealth','billion'].map(el);
 const population=83577140;
 // Columns in ZEW figure order, null means no number printed.

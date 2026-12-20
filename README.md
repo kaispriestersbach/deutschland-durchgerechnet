@@ -1,10 +1,12 @@
 # ![Deutschland durchgerechnet](assets/titel.svg)
 
+[**Kai Spriestersbach**](https://github.com/kaispriestersbach) · Forscher hinter »Deutschland durchgerechnet«
+
 **Was kommt von einer Reform im Alltag an?** Wie viel Geld bleibt einer Familie am Monatsende? Wer gewinnt Zeit, wer gerät unter Druck?
 
 Mit »Deutschland durchgerechnet« wollen wir einen öffentlichen Szenariorechner entwickeln. Er soll zeigen, wie politische Maßnahmen in Deutschland Einkommen, verfügbare Zeit und Lebensqualität verändern und wie sicher sich das jeweils sagen lässt.
 
-[**Konzept**](konzept/Konzept.md) · [**Demo**](#demo-zur-bundestagswahl-2025) · [**PDF (46 S.)**](konzept/Deutschland-durchgerechnet.pdf) · [**Mitforschen**](#mitforschen)
+[**Demo im Browser starten ↗**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/) · [**Konzept**](konzept/Konzept.md) · [**PDF (46 S.)**](konzept/Deutschland-durchgerechnet.pdf) · [**Mitforschen**](#mitforschen)
 
 ## 35 Stunden Kita. Reicht das?
 
@@ -22,8 +24,8 @@ Die Lücke lässt sich auf die Minute berechnen. Ob die Mutter mehr arbeitet, ei
 
 Wie viel Geld bleibt einem Haushalt, wenn er sich auch an der Finanzierung einer Reform beteiligt? Die Demo vergleicht **sieben Reformpakete für fünf Haushaltstypen** anhand ausgewählter Ergebnisse der [ZEW-Studie zur Bundestagswahl 2025](https://www.zew.de/publikationen/reformvorschlaege-der-parteien-zur-bundestagswahl-2025-finanzielle-auswirkungen).
 
-1. [Projekt als ZIP herunterladen](https://github.com/kaispriestersbach/deutschland-durchgerechnet/archive/refs/heads/main.zip), entpacken und `index.html` im Browser öffnen. Die Demo läuft offline.
-2. Einen Haushalt und das jährliche Bruttoeinkommen wählen. Bei **0 % Ausgleich** zeigt die Demo die direkten Haushaltseffekte aus der Studie.
+1. [**Demo öffnen**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/) und einen Haushalt mit seinem jährlichen Bruttoeinkommen auswählen.
+2. Bei **0 % Ausgleich** zeigt die Demo die direkten Haushaltseffekte aus der Studie.
 3. Den Regler auf **100 %** ziehen. Jetzt verteilt die Demo den staatlichen Saldo gleichmäßig auf alle Menschen, Kinder eingeschlossen. Bei welchen Paketen wechselt das Vorzeichen?
 
 Der Pro-Kopf-Ausgleich ist ein eigenes Gedankenexperiment. Er stammt weder aus der Studie noch aus den Wahlprogrammen. Die Beispiele erlauben keine Hochrechnung auf ganz Deutschland.
@@ -51,7 +53,7 @@ Zum Einstieg wollen wir [den Forschungsauftrag festlegen](https://github.com/kai
 <details>
 <summary><strong>Lokale Dateien, Prüfungen und PDF-Export</strong></summary>
 
-Im entpackten Projekt lassen sich beide HTML-Dateien direkt im Browser öffnen.
+Für die Offline-Nutzung das [Projekt als ZIP herunterladen](https://github.com/kaispriestersbach/deutschland-durchgerechnet/archive/refs/heads/main.zip) und entpacken. Beide HTML-Dateien lassen sich direkt im Browser öffnen.
 
 - [index.html](index.html) enthält die Wahldemo. Für den optionalen lokalen Quellenlink das [Originalgutachten des ZEW](https://www.zew.de/fileadmin/FTP/gutachten/Bundestagswahlprogramme_ZEW_2025.pdf) unter `quellen/ZEW-2025.pdf` ablegen.
 - [konzept/Deutschland-durchgerechnet.html](konzept/Deutschland-durchgerechnet.html) enthält die interaktive Lesefassung. Auf den Seiten 5 und 6 lassen sich Arbeitsstunden und Kita-Öffnungszeiten verändern.

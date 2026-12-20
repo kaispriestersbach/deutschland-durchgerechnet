@@ -1,0 +1,8 @@
+# GitHub Pages zeigt die Demo. Die Forschungsunterlagen bleiben im Repository.
+exclude:
+  - README.md
+  - assets/
+  - forschung/
+  - konzept/
+  - quellen/
+  - output/
