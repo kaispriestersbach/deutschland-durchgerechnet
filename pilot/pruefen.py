@@ -92,6 +92,8 @@ def main():
                   "pruefungen/vorlauf", "pruefungen/lohn2015/ruecktest"):
         subprocess.run([sys.executable, ROOT / "pilot" / paket / "pruefen.py"],
                        check=True, stdout=sys.stderr if args.json else None)
+    subprocess.run([sys.executable, "-B", "-m", "pilot.pruefungen.lohn2015.ruecktest.simulation",
+                    "--pruefen"], cwd=ROOT, check=True, stdout=sys.stderr if args.json else None)
     subprocess.run([sys.executable, ROOT / "pilot" / "kopplung.py"],
                    check=True, stdout=sys.stderr if args.json else None)
     subprocess.run([sys.executable, ROOT / "pilot" / "pruefungen" / "minijobs.py"],

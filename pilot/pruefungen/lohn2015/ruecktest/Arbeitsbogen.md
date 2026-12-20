@@ -24,7 +24,7 @@ Für jeden Lauf unter eigener Kennung kopieren. Nur leere Formulare im Repositor
 
 ### Fragen für die Datenstellen
 
-**Unversendet.** Als fachliche Ergänzung zu den [Voranfragen des Projekts](https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/dbfe608b6267a29cd91dc7dab5bdb144a6c960a6/pilot/a3/anfragen.md) nach Klärung von Träger, Ansprechperson und Mandat verwenden. Zunächst nur Metadaten erfragen. Keine Personenlisten und keine Auszüge mit Ergebnissen anfordern.
+**Drei Voranfragen verschickt.** Die folgenden Fragen dienen zum Abgleich der Antworten. Die [allgemeinen Vorlagen](https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/dbfe608b6267a29cd91dc7dab5bdb144a6c960a6/pilot/a3/anfragen.md) bleiben Entwürfe. Zunächst nur Metadaten erfragen. Keine Personenlisten und keine Auszüge mit Ergebnissen anfordern.
 
 1. **FDZ der BA im IAB.** Welche Auslieferung war bis 31.12.2014 nachweisbar verfügbar und deckt die Vorperiode ab? Welche Ursprungsmeldungen reichen über B hinaus? Lassen sich damalige und später korrigierte Stunden unterscheiden, parallele Jobs bei mehreren Arbeitgebern verfolgen und Betriebswechsel erkennen? Gibt es einen genehmigungsfähigen Zugang zu tatsächlich monatsbezogenen laufenden Bezügen, Zuschlägen und bezahlten Stunden? Wie sind Meldelücken, Abdeckung, Kappung und Einmalzahlungen dokumentiert?
 2. **SOEP.** Ist v30beta samt damaligen Gewichten und Fragebogenzuordnung archiviert und für ein genehmigtes Vorhaben zugänglich? Lassen sich Personen über diese Version hinweg bis 2016 zuordnen? Welche Felder belegen Interviewmonat, Verdienstmonat, Nebenjobs, Erwerbsstatus, Antwortfilter und Befragungsmodus? Welche Zugangsform deckt die nötige räumliche Auflösung ab?

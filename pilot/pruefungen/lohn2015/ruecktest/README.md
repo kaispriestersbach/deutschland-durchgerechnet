@@ -4,6 +4,8 @@
 
 **Deutschland durchgerechnet · F1 / L15 · Konzept und Umsetzungsplan · Entwurf 0.1 · 20.12.2026**
 
+Weiterführende Umsetzung · [Synthetische Erwerbsbiografien, interaktive Ansicht und Prüfung der Verfahren](simulation/README.md)
+
 ## 01 · Was der Test entscheiden soll
 
 **Hätten wir Ende 2014 abschätzen können, wie viel die Menschen unterhalb der neuen Lohngrenze im Januar 2016 insgesamt verdienen würden? Und wie viel davon wäre dem Mindestlohn zuzurechnen?** Wir prüfen beide Fragen getrennt. Nur für die erste gibt es einen unmittelbar beobachtbaren Zielwert.

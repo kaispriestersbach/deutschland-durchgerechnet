@@ -4,7 +4,7 @@
 
 **Die bisher geprüften Standardquellen reichen einzeln für die geplante Hauptfrage nicht aus.** Der SOEP-Fragebogen erfasst den Vormonat des Interviews. Das Tagesentgelt in den Beschäftigungsmeldungen verteilt dagegen einen Gesamtbetrag über einen Meldezeitraum. Beide Größen können vom tatsächlich im Januar 2016 verdienten Brutto über alle abhängigen Jobs abweichen. Eine Verknüpfung oder ergänzende Abrechnung ist weder belegt noch bewilligt.
 
-Dies ist eine erste Prüfung öffentlicher Dokumentation und erfundener Fälle. Es gab keinen Zugriff auf Forschungsdaten, keine Kontaktaufnahme und keine unabhängige Freigabe. Die zehn Arbeitstage im Konzept sind ein Plan. Die beiden offenen Abnahmekriterien bleiben offen.
+Dies ist eine erste Prüfung öffentlicher Dokumentation und erfundener Fälle. Die drei Voranfragen an die Datenstellen wurden inzwischen verschickt. Es gab keinen Zugriff auf Forschungsdaten und keine unabhängige Freigabe. Der [Methodenvergleich](simulation/Robustheit.md) verwendet ausschließlich Kunstfälle. Die zehn Arbeitstage im Konzept sind ein Plan. Die beiden offenen Abnahmekriterien bleiben offen.
 
 ## 1 · Vorwissen und Daten, die verdeckt bleiben müssen
 
@@ -72,4 +72,4 @@ python3 -B -m unittest pilot.test_ruecktest2015
 | B · Reformbeitrag | Gesperrt | A und B sichten unabhängig die früheren Signale und Sonderregeln. Vor Zielzugriff Vergleichsgruppen, mögliche Übertragung, Drift, Ausfälle, Schwellen und Präzision mit L und U begründen. |
 | C · Begleitfragen | Als eigener Entwurf weiterverfolgen | Z klärt die Verknüpfbarkeit der SOEP-Wellen und Interviewdaten. Für die Arbeitszeit und Arbeitsdruck fehlen eigene durchgängige Messnachweise. |
 
-**Nächster organisatorischer Schritt.** Träger, unabhängige Rollen, Finanzierung und geschützte Umgebung klären. Die [Fragen an die Datenstellen](Arbeitsbogen.md#fragen-für-die-datenstellen) sind vorbereitet und unversendet. Mit bestätigtem Mandat zuerst Metadaten und zulässige Zugriffswege klären. Für die eigentliche Prüfung braucht es anschließend getrennte Zugriffsrechte, eine protokollierte Abgabe, eine vom Modellteam unabhängige Zielauswertung und ein schriftliches Votum. Bis dahin keine empirische Freigabe.
+**Nächster organisatorischer Schritt.** Träger, unabhängige Rollen, Finanzierung und geschützte Umgebung klären. Rückmeldungen zu den [Fragen an die Datenstellen](Arbeitsbogen.md#fragen-für-die-datenstellen) nach Monatsbezug, Vollständigkeit und zulässigen Zugriffswegen auswerten. Die Voranfragen begründen noch keinen Datenzugang. Für die eigentliche Prüfung braucht es anschließend getrennte Zugriffsrechte, eine protokollierte Abgabe, eine vom Modellteam unabhängige Zielauswertung und ein schriftliches Votum. Bis dahin keine empirische Freigabe.

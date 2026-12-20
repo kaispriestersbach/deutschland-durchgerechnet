@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mindestlohn 2015 · Synthetische Erwerbsverläufe</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ee;color:#153333;font:17px/1.53 system-ui,sans-serif}
+main{width:min(980px,92%);margin:0 auto 4rem}header,section{padding:1.75rem 0;border-bottom:1px solid #becbc6}
+header,.flex,.grid{display:flex;align-items:center;justify-content:space-between;gap:1em;flex-wrap:wrap}
+b,.tag,label,small{font-size:.85rem;font-weight:650}small{color:#485d59}
+.tag{color:#8e3809;background:#ffe5cb;padding:.4em .8em;border-radius:4px}h1,h2{font:normal clamp(2.1rem,5vw,3.8rem)/1.08 Georgia;margin:.4em 0;letter-spacing:-.03em}
+h2{font-size:clamp(1.7rem,4vw,2.4rem)}p{max-width:77ch}select{font:inherit;color:inherit;background:white;border:1px solid #92a7a4;padding:.6em;border-radius:5px;max-width:100%}
+label{display:flex;flex-direction:column;gap:.45em;flex:1;min-width:min(100%,240px)}
+.grid{align-items:stretch;margin:1.2em 0;gap:10px}.grid div{background:white;border-top:3px solid #147467;flex:1;padding:1em;min-width:145px}
+strong{display:block;font:normal 1.75rem Georgia;margin:.3em 0;font-variant-numeric:tabular-nums}
+.chart{background:#fff;padding:1em 1em .5em;border-radius:6px;margin-top:1em}
+svg{display:block;width:100%;height:auto}input{width:100%;accent-color:#086958;cursor:pointer}
+.wrap{overflow:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:.94rem}th,td{text-align:right;white-space:nowrap;border-bottom:1px solid #ced8d2;padding:.65rem .45rem}
+th{font-size:.8rem}td:first-child,th:first-child{text-align:left}.note{border-left:4px solid #ab5024;padding-left:1em}
+#reading{font-variant-numeric:tabular-nums;margin:.3em 0 1em}summary{cursor:pointer;font-weight:650}
+@media(max-width:600px){body{font-size:16px}.grid div{padding:.75em}strong{font-size:1.45rem}.chart{padding:.5em}header,section{padding:1.25rem 0}}
+</style>
+<main>
+<header><b>Deutschland durchgerechnet &nbsp; / &nbsp; Mindestlohn 2015</b><span class="tag">Nur Kunstfälle · keine Prognose</span></header>
+<section>
+<h1>Wie verändert sich das Monatsbrutto?</h1>
+<p>Ein höherer Stundenlohn kann mit weniger Stunden oder einem Jobverlust einhergehen. Spiele verschiedene Annahmen durch. Alle Personen, Betriebe und Reaktionen sind erfunden.</p>
+<div class="flex">
+<label>Reaktion auf die Lohnuntergrenze<select id="rule">
+<option value="boden">Nur Lohnanhebung</option><option selected value="reaktion">Kürzere Arbeitszeit und Austritte</option>
+<option value="stress">Stärkere Reaktionen und Ausstrahlung</option></select></label>
+<label>Beispiel aus dem ersten Lauf<select id="who"></select></label></div>
+<p id="param"></p>
+<div class="grid" id="stats"></div>
+<small id="population"></small>
+<div class="chart">
+<div class="flex"><b>Einzelverlauf · Monatsbrutto in Euro</b><small><span style="color:#006452">━━ Mit Reform</span> &nbsp; <span style="color:#a44014">┄┄ Ohne Reform</span></small></div>
+<svg id="plot" role="img" aria-label="Beide monatlichen Verdienstverläufe. Werte mit dem Schieberegler abrufen."></svg>
+<label>Monat auswählen<input type="range" min="0" max="38" value="38" id="month"></label>
+<div id="reading" aria-live="polite"></div></div>
+<p><small>Die Beispiele wurden nach Ereignissen im Szenario »Kürzere Arbeitszeit und Austritte« ausgewählt. Dieselbe Person kann in einem anderen Szenario anders abschneiden.</small></p>
+</section>
+<section>
+<h2>Welches Modell liegt näher?</h2>
+<p id="truth"></p><div class="wrap"><table id="model"></table></div>
+<p>Die erste Spalte mit Eurobeträgen zeigt das Monatsbrutto mit Reform. Die Wirkung ergibt sich aus der Differenz zum jeweils passenden Verlauf ohne Reform. Beide Fehler sind als Beträge angegeben.</p>
+<details><summary>Beschäftigung und Verteilung im ersten Lauf</summary><div class="wrap"><table id="social"></table></div>
+<p>Alle Angaben beziehen sich auf die ursprüngliche Gruppe. Der Betriebsvergleich betrifft den Hauptjob im Zielmonat gegenüber dem Ausgangsmonat. Lebenszufriedenheit und Arbeitsdruck bleiben offen.</p></details>
+<div id="repeat"></div></section>
+<section>
+<h2>Wie trügerisch ist der Vergleich?</h2>
+<p>Wir ziehen vom Verdienstzuwachs der ursprünglich Betroffenen den Zuwachs einer höher bezahlten Gruppe ab. In der zweiten künstlichen Welt können wir prüfen, welche Fehler dabei entstehen.</p>
+<label>Vergleichslohn im Oktober 2013<select id="band"><option value="nah">8,50 bis unter 9,35 €</option><option value="eng">8,50 bis unter 8,925 €</option><option value="fern">9,35 bis unter 10,20 €</option></select></label>
+<div class="grid" id="did"></div>
+<p>Vom Gruppenvergleich ziehen wir die unterschiedliche Entwicklung ohne Reform ab. Dann addieren wir, was die Vergleichsgruppe selbst durch die Reform gewinnt. Bei echten Daten sind beide Korrekturen unbekannt.</p>
+<p class="note" id="selection"></p>
+<div id="mc"></div></section>
+<section id="vergleich" hidden>
+<h2>Welche Methode hilft wann?</h2>
+<p id="experiment"></p>
+<div class="flex">
+<label>Störung<select id="problem"></select></label>
+<label>Eingebaute Wirkung je Person<select id="effect">
+<option value="-2500">−25 Euro</option><option value="0">0 Euro</option><option value="2500" selected>+25 Euro</option>
+</select></label>
+</div>
+<p id="explain"></p>
+<div class="wrap" id="results" aria-live="polite"></div>
+<p>Der mittlere Fehler zeigt die Richtung der Abweichung. Der absolute Fehler zählt Über- und Unterschätzung gleich. Gewichtete Methoden gleichen beobachtbare Unterschiede in der Teilnahme aus. Fehlt eine nötige Gruppe ganz, wird der Lauf gesperrt.</p>
+<small>Die Dreimonatszuordnung setzt im Versuch stabile wahre Stundenlöhne voraus. Der Median beschreibt die mittlere Region und kann bei unterschiedlichen Wirkungen vom Personenmittel abweichen. Ein besserer Wert hier erlaubt keine automatische Wahl des Verfahrens für Deutschland.</small>
+</section>
+<footer><p><small id="end"></small></p></footer>
+</main>
+<script>
+const [d,cases]=/*DATEN*/;
+const $=s=>document.getElementById(s);
+const num=(n,k=2)=>n.toLocaleString("de-DE",{minimumFractionDigits:k,maximumFractionDigits:k});
+const eur=c=>c==null?"offen":num(c/100)+" €";
+const cards=items=>items.map(([a,b])=>"<div><small>"+a+"</small><strong>"+b+"</strong></div>").join("");
+const names={R1:"Feste Jobs & Stunden",ohne:"Ohne Reform",boden:"Nur Lohnanhebung",reaktion:"Kürzere Zeit & Austritte",stress:"Stärkere Reaktionen"};
+const table=(cols,rows)=>"<thead><tr>"+cols.map(x=>"<th>"+x+"</th>").join("")+"</tr></thead><tbody>"+rows.map(row=>"<tr>"+row.map(x=>"<td>"+x+"</td>").join("")+"</tr>").join("")+"</tbody>";
+const a=d.abgleich_cent;
+cases.forEach((v,i)=>$("who").add(new Option(v.titel+" · "+v.id,i)));
+$("population").textContent="Januar 2016 · Erster Lauf · "+d.betroffen+" ursprünglich Betroffene unter "+num(d.n,0)+" Personen in "+d.regionen+" erfundenen Regionen. Alle abhängigen Jobs zählen.";
+function update(){
+ const k=$("rule").value,r=d.regeln[k],s=d.sozial[k];
+ $("param").textContent="Annahmen für Jobs unter der Grenze bei Einhaltung der Regel. Die Stunden sinken um "+r.kuerzung+" %, das monatliche Austrittsrisiko im Hauptjob steigt um "+num(r.zusatzaustritt/100)+" Prozentpunkte. Einhaltung je Job mit "+r.einhaltung+" % Wahrscheinlichkeit. Zuschlag im nahen Band "+r.ausstrahlung+" Cent je Stunde.";
+ $("stats").innerHTML=cards([["Ø Monatsbrutto",eur(a.modelle[k].niveau)],["Ø Reformwirkung",eur(a.modelle[k].wirkung)],["Ø bezahlte Zeit",num(s.stunden,1)+" Std."],["Mit Job",s.beschaeftigt+" / "+s.n]]);
+ const ex=cases[$("who").value].reihen,m=+$("month").value,paths=[ex[k],ex.ohne];
+ const w=Math.max(300,$("plot").clientWidth),h=245,top=Math.ceil(Math.max(100,...paths.flat().map(z=>z[0]))/20000)*200;
+ const x=i=>48+(w-64)*i/38,y=c=>196-158*c/(100*top);
+ const text=(x,y,s,anchor="middle")=>'<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'" font-size="12" fill="#445c58">'+s+'</text>';
+ let svg="";
+ for(let n=0;n<=4;n++){
+  let t=top*n/4;
+  svg+='<path stroke="#dbe4df" d="M48 '+y(t*100)+'H'+(w-16)+'"/>'+text(40,y(t*100)+4,t,"end");
+ }
+ for(const i of [11,26]){
+  svg+='<path stroke="#9ab4ae" stroke-dasharray="3 4" d="M'+x(i)+' 30V196"/>'+text(x(i),20,i===11?"Okt. 2013":"Jan. 2015");
+ }
+ svg+=text(48,221,"Nov. 2012","start")+text(w-16,221,"Jan. 2016","end");
+ paths.forEach((p,i)=>{svg+='<polyline stroke="'+(i?"#b24a1b":"#006452")+'" stroke-width="'+(i?2.5:4)+'" stroke-dasharray="'+(i?"5 4":"none")+'" fill="none" points="'+p.map((z,j)=>x(j)+","+y(z[0])).join(" ")+'"/>';});
+ svg+='<path stroke="#183333" d="M'+x(m)+' 31V196"/>';
+ for(const p of paths)svg+='<circle cx="'+x(m)+'" cy="'+y(p[m][0])+'" r="4" fill="#153333"/>';
+ $("plot").setAttribute("viewBox","0 0 "+w+" "+h);$("plot").innerHTML=svg;
+ $("reading").innerHTML="<b>"+d.monate[m]+"</b>"+paths.map((p,i)=>{let [c,t,n,b]=p[m];return "<br>"+(i?"Ohne":"Mit")+" Reform · "+eur(c)+" · "+t+" Std. · "+n+(n===1?" Job":" Jobs")+(b?" · Hauptbetrieb "+b:"");}).join("");
+}
+$("truth").textContent="Eine getrennte Rechenregel erzeugt die künstlichen Prüfwerte für Januar 2016. Ihr Mittel liegt bei "+eur(a.ziel_a)+", die eingebaute Wirkung bei "+eur(a.ziel_b)+". Die Tabelle zeigt den ersten Modelllauf.";
+$("model").innerHTML=table(["Annahme","Brutto","Fehler Brutto","Wirkung","Fehler Wirkung"],Object.entries(a.modelle).map(([k,v])=>[names[k],eur(v.niveau),eur(v.abs_a),eur(v.wirkung),eur(v.abs_b)]));
+$("social").innerHTML=table(["Annahme","Median","Ohne Lohn","Mehrere Jobs","Anderer Betrieb","Weniger als im Okt. 2013"],Object.entries(d.sozial).map(([k,v])=>[names[k],eur(v.median_cent),v.null,v.mehrere,v.anderer_betrieb,v.rueckgang]));
+function compare(){let z=d.band_cent[$("band").value];$("did").innerHTML=cards([["Gruppenvergleich",eur(z.kontrast)],["Trendunterschied",eur(z.drift)],["Effekt im Vergleichsband",eur(z.uebertragung)],["Eingebaute Wirkung",eur(z.wirkung)]]);}
+$("selection").textContent="Im Hauptvergleich ergeben sich "+eur(d.band_cent.nah.kontrast)+". Beschränken wir uns auf Personen mit Verdienst, bleiben "+d.nur_verbleibende.n+" Betroffene und ein Vergleichswert von "+eur(d.nur_verbleibende.kontrast_cent)+". Verdecken wir die Nullverdienste, ist der vollständige Vergleich gesperrt.";
+if(d.wiederholung)$("repeat").innerHTML="<h2>Wie viel macht der Zufall aus?</h2><p>"+d.wiederholung.laeufe+" Läufe mit neuen Zufallszahlen bei denselben Ausgangspersonen. Der Simulationsfehler beschreibt die Genauigkeit des errechneten Mittelwerts unter diesen Annahmen.</p><div class='wrap'>"+table(["Szenario","Ø Wirkung","Streuung der Läufe","Simulationsfehler"],Object.entries(d.wiederholung.modelle).map(([k,v])=>[names[k],eur(v.wirkung.mittel_cent),eur(v.wirkung.streuung_cent),eur(v.wirkung.mcse_cent)]))+"</div>";
+if(d.praezision)$("mc").innerHTML="<h2>Halten die Intervalle ihr Versprechen?</h2><p>Separater Test an erfundenen regionalen Differenzen. Angestrebt sind 97,5 % Abdeckung und 2,5 % falscher Alarm. In der zweiten Variante trifft eine zusätzliche Störung alle Regionen gleichzeitig.</p><div class='wrap'>"+table(["Störung","Abdeckung","Falscher Alarm","Ø Halbbreite"],d.praezision.map(v=>[v.gemeinsame_streuung_cent?"Gemeinsam":"Nur regional",num(v.abdeckung.anteil*100)+" %",num(v.ablehnung_je_wirkung_cent["0"].anteil*100)+" %",eur(v.halbbreite_cent)]))+"</div><p>Eine gemeinsame Verschiebung bleibt beim erneuten Ziehen ganzer Regionen erhalten. So kann die Intervallbreite gleich bleiben, während die Trefferrate sinkt.</p>";
+$("end").textContent="F1 · Simulationsversuch 1 · Zufallsstart "+d.seed+" · Keine historischen Personendaten. Alle Beträge nominal. Keine empirische Freigabe.";
+if(d.robustheit){
+ const r=d.robustheit;
+ const labels={
+  parallel:["Keine Störung","Die Gruppen entwickeln sich im Mittel parallel."],
+  messfehler:["Zufällige Lohnfehler","Messfehler können die Zuordnung zur Lohngruppe jeden Monat aufs Neue verändern."],
+  dauerfehler:["Dauerhafte Lohnfehler","Derselbe Messfehler wiederholt sich in allen drei Monaten."],
+  auswahl:["Ausfälle nach bekanntem Risiko","Bei Betroffenen mit einem bekannten Risikomerkmal fehlen besonders viele Zielwerte."],
+  verborgen:["Ausfälle nach verdecktem Verlust","Bei Betroffenen mit einer ungünstigen individuellen Entwicklung fehlen besonders viele Zielwerte."],
+  krise:["Gleicher Einbruch","Beide Gruppen verlieren zusätzlich 100 Euro."],
+  bruch:["Ungleicher Einbruch","Die Betroffenen verlieren unabhängig von der Reform 35 Euro mehr als die Vergleichsgruppe."],
+  regional:["Regional begrenzte Krise","In jeder achten Region verlieren die Betroffenen zusätzlich 280 Euro gegenüber der Vergleichsgruppe."],
+  ausstrahlung:["Mitsteigende Vergleichslöhne","Die Reform bringt der Vergleichsgruppe ebenfalls 15 Euro."],
+  kombiniert:["Mehrere Störungen","Zufällige Messfehler, Ausfälle nach Risiko, ungleicher Einbruch und mitsteigende Vergleichslöhne treten gemeinsam auf."]
+ };
+ const methods={monat:"Ausgangsmonat",mittel:"Dreimonatsmittel",monat_gewichtet:"Monat mit Gewichtung",mittel_gewichtet:"Drei Monate mit Gewichtung",regionaler_median:"Median der Regionen"};
+ $("vergleich").hidden=false;
+ $("experiment").textContent="Eigenständiger Versuch mit "+num(r.n,0)+" Kunstpersonen pro Lauf. Je Störung vergleichen wir fünf Methoden in "+num(r.laeufe,0)+" Wiederholungen.";
+ for(const [k,v] of Object.entries(labels))$("problem").add(new Option(v[0],k));
+ $("problem").value="auswahl";
+ function showResult(){
+  const name=$("problem").value, values=r.versuche[name][$("effect").value];
+  $("explain").textContent=labels[name][1];
+  $("results").innerHTML=table(["Methode","Mittlerer Fehler","Ø absoluter Fehler","Gesperrt"],
+   Object.entries(values).map(([k,v])=>[methods[k],eur(v.bias_cent),eur(v.mae_cent),v.gesperrt]));
+ }
+ $("problem").oninput=showResult;
+ $("effect").oninput=showResult;
+ showResult();
+}
+for(let id of ["rule","who","month"])$(id).oninput=update;
+$("band").oninput=compare;window.onresize=update;update();compare();
+</script>
+</html>
