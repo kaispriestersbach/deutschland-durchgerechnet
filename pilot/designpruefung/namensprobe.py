@@ -1,13 +1,13 @@
 """Leere Arbeitsbögen für P11/G5. Keine Ergebnisse oder personenbezogenen Angaben."""
 import argparse
 from hashlib import sha256
+import json
 from pathlib import Path
 from random import SystemRandom
+import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT / "forschung"))
-from p11.pruefen import abgleichen, lade, manifest
 
 PAKET = "b4e8ec780b42e06ddcea424b6405da8fc4b3607e576fb4420ac93919f04febcb"
 KARTE = ("Für einen Modelljob steigt die Untergrenze von 13,50 auf 15,00 Euro je Stunde. "
@@ -19,8 +19,14 @@ FRAGEN = ("Wie legen Sie die Aussage und ihre Reichweite aus?",
           "Was würden Sie ausgeben? Bitte Einheit, Rechnung und Grenzen angeben.")
 
 
+def lade(datei):
+    return json.loads((ROOT / "forschung" / datei).read_bytes())
+
+
 def quellen():
-    abgleichen(lade("p11/paket.json"), manifest())
+    # P11 hat einen eigenen Modulpfad. Seine Prüfung läuft wie im Übergabepaket.
+    subprocess.run([sys.executable, "-B", ROOT / "forschung/p11/pruefen.py"],
+                   cwd=ROOT, check=True, stdout=subprocess.DEVNULL)
     p09 = lade("p09/vertrag.json")
     g = p09["gemeinsam"]
     regel = (g["stundenlohn_cent"], p09["regeln"]["reform"]["untergrenze_cent"],
