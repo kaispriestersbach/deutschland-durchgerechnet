@@ -6,6 +6,8 @@ Die [Entscheidung über den Pilotversuch](../forschung/p12/README.md) steht aus.
 
 **[Fünf interaktive Beispiele und alle 48 Aufgaben](stand/README.md)** · Die [Startdatei](stand/index.html) lokal aus dem entpackten Projekt öffnen.
 
+**[Unabhängige Designprüfung](designpruefung/README.md)** · Kurzauftrag für das Erstgespräch und getrennte Arbeitsbögen für die verdeckte Prüfung der Auslegung. Eine Zusage oder ein Votum liegt noch nicht vor.
+
 **[Nachrechnungen mit veröffentlichten Daten](pruefungen/README.md)** · Die Vergleichsgruppe für 2015, getrennte Lohnfenster 2022, zwölf Quartalsberichte zu Minijobs und die Vergleichbarkeit von Befragungen. Die zusätzlichen Belege dienen der rückblickenden Prüfung.
 
 | Arbeitsauftrag | Was sich prüfen lässt | Was noch fehlt |
