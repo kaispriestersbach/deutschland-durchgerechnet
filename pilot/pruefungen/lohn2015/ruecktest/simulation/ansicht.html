@@ -19,10 +19,38 @@ svg{display:block;width:100%;height:auto}input{width:100%;accent-color:#086958;c
 .wrap{overflow:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:.94rem}th,td{text-align:right;white-space:nowrap;border-bottom:1px solid #ced8d2;padding:.65rem .45rem}
 th{font-size:.8rem}td:first-child,th:first-child{text-align:left}.note{border-left:4px solid #ab5024;padding-left:1em}
 #reading{font-variant-numeric:tabular-nums;margin:.3em 0 1em}summary{cursor:pointer;font-weight:650}
+a{color:#006452;text-underline-offset:.2em}
+.row{display:grid;grid-template-columns: minmax(100px,1fr) 3fr 94px;align-items:center;gap:8px;margin:.7em 0;font-size:.94rem}
+.row output{text-align:right;font-variant-numeric:tabular-nums}
+.track{position:relative;background:#eef0e9;height:1.2em}
+.track:after{content:"";position:absolute;left:50%;height:100%;border-left:1px solid #153333}
+.bar{position:absolute;height:100%;background:#006452}
+.minus{background:#a44014}
+button{font:inherit;color:#006452;background:white;border:1px solid #92a7a4;padding:.4em .8em;border-radius:4px;cursor:pointer}
+#profiles,#households{scroll-margin:1rem}
+#households details{margin-top:1rem;padding:1rem;background:white;border-radius:6px}
+#households .row{grid-template-columns:minmax(108px,1fr) 2fr 95px}
+#households label{min-width:min(100%,290px)}
+#households select{font-size:1rem}
+#households tr:last-child{font-weight:bold}
+#households .grid div{min-width:min(100%,200px)}
+#households .flex{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));align-items:end}
+#households .tag{display:inline-block}
+@media(max-width:600px){#households .row{font-size:.875rem;gap:4px}#households details{padding:.5rem}}
+#profiles h3{margin-top:1.6em}
 @media(max-width:600px){body{font-size:16px}.grid div{padding:.75em}strong{font-size:1.45rem}.chart{padding:.5em}header,section{padding:1.25rem 0}}
+#law{scroll-margin:1rem}
+#law .flex{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));align-items:end}
+#law select{font-size:1rem}
+#law .grid div{min-width:min(100%,195px)}
+#lawLedger tr:last-child, #lawCompare tr[aria-current="true"]{font-weight:bold}
+#lawCompare tr[aria-current="true"]{background:#e2f2eb}
+#lawCompare td:first-child{white-space:normal}
+#law details{margin:1rem 0}
 </style>
 <main>
 <header><b>Deutschland durchgerechnet &nbsp; / &nbsp; Mindestlohn 2015</b><span class="tag">Nur Kunstfälle · keine Prognose</span></header>
+<p id="jump" hidden><a href="#profiles">Zum Gruppenvergleich und zur Familienperspektive ↓</a> <a id="jumpHouse" hidden href="#households"> · Zum Haushaltsbudget ↓</a> <a id="jumpLaw" hidden href="#law"> · Historische Regeln 2015/16 und Leistungsbezug ↓</a></p>
 <section>
 <h1>Wie verändert sich das Monatsbrutto?</h1>
 <p>Ein höherer Stundenlohn kann mit weniger Stunden oder einem Jobverlust einhergehen. Spiele verschiedene Annahmen durch. Alle Personen, Betriebe und Reaktionen sind erfunden.</p>
@@ -40,6 +68,126 @@ th{font-size:.8rem}td:first-child,th:first-child{text-align:left}.note{border-le
 <label>Monat auswählen<input type="range" min="0" max="38" value="38" id="month"></label>
 <div id="reading" aria-live="polite"></div></div>
 <p><small>Die Beispiele wurden nach Ereignissen im Szenario »Kürzere Arbeitszeit und Austritte« ausgewählt. Dieselbe Person kann in einem anderen Szenario anders abschneiden.</small></p>
+</section>
+<section id="profiles" hidden>
+<small>Eigenständiger Versuch · Januar 2016</small>
+<h2>Wer gewinnt, wer verliert?</h2>
+<p id="profileIntro"></p>
+<div class="flex">
+<label>Reaktion bei bindender Lohngrenze<select id="path">
+<option value="anhebung">Nur Lohnanhebung</option>
+<option value="zeit">10 % weniger Stunden</option>
+<option value="austritt">Höheres Austrittsrisiko</option>
+<option value="beides">Beide Reaktionen</option>
+</select></label>
+<label>Jobs im Oktober 2013<select id="jobcount"><option value="0">Alle Profile</option><option value="1">Ein Job</option><option value="2">Zwei Jobs</option></select></label>
+</div>
+<p id="pathText"></p>
+<div class="chart">
+<b>Mittlere Änderung des Monatsbruttos gegenüber dem Verlauf ohne Reform</b>
+<div id="effects" aria-live="polite"></div>
+<small>Die Mitte bedeutet null Euro. Der Minijob ist ein vereinfachtes Ausgangsprofil.</small>
+</div>
+<div id="dist" class="wrap"></div>
+<p><small>Mit Job und Stunden zeigen die Änderung gegenüber der Gegenwelt. Die letzten drei Spalten zählen Profile nach ihrer Bruttoänderung. Bei einem Austritt bleibt die Person im Nenner.</small></p>
+<details><summary>Unterschiede direkt vergleichen</summary><p id="gaps"></p>
+<p>Der Simulationsfehler beschreibt, wie stark die verwendeten Zufallszahlen den Mittelwert beeinflussen. Die Unsicherheit der Annahmen bleibt offen.</p></details>
+<h3>Wann heben sich Gewinne und Verluste auf?</h3>
+<p>Was passiert, wenn in jeder Gruppe ein gleich großer Anteil beide Reaktionen erlebt und für alle übrigen nur der Lohn steigt? Der Regler mischt die beiden Szenarien für die oben gewählte Jobzahl.</p>
+<div class="chart">
+<div class="flex">
+<label>Anteil mit Stundenkürzung und erhöhtem Austrittsrisiko
+<input id="mix" type="range" min="0" max="100" step="any" value="50"></label>
+<button id="balance">Gesamtmittel auf null setzen</button>
+</div>
+<div id="mixNote"></div><div id="mixed" aria-live="polite"></div>
+<small>Der Nullpunkt hängt von den erfundenen Reaktionen und der Verteilung der Profile ab. Er ist keine Prognose.</small>
+</div>
+<h3>Welche Rolle könnten Betreuungskonflikte spielen?</h3>
+<p>Hier gilt eine eigene Annahme. Ohne Zeitkonflikt steigt nur der Lohn. Bei einem Konflikt sinken die bezahlten Stunden um 10 % und das monatliche Austrittsrisiko steigt um 0,7 Prozentpunkte, sofern die Grenze bindet. Du bestimmst, wie häufig dieser Fall in beiden Gruppen vorkommt.</p>
+<p class="note">Beide Familiengruppen haben dieselben Ausgangsjobs. Die Häufigkeiten sind frei gewählt. Der Familienstand allein ändert im Modell nichts.</p>
+<div class="flex">
+<label>Arbeitszeit im Oktober 2013<select id="familyForm"><option value="alle">Alle Arbeitszeiten</option><option value="kurz">Minijob-Profil</option><option value="teil">Teilzeit</option><option value="voll">Vollzeit</option></select></label>
+<label>Alleinerziehend<select id="single"></select></label>
+<label>Zwei Eltern im Haushalt<select id="couple"></select></label>
+</div>
+<p id="familyJobs"></p>
+<div class="flex"><button id="same">Beide auf 50 %</button><button id="different">75 % und 25 %</button><button id="reverse">Anteile tauschen</button></div>
+<div class="grid" id="familyValues" aria-live="polite"></div>
+<p id="familyText"></p>
+<h3>Was verdeckt der Durchschnitt?</h3>
+<p id="cancel"></p>
+<p class="note" id="regionTest"></p>
+</section>
+<section id="law" hidden>
+<span class="tag">Historische Standardfälle · synthetische Haushalte</span>
+<h2>Wie viel vom Lohnunterschied kommt an?</h2>
+<p>Wir rechnen dieselben Erwerbsprofile mit und ohne Mindestlohn nach den Regeln des gewählten Monats ab. Die beiden Welten unterscheiden sich nur durch die Lohnuntergrenze und die gewählte Reaktion.</p>
+<div class="flex">
+<label>Abrechnungsmonat<select id="lawMonth"></select></label>
+<label>Haushalt<select id="lawType"></select></label>
+<label>Reaktion des Betriebs<select id="lawPath"></select></label>
+<label>Monatliche Wohnkosten<select id="lawRent"><option value="basis">Ausgangsmiete</option><option value="guenstig">200 € weniger Miete</option></select></label>
+<label>Inanspruchnahme der Leistungen<select id="lawTake"></select></label>
+</div>
+<p id="lawAssumption"></p>
+<p id="lawBasis"></p>
+<p class="note" id="lawCaution"></p>
+<div id="lawCards" class="grid" aria-live="polite"></div>
+<div class="chart">
+<b>Änderung des Budgets nach Warmmiete · Monatsmittel</b>
+<div id="lawBars"></div>
+<small>Die Mitte bedeutet null Euro. Alle Haushaltstypen haben dieselbe Verteilung der ersten Erwerbsprofile.</small>
+</div>
+<p id="lawInfo"></p>
+<div id="lawLedger" class="wrap"></div>
+<h3>Welche Leistungen kommen an?</h3>
+<p>Im gewählten Reformpfad zählen wir jeden Haushalt einmal je Lauf und Leistung. Die Quote bezieht sich auf Fälle mit positivem Modellanspruch. Beträge sind Monatsmittel über alle Fälle. Ein Strich bedeutet, dass es keine Berechtigten gibt.</p>
+<div id="lawReceipt" class="wrap"></div>
+<h3>Wie stark hängt das Ergebnis vom Bezug ab?</h3>
+<div id="lawCompare" class="wrap"></div>
+<p id="lawGap" aria-live="polite"></p>
+<small>Die Budgetänderung vergleicht die Reform mit derselben Bezugsannahme ohne Mindestlohn. „Unter Bedarf“ zählt Fälle, in denen Nettoverdienst und Zahlungen zusammen den Modellbedarf einschließlich Warmmiete unterschreiten. Das ist keine Armutsquote.</small>
+<details><summary>Welche Annahmen stecken in der Rechnung?</summary>
+<p>Die festen Quoten orientieren sich an <a href="https://ecomod.net/system/files/BruckmeierWiemers2017.pdf?cookies=1#page=12">Bruckmeier und Wiemers, Tabelle 2, SOEP 2013</a>. Die höhere Variante setzt eigene Werte am oberen Rand der <a href="https://doku.iab.de/forschungsbericht/2018/fb0918.pdf#page=16">IAB-Literaturübersicht</a>. Im betragsabhängigen Test verdoppelt sich mit dem Anspruch das Verhältnis von Bezug zu Nichtbezug. Alle Varianten sind Annahmen für Kunstfälle. Historisch gemessene Zahlungen für diese Haushalte fehlen.</p>
+<p>Pro Leistungsart gewichten wir volle Zahlung und Ausbleiben. Bei Doppelanspruch fließt der Kinderzuschlag hier nur zusammen mit Wohngeld. Ausbleibende Leistungen lösen keinen automatischen Wechsel ins SGB II aus. Kindergeld bleibt unverändert.</p>
+<p>Je Stichtag setzen wir regelmäßige Monatsverdienste und volle Beschäftigungsmonate voraus. Bei Paaren bleibt der zweite Bruttolohn konstant. Die Steuerklassen sind I, II oder IV/IV, bei zwei zusammen versicherungspflichtigen kleinen Jobs auch VI. Gewerbliche Minijobs sind im Beispiel von der Rentenversicherungspflicht befreit. Wir verwenden den durchschnittlichen Krankenkassenzusatzbeitrag und rechnen für Westdeutschland außerhalb Sachsens.</p>
+<p>Wir nehmen ein vierjähriges Kind bei den Elternprofilen, angemessene Warmmieten und konstante erwartete Einkünfte an. Die erste Person erhält bei einem Austritt hier kein Arbeitslosengeld I. Wohngeld und Kinderzuschlag gehen nur bei ausreichender Bedarfsdeckung ein. Andernfalls gilt der SGB-II-Pfad. Keine weiteren Einkünfte, kein anrechenbares Vermögen, keine selbst getragenen Wege- oder Betreuungskosten. Der folgende freie Haushaltsversuch hat eigene Kostenannahmen.</p>
+<p>Die Monatswerte sind getrennte Modellrechnungen. Bewilligungszeiträume, Steuerbescheide, individueller Leistungsbezug und die historischen Erwerbsdaten fehlen. Ein Wechsel des Monats verändert auch die Erwerbsverläufe. Er isoliert keine Rechtsänderung.</p></details>
+</section>
+<section id="households" hidden>
+<span class="tag">Kunsthaushalte · Januar 2016</span>
+<h2>Was bleibt dem Haushalt?</h2>
+<p id="hhIntro"></p>
+<div class="flex">
+<label>Haushalt<select id="hhType"></select></label>
+<label>Reaktion des Betriebs<select id="hhPath"></select></label>
+<label>Transfer bei steigendem Nettoverdienst<select id="hhTransfer">
+<option value="hoch">80 % Anrechnung</option><option value="niedrig">40 % Anrechnung</option><option value="kein">80 % · keine Auszahlung</option></select></label>
+<label>Tarif für Haushalte mit Kind<select id="hhFee"><option value="stunden">3 € je genutzte Stunde</option><option value="pauschale">240 € pauschal pro Monat</option></select></label>
+</div>
+<p id="hhScenario"></p>
+<p class="note">Alle Sätze und Kosten sind erfunden. Die Rechnung bildet kein historisches Steuer- oder Sozialrecht ab. Die Auswahl hier gilt unabhängig von den Reglern weiter oben.</p>
+<div aria-live="polite">
+<div class="grid" id="hhCards"></div>
+<div class="chart"><b>Wie entsteht die Budgetänderung im Monatsmittel?</b>
+<div id="hhBridge"></div><small>Rechts der Mitte steigt das Budget. Einsparungen zählen positiv. Einzelbeträge sind gerundet.</small></div>
+<p id="hhChange"></p></div>
+<div class="chart"><b>Gleiches Erwerbsprofil in vier Haushalten · mittlere Budgetänderung</b><div id="hhBars"></div>
+<small id="hhCompare"></small></div>
+<h3>Wie verteilt sich die Änderung?</h3>
+<p id="hhDist"></p>
+<h3>Wohin geht die Zeit?</h3>
+<p id="hhTime"></p>
+<p><small>Restzeit umfasst auch Hausarbeit und Arbeitssuche. Aus ihr lassen sich weder Freizeit noch Wohlbefinden ablesen.</small></p>
+<details><summary>Die Monatsrechnung nachprüfen</summary>
+<p>Alle Beträge in Euro. Die beiden Januarspalten vergleichen dieselben Profile mit und ohne Reform. Oktober dient zur Einordnung der Ausgangslage.</p>
+<div class="wrap" id="hhMoney"></div>
+<p id="hhRules"></p></details>
+<details><summary>Persönliche Zeitkonten prüfen</summary>
+<p>Stunden im Monat. Pro Person gehen täglich acht Stunden Schlaf und drei für sonstige Grundbedürfnisse vorab ab. Externe Betreuung zählt zum Bedarf des Kindes.</p>
+<div class="wrap" id="hhHours"></div>
+<p id="hhCare"></p></details>
 </section>
 <section>
 <h2>Welches Modell liegt näher?</h2>
@@ -80,7 +228,160 @@ const eur=c=>c==null?"offen":num(c/100)+" €";
 const cards=items=>items.map(([a,b])=>"<div><small>"+a+"</small><strong>"+b+"</strong></div>").join("");
 const names={R1:"Feste Jobs & Stunden",ohne:"Ohne Reform",boden:"Nur Lohnanhebung",reaktion:"Kürzere Zeit & Austritte",stress:"Stärkere Reaktionen"};
 const table=(cols,rows)=>"<table><thead><tr>"+cols.map(x=>"<th>"+x+"</th>").join("")+"</tr></thead><tbody>"+rows.map(row=>"<tr>"+row.map(x=>"<td>"+x+"</td>").join("")+"</tr>").join("")+"</tbody></table>";
+function bars(rows,amount,scale,format=eur){
+  return rows.map(([label,v])=>{
+   const z=amount(v),w=Math.abs(z)*50/scale;
+   return '<div class="row"><span>'+label+'</span><div class="track"><div class="bar '+(z<0?"minus":"")+'" style="left:'+(z<0?50-w:50)+'%;width:'+w+'%"></div></div><output>'+format(Math.abs(z)<0.5?0:z)+'</output></div>';
+  }).join("");
+ }
 const a=d.abgleich_cent;
+if(d.gruppenversuch){
+ const g=d.gruppenversuch, labels={alle:"Gesamt",kurz:"Minijob",teil:"Teilzeit",voll:"Vollzeit"};
+ $("profiles").hidden=$("jump").hidden=false;
+ $("profileIntro").textContent=num(g.n,0)+" erfundene Profile in "+g.regionen+" Regionen, jeweils über "+g.laeufe+" Läufe gemittelt. Die Gruppen stehen vor der Reform fest. Vergleiche die Auswirkungen unter verschiedenen Annahmen.";
+ const test=g.gegenproben;
+ $("cancel").textContent="Zwei eigene Rechenproben zeigen die Grenzen. In der ersten gewinnt eine Gruppe "+eur(test.gruppe_a_cent)+", die gleich große zweite Gruppe verliert "+eur(-test.gruppe_b_cent)+". Im Mittel bleiben "+eur(test.gemeinsam_cent)+".";
+ $("regionTest").textContent="In der zweiten Probe verlieren die Betroffenen in drei von 24 Regionen jeweils 280 Euro gegenüber der Vergleichsgruppe. Das Personenmittel liegt bei "+eur(test.regional_cent.monat)+", der Median der Regionen bei "+eur(test.regional_cent.regionaler_median)+". Dieselben Beobachtungen passen zu einer lokal schädlichen Reform oder zu einer wirkungslosen Reform mit lokaler Krise. Die Zahlen allein entscheiden das nicht.";
+ const pct=x=>num(x,1)+" %";
+ const scale=Math.max(1,...Object.values(g.gruppen).flatMap(v=>Object.values(v.pfade).map(w=>Math.abs(w.brutto_cent.mittel))));
+ function selectedRows(){
+  return ["kurz","teil","voll","alle"].map(f=>[labels[f],g.gruppen[f+"_"+$("jobcount").value]]);
+ }
+ function mixture(){
+  const rows=selectedRows(), q=+$("mix").value;
+  const limit=rows[3][1].nullpunkt_prozent;
+  $("balance").disabled=limit==null;
+  $("mixNote").textContent=num(q,2)+" % mit beiden Reaktionen"+(limit==null?" · Kein eindeutiger Nullpunkt":"");
+  $("mixed").innerHTML=bars(rows,v=>((100-q)*v.pfade.anhebung.brutto_cent.mittel+q*v.pfade.beides.brutto_cent.mittel)/100,scale);
+ }
+ $("mix").oninput=mixture;
+ $("balance").onclick=()=>{$("mix").value=selectedRows()[3][1].nullpunkt_prozent;mixture();};
+ const lists=["single","couple"];
+ for(const id of lists){
+  for(const q of Object.keys(g.gruppen.alle_0.familien.mittel_cent))$(id).add(new Option(q+" %",q));
+  $(id).value="50";
+ }
+ function family(){
+  const f=g.gruppen[$("familyForm").value+"_"+$("jobcount").value].familien;
+  const x=$("single").value,y=$("couple").value,gap=f.abstand_cent[x+"-"+y];
+  $("familyJobs").textContent="Jobauswahl wie oben · "+$("jobcount").selectedOptions[0].textContent;
+  $("familyValues").innerHTML=cards([["Alleinerziehend",eur(f.mittel_cent[x].mittel)],["Zwei Eltern",eur(f.mittel_cent[y].mittel)],["Differenz der Wirkungen",eur(gap.mittel)]]);
+  $("familyText").textContent=x===y?"Bei gleichen Annahmen ist der Unterschied exakt null.":"Der Abstand ergibt sich allein aus den gewählten Häufigkeiten. Sein Simulationsfehler beträgt "+eur(gap.mcse)+". Beim Tauschen kehrt sich das Vorzeichen um.";
+ }
+ function change(){
+  const k=$("path").value,reg=g.regeln[k];
+  const rows=selectedRows();
+  const amount=v=>v.pfade[k].brutto_cent.mittel;
+  $("pathText").textContent="Alle erfassten Jobs halten die Grenze ein."+
+    (reg.kuerzung?" Die Stunden sinken um 10 %.":" Die Stunden bleiben bei der Anhebung gleich.")+
+    (reg.zusatzaustritt?" Das monatliche Austrittsrisiko steigt im Hauptjob um 0,7 Prozentpunkte.":" Das Austrittsrisiko bleibt gleich.");
+  $("effects").innerHTML=bars(rows,amount,scale);
+  $("dist").innerHTML=table(["Profil","Anzahl","Mit Job in Prozentpunkten","Stunden","Mehr","Gleich","Weniger"],rows.map(([label,v])=>{
+   const h=v.pfade[k];
+   return [label,v.n,num(h.beschaeftigt_pp.mittel),num(h.stunden.mittel),pct(h.gewinn_prozent.mittel),pct(h.gleich_prozent.mittel),pct(h.verlust_prozent.mittel)];
+  }));
+  const c=g.kontraste_cent;
+  $("gaps").textContent=[["Vollzeit minus Minijob","voll_0-kurz_0"],["Teilzeit minus Minijob","teil_0-kurz_0"],["Zwei Jobs minus ein Job","alle_2-alle_1"]].map(([label,key])=>label+" "+eur(c[key][k].mittel)+" (Simulationsfehler "+eur(c[key][k].mcse)+").").join(" ")+" Diese Vergleiche verwenden alle Profile des gewählten Reaktionsszenarios.";
+  mixture();family();
+ }
+ $("path").onchange=$("jobcount").onchange=change;
+ for(const id of [...lists,"familyForm"])$(id).onchange=family;
+ $("reverse").onclick=()=>{[$("single").value,$("couple").value]=[$("couple").value,$("single").value];family();};
+ $("same").onclick=()=>{$("single").value=$("couple").value="50";family();};
+ $("different").onclick=()=>{$("single").value="75";$("couple").value="25";family();};
+ change();
+}
+if(d.gruppenversuch?.recht){
+ const g=d.gruppenversuch,r=g.recht,typen=Object.entries(g.haushalte.typen);
+ const amount=x=>Math.abs(x)<0.5?eur(0):(x>0?"+":"−")+eur(Math.abs(x));
+ const labels={"2015-01":"Januar 2015","2015-09":"September 2015","2015-10":"Oktober 2015","2015-12":"Dezember 2015","2016-01":"Januar 2016"};
+ $("law").hidden=$("jumpLaw").hidden=false;
+ for(const m of Object.keys(r.monate))$("lawMonth").add(new Option(labels[m],m));
+ for(const [id,t] of typen)$("lawType").add(new Option(t.name,id));
+ for(const o of $("path").options)$("lawPath").add(new Option(o.text,o.value));
+ $("lawMonth").value="2016-01"; $("lawType").value="ein_elternteil"; $("lawPath").value="beides";
+ for(const [id,s] of Object.entries(r.bezugsszenarien))$("lawTake").add(new Option(s.name,id));
+ $("lawTake").value="konstant";
+ const benefits=[["alg2","ALG II und Sozialgeld"],["wohngeld","Wohngeld"],["kinderzuschlag","Kinderzuschlag"]];
+ const pct=n=>n==null?"–":num(n,1)+" %";
+ const scenario=(v,id)=>id==="voll"?v:v.bezugsvarianten[id];
+ function showLaw(){
+  const m=$("lawMonth").value,k=$("lawPath").value,typ=$("lawType").value,rent=$("lawRent").value;
+  const mode=$("lawTake").value,s=r.bezugsszenarien[mode],base=r.monate[m][typ][rent];
+  const get=id=>scenario(r.monate[m][id][rent],mode),v=get(typ),reg=g.regeln[k];
+  const rates=benefits.map(([f,l])=>l+" "+pct(s.promille[f]/10)+(s.anker_cent?" bei "+eur(s.anker_cent[f]):""));
+  $("lawAssumption").textContent=(s.anker_cent?"Anker für den Betragstest · ":"Angenommene Bezugsquoten · ")+rates.join(" · ")+". Kindergeld bleibt unverändert." + (s.anker_cent?" Bei Doppelanspruch begrenzt die Wohngeldquote den Kinderzuschlag.":"");
+  $("lawBasis").textContent="Mietenstufe III · Bruttokalt "+eur(base.kalt_cent)+" · Warm "+eur(base.warm_cent)+". "+(reg.kuerzung?"Bei Bindung 10 % weniger Stunden. ":"")+(reg.zusatzaustritt?"Bei einer Lohnlücke im Hauptjob monatlich 0,7 Prozentpunkte mehr Austrittsrisiko. ":"")+(reg.kuerzung||reg.zusatzaustritt?"":"Nur der Lohn wird angehoben.");
+  $("lawCaution").textContent="Annahmen für "+num(r.n,0)+" Kunstprofile in "+r.laeufe+" Läufen. "+num(base.paare,0)+" auswertbare Paare, "+num(base.ausgeschlossen,0)+" ausgeschlossen. Keine Prognose oder individuelle Anspruchsprüfung.";
+  if(!v.gesamtwirkung_cent){
+   $("lawInfo").textContent="Gesamtvergleich wegen ungeklärter Abrechnungen gesperrt.";
+   for(const id of ["lawBars","lawLedger","lawCards","lawGap","lawReceipt","lawCompare"])$(id).replaceChildren();
+   return;
+  }
+  const a=v.mittel_cent.ohne,b=v.mittel_cent[k],diff=f=>b[f]-a[f];
+  const stat=v.bezugsstatistik[k];
+  $("lawReceipt").innerHTML=table(["Mit Reform","Berechtigte","Bezug erwartet","Quote","Anspruch Ø","Zahlung Ø"],benefits.map(([f,l])=>{
+   const t=stat.leistungen[f];
+   return [l,num(t.berechtigte,0),num(t.bezug_erwartet,1),pct(t.quote_prozent),eur(base.mittel_cent[k][f]),eur(b[f])];
+  }));
+  $("lawCompare").innerHTML=table(["Inanspruchnahme","Budgetänderung","Unter Bedarf ohne Reform","Mit Reform"],Object.entries(r.bezugsszenarien).map(([id,opt])=>{
+   const z=scenario(base,id);
+   return [opt.name,amount(z.gesamtwirkung_cent[k].mittel),pct(z.bezugsstatistik.ohne.unter_bedarf_prozent),pct(z.bezugsstatistik[k].unter_bedarf_prozent)];
+  }));
+  $("lawCompare").querySelectorAll("tbody tr")[$("lawTake").selectedIndex].setAttribute("aria-current","true");
+  $("lawGap").textContent="Mit Reform bleiben im Mittel "+eur(stat.nicht_bezogen_cent)+" des Modellanspruchs je Haushalt und Monat ungenutzt. Die durchschnittliche Lücke zum Bedarf beträgt "+eur(stat.luecke_cent)+" über alle Haushalte. Überschüsse anderer Haushalte gleichen sie hier nicht aus.";
+  $("lawCards").innerHTML=cards([["Bruttolohn im Haushalt",amount(diff("brutto"))],["Nettoverdienst",amount(diff("netto"))],["Budget nach Warmmiete",amount(diff("budget"))]]);
+  const rows=typen.filter(([id])=>get(id).gesamtwirkung_cent).map(([id,t])=>[t.name,get(id).gesamtwirkung_cent[k].mittel]);
+  $("lawBars").innerHTML=bars(rows,z=>z,Math.max(1,...rows.map(x=>Math.abs(x[1]))),amount);
+  const kg={"2015-01":"184 € laufend je Kind","2015-09":"188 € laufend je Kind","2015-10":"188 € plus 32 € Nachzahlung je Kind","2015-12":"188 € je Kind und Nachholung der Steuerentlastung","2016-01":"190 € je Kind und neue Wohngeldformel"};
+  $("lawInfo").textContent=labels[m]+" · "+kg[m]+". Der Simulationsfehler der Budgetdifferenz beträgt "+eur(v.gesamtwirkung_cent[k].mcse)+". Die Tabelle zeigt mittlere Beträge je Haushalt einschließlich der Fälle ohne Leistungsbezug. Abzüge sind als positive Beträge angegeben.";
+  const fields=[["Bruttolohn","brutto"],["− Sozialbeiträge","beitraege"],["− Lohnsteuer","steuer"],["− Solidaritätszuschlag","soli"],["= Nettoverdienst","netto"],["+ Kindergeld","kindergeld"],["+ Wohngeld","wohngeld"],["+ Kinderzuschlag","kinderzuschlag"],["+ ALG II und Sozialgeld","alg2"],["= Verfügbar","verfuegbar"],["− Warmmiete","warm"],["= Budget","budget"]];
+  $("lawLedger").innerHTML=table(["Je Monat","Ohne Reform","Mit Reform","Änderung"],fields.map(([l,f])=>f==="warm"?[l,eur(base.warm_cent),eur(base.warm_cent),eur(0)]:[l,eur(a[f]),eur(b[f]),amount(diff(f))]));
+ }
+ for(const id of ["lawMonth","lawType","lawPath","lawRent","lawTake"])$(id).onchange=showLaw;
+ showLaw();
+}
+if(d.gruppenversuch?.haushalte){
+ const h=d.gruppenversuch.haushalte, types=Object.entries(h.typen);
+ $("households").hidden=$("jumpHouse").hidden=false;
+ $("hhIntro").textContent="Wir setzen dieselben "+num(h.n,0)+" Erwerbsprofile in vier Haushaltstypen ein und mitteln über "+h.laeufe+" Läufe. Vom verfügbaren Einkommen ziehen wir Warmmiete, Arbeitswege und Kinderbetreuung ab. Wie stark ändert sich dieser Rest gegenüber dem Verlauf ohne Reform?";
+ for(const [key,v] of types)$("hhType").add(new Option(v.name,key));
+ for(const o of $("path").options)$("hhPath").add(new Option(o.text,o.value));
+ $("hhType").value="ein_elternteil"; $("hhPath").value="beides";
+ const signed=(v,f=eur)=>Math.abs(v)<(f===eur?0.5:f===hours?0.3:0.005)?f(0):(v>0?"+":"−")+f(Math.abs(v));
+ const hours=m=>num(m/60)+" Stunden";
+ function budgetBars(rows){
+  const max=Math.max(1,...rows.map(r=>Math.abs(r[1])));
+  return bars(rows,z=>z,max,z=>signed(z));
+ }
+ function household(){
+  const typ=$("hhType").value,k=$("hhPath").value,t=h.typen[typ];
+  const rule=d.gruppenversuch.regeln[k];
+  $("hhScenario").textContent="Die Lohnuntergrenze gilt in allen Reformpfaden. "+(rule.kuerzung?"Bindet sie, sinken die angebotenen Stunden um 10 %. ":"Die Stunden bleiben bei der Anhebung gleich. ")+(rule.zusatzaustritt?"Bei einer Lohnlücke im Hauptjob steigt das monatliche Austrittsrisiko um 0,7 Prozentpunkte.":"Das Austrittsrisiko bleibt gleich.");
+  const variant=$("hhTransfer").value+"_"+$("hhFee").value;
+  const all=h.varianten[variant], v=all[typ],p=v.pfade[k],a=v.ohne,b=p.mit;
+  const diff=f=>b[f]-a[f];
+  $("hhCards").innerHTML=cards([["Brutto der ersten Person",signed(diff("brutto_cent"))],["Verfügbares Einkommen",signed(diff("verfuegbar_cent"))],["Budget nach Kosten",signed(p.delta_cent.mittel)]]);
+  $("hhBridge").innerHTML=budgetBars([["Bruttolohn",diff("brutto_cent")],["Beiträge",-diff("beitrag_cent")],["Steuern",-diff("steuer_cent")],["Transfer",diff("zahlung_cent")],["Arbeitswege",-diff("wege_cent")],["Betreuung",-diff("betreuung_cent")],["Saldo",diff("budget_cent")]]);
+  const alt=h.varianten[$("hhTransfer").value+($("hhFee").value==="stunden"?"_pauschale":"_stunden")][typ].pfade[k];
+  $("hhChange").textContent="Das mittlere Budget beträgt ohne Reform "+eur(a.budget_cent)+" und mit Reform "+eur(b.budget_cent)+". Der Simulationsfehler der Differenz beträgt "+eur(p.delta_cent.mcse)+". "+(t.kind?"Bei "+($("hhFee").value==="stunden"?"einer festen Pauschale":"stundenweiser Abrechnung")+" läge die Änderung bei "+signed(alt.delta_cent.mittel)+".":"Für diesen Haushalt fallen keine Betreuungskosten an.");
+  $("hhBars").innerHTML=budgetBars(types.map(([id,x])=>[x.name,all[id].pfade[k].delta_cent.mittel]));
+  $("hhCompare").textContent=typ==="ein_elternteil"?"Die zweite Person verdient in beiden Welten gleich viel. Sie kann die Anrechnung und den Betreuungsbedarf verändern.":"Abstand zur Budgetänderung bei Alleinerziehenden "+signed(p.abstand_zu_alleinerziehend_cent.mittel)+" (gepaarter Simulationsfehler "+eur(p.abstand_zu_alleinerziehend_cent.mcse)+").";
+  const pct=x=>num(x,1)+" %";
+  $("hhDist").textContent=pct(p.mehr_prozent)+" der gepaarten Fälle haben mehr Geld übrig, "+pct(p.gleich_prozent)+" gleich viel und "+pct(p.weniger_prozent)+" weniger. Bei "+pct(p.gegenlaeufig_prozent)+" ändern sich Brutto und Budget in entgegengesetzte Richtungen. Unteres Dezil, Median und oberes Dezil der Änderung liegen bei "+[0,4,8].map(i=>signed(p.dezile_cent[i])).join(" / ")+". Mit Reform liegt das Budget bei "+pct(p.negativ_prozent)+" unter null.";
+  $("hhTime").textContent="Erste Person · Bezahlte Arbeit "+signed(diff("arbeit_min"),hours)+" · Arbeitswege "+signed(diff("weg_min"),hours)+" · Eigene Betreuung "+signed(diff("sorge_min"),hours)+" · Restzeit "+signed(diff("rest_min"),hours);
+  function ledger(fields,unit){
+   return table(["Monatsmittel","Okt. 2013","Jan. ohne","Jan. mit","Änderung"],fields.map(([label,key])=>[label,...[v.basis,a,b].map(x=>num(x[key]/unit)),signed(diff(key)/unit,x=>num(x))]));
+  }
+  $("hhMoney").innerHTML=ledger([["Brutto Person 1","brutto_cent"],["Brutto Person 2","zweit_cent"],["− Beiträge","beitrag_cent"],["− Steuern","steuer_cent"],["Modellanspruch (Info)","anspruch_cent"],["+ Auszahlung","zahlung_cent"],["= Verfügbar","verfuegbar_cent"],["− Warmmiete","warm_cent"],["− Arbeitswege","wege_cent"],["− Betreuung","betreuung_cent"],["= Budget","budget_cent"]],100);
+  $("hhRules").textContent="Je Person 20 % Beiträge vom Brutto und 20 % Steuer auf den Bruttoanteil über 800 €. Vom Transfersockel von "+eur(t.sockel_cent)+" wird der gewählte Anteil am gemeinsamen Nettoverdienst abgezogen, höchstens bis null. Nur die Auszahlung zählt zum Einkommen. Pro angefangenen acht Arbeitsstunden fällt ein Wegpaar zu 4 € an.";
+  const times=[["Arbeit","arbeit_min"],["Wege","weg_min"],["Eigene Betreuung","sorge_min"],["Restzeit","rest_min"]];
+  $("hhHours").innerHTML=ledger([...(t.kind?[["Externe Betreuung","extern_min"]]:[]),...times.map(([l,f])=>["1 · "+l,f]),...(t.zweit_stunden?times.map(([l,f])=>["2 · "+l,"zweit_"+f]):[])],60);
+  $("hhCare").textContent="Je Wegpaar eine Stunde. "+(t.kind?"Das Kind braucht 240 Stunden Betreuung. 75 % der Arbeit und Wege der ersten Person überschneiden sich mit dem Bedarf. "+(t.zweit_stunden?"Die zweite Person übernimmt 60 Stunden, zuerst in dieser Überschneidung. ":"")+"Der übrige Konflikt wird komplett extern abgedeckt.":"Hier gibt es keinen Betreuungsbedarf.");
+ }
+ for(const id of ["hhType","hhPath","hhTransfer","hhFee"])$(id).onchange=household;
+ household();
+}
 cases.forEach((v,i)=>$("who").add(new Option(v.titel+" · "+v.id,i)));
 $("population").textContent="Januar 2016 · Erster Lauf · "+d.betroffen+" ursprünglich Betroffene unter "+num(d.n,0)+" Personen in "+d.regionen+" erfundenen Regionen. Alle abhängigen Jobs zählen.";
 function update(){

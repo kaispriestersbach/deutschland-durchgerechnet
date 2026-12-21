@@ -6,6 +6,14 @@
 
 **Erweiterung** · [Fünf Schätzverfahren unter zehn Bedingungen vergleichen](Robustheit.md)
 
+**Gruppenwirkungen** · [Minijob, Teilzeit, Vollzeit, Mehrfachbeschäftigung und mögliche Betreuungskonflikte](Gruppen.md). Mit `--gruppen` den Grundlauf um den Gruppenvergleich ergänzen. `--voll` schließt ihn ebenfalls ein.
+
+**Haushaltsebene** · [Vom Lohn zum Budget und zur verfügbaren Zeit](Haushalte.md). Mit `--haushalte` oder `--voll` vier Haushaltstypen, zwei Betreuungstarife und drei Transferannahmen am selben Gruppenpanel vergleichen.
+
+**Historische Standardfälle** · [Lohnsteuer, Sozialversicherung, Kindergeld, Wohngeld, Kinderzuschlag und ALG II 2015/16](Recht.md). Mit `--recht` fünf Stichtage im selben Panel abrechnen. `--voll` enthält diese Prüfung ebenfalls. Nur definierte Arbeitnehmerhaushalte, keine vollständige Veranlagung.
+
+**Inanspruchnahme** · [Modellanspruch, erwartete Zahlung und ungedeckter Bedarf](Bezug.md). Mit `--recht` oder `--voll` fünf Bezugsannahmen im selben Haushalt vergleichen. Die Studie für 2013 dient als Orientierung. Beobachtete Zahlungen für 2015/16 fehlen.
+
 ## Ausprobieren
 
 Im Projektstamm mit Python ab 3.9 und der Standardbibliothek starten. Die vollständige Variante berechnet zusätzlich 32 Modellläufe, zwei Präzisionsversuche und den Methodenvergleich. Die Ausgabe landet unter `output/forschung/lohnlabor/`. Weitere Läufe im selben Ordner ersetzen die drei Ergebnisse. Für abweichende Einstellungen einen eigenen Ausgabeordner wählen.
