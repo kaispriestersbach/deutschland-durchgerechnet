@@ -4,7 +4,7 @@ from itertools import product
 from math import sqrt
 from statistics import mean, stdev
 
-from . import haushalte
+from . import haushalte, recht
 from .modell import (B, FORMEN, MECHANISCH, OHNE, VOR, ZIEL, Job, Person, Regel,
                      brutto, schocks, verlauf, zuteilung)
 from .robustheit import schaetzen
@@ -51,22 +51,22 @@ def differenz(ohne, mit):
             100 * (delta > 0), 100 * (delta == 0), 100 * (delta < 0))
 
 
-def ziele(profil, seed, umfeld):
-    def ziel(regel):
-        *_, jobs = verlauf(profil.person, seed, regel, umfeld, paar=profil.paar)
-        return jobs
+def ziele(profil, seed, umfeld, abrechnungen=None):
+    pfade = {k: tuple(verlauf(profil.person, seed, regel, umfeld, paar=profil.paar))
+             for k, regel in {"ohne": OHNE, **PFADE}.items()}
+    if abrechnungen is not None:
+        abrechnungen.append(recht.speichere(pfade))
+    return {k: v[-1] for k, v in pfade.items()}
 
-    return {"ohne": ziel(OHNE), **{k: ziel(regel) for k, regel in PFADE.items()}}
 
-
-def summen(panel, seed, regionen, konten=None):
+def summen(panel, seed, regionen, konten=None, abrechnungen=None):
     """Sechs disjunkte Zellen. Die Einstufung ändert sich nach B nie."""
     umfeld = schocks(seed, regionen)
     zellen = {(f, j): {k: [0]*len(FELDER) for k in PFADE}
               for f, j in product(FORMEN, (1, 2))}
     for p in panel:
         zelle = zellen[p.form, p.jobs]
-        jobs = ziele(p, seed, umfeld)
+        jobs = ziele(p, seed, umfeld, abrechnungen)
         if konten is not None:
             konten.append({k: haushalte.zustand(v) for k, v in jobs.items()})
         for k in PFADE:
@@ -171,12 +171,14 @@ def gegenproben():
                 wirkung_lokale_reform_cent=w1, wirkung_lokale_krise_cent=w2)
 
 
-def gruppenversuch(seed=2015, regionen=24, wiederholungen=32, *, mit_haushalten=False):
+def gruppenversuch(seed=2015, regionen=24, wiederholungen=32, *, mit_haushalten=False, mit_recht=False):
     if any(type(n) is not int or n < 2 for n in (regionen, wiederholungen)):
         raise ValueError("Mindestens zwei Kunstregionen und zwei Läufe erforderlich")
     panel = tuple(profile(regionen))
     konten = [[] if mit_haushalten else None for _ in range(wiederholungen)]
-    laeufe = [summen(panel, seed+nr, regionen, lauf) for nr, lauf in enumerate(konten)]
+    abrechnungen = [[] if mit_recht else None for _ in range(wiederholungen)]
+    laeufe = [summen(panel, seed+nr, regionen, lauf, abrechnungen[nr])
+              for nr, lauf in enumerate(konten)]
     gruppen, kontraste = auswerten(laeufe, regionen * 2 * len(SATZ))
     bericht = dict(status="Kunstprofile", empirisch=None, freigabe=False, seed=seed,
                 regionen=regionen, laeufe=wiederholungen, n=len(panel), basis=B, ziel=ZIEL,
@@ -185,6 +187,8 @@ def gruppenversuch(seed=2015, regionen=24, wiederholungen=32, *, mit_haushalten=
     if mit_haushalten:
         basis = [haushalte.zustand(p.person.vor[-1]) for p in panel]
         bericht["haushalte"] = haushalte.auswerten(basis, konten, PFADE)
+    if mit_recht:
+        bericht["recht"] = recht.auswerten(abrechnungen, PFADE, len(panel))
     return bericht
 
 

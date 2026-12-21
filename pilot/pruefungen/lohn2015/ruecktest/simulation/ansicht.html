@@ -39,10 +39,16 @@ button{font:inherit;color:#006452;background:white;border:1px solid #92a7a4;padd
 @media(max-width:600px){#households .row{font-size:.875rem;gap:4px}#households details{padding:.5rem}}
 #profiles h3{margin-top:1.6em}
 @media(max-width:600px){body{font-size:16px}.grid div{padding:.75em}strong{font-size:1.45rem}.chart{padding:.5em}header,section{padding:1.25rem 0}}
+#law{scroll-margin:1rem}
+#law .flex{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));align-items:end}
+#law select{font-size:1rem}
+#law .grid div{min-width:min(100%,195px)}
+#law tr:last-child{font-weight:bold}
+#law details{margin:1rem 0}
 </style>
 <main>
 <header><b>Deutschland durchgerechnet &nbsp; / &nbsp; Mindestlohn 2015</b><span class="tag">Nur Kunstfälle · keine Prognose</span></header>
-<p id="jump" hidden><a href="#profiles">Zum Gruppenvergleich und zur Familienperspektive ↓</a> <a id="jumpHouse" hidden href="#households"> · Zum Haushaltsbudget ↓</a></p>
+<p id="jump" hidden><a href="#profiles">Zum Gruppenvergleich und zur Familienperspektive ↓</a> <a id="jumpHouse" hidden href="#households"> · Zum Haushaltsbudget ↓</a> <a id="jumpLaw" hidden href="#law"> · Historische Regeln 2015/16 ↓</a></p>
 <section>
 <h1>Wie verändert sich das Monatsbrutto?</h1>
 <p>Ein höherer Stundenlohn kann mit weniger Stunden oder einem Jobverlust einhergehen. Spiele verschiedene Annahmen durch. Alle Personen, Betriebe und Reaktionen sind erfunden.</p>
@@ -110,6 +116,31 @@ button{font:inherit;color:#006452;background:white;border:1px solid #92a7a4;padd
 <h3>Was verdeckt der Durchschnitt?</h3>
 <p id="cancel"></p>
 <p class="note" id="regionTest"></p>
+</section>
+<section id="law" hidden>
+<span class="tag">Historische Standardfälle · synthetische Haushalte</span>
+<h2>Wie viel vom Lohnunterschied kommt an?</h2>
+<p>Wir rechnen dieselben Erwerbsprofile mit und ohne Mindestlohn nach den Regeln des gewählten Monats ab. Die beiden Welten unterscheiden sich nur durch die Lohnuntergrenze und die gewählte Reaktion.</p>
+<div class="flex">
+<label>Abrechnungsmonat<select id="lawMonth"></select></label>
+<label>Haushalt<select id="lawType"></select></label>
+<label>Reaktion des Betriebs<select id="lawPath"></select></label>
+<label>Monatliche Wohnkosten<select id="lawRent"><option value="basis">Ausgangsmiete</option><option value="guenstig">200 € weniger Miete</option></select></label>
+</div>
+<p id="lawBasis"></p>
+<p class="note" id="lawCaution"></p>
+<div id="lawCards" class="grid" aria-live="polite"></div>
+<div class="chart">
+<b>Änderung des Budgets nach Warmmiete · Monatsmittel</b>
+<div id="lawBars"></div>
+<small>Die Mitte bedeutet null Euro. Alle Haushaltstypen haben dieselbe Verteilung der ersten Erwerbsprofile.</small>
+</div>
+<p id="lawInfo"></p>
+<div id="lawLedger" class="wrap"></div>
+<details><summary>Welche Annahmen stecken in der Rechnung?</summary>
+<p>Je Stichtag setzen wir regelmäßige Monatsverdienste und volle Beschäftigungsmonate voraus. Bei Paaren bleibt der zweite Bruttolohn konstant. Die Steuerklassen sind I, II oder IV/IV, bei zwei zusammen versicherungspflichtigen kleinen Jobs auch VI. Gewerbliche Minijobs sind im Beispiel von der Rentenversicherungspflicht befreit. Wir verwenden den durchschnittlichen Krankenkassenzusatzbeitrag und rechnen für Westdeutschland außerhalb Sachsens.</p>
+<p>Wir nehmen ein vierjähriges Kind bei den Elternprofilen, vollständige Anträge, angemessene Warmmieten und konstante erwartete Einkünfte an. Die erste Person erhält bei einem Austritt hier kein Arbeitslosengeld I. Wohngeld und Kinderzuschlag gehen nur bei ausreichender Bedarfsdeckung ein. Andernfalls gilt der SGB-II-Pfad. Keine weiteren Einkünfte, kein anrechenbares Vermögen, keine selbst getragenen Wege- oder Betreuungskosten. Der folgende freie Haushaltsversuch hat eigene Kostenannahmen.</p>
+<p>Die Monatswerte sind getrennte Modellrechnungen. Bewilligungszeiträume, Steuerbescheide, individueller Leistungsbezug und die historischen Erwerbsdaten fehlen. Ein Wechsel des Monats verändert auch die Erwerbsverläufe. Er isoliert keine Rechtsänderung.</p></details>
 </section>
 <section id="households" hidden>
 <span class="tag">Kunsthaushalte · Januar 2016</span>
@@ -246,6 +277,37 @@ if(d.gruppenversuch){
  $("same").onclick=()=>{$("single").value=$("couple").value="50";family();};
  $("different").onclick=()=>{$("single").value="75";$("couple").value="25";family();};
  change();
+}
+if(d.gruppenversuch?.recht){
+ const g=d.gruppenversuch,r=g.recht,typen=Object.entries(g.haushalte.typen);
+ const amount=x=>Math.abs(x)<0.5?eur(0):(x>0?"+":"−")+eur(Math.abs(x));
+ const labels={"2015-01":"Januar 2015","2015-09":"September 2015","2015-10":"Oktober 2015","2015-12":"Dezember 2015","2016-01":"Januar 2016"};
+ $("law").hidden=$("jumpLaw").hidden=false;
+ for(const m of Object.keys(r.monate))$("lawMonth").add(new Option(labels[m],m));
+ for(const [id,t] of typen)$("lawType").add(new Option(t.name,id));
+ for(const o of $("path").options)$("lawPath").add(new Option(o.text,o.value));
+ $("lawMonth").value="2016-01"; $("lawType").value="ein_elternteil"; $("lawPath").value="beides";
+ function showLaw(){
+  const m=$("lawMonth").value,k=$("lawPath").value,typ=$("lawType").value,rent=$("lawRent").value;
+  const get=id=>r.monate[m][id][rent],v=get(typ),reg=g.regeln[k];
+  $("lawBasis").textContent="Mietenstufe III · Bruttokalt "+eur(v.kalt_cent)+" · Warm "+eur(v.warm_cent)+". "+(reg.kuerzung?"Bei Bindung 10 % weniger Stunden. ":"")+(reg.zusatzaustritt?"Bei einer Lohnlücke im Hauptjob monatlich 0,7 Prozentpunkte mehr Austrittsrisiko. ":"")+(reg.kuerzung||reg.zusatzaustritt?"":"Nur der Lohn wird angehoben.");
+  $("lawCaution").textContent="Annahmen für "+num(r.n,0)+" Kunstprofile in "+r.laeufe+" Läufen. "+num(v.paare,0)+" auswertbare Paare, "+num(v.ausgeschlossen,0)+" ausgeschlossen. Keine Prognose oder individuelle Anspruchsprüfung.";
+  if(!v.gesamtwirkung_cent){
+   $("lawInfo").textContent="Gesamtvergleich wegen ungeklärter Abrechnungen gesperrt.";
+   for(const id of ["lawBars","lawLedger","lawCards"])$(id).replaceChildren();
+   return;
+  }
+  const a=v.mittel_cent.ohne,b=v.mittel_cent[k],diff=f=>b[f]-a[f];
+  $("lawCards").innerHTML=cards([["Bruttolohn im Haushalt",amount(diff("brutto"))],["Nettoverdienst",amount(diff("netto"))],["Budget nach Warmmiete",amount(diff("budget"))]]);
+  const rows=typen.filter(([id])=>get(id).gesamtwirkung_cent).map(([id,t])=>[t.name,get(id).gesamtwirkung_cent[k].mittel]);
+  $("lawBars").innerHTML=bars(rows,z=>z,Math.max(1,...rows.map(x=>Math.abs(x[1]))),amount);
+  const kg={"2015-01":"184 € laufend je Kind","2015-09":"188 € laufend je Kind","2015-10":"188 € plus 32 € Nachzahlung je Kind","2015-12":"188 € je Kind und Nachholung der Steuerentlastung","2016-01":"190 € je Kind und neue Wohngeldformel"};
+  $("lawInfo").textContent=labels[m]+" · "+kg[m]+". Der Simulationsfehler der Budgetdifferenz beträgt "+eur(v.gesamtwirkung_cent[k].mcse)+". Die Tabelle zeigt mittlere Beträge je Haushalt einschließlich der Fälle ohne Leistungsbezug. Abzüge sind als positive Beträge angegeben.";
+  const fields=[["Bruttolohn","brutto"],["− Sozialbeiträge","beitraege"],["− Lohnsteuer","steuer"],["− Solidaritätszuschlag","soli"],["= Nettoverdienst","netto"],["+ Kindergeld","kindergeld"],["+ Wohngeld","wohngeld"],["+ Kinderzuschlag","kinderzuschlag"],["+ ALG II und Sozialgeld","alg2"],["= Verfügbar","verfuegbar"],["− Warmmiete","warm"],["= Budget","budget"]];
+  $("lawLedger").innerHTML=table(["Je Monat","Ohne Reform","Mit Reform","Änderung"],fields.map(([l,f])=>f==="warm"?[l,eur(v.warm_cent),eur(v.warm_cent),eur(0)]:[l,eur(a[f]),eur(b[f]),amount(diff(f))]));
+ }
+ for(const id of ["lawMonth","lawType","lawPath","lawRent"])$(id).onchange=showLaw;
+ showLaw();
 }
 if(d.gruppenversuch?.haushalte){
  const h=d.gruppenversuch.haushalte, types=Object.entries(h.typen);

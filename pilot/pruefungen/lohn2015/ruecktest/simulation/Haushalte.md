@@ -2,7 +2,7 @@
 
 [Modell](README.md) · [Erwerbsprofile](Gruppen.md) · [Rechnung](haushalte.py) · [Tests](../../../../test_haushalte2015.py) · [Messregeln P07](../../../../../forschung/p07/README.md)
 
-**Explorativer Versuch mit erfundenen Haushalten und Regeln.** Im Januar 2016 vergleichen wir die gleichen Erwerbsprofile mit und ohne Mindestlohn. Im Mittelpunkt stehen das Budget nach Fixkosten gemäß S2 und die Zeit jeder erwachsenen Person. Die historische Rechtslage ist offen. Der Versuch liefert keine Schätzung für Deutschland.
+**Explorativer Versuch mit erfundenen Haushalten und Regeln.** Im Januar 2016 vergleichen wir die gleichen Erwerbsprofile mit und ohne Mindestlohn. Im Mittelpunkt stehen das Budget nach Fixkosten gemäß S2 und die Zeit jeder erwachsenen Person. Die [historischen Standardfälle](Recht.md) werden separat abgerechnet. Der Versuch liefert keine Schätzung für Deutschland.
 
 ## Ausprobieren
 
