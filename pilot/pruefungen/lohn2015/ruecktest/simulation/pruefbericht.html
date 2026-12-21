@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mindestlohn 2015 · Methoden und Modellprüfung</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f6ef;color:#183a39;font:17px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(980px,92%);margin:0 auto 4rem}
+header,.flex{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+header{padding:1.6em 0;border-bottom:1px solid #bacbc5;font-size:.92em;font-weight:650}
+h1,h2{font:normal clamp(2.1rem,5vw,3.8rem)/1.08 Georgia;margin:.4em 0;letter-spacing:-.03em}
+h2{font-size:clamp(1.7rem,4vw,2.4rem)}
+h3{margin:1.5em 0 .4em}
+p{max-width:79ch} .tag{background:#ffdfc8;color:#84330c;border-radius:4px;padding:.3em .6em}
+section{padding:1.25em 0;border-bottom:1px solid #bacbc5}
+label,small,summary{font-size:.92rem;font-weight:600}
+select{font:inherit;color:inherit;max-width:100%;background:white;border:1px solid #91aba7;padding:.55em;border-radius:5px}
+.flex label{display:grid;gap:5px;flex:1;min-width:min(100%,310px)}
+.panel,details{border-radius:8px;background:white;padding:1.3em;margin:1.1em 0}
+summary{cursor:pointer}
+.line{display:grid;grid-template-columns: minmax(100px,1fr) 2fr 5.2em;align-items:center;gap:8px;margin:.9em 0}
+.line b,td,th{text-align:right}
+.track{height:1.1em;background:#edf2ef;position:relative}
+.track i{position:absolute;height:100%;background:#167165}
+.track i.gesperrt{background:#ba511e}
+.track span{position:absolute;height:150%;top:-25%;border-right:2px solid #183a39}
+.wrap{overflow:auto}
+table{width:100%;border-collapse:collapse;font-size:.9em}
+td,th{border-bottom:1px solid #cbdbd7;padding:.65rem .45rem;white-space:nowrap}
+td:first-child,th:first-child{text-align:left}
+.note{border-left:4px solid #ba511e;padding-left:1em}
+a{color:#006452}
+@media(max-width:600px){body{font-size:16px}.panel,details{padding:.75em}.line{font-size:.85em;gap:4px}small{font-size:.83em}}
+</style>
+<main>
+<header>Deutschland durchgerechnet · Mindestlohn 2015<span class="tag">Synthetische Fälle · keine Prognose</span></header>
+<section>
+<h1>Wann irrt sich das Modell?</h1>
+<p>Im ersten Versuch kennen wir die eingebaute Wirkung und prüfen, wie oft statistische Verfahren sie verfehlen. Im zweiten rechnen wir dieselben Eingaben mit verschiedenen Programmen durch. Beide Prüfungen sind unabhängig vom Zugang zu historischen Personendaten.</p>
+<h2>1 · Wie oft schlägt der Test an?</h2>
+<div class="flex">
+<label>Störung im Versuch<select id="fall">
+<option value="regional">Regionen</option><option value="betrieb">Regionen und Betriebe</option>
+<option value="branche" selected>Zusätzlich Branchen</option><option value="gemeinsam">Regionen und gemeinsamer Schock</option>
+<option value="messfehler">Falsche Gruppenzuordnung</option><option value="ausfall">Selektiver Ausfall</option>
+<option value="trend">Trends und Lohnübertragung</option><option value="kombiniert">Kombination der Störungen</option>
+</select></label>
+<label>Eingebaute Wirkung pro Monat<select id="wahr">
+<option value="0">0 € · Fehlalarme</option><option value="2500">+25 €</option><option value="-2500">−25 €</option></select></label>
+</div>
+<div class="panel" aria-live="polite">
+<b id="titel"></b><div id="balken"></div><small id="legende"></small>
+<p class="note" id="sperre"></p><div class="wrap" id="methoden"></div>
+</div>
+<details><summary>Wie lese ich die Tabelle?</summary>
+<p id="umfang"></p><p>Die Abdeckung gibt an, wie oft das Intervall die eingebaute Wirkung enthält. Ziel sind 97,5 %. Der Fehler der angezeigten Alarmrate beschreibt die Zufallsstreuung der Simulation in Prozentpunkten. Die Halbbreite gibt an, wie weit das Intervall im Mittel von der Mitte zu jeder Seite reicht.</p>
+<p>Alle drei Verfahren nutzen dieselben 24 Regionen. Beim Branchenverfahren werden je drei Regionen zu einem Block zusammengefasst. Verändert ein Schock den Unterschied zwischen den Gruppen in allen Regionen gleich, bleibt er beim Wiederziehen erhalten. Dann kann keines der drei Verfahren die zusätzliche Unsicherheit verlässlich messen. Die Sperren beruhen auf den bekannten Versuchsbedingungen.</p>
+</details>
+</section>
+<section>
+<h2>2 · Wo weichen die Rechnungen ab?</h2>
+<h3>Lohnsteuer und Solidaritätszuschlag</h3>
+<p id="pap"></p>
+<h3>GETTSIM · einzelne Rechenschritte</h3>
+<label>Rechtsstand <select id="datum"><option value="2015-12-01">Dezember 2015</option><option value="2016-01-01">Januar 2016</option></select></label>
+<p id="vergleich" aria-live="polite"></p>
+<div class="wrap" id="komponenten"></div>
+<p>Die Differenzen bei der Jahressteuer lassen sich durch leicht unterschiedliche Tarifkoeffizienten erklären. Bei den Sozialbeiträgen lassen sie sich durch Weglassen der Zwischenrundungen reproduzieren. Zur Kontrolle fehlen echte Abrechnungen.</p>
+<p>Ein Fall kann in mehreren Zeilen vorkommen. „Erst gerundet“ zählt zusätzliche Übereinstimmungen nach Cent-Rundung. „Unter 10 €“ betrifft die getrennte Prüfung der Mindesthöhe beim Wohngeld. Maximalbeträge beziehen sich auf die jeweilige Abweichung.</p>
+<h3>Wohngeld · veröffentlichte Tabellen</h3>
+<p id="wg"></p>
+<details><summary>Alle Einkommensgrenzen für 2016 vergleichen</summary><div class="wrap" id="grenzen"></div>
+<p>Monatliches Gesamteinkommen bei ausgeschöpfter Höchstmiete, jeweils in ganzen Euro. Die Abweichung betrifft die Einkommensgrenze. Ein zusätzlicher Euro an dieser Grenze kann über den Bezug entscheiden.</p></details>
+<p class="note">Das sind technische Prüfungen. Die unabhängige fachliche Prüfung der Haushalte und der historische Rücktest bleiben offen.</p>
+</section>
+</main>
+<script>
+const [s,h,g,w]=/*DATEN*/;
+const el=id=>document.getElementById(id);
+const fmt=(x,k=0)=>x.toLocaleString("de-DE",{minimumFractionDigits:k,maximumFractionDigits:k});
+const pct=x=>fmt(100*x,2)+" %", eur=x=>fmt(x/100,2)+" €";
+function table(id,head,rows){
+ const t=document.createElement("table");
+ for(const [i,row] of [head,...rows].entries()){
+  const tr=t.insertRow();
+  for(const entry of row){const cell=document.createElement(i?"td":"th");cell.textContent=entry;tr.append(cell)}
+ }
+ el(id).replaceChildren(t);
+}
+const namen={bootstrap:"Bootstrap",region_t:"Regionales t",block_t:"Branchen-t"};
+function statistik(){
+ const nullfall=el("wahr").value==="0";
+ const daten=Object.entries(s.versuche[el("fall").value][el("wahr").value]);
+ const max=Math.min(1,Math.max(.1,Math.ceil(10*Math.max(...daten.map(([,z])=>z.ablehnung)))/10));
+ el("titel").textContent=nullfall?"Fehlalarme bei Nullwirkung":"Anteil der Intervalle, die null ausschließen";
+ el("legende").textContent="Skala bis "+fmt(100*max)+" %. "+(nullfall?"Die Linie markiert das Ziel von 2,5 %.":"Auch ein Ausschlag in die falsche Richtung zählt. Die Tabelle zeigt ihn gesondert.");
+ const box=el("balken");box.replaceChildren();
+ const gruende=new Set();
+ for(const [m,z] of daten){
+  const row=document.createElement("div");row.className="line";
+  const track=document.createElement("div");track.className="track";
+  const bar=document.createElement("i");bar.style.width=100*z.ablehnung/max+"%";
+  if(z.sperrgruende.length)bar.className="gesperrt";
+  z.sperrgruende.forEach(x=>gruende.add(x));track.append(bar);
+  if(nullfall){const mark=document.createElement("span");mark.style.left=2.5/max+"%";track.append(mark)}
+  const b=document.createElement("b");b.textContent=pct(z.ablehnung);
+  row.append(namen[m],track,b);box.append(row);
+ }
+ el("sperre").textContent=gruende.size?"Orange markierte Verfahren sind für Richtungsaussagen gesperrt. "+[...gruende].join(". ")+".":"Für diese Versuchsanordnung ist keine strukturelle Sperre hinterlegt. Eine empirische Freigabe steht aus.";
+ table("methoden",["Verfahren","Abdeckung","Halbbreite Ø","Fehler der Rate","Falsche Richtung"],daten.map(([m,z])=>[namen[m],pct(z.abdeckung),eur(z.halbbreite_cent),fmt(z.mcse_ablehnung*100,2)+" Pp.",nullfall?"–":pct(z.falsche_richtung)]));
+}
+el("umfang").textContent=fmt(s.laeufe)+" Läufe je Versuch, jeweils "+fmt(s.ziehungen)+" Ziehungen beim Bootstrap. Startwert "+s.seed+".";
+const p=h.extern;
+el("pap").textContent=fmt(h.haushalte)+" Haushalte durchgerechnet. Für "+fmt(p.haushalte_mit_abzugstest)+" davon liegen "+fmt(p.abrechnungen)+" externe Monatsabrechnungen vor. In "+fmt(p.abweichende_haushalte)+" dieser Haushalte weicht mindestens eine der beiden Summen ab. Die externe Java-Implementierung verwendet dieselben gesetzlichen Programmablaufpläne.";
+function vergleich(){
+ const werte=Object.entries(g.vergleich[el("datum").value]);
+ const namen={ESt:"Tarifsteuer / Jahr",KG:"Kindergeld",WG:"Wohngeldbasis",Mini:"Minijob",Midi:"Gleitzone",BG:"SGB-II-Freibetrag",KV:"Krankenversicherung",PV:"Pflegeversicherung",RV:"Rentenversicherung",AV:"Arbeitslosenversicherung"};
+ const sum=k=>fmt(werte.reduce((a,[,z])=>a+z[k],0));
+ el("vergleich").textContent="Bei "+sum("n")+" Vergleichen mit GETTSIM "+g.versionen.gettsim+" bleiben "+sum("abweichung")+" Abweichungen. Die Tabelle zählt einzelne Werte, keine Haushalte.";
+ table("komponenten",["Rechengröße","Direkt gleich","Erst gerundet","Unter 10 €","Abweichend","Max. Differenz"],werte.map(([k,z])=>[namen[k],fmt(z.gleich),fmt(z.erst_nach_rundung),fmt(z.basis_unter_10),fmt(z.abweichung),z.max_cent==null?"–":eur(z.max_cent)]));
+}
+const alt=w.tabelle_2015,neu=w.orientierung_2016;
+el("wg").textContent="Für 2015 ergeben sich in "+alt.n+" Tabellenzellen "+alt.abweichungen+" Differenzen. Für 2016 weichen "+neu.abweichungen+" von "+neu.n+" errechneten Einkommensgrenzen von den Orientierungswerten der Broschüre ab.";
+table("grenzen",["Mietenstufe","Personen","Broschüre","Modell","Differenz"],neu.werte.map(z=>[z.stufe,z.n,fmt(z.tabelle_euro)+" €",fmt(z.modell_euro)+" €",fmt(z.differenz_euro)+" €"]));
+el("datum").onchange=vergleich;el("fall").onchange=el("wahr").onchange=statistik;
+statistik();vergleich();
+</script></html>
