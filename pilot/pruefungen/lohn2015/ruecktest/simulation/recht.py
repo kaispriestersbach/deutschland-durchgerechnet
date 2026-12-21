@@ -5,6 +5,7 @@ from functools import lru_cache
 from math import sqrt
 from statistics import mean, stdev
 
+from . import bezug
 from .haushalte import TYPEN
 from .modell import NACH
 from .transfers import Monat, Offen, haushalt
@@ -41,7 +42,7 @@ def auswerten(laeufe, pfade, n):
                 werte[name][variante] = abrechnen(counts, keys, pfade, n, jahr, nr, typ, kalt)
     return dict(status="Historische Standardfälle auf Kunstprofilen", empirisch=None,
                 freigabe=False, n=n, laeufe=len(laeufe), stufe=STUFE,
-                mietabschlag_cent=MIETEN, monate=ergebnisse)
+                mietabschlag_cent=MIETEN, bezugsszenarien=bezug.SZENARIEN, monate=ergebnisse)
 
 
 def abrechnen(counts, keys, pfade, n, jahr, nr, typ, kalt):
@@ -50,11 +51,11 @@ def abrechnen(counts, keys, pfade, n, jahr, nr, typ, kalt):
         return haushalt(jahr, nr, jobs, typ, kalt, STUFE)
 
     summen = {k: [0]*len(Monat._fields) for k in keys}
-    serien = {k: [] for k in pfade}
+    laeufe = []
     ausfall = []
     for lauf in counts:
         fehlt = 0
-        saldo = dict.fromkeys(keys, 0)
+        konten_lauf = {k: Counter() for k in keys}
         for kombi, gewicht in lauf.items():
             try:
                 konten = [konto(jobs) for jobs in kombi]
@@ -63,16 +64,49 @@ def abrechnen(counts, keys, pfade, n, jahr, nr, typ, kalt):
                 fehlt += gewicht
                 continue
             for k, werte_k in zip(keys, konten):
-                saldo[k] += gewicht*werte_k.budget
+                konten_lauf[k][werte_k] += gewicht
                 for i, wert in enumerate(werte_k):
                     summen[k][i] += gewicht*wert
         ausfall.append(fehlt)
-        for k in pfade:
-            serien[k].append((saldo[k]-saldo["ohne"])/(n-fehlt) if fehlt < n else None)
+        laeufe.append(konten_lauf)
     konto.cache_clear()
     anzahl = n*len(counts)-sum(ausfall)
-    mittel = {k: {f: z/anzahl for f, z in zip(Monat._fields, v)}
-              for k, v in summen.items()} if anzahl else None
+    voll = {k: {f: z/anzahl for f, z in zip(Monat._fields, v)}
+            for k, v in summen.items()} if anzahl else None
+    varianten = {s: zahlungen(laeufe, keys, pfade, n, ausfall, voll, anzahl, s)
+                 for s in bezug.SZENARIEN}
+    basis = varianten.pop("voll")
+    return dict(kalt_cent=kalt, warm_cent=typ.warm_cent, paare=anzahl, ausgeschlossen=sum(ausfall),
+                ausfall_je_lauf=ausfall, **basis, bezugsvarianten=varianten)
+
+
+def zahlungen(laeufe, keys, pfade, n, ausfall, voll, anzahl, szenario):
+    @lru_cache(maxsize=None)
+    def zahlung(konto):
+        return bezug.erwartung(konto, szenario)
+
+    summen = {k: [0]*len(bezug.Erwartung._fields) for k in keys}
+    faelle = {k: [0]*len(bezug.LEISTUNGEN) for k in keys}
+    serien = {k: [] for k in pfade}
+    for lauf, fehlt in zip(laeufe, ausfall):
+        saldo = dict.fromkeys(keys, 0)
+        for k, konten in lauf.items():
+            for konto, gewicht in konten.items():
+                z = zahlung(konto)
+                for i, wert in enumerate(z):
+                    summen[k][i] += gewicht*wert
+                for i, f in enumerate(bezug.LEISTUNGEN):
+                    if getattr(konto, f):
+                        faelle[k][i] += gewicht
+                ohne = konto.budget-konto.alg2-konto.wohngeld-konto.kinderzuschlag
+                saldo[k] += gewicht*(1000*ohne+z.alg2+z.wohngeld+z.kinderzuschlag)
+        for k in pfade:
+            serien[k].append((saldo[k]-saldo["ohne"])/(1000*(n-fehlt)) if fehlt < n else None)
+    zahlung.cache_clear()
+    mittel, statistik = {}, {}
+    if anzahl:
+        for k in keys:
+            mittel[k], statistik[k] = bezug.statistik(summen[k], faelle[k], anzahl, voll[k])
     # Das gepoolte Mittel gewichtet Läufe nach ihren gültigen Paarzahlen.
     # Standardfehler des Quotienten über unabhängige Läufe (Linearisierung).
     differenzen = {}
@@ -84,7 +118,6 @@ def abrechnen(counts, keys, pfade, n, jahr, nr, typ, kalt):
         reste = [(v-delta)*(n-f) for v, f in zip(serie, ausfall)]
         differenzen[k] = dict(mittel=delta,
             mcse=stdev(reste)/sqrt(len(serie))/(n-mean(ausfall)))
-    return dict(kalt_cent=kalt, warm_cent=typ.warm_cent, paare=anzahl, ausgeschlossen=sum(ausfall),
-                       ausfall_je_lauf=ausfall, mittel_cent=mittel,
-                       budget_delta_cent=differenzen,
-                       gesamtwirkung_cent=None if sum(ausfall) else differenzen)
+    return dict(mittel_cent=mittel or None, bezugsstatistik=statistik or None,
+                budget_delta_cent=differenzen,
+                gesamtwirkung_cent=None if sum(ausfall) else differenzen)

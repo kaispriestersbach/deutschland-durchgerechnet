@@ -43,12 +43,14 @@ button{font:inherit;color:#006452;background:white;border:1px solid #92a7a4;padd
 #law .flex{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));align-items:end}
 #law select{font-size:1rem}
 #law .grid div{min-width:min(100%,195px)}
-#law tr:last-child{font-weight:bold}
+#lawLedger tr:last-child, #lawCompare tr[aria-current="true"]{font-weight:bold}
+#lawCompare tr[aria-current="true"]{background:#e2f2eb}
+#lawCompare td:first-child{white-space:normal}
 #law details{margin:1rem 0}
 </style>
 <main>
 <header><b>Deutschland durchgerechnet &nbsp; / &nbsp; Mindestlohn 2015</b><span class="tag">Nur Kunstfälle · keine Prognose</span></header>
-<p id="jump" hidden><a href="#profiles">Zum Gruppenvergleich und zur Familienperspektive ↓</a> <a id="jumpHouse" hidden href="#households"> · Zum Haushaltsbudget ↓</a> <a id="jumpLaw" hidden href="#law"> · Historische Regeln 2015/16 ↓</a></p>
+<p id="jump" hidden><a href="#profiles">Zum Gruppenvergleich und zur Familienperspektive ↓</a> <a id="jumpHouse" hidden href="#households"> · Zum Haushaltsbudget ↓</a> <a id="jumpLaw" hidden href="#law"> · Historische Regeln 2015/16 und Leistungsbezug ↓</a></p>
 <section>
 <h1>Wie verändert sich das Monatsbrutto?</h1>
 <p>Ein höherer Stundenlohn kann mit weniger Stunden oder einem Jobverlust einhergehen. Spiele verschiedene Annahmen durch. Alle Personen, Betriebe und Reaktionen sind erfunden.</p>
@@ -126,7 +128,9 @@ button{font:inherit;color:#006452;background:white;border:1px solid #92a7a4;padd
 <label>Haushalt<select id="lawType"></select></label>
 <label>Reaktion des Betriebs<select id="lawPath"></select></label>
 <label>Monatliche Wohnkosten<select id="lawRent"><option value="basis">Ausgangsmiete</option><option value="guenstig">200 € weniger Miete</option></select></label>
+<label>Inanspruchnahme der Leistungen<select id="lawTake"></select></label>
 </div>
+<p id="lawAssumption"></p>
 <p id="lawBasis"></p>
 <p class="note" id="lawCaution"></p>
 <div id="lawCards" class="grid" aria-live="polite"></div>
@@ -137,9 +141,18 @@ button{font:inherit;color:#006452;background:white;border:1px solid #92a7a4;padd
 </div>
 <p id="lawInfo"></p>
 <div id="lawLedger" class="wrap"></div>
+<h3>Welche Leistungen kommen an?</h3>
+<p>Im gewählten Reformpfad zählen wir jeden Haushalt einmal je Lauf und Leistung. Die Quote bezieht sich auf Fälle mit positivem Modellanspruch. Beträge sind Monatsmittel über alle Fälle. Ein Strich bedeutet, dass es keine Berechtigten gibt.</p>
+<div id="lawReceipt" class="wrap"></div>
+<h3>Wie stark hängt das Ergebnis vom Bezug ab?</h3>
+<div id="lawCompare" class="wrap"></div>
+<p id="lawGap" aria-live="polite"></p>
+<small>Die Budgetänderung vergleicht die Reform mit derselben Bezugsannahme ohne Mindestlohn. „Unter Bedarf“ zählt Fälle, in denen Nettoverdienst und Zahlungen zusammen den Modellbedarf einschließlich Warmmiete unterschreiten. Das ist keine Armutsquote.</small>
 <details><summary>Welche Annahmen stecken in der Rechnung?</summary>
+<p>Die festen Quoten orientieren sich an <a href="https://ecomod.net/system/files/BruckmeierWiemers2017.pdf?cookies=1#page=12">Bruckmeier und Wiemers, Tabelle 2, SOEP 2013</a>. Die höhere Variante setzt eigene Werte am oberen Rand der <a href="https://doku.iab.de/forschungsbericht/2018/fb0918.pdf#page=16">IAB-Literaturübersicht</a>. Im betragsabhängigen Test verdoppelt sich mit dem Anspruch das Verhältnis von Bezug zu Nichtbezug. Alle Varianten sind Annahmen für Kunstfälle. Historisch gemessene Zahlungen für diese Haushalte fehlen.</p>
+<p>Pro Leistungsart gewichten wir volle Zahlung und Ausbleiben. Bei Doppelanspruch fließt der Kinderzuschlag hier nur zusammen mit Wohngeld. Ausbleibende Leistungen lösen keinen automatischen Wechsel ins SGB II aus. Kindergeld bleibt unverändert.</p>
 <p>Je Stichtag setzen wir regelmäßige Monatsverdienste und volle Beschäftigungsmonate voraus. Bei Paaren bleibt der zweite Bruttolohn konstant. Die Steuerklassen sind I, II oder IV/IV, bei zwei zusammen versicherungspflichtigen kleinen Jobs auch VI. Gewerbliche Minijobs sind im Beispiel von der Rentenversicherungspflicht befreit. Wir verwenden den durchschnittlichen Krankenkassenzusatzbeitrag und rechnen für Westdeutschland außerhalb Sachsens.</p>
-<p>Wir nehmen ein vierjähriges Kind bei den Elternprofilen, vollständige Anträge, angemessene Warmmieten und konstante erwartete Einkünfte an. Die erste Person erhält bei einem Austritt hier kein Arbeitslosengeld I. Wohngeld und Kinderzuschlag gehen nur bei ausreichender Bedarfsdeckung ein. Andernfalls gilt der SGB-II-Pfad. Keine weiteren Einkünfte, kein anrechenbares Vermögen, keine selbst getragenen Wege- oder Betreuungskosten. Der folgende freie Haushaltsversuch hat eigene Kostenannahmen.</p>
+<p>Wir nehmen ein vierjähriges Kind bei den Elternprofilen, angemessene Warmmieten und konstante erwartete Einkünfte an. Die erste Person erhält bei einem Austritt hier kein Arbeitslosengeld I. Wohngeld und Kinderzuschlag gehen nur bei ausreichender Bedarfsdeckung ein. Andernfalls gilt der SGB-II-Pfad. Keine weiteren Einkünfte, kein anrechenbares Vermögen, keine selbst getragenen Wege- oder Betreuungskosten. Der folgende freie Haushaltsversuch hat eigene Kostenannahmen.</p>
 <p>Die Monatswerte sind getrennte Modellrechnungen. Bewilligungszeiträume, Steuerbescheide, individueller Leistungsbezug und die historischen Erwerbsdaten fehlen. Ein Wechsel des Monats verändert auch die Erwerbsverläufe. Er isoliert keine Rechtsänderung.</p></details>
 </section>
 <section id="households" hidden>
@@ -287,26 +300,45 @@ if(d.gruppenversuch?.recht){
  for(const [id,t] of typen)$("lawType").add(new Option(t.name,id));
  for(const o of $("path").options)$("lawPath").add(new Option(o.text,o.value));
  $("lawMonth").value="2016-01"; $("lawType").value="ein_elternteil"; $("lawPath").value="beides";
+ for(const [id,s] of Object.entries(r.bezugsszenarien))$("lawTake").add(new Option(s.name,id));
+ $("lawTake").value="konstant";
+ const benefits=[["alg2","ALG II und Sozialgeld"],["wohngeld","Wohngeld"],["kinderzuschlag","Kinderzuschlag"]];
+ const pct=n=>n==null?"–":num(n,1)+" %";
+ const scenario=(v,id)=>id==="voll"?v:v.bezugsvarianten[id];
  function showLaw(){
   const m=$("lawMonth").value,k=$("lawPath").value,typ=$("lawType").value,rent=$("lawRent").value;
-  const get=id=>r.monate[m][id][rent],v=get(typ),reg=g.regeln[k];
-  $("lawBasis").textContent="Mietenstufe III · Bruttokalt "+eur(v.kalt_cent)+" · Warm "+eur(v.warm_cent)+". "+(reg.kuerzung?"Bei Bindung 10 % weniger Stunden. ":"")+(reg.zusatzaustritt?"Bei einer Lohnlücke im Hauptjob monatlich 0,7 Prozentpunkte mehr Austrittsrisiko. ":"")+(reg.kuerzung||reg.zusatzaustritt?"":"Nur der Lohn wird angehoben.");
-  $("lawCaution").textContent="Annahmen für "+num(r.n,0)+" Kunstprofile in "+r.laeufe+" Läufen. "+num(v.paare,0)+" auswertbare Paare, "+num(v.ausgeschlossen,0)+" ausgeschlossen. Keine Prognose oder individuelle Anspruchsprüfung.";
+  const mode=$("lawTake").value,s=r.bezugsszenarien[mode],base=r.monate[m][typ][rent];
+  const get=id=>scenario(r.monate[m][id][rent],mode),v=get(typ),reg=g.regeln[k];
+  const rates=benefits.map(([f,l])=>l+" "+pct(s.promille[f]/10)+(s.anker_cent?" bei "+eur(s.anker_cent[f]):""));
+  $("lawAssumption").textContent=(s.anker_cent?"Anker für den Betragstest · ":"Angenommene Bezugsquoten · ")+rates.join(" · ")+". Kindergeld bleibt unverändert." + (s.anker_cent?" Bei Doppelanspruch begrenzt die Wohngeldquote den Kinderzuschlag.":"");
+  $("lawBasis").textContent="Mietenstufe III · Bruttokalt "+eur(base.kalt_cent)+" · Warm "+eur(base.warm_cent)+". "+(reg.kuerzung?"Bei Bindung 10 % weniger Stunden. ":"")+(reg.zusatzaustritt?"Bei einer Lohnlücke im Hauptjob monatlich 0,7 Prozentpunkte mehr Austrittsrisiko. ":"")+(reg.kuerzung||reg.zusatzaustritt?"":"Nur der Lohn wird angehoben.");
+  $("lawCaution").textContent="Annahmen für "+num(r.n,0)+" Kunstprofile in "+r.laeufe+" Läufen. "+num(base.paare,0)+" auswertbare Paare, "+num(base.ausgeschlossen,0)+" ausgeschlossen. Keine Prognose oder individuelle Anspruchsprüfung.";
   if(!v.gesamtwirkung_cent){
    $("lawInfo").textContent="Gesamtvergleich wegen ungeklärter Abrechnungen gesperrt.";
-   for(const id of ["lawBars","lawLedger","lawCards"])$(id).replaceChildren();
+   for(const id of ["lawBars","lawLedger","lawCards","lawGap","lawReceipt","lawCompare"])$(id).replaceChildren();
    return;
   }
   const a=v.mittel_cent.ohne,b=v.mittel_cent[k],diff=f=>b[f]-a[f];
+  const stat=v.bezugsstatistik[k];
+  $("lawReceipt").innerHTML=table(["Mit Reform","Berechtigte","Bezug erwartet","Quote","Anspruch Ø","Zahlung Ø"],benefits.map(([f,l])=>{
+   const t=stat.leistungen[f];
+   return [l,num(t.berechtigte,0),num(t.bezug_erwartet,1),pct(t.quote_prozent),eur(base.mittel_cent[k][f]),eur(b[f])];
+  }));
+  $("lawCompare").innerHTML=table(["Inanspruchnahme","Budgetänderung","Unter Bedarf ohne Reform","Mit Reform"],Object.entries(r.bezugsszenarien).map(([id,opt])=>{
+   const z=scenario(base,id);
+   return [opt.name,amount(z.gesamtwirkung_cent[k].mittel),pct(z.bezugsstatistik.ohne.unter_bedarf_prozent),pct(z.bezugsstatistik[k].unter_bedarf_prozent)];
+  }));
+  $("lawCompare").querySelectorAll("tbody tr")[$("lawTake").selectedIndex].setAttribute("aria-current","true");
+  $("lawGap").textContent="Mit Reform bleiben im Mittel "+eur(stat.nicht_bezogen_cent)+" des Modellanspruchs je Haushalt und Monat ungenutzt. Die durchschnittliche Lücke zum Bedarf beträgt "+eur(stat.luecke_cent)+" über alle Haushalte. Überschüsse anderer Haushalte gleichen sie hier nicht aus.";
   $("lawCards").innerHTML=cards([["Bruttolohn im Haushalt",amount(diff("brutto"))],["Nettoverdienst",amount(diff("netto"))],["Budget nach Warmmiete",amount(diff("budget"))]]);
   const rows=typen.filter(([id])=>get(id).gesamtwirkung_cent).map(([id,t])=>[t.name,get(id).gesamtwirkung_cent[k].mittel]);
   $("lawBars").innerHTML=bars(rows,z=>z,Math.max(1,...rows.map(x=>Math.abs(x[1]))),amount);
   const kg={"2015-01":"184 € laufend je Kind","2015-09":"188 € laufend je Kind","2015-10":"188 € plus 32 € Nachzahlung je Kind","2015-12":"188 € je Kind und Nachholung der Steuerentlastung","2016-01":"190 € je Kind und neue Wohngeldformel"};
   $("lawInfo").textContent=labels[m]+" · "+kg[m]+". Der Simulationsfehler der Budgetdifferenz beträgt "+eur(v.gesamtwirkung_cent[k].mcse)+". Die Tabelle zeigt mittlere Beträge je Haushalt einschließlich der Fälle ohne Leistungsbezug. Abzüge sind als positive Beträge angegeben.";
   const fields=[["Bruttolohn","brutto"],["− Sozialbeiträge","beitraege"],["− Lohnsteuer","steuer"],["− Solidaritätszuschlag","soli"],["= Nettoverdienst","netto"],["+ Kindergeld","kindergeld"],["+ Wohngeld","wohngeld"],["+ Kinderzuschlag","kinderzuschlag"],["+ ALG II und Sozialgeld","alg2"],["= Verfügbar","verfuegbar"],["− Warmmiete","warm"],["= Budget","budget"]];
-  $("lawLedger").innerHTML=table(["Je Monat","Ohne Reform","Mit Reform","Änderung"],fields.map(([l,f])=>f==="warm"?[l,eur(v.warm_cent),eur(v.warm_cent),eur(0)]:[l,eur(a[f]),eur(b[f]),amount(diff(f))]));
+  $("lawLedger").innerHTML=table(["Je Monat","Ohne Reform","Mit Reform","Änderung"],fields.map(([l,f])=>f==="warm"?[l,eur(base.warm_cent),eur(base.warm_cent),eur(0)]:[l,eur(a[f]),eur(b[f]),amount(diff(f))]));
  }
- for(const id of ["lawMonth","lawType","lawPath","lawRent"])$(id).onchange=showLaw;
+ for(const id of ["lawMonth","lawType","lawPath","lawRent","lawTake"])$(id).onchange=showLaw;
  showLaw();
 }
 if(d.gruppenversuch?.haushalte){

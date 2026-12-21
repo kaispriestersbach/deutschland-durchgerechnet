@@ -4,6 +4,8 @@
 
 **Entwicklungsstand für definierte Arbeitnehmerhaushalte.** Wir wenden historische Rechenregeln auf künstliche Lohndaten an. Die Rechnung ist keine Feststellung eines individuellen Anspruchs. Eine vollständige Veranlagung, die Rekonstruktion tatsächlicher Bescheide und die unabhängige fachliche Prüfung stehen aus.
 
+Die folgenden Beispiele beziehen sich auf vollständigen Bezug. Die ergänzende [Szenarioanalyse der Inanspruchnahme](Bezug.md) variiert die Zahlungen bei gleicher Anspruchsprüfung. In der Ansicht für die früheren Ergebnisse „Vollständiger Bezug“ wählen.
+
 ## Einstieg
 
 Im Projektstamm mit Python ab 3.9 ausführen. Für die Simulation reicht die Standardbibliothek.
