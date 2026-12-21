@@ -14,6 +14,8 @@
 
 **Inanspruchnahme** · [Modellanspruch, erwartete Zahlung und ungedeckter Bedarf](Bezug.md). Mit `--recht` oder `--voll` fünf Bezugsannahmen im selben Haushalt vergleichen. Die Studie für 2013 dient als Orientierung. Beobachtete Zahlungen für 2015/16 fehlen.
 
+**Prüfstand** · [Fehlalarme, 10.000 synthetische Haushalte und externe Gegenrechnungen](Pruefstand.md). Die gesonderten Prüfungen erzeugen einen interaktiven Offline-Bericht. [Intervallvergleich](Unsicherheit.md) · [GETTSIM und EUROMOD](Referenzen.md)
+
 ## Ausprobieren
 
 Im Projektstamm mit Python ab 3.9 und der Standardbibliothek starten. Die vollständige Variante berechnet zusätzlich 32 Modellläufe, zwei Präzisionsversuche und den Methodenvergleich. Die Ausgabe landet unter `output/forschung/lohnlabor/`. Weitere Läufe im selben Ordner ersetzen die drei Ergebnisse. Für abweichende Einstellungen einen eigenen Ausgabeordner wählen.
