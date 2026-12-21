@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Wenn der Puffer fehlt · Deutschland durchgerechnet</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:32px 0;width:min(94%,960px);background:#faf9f4;color:#16363a;font:16px/1.53 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+small,strong,a,summary{color:#006860}small{font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+h1,h2,h3{font:normal clamp(32px,5vw,55px)/1.13 Georgia,serif;letter-spacing:-.03em;margin:12px 0}
+h2{font-size:clamp(28px,4vw,36px)}h3{font-size:24px}p{max-width:80ch}section{border-top:2px solid;padding:26px 0;margin-top:24px}
+.flex{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}article,label{flex:1;min-width:min(100%,240px)}
+label,summary{font-size:15px;font-weight:600}select{font:inherit;font-weight:400;background:white;color:inherit;width:100%;margin-top:5px;border:1px solid #9cadac;padding:10px;border-radius:5px}
+article{background:white;border:1px solid #ced8d6;padding:14px;border-radius:6px}article:last-child{background:#e5f1ec}
+b{display:block;font:normal 32px Georgia,serif;margin-top:8px}article p{font-size:14px;margin:10px 0 2px}
+.bar{height:9px;display:block;margin:6px 0;background:#d3dedd;border-radius:2px}i{display:block;height:100%;background:#017a70;border-radius:2px}.fehler{background:#ac4821}
+aside{padding:14px 16px;background:#f8eddf;border-left:4px solid #ac4821}
+select,summary{cursor:pointer}details{margin:8px 0;background:white;padding:10px 14px}summary{overflow-wrap:anywhere}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:right;border-bottom:1px solid #c5d0cf;padding:8px;width:40%}th:first-child,td:first-child{width:20%;text-align:left}
+tr:hover{background:#e5f1ec}th{background:#e4ece6;font-weight:600}
+@media(max-width:540px){body{width:90%}th,td{font-size:13px;padding:6px}article h3{margin:4px 0}}
+</style>
+<header><small>Deutschland durchgerechnet · F1 / 2015–16</small>
+<h1>Wenn der Puffer fehlt</h1>
+<p>Welche Belastung bleibt verborgen, wenn wir nur Mietschulden zählen? Und wie leicht könnte ein anderes Ereignis eine Reformwirkung vortäuschen?</p>
+<aside>Zwei getrennte Rechenversuche mit künstlichen Daten. Die historischen Quellen im letzten Abschnitt belegen Ereignisse. Ihre Wirkungen bleiben offen.</aside>
+</header>
+<main>
+<section>
+<small>01 · Haushalt</small>
+<h2>Wofür reicht das Geld noch?</h2>
+<p>4.608 gepaarte Verläufe von Alleinerziehenden mit einem vierjährigen Kind und 550 € Warmmiete. Wir betrachten Januar 2015 bis Januar 2016. Ein Engpass bedeutet mindestens einen Monat mit Rückstand oder ungedecktem sonstigem Bedarf.</p>
+<div class="flex">
+<label>Auszahlung der Leistungen<select id="regel">
+<option value="bestand">Gestaffelter Bestand</option><option value="verzoegert">Gleichzeitige Neuanträge</option><option value="sofort">Sofort vollständig</option></select></label>
+<label>Startguthaben und Kredit<select id="mittel">
+<option value="kredit">500 € und 300 € Kredit</option><option value="puffer">500 € ohne Kredit</option><option value="null">0 € ohne Kredit</option></select></label>
+<label>Welche Ausgabe hat Vorrang?<select id="vorrang"><option value="sonst">Übriger Bedarf</option><option value="miete">Warmmiete</option></select></label>
+</div>
+<div class="flex" id="panel" aria-live="polite"></div>
+<p id="info"></p>
+<p>Die Balken zeigen Anteile mit mindestens einem Engpass. Die Eurobeträge sind Mittelwerte über alle Profile. Bei den ersten beiden Auszahlungsvarianten warten neue Anträge und Verlängerungen zwei Monate. Überschüsse nach Tilgung werden vollständig gespart. Die Kreditlinie ist zinsfrei.</p>
+<aside>Einzelbeispiel bei zwei Monaten Wartezeit. Im Januar und Februar fehlen insgesamt 849,34 €. Nach 500 € Rücklage und 300 € Kredit bleiben 49,34 €. Eine offene Miete lässt sich im März nachzahlen. Ausgefallenen Konsum holt dieser Modellhaushalt nicht nach.</aside>
+</section>
+<section>
+<small>02 · Nachkäufe</small>
+<h2>Was lässt sich später nachholen?</h2>
+<p>Hier bleiben die gestaffelte Bewilligung, 500 € Startguthaben, 300 € Kredit und beide Betriebsreaktionen fest. Für diesen Vergleich ändert sich nur, was zuerst bezahlt wird und wie viel des übrigen Bedarfs sich um einen Monat verschieben lässt.</p>
+<div class="flex">
+<label>Zuerst bezahlen<select id="zuerst"><option value="miete_zuerst">Warmmiete</option><option value="kredit">Übrigen Bedarf</option></select></label>
+<label>Um einen Monat aufschiebbar<select id="quote"><option value="0">0 %</option><option value="50" selected>50 %</option><option value="100">100 %</option></select></label>
+</div>
+<div class="flex" id="nachkauf" aria-live="polite"></div>
+<p id="bilanz" aria-live="polite"></p>
+<p>Die Beträge sind Mittelwerte je Profil über 13 Monate. Nachkäufe verringern die spätere Reserve. Ein Kauf nach Januar 2016 ist im Versuch nicht mehr zu sehen. Ob Menschen auf eine Mahlzeit oder ein Treffen verzichtet haben, lässt sich daraus nicht ableiten.</p>
+</section>
+<section>
+<small>03 · Vergleichsmärkte</small>
+<h2>Wie viel Störung verträgt der Vergleich?</h2>
+<p>Wir lassen unterschiedlich große Abweichungen zwischen den Trends der Vergleichsgruppen zu. Je größer die Spanne, desto häufiger bleibt die Richtung der Wirkung offen. Die Miete und die Zahlungseinstellungen oben spielen hier keine Rolle.</p>
+<label>Berechnung der Unsicherheit<select id="methode">
+<option value="zeit">Zeitkorrektur</option>
+<option value="huelle">Vorsichtige Hülle</option></select></label>
+<p id="nenner"></p>
+<table><thead><tr><th>Trend bis</th><th>+40 € richtig erkannt</th><th>Fehlalarm bei +35 € Trend</th></tr></thead><tbody id="zeilen" aria-live="polite"></tbody></table>
+<p>Die Spalten zeigen zwei verschiedene Versuche. Links wirkt die Reform tatsächlich mit +40 € monatlich. Rechts gibt es nur einen zusätzlichen Trend von +35 €. Unterhalb von ±35 € verletzt er die gewählte Grenze. Die Balken beziehen sich auf alle 5.000 Läufe.</p>
+<details><summary>Warum gerade ±30 € und ±80 €?</summary><p>Angenommen, in Markt 1 sind 60 % der Zielgruppe und 20 % der Vergleichsgruppe einem Ereignis ausgesetzt, in Markt 2 entsprechend 30 % und 10 %. Die Änderung pro exponierter Person sei auf ±50 € begrenzt.</p>
+<p>Bei gleicher Änderung bleiben höchstens 50 € × |0,6 − 0,2 − 0,3 + 0,1| = 10 €. Bei unterschiedlichen Vorzeichen sind es bis zu 50 € × 1,2 = 60 €. Mit weiteren ±20 € Resttrend ergibt das ±30 € oder ±80 €. Alle Beträge und Anteile sind frei gewählt.</p></details>
+</section>
+<section>
+<small>04 · Quellen</small>
+<h2>Was war bis Ende 2014 belegt?</h2>
+<p>Die Chronik umfasst 14 Ereignisse ab 2013. Neun Belege stammen aus der Zeit bis Ende 2014. Auch bei frühem Beleg bleiben der damalige Zugang und der Beginn möglicher Reaktionen zu klären. Alle Wirkungsgrenzen sind offen.</p>
+<label>Datum des verwendeten Belegs<select id="zeit"><option value="alle">Alle Belege</option><option value="vor">Bis 31. Dezember 2014</option><option value="nach">Später erschienen</option></select></label>
+<div id="quellen"></div>
+<p>Die nachträgliche Chronik bleibt von Prognose und Gruppenwahl getrennt. Die Auswahl ist unvollständig. Links zu Originalquellen benötigen Internetzugang.</p>
+</section>
+</main>
+<script>
+const daten=/*DATEN*/null;
+const el=id=>document.getElementById(id);
+const zahl=x=>x.toLocaleString("de-DE",{minimumFractionDigits:2,maximumFractionDigits:2});
+const prozent=x=>zahl(x*100)+" %", euro=x=>zahl(x/100)+" €";
+const balken=(p,klasse="")=>'<span class="bar"><i class="'+klasse+'" style="width:'+100*p+'%"></i></span>';
+function panel(){
+  const kredit=el("mittel").value==="kredit";
+  el("vorrang").disabled=!kredit;
+  if(!kredit)el("vorrang").value="sonst";
+  const v=el("vorrang").value==="miete"?"miete_zuerst":el("mittel").value;
+  const p=daten.panel[el("regel").value][v];
+  el("panel").innerHTML=["Ohne Reform","Nur Lohnanhebung","Mit Betriebsreaktionen"].map((titel,i)=>
+    '<article><h3>'+titel+'</h3>Mit Engpass<b>'+prozent(p.belastet[i])+'</b>'+balken(p.belastet[i])+
+    '<p>Mietrückstand · <strong>'+prozent(p.miete_offen[i])+'</strong></p><p>Konsumverzicht in 13 Monaten<br><strong>'+
+    euro(p.verzicht_cent[i])+'</strong></p><p>Kredit genutzt · '+prozent(p.kredit_genutzt[i])+'<br>Restkredit am Ende · '+euro(p.kredit_ende_cent[i])+'</p></article>').join("");
+  el("info").textContent="Die dritte Variante setzt zusätzlich gekürzte Arbeitsstunden und ein höheres Risiko für einen Beschäftigungsaustritt an. "+(kredit?"Wechsle die Reihenfolge der Zahlungen, um Mietrückstand und Konsumverzicht zu vergleichen.":"Die umgekehrte Reihenfolge wurde nur für die Variante mit Kredit berechnet.");
+}
+function nachkauf(){
+  const [l,n,e,o,d]=daten.aufschub[el("zuerst").value][el("quote").value];
+  el("nachkauf").innerHTML=["Nachgekauft","Endgültig entfallen","Am Ende offen"].map((titel,i)=>
+    '<article><h3>'+titel+'</h3><b>'+euro([n,e,o][i])+'</b>'+balken(l?[n,e,o][i]/l:0)+'</article>').join("");
+  el("bilanz").textContent="Die Balken teilen die anfänglichen Ausgabenlücken von "+euro(l)+" auf. Gegenüber dem gleichen Verlauf ohne Reform entfallen insgesamt "+euro(Math.abs(d))+(d<0?" weniger.":d>0?" mehr.":" zusätzlich.");
+}
+function vergleich(){
+  const regel=el("methode").value==="zeit"?"Die Zeitkorrektur kennt die eingebaute zeitliche Abhängigkeit.":"Die Hülle berücksichtigt zwei zeitliche Annahmen und eine gemeinsame Störung.";
+  el("nenner").textContent=regel+" Von 5.000 Läufen bestehen "+daten.zugelassen.toLocaleString("de-DE")+" die Vorprüfung. Die übrigen erhalten keine Richtungsentscheidung.";
+  el("zeilen").innerHTML=daten.raster[el("methode").value].map(([x,t,f])=>
+    "<tr><td>±"+x+" €</td><td>"+t.toLocaleString("de-DE")+balken(t/5000)+"</td><td>"+f.toLocaleString("de-DE")+balken(f/5000,"fehler")+"</td></tr>").join("");
+}
+function quellen(){
+  const filter=el("zeit").value, box=el("quellen");
+  const datum=s=>s.split("-").reverse().join(".");
+  box.replaceChildren();
+  for(const e of daten.ereignisse){
+    const zeit=e.belegt_am<="2014-12-31"?"vor":"nach";
+    if(filter!=="alle"&&filter!==zeit)continue;
+    const d=document.createElement("details");
+    function zeile(tag,text){const x=document.createElement(tag); x.textContent=text; d.append(x); return x}
+    zeile("summary",datum(e.datum)+" · "+e.titel);
+    zeile("p",e.reichweite+". "+e.kanal);
+    zeile("p","Zu prüfen · "+e.pruefung);
+    const link=zeile("a","Beleg vom "+datum(e.belegt_am)+" · "+e.fundstelle);
+    link.href=e.quelle; link.target="_blank"; link.rel="noreferrer";
+    box.append(d);
+  }
+}
+for(const id of ["regel","mittel","vorrang"])el(id).onchange=panel;
+el("methode").onchange=vergleich; el("zeit").onchange=quellen;
+el("quote").onchange=el("zuerst").onchange=nachkauf;
+panel();nachkauf();vergleich();quellen();
+</script>
+</html>

@@ -1,0 +1,647 @@
+[
+  {
+    "nr": "01",
+    "issue": 41,
+    "titel": "Unabhängige Prüfung organisieren",
+    "rolle": "Forschungsleitung",
+    "auftrag": "Eine fachlich geeignete Person oder ein Institut anfragen. Vor Beauftragung Interessen, frühere Einsicht, Rollen, Kosten und Zuständigkeit für das Gesamturteil schriftlich klären.",
+    "beleg": "pilot/designpruefung/auftrag.md",
+    "nachweise": [
+      "Erklärung zu Vorwissen und Interessen",
+      "Mandat und Finanzierung",
+      "Zuständigkeit für Gesamturteil"
+    ]
+  },
+  {
+    "nr": "02",
+    "issue": 41,
+    "titel": "Schriftliches Designvotum einholen",
+    "rolle": "Externe Fachprüfung",
+    "auftrag": "Prüfpaket und Blindprobe auswerten. Schweregrade, betroffene Aussagen, Einschränkungen, Fristen, Gegenstimmen und Nachprüfung dokumentieren.",
+    "beleg": "forschung/p11/votum.md",
+    "nachweise": [
+      "Votum mit Fassungsbezug",
+      "Befunde nach Schwere und Aussage",
+      "Gegenstimmen und Nachprüfung"
+    ]
+  },
+  {
+    "nr": "03",
+    "issue": 35,
+    "titel": "Zwei getrennte Sichtungen beauftragen",
+    "rolle": "Sichtung A und B",
+    "auftrag": "Je Person 468 ursprüngliche, 580 zusätzliche und 311 lokal nachrecherchierte Fundstellen prüfen. Doppelberichte, gemeinsame Stichproben, fehlende Volltexte, Ausschlussgründe, Null- und Gegenbefunde festhalten. Dissens an D übergeben.",
+    "beleg": "pilot/literatur/Nachsuche.md",
+    "nachweise": [
+      "Originalabgaben je Lauf A und B",
+      "Familienabgleich und Volltextprotokoll",
+      "Schlichtung D"
+    ]
+  },
+  {
+    "nr": "04",
+    "issue": 37,
+    "titel": "58 Messblätter vervollständigen",
+    "rolle": "Datenverantwortung",
+    "auftrag": "Originalfrage oder Formel, Grundgesamtheit, Nenner, Ausfallcodes, Zeitraum, Mindestfallzahl, Einheit, Richtung und Messfehler je Größe belegen.",
+    "beleg": "forschung/p07/Teilhabe.md",
+    "nachweise": [
+      "Quellen und Feldfassungen",
+      "58 vervollständigte Blätter",
+      "Fallzahlbegründungen"
+    ]
+  },
+  {
+    "nr": "05",
+    "issue": 37,
+    "titel": "Vergleichbarkeit empirisch prüfen",
+    "rolle": "Methodenprüfung",
+    "auftrag": "Mit geeigneten zugelassenen Daten Gruppen, Sprachen, Erhebungsarten und Ausfälle vergleichen. Ungeeignete Vergleiche und unbelegte politische Effekte sperren.",
+    "beleg": "pilot/pruefungen/messvergleich/README.md",
+    "nachweise": [
+      "Prüfstichprobe und Rechte",
+      "Gruppen-, Sprach- und Modusvergleich",
+      "Ausfälle und Sperren"
+    ]
+  },
+  {
+    "nr": "06",
+    "issue": 42,
+    "titel": "Über den Pilotstart entscheiden",
+    "rolle": "Forschungsleitung",
+    "auftrag": "Designvotum auswerten. Besetzung, Finanzierung, Zugänge sowie bisherigen und künftigen Aufwand festhalten. Je Aussage schriftlich über Fortsetzung, Nacharbeit oder Stopp entscheiden.",
+    "beleg": "forschung/p12/entscheidung.json",
+    "nachweise": [
+      "Designvotum",
+      "Ist- und Resttage, Budget und Rechte",
+      "Beschluss je Aussage"
+    ]
+  },
+  {
+    "nr": "07",
+    "issue": 1,
+    "titel": "Prüfgrenzen vorab festschreiben",
+    "rolle": "Leitung und Fachprüfung",
+    "auftrag": "Für Mindestlohn und Betreuung Fehlertoleranzen und zurückgehaltene Prüfgrößen vor Einsicht in die Testergebnisse datieren und versionieren.",
+    "beleg": "pilot/a1/plan.json",
+    "nachweise": [
+      "Toleranzen je Ziel",
+      "Prüfgrößen unter Verschluss",
+      "Datierter Beleg vor Ergebniseinsicht"
+    ]
+  },
+  {
+    "nr": "08",
+    "issue": 1,
+    "titel": "Protokolle mit dem Beschluss verknüpfen",
+    "rolle": "Technik und Leitung",
+    "auftrag": "Startbeschluss und beide Protokollversionen verlinken. Für jede gesperrte Wirkung nachweisen, dass der Test eine unzulässige Ausgabe verhindert.",
+    "beleg": "pilot/test_a1.py",
+    "nachweise": [
+      "Startbeschluss",
+      "Protokollfassung Lohn",
+      "Protokollfassung Betreuung",
+      "Sperrtest je Wirkung"
+    ]
+  },
+  {
+    "nr": "09",
+    "issue": 2,
+    "titel": "14 Felder unabhängig auslegen lassen",
+    "rolle": "Sichtung A und B",
+    "auftrag": "Je sieben Programme zu Lohn und Betreuung auswerten. Getrennte Belege und Zeitstempel sichern. Abweichungen für die Schlichtung festhalten.",
+    "beleg": "pilot/programmpruefung/anleitung.md",
+    "nachweise": [
+      "Archivstand je Original",
+      "14 Erstbewertungen A und B",
+      "Dissensliste"
+    ]
+  },
+  {
+    "nr": "10",
+    "issue": 7,
+    "titel": "Beide Evidenzkarten gegenprüfen",
+    "rolle": "Unabhängige Fachprüfung",
+    "auftrag": "Für Lohn und Betreuung Zielgruppe, Design, Vergleich, Zeitraum, Effektmaß, Unsicherheit, Verzerrung und Datenlücken prüfen. Übertragbarkeit begründen.",
+    "beleg": "pilot/b3/karten.json",
+    "nachweise": [
+      "Karte Lohn",
+      "Karte Betreuung",
+      "Abweichungen und Geltungsbereich"
+    ]
+  },
+  {
+    "nr": "11",
+    "issue": 10,
+    "titel": "Sieben Wohnfelder ergänzen",
+    "rolle": "Sichtung A und B",
+    "auftrag": "Die 14 gültigen Erstprüfungen je Person übernehmen und sieben Felder zum Wohngeld getrennt bewerten. Alle 42 Bewertungen nachvollziehbar sichern.",
+    "beleg": "pilot/programmpruefung/README.md",
+    "nachweise": [
+      "Referenzen auf 14 Ersturteile",
+      "Sieben Wohnbewertungen A und B",
+      "Kontrolle aller 42 Bewertungen"
+    ]
+  },
+  {
+    "nr": "12",
+    "issue": 10,
+    "titel": "Strittige Lesarten klären",
+    "rolle": "Dritte Fachperson D",
+    "auftrag": "Eine unbeteiligte dritte Person prüft beide Begründungen am Original. Ungeklärte Widersprüche markieren und die entsprechende Regel sperren.",
+    "beleg": "pilot/programmpruefung/pruefen.py",
+    "nachweise": [
+      "Streitfälle mit beiden Belegen",
+      "Votum D",
+      "Ungeklärte Regeln gesperrt"
+    ]
+  },
+  {
+    "nr": "13",
+    "issue": 13,
+    "titel": "Erste Testrunde durchführen",
+    "rolle": "Moderation",
+    "auftrag": "Zwei getrennte Gruppen mit je fünf Erwachsenen gewinnen, darunter jeweils Menschen mit Betreuungsverantwortung. Pro Termin 20 bis 25 Minuten einplanen. Sieben Aufgaben in Runde 1 testen, Fehler, Änderungen und Versionen protokollieren.",
+    "beleg": "pilot/d1/leitfaden.md",
+    "nachweise": [
+      "Version und Gruppenzusammensetzung",
+      "Sieben Fragensummen",
+      "Änderungsprotokoll"
+    ]
+  },
+  {
+    "nr": "14",
+    "issue": 13,
+    "titel": "Zweite Gruppe ohne Hilfen testen",
+    "rolle": "Moderation",
+    "auftrag": "Die überarbeitete Fassung fünf neuen Personen zeigen. Je Frage die Zahl richtiger Antworten ohne Hilfe festhalten. Ziel sind mindestens vier von fünf.",
+    "beleg": "pilot/moderation/README.md",
+    "nachweise": [
+      "Neue Gruppe und Fassung",
+      "Richtige Antworten je Frage ohne Hilfe",
+      "Vier-von-fünf-Prüfung"
+    ]
+  },
+  {
+    "nr": "15",
+    "issue": 13,
+    "titel": "Bei verfehltem Ziel nachtesten",
+    "rolle": "Moderation und Technik",
+    "auftrag": "Bei weniger als vier richtigen Antworten pro Frage überarbeiten, erneut testen und Freigabe zurückstellen. Andernfalls Zielerreichung vermerken. Keine Repräsentativität behaupten.",
+    "beleg": "pilot/d1/pruefen.py",
+    "nachweise": [
+      "Unterschreitungen",
+      "Änderung und Nachtest oder begründeter Entfall",
+      "Sperrvermerk"
+    ]
+  },
+  {
+    "nr": "16",
+    "issue": 13,
+    "titel": "Zwei Verwechslungen in beiden Runden prüfen",
+    "rolle": "Moderation",
+    "auftrag": "Schon im ersten Durchlauf prüfen, ob Eltern- und Kinderbefunde sowie Szenariospannen und Wahrscheinlichkeiten auseinandergehalten werden. In Runde 2 erneut erfassen.",
+    "beleg": "pilot/d1/karte.md",
+    "nachweise": [
+      "Eltern und Kinder je Runde",
+      "Spannen und Wahrscheinlichkeit je Runde"
+    ]
+  },
+  {
+    "nr": "17",
+    "issue": 14,
+    "titel": "Getestete Demo einfrieren",
+    "rolle": "Technik",
+    "auftrag": "Korrekturen aus beiden Runden übernehmen. Exakte Version, Prüfsummen und Wiederholungsanleitung sichern. Reproduktion der Fassung für die externe Prüfung belegen.",
+    "beleg": "pilot/d2/bestand.json",
+    "nachweise": [
+      "Verweis auf beide Runden",
+      "Geprüfte Korrekturen und Prüfsummen",
+      "Wiederholung aus leerer Umgebung"
+    ]
+  },
+  {
+    "nr": "18",
+    "issue": 15,
+    "titel": "Eigenen Prüfauftrag für die Software vergeben",
+    "rolle": "Forschungsleitung",
+    "auftrag": "Unabhängigkeit und mögliche Interessenkonflikte dokumentieren. Geprüfte Version und Umfang im Auftrag festhalten.",
+    "beleg": "pilot/dp/auftrag.json",
+    "nachweise": [
+      "Mandat ohne Rollenkonflikt",
+      "Version und Prüfumfang"
+    ]
+  },
+  {
+    "nr": "19",
+    "issue": 15,
+    "titel": "Kernbeispiele nachrechnen lassen",
+    "rolle": "Externe Fachprüfung",
+    "auftrag": "Kernfälle unabhängig reproduzieren. Annahmen, ausgewählte Regelgrenzen, soziale Evidenz und ausgeschlossene Vergleiche hinterfragen.",
+    "beleg": "pilot/dp/README.md",
+    "nachweise": [
+      "Eigene Rechnung",
+      "Regelgrenzen",
+      "Soziale Evidenz und Ausschlüsse"
+    ]
+  },
+  {
+    "nr": "20",
+    "issue": 15,
+    "titel": "Befunde und Gegenstimmen sichern",
+    "rolle": "Externe Fachprüfung",
+    "auftrag": "Abweichungen nach Schwere, betroffenen Aussagen und notwendiger Nachprüfung ordnen. Abweichende Voten erhalten.",
+    "beleg": "pilot/dp/votum.md",
+    "nachweise": [
+      "Schweregrade und betroffene Aussagen",
+      "Gegenvoten und Fristen"
+    ]
+  },
+  {
+    "nr": "21",
+    "issue": 15,
+    "titel": "Schriftliche Bewertung verlangen",
+    "rolle": "Externe Fachprüfung",
+    "auftrag": "Freigabefähige und gesperrte Teile einzeln benennen. Ohne schriftliches unabhängiges Votum bleibt die Abnahme offen.",
+    "beleg": "pilot/dp/votum.md",
+    "nachweise": [
+      "Schriftliche Einzelurteile",
+      "Sperren und Reichweite"
+    ]
+  },
+  {
+    "nr": "22",
+    "issue": 15,
+    "titel": "Auflagen erneut prüfen lassen",
+    "rolle": "Externe Fachprüfung",
+    "auftrag": "Die Abnahme der Implementierung getrennt vom Designvotum dokumentieren. Auflagen für dieselbe Fassung nachprüfen und Ergebnis festhalten.",
+    "beleg": "pilot/dp/pruefen.py",
+    "nachweise": [
+      "Auflagen und Wiederholung",
+      "Fassungsgleichheit",
+      "Getrennte Abnahme der Software"
+    ]
+  },
+  {
+    "nr": "23",
+    "issue": 16,
+    "titel": "Ergebnisse zusammenführen",
+    "rolle": "Projektkoordination",
+    "auftrag": "Nutzertests, Reproduktion und Fachprüfung derselben Version zusammenführen. Abweichende Versionsstände kenntlich machen.",
+    "beleg": "pilot/d3/belegstand.json",
+    "nachweise": [
+      "Versionen D1, D2 und D-P",
+      "Abweichungen und Folgen"
+    ]
+  },
+  {
+    "nr": "24",
+    "issue": 16,
+    "titel": "Aufwand und Finanzierung bilanzieren",
+    "rolle": "Projektkoordination",
+    "auftrag": "Bisherige und noch benötigte interne sowie externe Prüftage getrennt ausweisen. Zugänge, Finanzierung und Interessenbindungen dokumentieren.",
+    "beleg": "pilot/d3/entscheidung.json",
+    "nachweise": [
+      "Interne und externe Ist-Tage",
+      "Resttage je Rolle",
+      "Rechte und Finanzierungsbelege"
+    ]
+  },
+  {
+    "nr": "25",
+    "issue": 16,
+    "titel": "Je Teilmodell entscheiden",
+    "rolle": "Forschungsleitung",
+    "auftrag": "Fortsetzung, Nacharbeit oder Stopp begründen. Für die Fortsetzung den Datenweg mit oder ohne geschützte Mikrodaten wählen. Kritische Fehler sperren die Freigabe.",
+    "beleg": "pilot/d3/entscheidung.json",
+    "nachweise": [
+      "Beschluss je Teilmodell",
+      "Kritische Fehler",
+      "Datenweg"
+    ]
+  },
+  {
+    "nr": "26",
+    "issue": 16,
+    "titel": "Nächste Stufe gesondert beschließen",
+    "rolle": "Forschungsleitung",
+    "auftrag": "Tatsächliche Befunde mit dem Beschluss aus #42 vergleichen. Abweichungen im Bericht festhalten und über die nächste Stufe gesondert entscheiden.",
+    "beleg": "forschung/p12/entscheidung.json",
+    "nachweise": [
+      "Abgleich mit P12",
+      "Abweichungen",
+      "Stufenbeschluss"
+    ]
+  },
+  {
+    "nr": "27",
+    "issue": 17,
+    "titel": "Datenrechte pro Eingabefeld klären",
+    "rolle": "Datenverantwortung",
+    "auftrag": "P03 mit Zusagen und Auflagen abgleichen. Je Feld verantwortliche Person, sicheren Arbeitsort, Nutzungsrechte, Ausgabe und Ersatzweg dokumentieren. Ohne Genehmigung bei öffentlichen oder künstlichen Fällen bleiben.",
+    "beleg": "pilot/e1/Rechte.md",
+    "nachweise": [
+      "Rechte an zwölf Produkten",
+      "51 Eingaben und Ersatzwege",
+      "Arbeitsort und Ausgabekontrolle"
+    ]
+  },
+  {
+    "nr": "28",
+    "issue": 18,
+    "titel": "Stichprobe und Gewichte kontrollieren",
+    "rolle": "Datenanalyse",
+    "auftrag": "Bei genehmigtem Zugang Kalibrierung, Extremgewichte, effektive Fallzahlen, fehlende Werte und alternative Ergänzungen je Gruppe dokumentieren.",
+    "beleg": "pilot/e2/plan.json",
+    "nachweise": [
+      "Genehmigung",
+      "Gewichts- und Fallzahldiagnose",
+      "Ausfälle und Alternativen"
+    ]
+  },
+  {
+    "nr": "29",
+    "issue": 20,
+    "titel": "Hochrechnung unabhängig prüfen",
+    "rolle": "Datenanalyse und Prüfung",
+    "auftrag": "Nur bei erlaubter Hochrechnung Empfängerzahlen, Ausgaben und Verteilungen mit unbenutzten Referenzen vergleichen. Kleine Gruppen nach Prüfregeln ausblenden.",
+    "beleg": "pilot/e4/plan.json",
+    "nachweise": [
+      "Erlaubnis zur Hochrechnung",
+      "Unverbrauchte Referenzen",
+      "Fehler und Kleingruppenschutz"
+    ]
+  },
+  {
+    "nr": "30",
+    "issue": 21,
+    "titel": "Historische Ausgangslage sichern",
+    "rolle": "Datenverantwortung",
+    "auftrag": "Damalige Datenfassung, Reformgrenzen, Ausnahmen und Ausgangslohngruppen festhalten. Spätere Daten ausschließlich für die Prüfung zugänglich machen.",
+    "beleg": "pilot/pruefungen/lohn2015/ruecktest/Arbeitsbogen.md",
+    "nachweise": [
+      "Datenversion mit damaliger Verfügbarkeit",
+      "Rechts- und Gruppengrenzen",
+      "Zugriffsprotokoll"
+    ]
+  },
+  {
+    "nr": "31",
+    "issue": 21,
+    "titel": "Historischen Vergleich testen",
+    "rolle": "Arbeitsmarktforschung",
+    "auftrag": "Vortrends, Scheinzeitpunkt, andere Kontrollgruppen, Austritte aus Beschäftigung und mögliche Lohnübertragungen prüfen.",
+    "beleg": "pilot/pruefungen/lohn2015/ruecktest/simulation/Exposition.md",
+    "nachweise": [
+      "Vorlauf und Placebo",
+      "Kontrollmärkte und gemeinsame Schocks",
+      "Abgänge und Übertragungen"
+    ]
+  },
+  {
+    "nr": "32",
+    "issue": 22,
+    "titel": "Prognosefehler vergleichen",
+    "rolle": "Sozialpolitik und Prüfung",
+    "auftrag": "Fehler gegenüber der einfachen Fortschreibung und vorab festgelegten Toleranzen ausweisen. Aus dem Vorher-nachher-Vergleich keine Kausalwirkung ableiten.",
+    "beleg": "pilot/f2/README.md",
+    "nachweise": [
+      "Gleich definierte Zielwerte",
+      "Datierter Vergleich und Grenzen",
+      "Fehler je Ziel"
+    ]
+  },
+  {
+    "nr": "33",
+    "issue": 43,
+    "titel": "Reformschritte getrennt abbilden",
+    "rolle": "Arbeitsmarktforschung",
+    "auftrag": "Juli, Oktober und geänderte Minijobregeln auseinanderhalten. Datenversion und Zielpopulation datieren.",
+    "beleg": "pilot/pruefungen/vorlauf/lohn2022.md",
+    "nachweise": [
+      "Datenversion und Grundgesamtheit",
+      "Juli, Oktober und Minijobregeln"
+    ]
+  },
+  {
+    "nr": "34",
+    "issue": 43,
+    "titel": "Beschäftigungsverläufe untersuchen",
+    "rolle": "Arbeitsmarktforschung",
+    "auftrag": "Monatsverdienst, Stundenverdienst, bezahlte Zeit und Verbleib nach Beschäftigungsform prüfen. Abgänge aus der Ausgangsgruppe nachvollziehbar behandeln.",
+    "beleg": "pilot/f6/plan.json",
+    "nachweise": [
+      "Verlauf aller Ausgangspersonen",
+      "Lohn und Zeit je Form",
+      "Abgangsbehandlung"
+    ]
+  },
+  {
+    "nr": "35",
+    "issue": 43,
+    "titel": "Widersprüche zwischen Studien prüfen",
+    "rolle": "Arbeitsmarktforschung",
+    "auftrag": "Vortrends, Scheinzeitpunkt und Trendverletzungen untersuchen. Unterschiede zwischen Q35 und Q36 nach Daten, Zeitraum und Methode erklären oder offenlassen.",
+    "beleg": "pilot/pruefungen/lohn2022/README.md",
+    "nachweise": [
+      "Vortrends und Placebo",
+      "Q35 und Q36 mit Unterschieden",
+      "Ungelöste Widersprüche"
+    ]
+  },
+  {
+    "nr": "36",
+    "issue": 25,
+    "titel": "Erste Fassung replizieren lassen",
+    "rolle": "Externes Team",
+    "auftrag": "Unabhängige Wiederholung mit Version, Resultaten und Abweichungen vorlegen. Bei kritischen Fehlern oder fehlenden Prüfungen betroffene Aussagen sperren.",
+    "beleg": "pilot/f5/votum.md",
+    "nachweise": [
+      "Unabhängige Replikation",
+      "Versionsabweichungen",
+      "Sperren und Nachprüfung"
+    ]
+  },
+  {
+    "nr": "37",
+    "issue": 25,
+    "titel": "Prognosetest verbindlich planen",
+    "rolle": "Leitung und Fachprüfung",
+    "auftrag": "Zukünftigen Prüfzeitpunkt, Vorhersage, Referenzmodell und Fehlermaße verbindlich festlegen. Umfang der Freigabe und Nacharbeit beschließen.",
+    "beleg": "pilot/f5/h2.py",
+    "nachweise": [
+      "Termin und Referenzmodell",
+      "Messgrößen und Grenzen",
+      "Entscheidung über Nacharbeit"
+    ]
+  },
+  {
+    "nr": "38",
+    "issue": 25,
+    "titel": "Prognose extern datiert hinterlegen",
+    "rolle": "Leitung, Daten und Technik",
+    "auftrag": "#43 auswerten. Ausgangsdaten vom 30.11.2028 sichern. Bis Tagesende 15.12.2028 Zielgrößen, Prognosen, Vergleichsmodell, Grenzen und Bewertungstermine festschreiben. Zeitnachweis unabhängig prüfen.",
+    "beleg": "pilot/h2/archiv.py",
+    "nachweise": [
+      "F6-Abschluss",
+      "Datenstand 30.11.2028",
+      "Zeitbeleg bis 15.12.2028"
+    ]
+  },
+  {
+    "nr": "39",
+    "issue": 27,
+    "titel": "Lebensläufe unabhängig prüfen lassen",
+    "rolle": "Rentenforschung",
+    "auftrag": "Alternative Lebensläufe und Sterblichkeit samt unabhängiger Abnahme dokumentieren. Unbelegte Langfristeffekte als Szenarien kennzeichnen.",
+    "beleg": "pilot/g2/README.md",
+    "nachweise": [
+      "Alternative Biografien und Sterblichkeit",
+      "Geltungsgrenzen",
+      "Unabhängige Abnahme"
+    ]
+  },
+  {
+    "nr": "40",
+    "issue": 28,
+    "titel": "Einen sozialen Wirkungspfad prüfen lassen",
+    "rolle": "Externe Sozialforschung",
+    "auftrag": "Für mindestens einen Pfad Vergleich ohne Eingriff, Gültigkeitsbereich, Zeithorizont und Übertragbarkeit auf Teilgruppen unabhängig bewerten.",
+    "beleg": "forschung/p07/Teilhabe.md",
+    "nachweise": [
+      "Pfad und Vergleich ohne Eingriff",
+      "Horizont und Gruppen",
+      "Externes Urteil"
+    ]
+  },
+  {
+    "nr": "41",
+    "issue": 29,
+    "titel": "Über die Modellverknüpfung entscheiden",
+    "rolle": "Externe Fachprüfung",
+    "auftrag": "Für Energie, Mobilität und Erreichbarkeit belegte Teilwirkungen, notwendigen Nachbesserungsbedarf oder Verzicht auf Kopplung begründen.",
+    "beleg": "pilot/g4/votum.md",
+    "nachweise": [
+      "Energie und Mobilität",
+      "Erreichbarkeit und Verdrängung",
+      "Kopplungsvotum"
+    ]
+  },
+  {
+    "nr": "42",
+    "issue": 44,
+    "titel": "Grenzen bei gemeinsamen Schocks prüfen",
+    "rolle": "Externe Fachprüfung",
+    "auftrag": "Bei Strukturbrüchen und fehlender Übertragbarkeit unbelegte Effekte ausblenden. Grenzen der Verknüpfung extern dokumentieren lassen.",
+    "beleg": "pilot/g6/votum.md",
+    "nachweise": [
+      "Gemeinsame Schocks",
+      "Strukturbrüche und Sperren",
+      "Externes Urteil"
+    ]
+  },
+  {
+    "nr": "43",
+    "issue": 45,
+    "titel": "Wartezeiten und Verteilungen testen",
+    "rolle": "Datenanalyse",
+    "auftrag": "Einfache und komplexere Variante mit unabhängigen Daten vergleichen. Empirische Parameter, Unsicherheiten und unbeobachtete Motive auseinanderhalten.",
+    "beleg": "pilot/g7/Losverteilung.md",
+    "nachweise": [
+      "Reservierte Gebiete und Testzeit",
+      "Warteverteilung und Zensierung",
+      "Parameter und offene Motive"
+    ]
+  },
+  {
+    "nr": "44",
+    "issue": 45,
+    "titel": "Über die Modellvariante entscheiden",
+    "rolle": "Externe Fachprüfung",
+    "auftrag": "Begründen, welche Variante übernommen oder ausgeschlossen wird. Entscheidung und Belege festhalten.",
+    "beleg": "pilot/g7/plan.json",
+    "nachweise": [
+      "Vorab definierter Mindestvorteil",
+      "Gruppennachteile",
+      "Auswahlurteil"
+    ]
+  },
+  {
+    "nr": "45",
+    "issue": 30,
+    "titel": "Verknüpfung bis 2045 begutachten lassen",
+    "rolle": "Externe Fachprüfung",
+    "auftrag": "Nach den fünf Teilprüfungen freigabefähige Module, Grenzen bis 2045, Risiken und weiteren Prüfplan in einem unabhängigen Votum benennen.",
+    "beleg": "pilot/g5/README.md",
+    "nachweise": [
+      "Fünf Teilvoten",
+      "Geltung bis 2045 und Risiken",
+      "Prüfplan"
+    ]
+  },
+  {
+    "nr": "46",
+    "issue": 46,
+    "titel": "Zweites Team mit Replikation beauftragen",
+    "rolle": "Zweites externes Team",
+    "auftrag": "Referenzrechnung und mindestens eine alternative Modellstruktur unabhängig prüfen. Abweichende Annahmen und Vorzeichenwechsel erklären.",
+    "beleg": "pilot/h1/auftrag.json",
+    "nachweise": [
+      "Zweites Team und getrennte Hinterlegung",
+      "Referenz und Alternative",
+      "Vorzeichen und Ursachen"
+    ]
+  },
+  {
+    "nr": "47",
+    "issue": 47,
+    "titel": "Erstveröffentlichungen sichern",
+    "rolle": "Datenverantwortung",
+    "auftrag": "Nach Q1, Q2 und Q3 2029 je Beschäftigungsgruppe die zuerst veröffentlichten Werte sichern. Ursprungsfassung, Vorhersage, einfache Fortschreibung und spätere Daten getrennt archivieren.",
+    "beleg": "pilot/h2/archiv.py",
+    "nachweise": [
+      "Erste Veröffentlichung je Zelle",
+      "Abgleich Prognose und Referenz",
+      "Separate Revision"
+    ]
+  },
+  {
+    "nr": "48",
+    "issue": 47,
+    "titel": "Prognose und Referenz bewerten",
+    "rolle": "Externe Fachprüfung",
+    "auftrag": "Am 31.03.2030 mit Erstwerten und am 30.09.2030 mit revidierten Daten absolute Fehler, systematische Abweichung und Intervallabdeckung je Ziel und Gruppe gegen die gesetzten Grenzen prüfen.",
+    "beleg": "pilot/h2/auswertung.py",
+    "nachweise": [
+      "Erstprüfung 31.03.2030",
+      "Revision 30.09.2030",
+      "Fehler, Verzerrung und Abdeckung"
+    ]
+  },
+  {
+    "nr": "49",
+    "issue": 47,
+    "titel": "Fehlgeschlagene Aussagen nachprüfen",
+    "rolle": "Leitung und Fachprüfung",
+    "auftrag": "Nacharbeit und einen neuen unbenutzten Prüfzeitraum je gescheiterter Aussage dokumentieren. Bei bestandenem Test den Befund protokollieren.",
+    "beleg": "pilot/h2/pruefen.py",
+    "nachweise": [
+      "Befund je Aussage",
+      "Nacharbeit oder begründeter Entfall",
+      "Unverbrauchter Nachtest"
+    ]
+  },
+  {
+    "nr": "50",
+    "issue": 48,
+    "titel": "Betrieb oder Archivierung beschließen",
+    "rolle": "Forschungsleitung",
+    "auftrag": "Betrieb, begrenzte Forschungsfassung oder Archivierung begründen. Zuständigkeit, Ressourcen und Grenzen zulässiger Aussagen festhalten. Über eine Veröffentlichung separat entscheiden.",
+    "beleg": "pilot/h3/entscheidung.json",
+    "nachweise": [
+      "Betriebs- oder Archivbeschluss",
+      "Verantwortung und Ressourcen",
+      "Aussagegrenzen und gesonderte Veröffentlichung"
+    ]
+  }
+]
