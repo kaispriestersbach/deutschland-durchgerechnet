@@ -4,6 +4,8 @@
 
 **Beide Arbeitspakete prüfen Verfahren mit erfundenen Daten.** Die Ergebnisse erlauben keine Aussage über die tatsächliche Mindestlohnwirkung. Wir haben die bisherige Haushaltsrechnung unverändert gelassen. Der Prüfstand führt weder echte Haushaltsdaten noch historische Zielwerte ein.
 
+**Folgeprüfung** · Der folgende Bericht dokumentiert den Ausgangsstand aus [PR #77](https://github.com/kaispriestersbach/deutschland-durchgerechnet/pull/77). Für die anschließend untersuchten Fragen siehe [Wohngeldgrenzen](Wohngeldgrenzen.md), [Beitragsabrechnungen](Beitragspruefung.md), [EUROMOD](Euromod.md) und [Nachweisbarkeit](Vorhersagbarkeit.md).
+
 ## 1 · Wann würde das Verfahren eine Wirkung melden, die wir gar nicht eingebaut haben?
 
 Wir vergleichen in acht Situationen drei Intervallverfahren mit jeweils 2.000 Wiederholungen und eingebauten Wirkungen von 0, −25 und +25 € im Monat. Das Ziel sind höchstens 2,5 % Fehlalarme bei Nullwirkung. In der [vollständigen Auswertung](Unsicherheit.md) stehen auch die Unsicherheit der geschätzten Raten und der Rechenweg.

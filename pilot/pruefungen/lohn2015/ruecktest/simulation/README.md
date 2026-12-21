@@ -16,6 +16,12 @@
 
 **Prüfstand** · [Fehlalarme, 10.000 synthetische Haushalte und externe Gegenrechnungen](Pruefstand.md). Die gesonderten Prüfungen erzeugen einen interaktiven Offline-Bericht. [Intervallvergleich](Unsicherheit.md) · [GETTSIM und EUROMOD](Referenzen.md)
 
+**Folgeprüfungen** · [Wohngeldgrenzen](Wohngeldgrenzen.md) · [Sozialbeiträge](Beitragspruefung.md) · [EUROMOD-Läufe 2015 und 2016](Euromod.md) · [Nachweisbarkeit und Prognosefehler](Vorhersagbarkeit.md). Für die interaktive Teststärkekurve genügt Python ab 3.9.
+
+```sh
+python3 -B -m pilot.pruefungen.lohn2015.ruecktest.simulation.nachweis output/forschung/fortsetzung/Nachweis.html
+```
+
 ## Ausprobieren
 
 Im Projektstamm mit Python ab 3.9 und der Standardbibliothek starten. Die vollständige Variante berechnet zusätzlich 32 Modellläufe, zwei Präzisionsversuche und den Methodenvergleich. Die Ausgabe landet unter `output/forschung/lohnlabor/`. Weitere Läufe im selben Ordner ersetzen die drei Ergebnisse. Für abweichende Einstellungen einen eigenen Ausgabeordner wählen.

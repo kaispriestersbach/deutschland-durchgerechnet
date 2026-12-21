@@ -2,7 +2,7 @@
 
 [Historische Standardfälle](Recht.md) · [Vergleichsprogramm](gettsim_abgleich.py) · [Tests](../../../../test_gettsim2015.py) · [B2](../../../../b2/README.md)
 
-**GETTSIM 1.4.0 wurde ausgeführt. Bei EUROMOD J2.0+ haben wir die deutschen Systemdefinitionen geprüft.** Die Ergebnisse gelten für isolierte Berechnungen mit künstlichen Eingaben. Sie validieren weder vollständige Haushaltsbudgets noch Leistungsbezug oder Mindestlohnwirkungen. Die externe Software ersetzt keine unabhängige fachliche Prüfung.
+**GETTSIM 1.4.0 wurde ausgeführt. EUROMOD J2.0+ wurde für [beide deutschen Systeme](Euromod.md) ausgeführt.** Die Ergebnisse gelten für isolierte Berechnungen mit künstlichen Eingaben. Sie validieren weder vollständige Haushaltsbudgets noch Leistungsbezug oder Mindestlohnwirkungen. Die externe Software ersetzt keine unabhängige fachliche Prüfung.
 
 ## GETTSIM nachrechnen
 
@@ -72,4 +72,4 @@ Das [JRC-Downloadportal](https://euromod-web.jrc.ec.europa.eu/download-euromod/)
 
 Beide Systeme enthalten `tscee_de` für Arbeitnehmerbeiträge, `tin_de`, `tinit_de` und `tinjt_de` für die Steuer, `bch00_de` und `bchot_de` für Kindergeld und Kinderzuschlag, `bho00_de` für Wohngeld sowie `bunnc_de` und `bsaot_de` für ALG II und Sozialgeld. Bei bereits angepassten Löhnen vor einem Lauf die Mindestlohnregel `yem_de` deaktivieren und den Schalter protokollieren.
 
-Die Prüfung des Archivs belegt die Zuordnung der Systeme. Ein Zahlenvergleich mit der EUROMOD-Rechenengine steht noch aus. Das JRC dokumentiert für die klassische Oberfläche unter macOS den Weg über eine Windows-VM. Für einen nächsten Lauf mit synthetischen Haushalten kann HHoT genutzt werden. Vorher müssen Jahres- und Monatsbezug, die konkrete Rechtsfassung, Steuereinheit, Beitragsstatus und Antragsannahmen übereinstimmen. Insbesondere belegt das Jahreslabel 2015 keine gesonderte Dezemberabrechnung. Die neueren Programmversionen dienen der technischen Kontrolle und sind nicht als damaliges Prognosewissen zulässig.
+Der [numerische EUROMOD-Vergleich](Euromod.md) nutzt diese Systeme mit synthetischen Haushalten. Er prüft Kindergeld und ausgewählte Sozialbeiträge im Standardlauf und mit den westdeutschen Beitragsgrenzen. Die neueren Programmversionen dienen der technischen Kontrolle und sind nicht als damaliges Prognosewissen zulässig.

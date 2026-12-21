@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wie oft erkennen wir eine Lohnänderung?</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}
+body{max-width:890px;margin:auto;padding:2rem min(5vw,36px);background:#f7f6ef;color:#183a39;font:17px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header,.pair{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+header{padding-bottom:1.3rem;font-size:.92em;font-weight:650;border-bottom:1px solid #bacbc5}
+h1{font:normal clamp(2.2rem,5.4vw,3.55rem)/1.08 Georgia;letter-spacing:-.03em;margin:.55em 0}
+h2{font-size:1.1rem}p{max-width:77ch}
+section{padding:clamp(.8rem,3vw,1.8rem);background:#fff;border-radius:12px}
+label,summary{font-size:.95rem;font-weight:650;cursor:pointer}
+.pair label{display:grid;flex:1;min-width:min(100%,245px);gap:.35rem}
+select{max-width:100%;font:inherit;color:inherit;background:white;padding:.5rem;border:1px solid #73928c;border-radius:4px}
+input{display:block;width:100%;accent-color:#036658;cursor:pointer;margin:1.2rem 0 0}
+#effekt{display:flex;justify-content:space-between;align-items:center;margin-top:1.5rem}
+output{font-size:1.6rem;color:#036658}svg{width:100%;display:block;overflow:visible;margin:.6rem 0}
+#resultat{font-size:1.1rem;padding:.8em 1em;border-left:4px solid #08786d;background:#eef7f4}
+#resultat.warn{background:#fff0df;color:#903508;border-color:#c95311}
+small{display:block;font-size:.86rem}details{margin-top:1.4rem}
+</style>
+<header>Deutschland durchgerechnet · Mindestlohn 2015<span>Synthetischer Versuch</span></header>
+<main>
+<h1>Wie oft erkennen wir eine Lohnänderung?</h1>
+<p>Wir geben vor, wie stark sich der monatliche Verdienst einer Gruppe durch eine Reform ändert. Reicht das Signal aus, um die richtige Richtung zu erkennen? Die Werte gelten für acht künstliche Gruppen mit je drei Regionen.</p>
+<section>
+<div class="pair">
+<label>Welche Störungen treten auf?
+<select id="fall">
+<option value="regional">Regionen</option>
+<option value="betrieb">Regionen und Betriebe</option>
+<option value="branche" selected>Zusätzlich Branchen</option>
+<option value="gemeinsam">Gemeinsamer Schock</option>
+</select></label>
+<label>Angestrebte Fehlalarmquote
+<select id="regel"><option value="standard">2,5 % · Standard</option><option value="strenger">2 % · Gegenprobe</option></select></label>
+</div>
+<label id="effekt" for="betrag">Änderung pro Monat <output id="wert" for="betrag"></output></label>
+<input id="betrag" type="range" min="1" max="100" step="1" value="25">
+<div class="pair"><small>1 €</small><small>100 €</small></div>
+<p id="resultat" aria-live="polite"></p>
+<svg viewBox="0 0 548 248" role="img" aria-label="Teststärke nach Höhe der Lohnänderung. Die gestrichelte Linie markiert 80 Prozent.">
+<g stroke="#c1d5ce"><path d="M56 15H518M56 115H518M56 215H518"/><path d="M56 55H518" stroke="#984115" stroke-dasharray="6 4"/></g>
+<g fill="#183a39" font-size="16"><g text-anchor="end"><text x="50" y="21">100 %</text><text x="50" y="61" fill="#984115">80 %</text><text x="50" y="121">50 %</text><text x="50" y="221">0 %</text></g>
+<g text-anchor="middle"><text x="56" y="240">1 €</text><text x="168" y="240">25 €</text><text x="285" y="240">50 €</text><text x="401" y="240">75 €</text><text x="518" y="240">100 €</text></g></g>
+<path id="linie" stroke="#036658" fill="none" stroke-width="3"/><circle id="punkt" r="6" stroke="white" stroke-width="2" fill="#183a39"/>
+</svg>
+<small>Die Kurve zeigt, wie häufig der Test eine eingebaute Erhöhung als positiv erkennt. Für eine Senkung gilt wegen der Symmetrie dieselbe Wahrscheinlichkeit. Die gestrichelte Linie markiert das Ziel von 80 %.</small>
+<p id="alarm"></p>
+</section>
+<h2>Wie genau wäre eine Prognose?</h2>
+<p id="prognose"></p>
+<details><summary>Was der Versuch voraussetzt</summary>
+<p>Die Kurven folgen aus der numerischen Integration für das t-Intervall über acht gleich gewichtete Blöcke mit normalverteilten Störungen. Die Erkennungsschwelle bezieht sich allein auf die Teststärke. Die zusätzliche Planungsprüfung berücksichtigt auch die Intervallbreite und den Simulationsfehler.</p>
+<p>Der gemeinsame Schock trifft den Verdienstunterschied in allen Regionen gleich. Aus der Streuung zwischen den Gruppen lässt sich diese zusätzliche Unsicherheit nicht bestimmen. Die Kurve bleibt dann rein diagnostisch.</p>
+<p>Für selektive Ausfälle, Fehlzuordnungen und verzerrte Vergleichsgruppen gelten die Kurven nicht. Eine empirische Mindestlohnprognose für Deutschland steht aus.</p></details>
+</main>
+<script>
+const daten=/*KURVEN*/;
+const el=id=>document.getElementById(id);
+const fmt=x=>x.toLocaleString("de-DE",{minimumFractionDigits:2,maximumFractionDigits:2});
+function zeigen(){
+ const z=daten[el("fall").value][el("regel").value],d=Number(el("betrag").value);
+ const gesperrt=z.mindestbetrag===null, x=i=>56+462*(i-1)/99, y=i=>215-200*z.werte[i];
+ el("wert").textContent=d+" €";
+ el("linie").setAttribute("d",z.werte.slice(1).map((_,i)=>(i?"L":"M")+x(i+1)+" "+y(i+1)).join(" "));
+ el("linie").setAttribute("stroke",gesperrt?"#ba511e":"#036658");
+ el("punkt").setAttribute("cx",x(d));el("punkt").setAttribute("cy",y(d));
+ el("resultat").classList.toggle("warn",gesperrt);
+ el("resultat").textContent=gesperrt?"Gesperrt. Der Test meldet zu häufig eine Wirkung, wenn keine vorliegt. Die Kurve darf hier keine Planungsentscheidung begründen.":"Bei "+d+" € erkennt der Test die richtige Richtung in "+fmt(z.werte[d]*100)+" % der Versuche. Für 80 % braucht es rechnerisch rund "+fmt(z.mindestbetrag)+" €.";
+ el("alarm").textContent="Bei einer tatsächlichen Änderung von 0 € beträgt die berechnete Fehlalarmquote "+fmt(z.alarm*100)+" %.";
+ el("prognose").textContent="Selbst bei bekanntem Mittelwert bliebe für einen neuen, unabhängigen Gruppenvergleich ein Prognosefehler von "+fmt(z.rmse)+" € (Wurzel des mittleren quadrierten Fehlers). Wer einfach den letzten Vergleich fortschreibt, käme auf "+fmt(z.rmse*Math.SQRT2)+" €. Beide Werte setzen voraus, dass die Verteilung der Störungen gleich bleibt.";
+}
+el("fall").onchange=el("regel").onchange=el("betrag").oninput=zeigen;zeigen();
+</script>
+</html>
