@@ -6,6 +6,8 @@
 
 **[Blindprobe, Haushaltsvergleich und soziale Folgen](Versuche.md)** · Acht künstliche Welten, vollständige Budgetvergleiche mit EUROMOD, gemeinsame Geld- und Zeitverteilung und interaktive Offline-Auswertung.
 
+**[Zwei Vertiefungen](Vertiefung.md)** · Wann verändern Steuerabzüge den Kinderzuschlag? Wie abhängig ist die geschätzte Reformwirkung vom Vergleichsmarkt?
+
 **Erweiterung** · [Fünf Schätzverfahren unter zehn Bedingungen vergleichen](Robustheit.md)
 
 **Gruppenwirkungen** · [Minijob, Teilzeit, Vollzeit, Mehrfachbeschäftigung und mögliche Betreuungskonflikte](Gruppen.md). Mit `--gruppen` den Grundlauf um den Gruppenvergleich ergänzen. `--voll` schließt ihn ebenfalls ein.

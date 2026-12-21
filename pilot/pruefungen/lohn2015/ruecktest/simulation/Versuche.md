@@ -10,6 +10,10 @@ Die drei Versuche verwenden unterschiedliche künstliche Daten. Die Ergebnisse d
 | [B · EUROMOD](Budgetabgleich.md) | 39 von 4.224 Lohnschritten ergeben entgegengesetzte Budgetrichtungen. | Zuerst die Fälle 12741 und 12742 zum Kinderzuschlag mit einer unabhängigen historischen Rechnung prüfen. Monatslohnsteuer und Jahressteuer getrennt abgleichen. |
 | [C · Zeit und Geld](Soziales.md) | Bei Alleinerziehenden kann allein der gewählte Betreuungstarif die mittlere Budgetänderung von negativ zu positiv drehen. | Tarife, tatsächlich änderbare Buchungen, Zeitverwendung und Erwerbswünsche erheben. Die [Literatursichtung](Evidenz.md) bestimmt offene Messfragen. |
 
+## Was die Folgeversuche zeigen
+
+Bei 1.770 € Monatsbrutto können im Modell 4,69 € Unterschied beim Steuerabzug über 85 € Kinderzuschlag entscheiden. Im zweiten Versuch erkennt ein künstlicher Vergleichsmarkt mit weitgehend gemeinsamen Störungen eine positive Wirkung besonders oft. Trifft eine Krise nur diesen Vergleichsmarkt, verursacht dieselbe Regel häufig Fehlalarme. Die [beiden Vertiefungen](Vertiefung.md) zeigen die Rechenschritte, die verbleibenden Unterschiede und die Grenzen der Aussagekraft.
+
 ## Eigene Grenzprüfung im Haushaltsmodell
 
 Das [Programm](schwellen.py) variiert für Januar 2015, Januar und Juli 2016 vier Haushaltskonstellationen, zwei Miethöhen und einen zusätzlichen Job mit 0 oder 200 € im Monat. Der erste Lohn steigt von 0 bis 3.000 € in Schritten zu 10 €. Ein Lohn von null bedeutet im Versuch, dass dieser Job fehlt. Übrige Annahmen wie in [Recht](Recht.md) und [Bezug](Bezug.md). Juli 2016 ist ein zusätzlicher Rechtsfall außerhalb der Erwerbsbiografien.
