@@ -19,10 +19,21 @@ svg{display:block;width:100%;height:auto}input{width:100%;accent-color:#086958;c
 .wrap{overflow:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:.94rem}th,td{text-align:right;white-space:nowrap;border-bottom:1px solid #ced8d2;padding:.65rem .45rem}
 th{font-size:.8rem}td:first-child,th:first-child{text-align:left}.note{border-left:4px solid #ab5024;padding-left:1em}
 #reading{font-variant-numeric:tabular-nums;margin:.3em 0 1em}summary{cursor:pointer;font-weight:650}
+a{color:#006452;text-underline-offset:.2em}
+.row{display:grid;grid-template-columns: minmax(100px,1fr) 3fr 94px;align-items:center;gap:8px;margin:.7em 0;font-size:.94rem}
+.row output{text-align:right;font-variant-numeric:tabular-nums}
+.track{position:relative;background:#eef0e9;height:1.2em}
+.track:after{content:"";position:absolute;left:50%;height:100%;border-left:1px solid #153333}
+.bar{position:absolute;height:100%;background:#006452}
+.minus{background:#a44014}
+button{font:inherit;color:#006452;background:white;border:1px solid #92a7a4;padding:.4em .8em;border-radius:4px;cursor:pointer}
+#profiles{scroll-margin:1rem}
+#profiles h3{margin-top:1.6em}
 @media(max-width:600px){body{font-size:16px}.grid div{padding:.75em}strong{font-size:1.45rem}.chart{padding:.5em}header,section{padding:1.25rem 0}}
 </style>
 <main>
 <header><b>Deutschland durchgerechnet &nbsp; / &nbsp; Mindestlohn 2015</b><span class="tag">Nur Kunstfälle · keine Prognose</span></header>
+<p id="jump" hidden><a href="#profiles">Zum Gruppenvergleich und zur Familienperspektive ↓</a></p>
 <section>
 <h1>Wie verändert sich das Monatsbrutto?</h1>
 <p>Ein höherer Stundenlohn kann mit weniger Stunden oder einem Jobverlust einhergehen. Spiele verschiedene Annahmen durch. Alle Personen, Betriebe und Reaktionen sind erfunden.</p>
@@ -40,6 +51,56 @@ th{font-size:.8rem}td:first-child,th:first-child{text-align:left}.note{border-le
 <label>Monat auswählen<input type="range" min="0" max="38" value="38" id="month"></label>
 <div id="reading" aria-live="polite"></div></div>
 <p><small>Die Beispiele wurden nach Ereignissen im Szenario »Kürzere Arbeitszeit und Austritte« ausgewählt. Dieselbe Person kann in einem anderen Szenario anders abschneiden.</small></p>
+</section>
+<section id="profiles" hidden>
+<small>Eigenständiger Versuch · Januar 2016</small>
+<h2>Wer gewinnt, wer verliert?</h2>
+<p id="profileIntro"></p>
+<div class="flex">
+<label>Reaktion bei bindender Lohngrenze<select id="path">
+<option value="anhebung">Nur Lohnanhebung</option>
+<option value="zeit">10 % weniger Stunden</option>
+<option value="austritt">Höheres Austrittsrisiko</option>
+<option value="beides">Beide Reaktionen</option>
+</select></label>
+<label>Jobs im Oktober 2013<select id="jobcount"><option value="0">Alle Profile</option><option value="1">Ein Job</option><option value="2">Zwei Jobs</option></select></label>
+</div>
+<p id="pathText"></p>
+<div class="chart">
+<b>Mittlere Änderung des Monatsbruttos gegenüber dem Verlauf ohne Reform</b>
+<div id="effects" aria-live="polite"></div>
+<small>Die Mitte bedeutet null Euro. Der Minijob ist ein vereinfachtes Ausgangsprofil.</small>
+</div>
+<div id="dist" class="wrap"></div>
+<p><small>Mit Job und Stunden zeigen die Änderung gegenüber der Gegenwelt. Die letzten drei Spalten zählen Profile nach ihrer Bruttoänderung. Bei einem Austritt bleibt die Person im Nenner.</small></p>
+<details><summary>Unterschiede direkt vergleichen</summary><p id="gaps"></p>
+<p>Der Simulationsfehler beschreibt, wie stark die verwendeten Zufallszahlen den Mittelwert beeinflussen. Die Unsicherheit der Annahmen bleibt offen.</p></details>
+<h3>Wann heben sich Gewinne und Verluste auf?</h3>
+<p>Was passiert, wenn in jeder Gruppe ein gleich großer Anteil beide Reaktionen erlebt und für alle übrigen nur der Lohn steigt? Der Regler mischt die beiden Szenarien für die oben gewählte Jobzahl.</p>
+<div class="chart">
+<div class="flex">
+<label>Anteil mit Stundenkürzung und erhöhtem Austrittsrisiko
+<input id="mix" type="range" min="0" max="100" step="any" value="50"></label>
+<button id="balance">Gesamtmittel auf null setzen</button>
+</div>
+<div id="mixNote"></div><div id="mixed" aria-live="polite"></div>
+<small>Der Nullpunkt hängt von den erfundenen Reaktionen und der Verteilung der Profile ab. Er ist keine Prognose.</small>
+</div>
+<h3>Welche Rolle könnten Betreuungskonflikte spielen?</h3>
+<p>Hier gilt eine eigene Annahme. Ohne Zeitkonflikt steigt nur der Lohn. Bei einem Konflikt sinken die bezahlten Stunden um 10 % und das monatliche Austrittsrisiko steigt um 0,7 Prozentpunkte, sofern die Grenze bindet. Du bestimmst, wie häufig dieser Fall in beiden Gruppen vorkommt.</p>
+<p class="note">Beide Familiengruppen haben dieselben Ausgangsjobs. Die Häufigkeiten sind frei gewählt. Der Familienstand allein ändert im Modell nichts.</p>
+<div class="flex">
+<label>Arbeitszeit im Oktober 2013<select id="familyForm"><option value="alle">Alle Arbeitszeiten</option><option value="kurz">Minijob-Profil</option><option value="teil">Teilzeit</option><option value="voll">Vollzeit</option></select></label>
+<label>Alleinerziehend<select id="single"></select></label>
+<label>Zwei Eltern im Haushalt<select id="couple"></select></label>
+</div>
+<p id="familyJobs"></p>
+<div class="flex"><button id="same">Beide auf 50 %</button><button id="different">75 % und 25 %</button><button id="reverse">Anteile tauschen</button></div>
+<div class="grid" id="familyValues" aria-live="polite"></div>
+<p id="familyText"></p>
+<h3>Was verdeckt der Durchschnitt?</h3>
+<p id="cancel"></p>
+<p class="note" id="regionTest"></p>
 </section>
 <section>
 <h2>Welches Modell liegt näher?</h2>
@@ -81,6 +142,68 @@ const cards=items=>items.map(([a,b])=>"<div><small>"+a+"</small><strong>"+b+"</s
 const names={R1:"Feste Jobs & Stunden",ohne:"Ohne Reform",boden:"Nur Lohnanhebung",reaktion:"Kürzere Zeit & Austritte",stress:"Stärkere Reaktionen"};
 const table=(cols,rows)=>"<table><thead><tr>"+cols.map(x=>"<th>"+x+"</th>").join("")+"</tr></thead><tbody>"+rows.map(row=>"<tr>"+row.map(x=>"<td>"+x+"</td>").join("")+"</tr>").join("")+"</tbody></table>";
 const a=d.abgleich_cent;
+if(d.gruppenversuch){
+ const g=d.gruppenversuch, labels={alle:"Gesamt",kurz:"Minijob",teil:"Teilzeit",voll:"Vollzeit"};
+ $("profiles").hidden=$("jump").hidden=false;
+ $("profileIntro").textContent=num(g.n,0)+" erfundene Profile in "+g.regionen+" Regionen, jeweils über "+g.laeufe+" Läufe gemittelt. Die Gruppen stehen vor der Reform fest. Vergleiche die Auswirkungen unter verschiedenen Annahmen.";
+ const test=g.gegenproben;
+ $("cancel").textContent="Zwei eigene Rechenproben zeigen die Grenzen. In der ersten gewinnt eine Gruppe "+eur(test.gruppe_a_cent)+", die gleich große zweite Gruppe verliert "+eur(-test.gruppe_b_cent)+". Im Mittel bleiben "+eur(test.gemeinsam_cent)+".";
+ $("regionTest").textContent="In der zweiten Probe verlieren die Betroffenen in drei von 24 Regionen jeweils 280 Euro gegenüber der Vergleichsgruppe. Das Personenmittel liegt bei "+eur(test.regional_cent.monat)+", der Median der Regionen bei "+eur(test.regional_cent.regionaler_median)+". Dieselben Beobachtungen passen zu einer lokal schädlichen Reform oder zu einer wirkungslosen Reform mit lokaler Krise. Die Zahlen allein entscheiden das nicht.";
+ const pct=x=>num(x,1)+" %";
+ const scale=Math.max(1,...Object.values(g.gruppen).flatMap(v=>Object.values(v.pfade).map(w=>Math.abs(w.brutto_cent.mittel))));
+ function bars(rows,amount){
+  return rows.map(([label,v])=>{
+   const z=amount(v),w=Math.abs(z)*50/scale;
+   return '<div class="row"><span>'+label+'</span><div class="track"><div class="bar '+(z<0?"minus":"")+'" style="left:'+(z<0?50-w:50)+'%;width:'+w+'%"></div></div><output>'+eur(Math.abs(z)<0.5?0:z)+'</output></div>';
+  }).join("");
+ }
+ function selectedRows(){
+  return ["kurz","teil","voll","alle"].map(f=>[labels[f],g.gruppen[f+"_"+$("jobcount").value]]);
+ }
+ function mixture(){
+  const rows=selectedRows(), q=+$("mix").value;
+  const limit=rows[3][1].nullpunkt_prozent;
+  $("balance").disabled=limit==null;
+  $("mixNote").textContent=num(q,2)+" % mit beiden Reaktionen"+(limit==null?" · Kein eindeutiger Nullpunkt":"");
+  $("mixed").innerHTML=bars(rows,v=>((100-q)*v.pfade.anhebung.brutto_cent.mittel+q*v.pfade.beides.brutto_cent.mittel)/100);
+ }
+ $("mix").oninput=mixture;
+ $("balance").onclick=()=>{$("mix").value=selectedRows()[3][1].nullpunkt_prozent;mixture();};
+ const lists=["single","couple"];
+ for(const id of lists){
+  for(const q of Object.keys(g.gruppen.alle_0.familien.mittel_cent))$(id).add(new Option(q+" %",q));
+  $(id).value="50";
+ }
+ function family(){
+  const f=g.gruppen[$("familyForm").value+"_"+$("jobcount").value].familien;
+  const x=$("single").value,y=$("couple").value,gap=f.abstand_cent[x+"-"+y];
+  $("familyJobs").textContent="Jobauswahl wie oben · "+$("jobcount").selectedOptions[0].textContent;
+  $("familyValues").innerHTML=cards([["Alleinerziehend",eur(f.mittel_cent[x].mittel)],["Zwei Eltern",eur(f.mittel_cent[y].mittel)],["Differenz der Wirkungen",eur(gap.mittel)]]);
+  $("familyText").textContent=x===y?"Bei gleichen Annahmen ist der Unterschied exakt null.":"Der Abstand ergibt sich allein aus den gewählten Häufigkeiten. Sein Simulationsfehler beträgt "+eur(gap.mcse)+". Beim Tauschen kehrt sich das Vorzeichen um.";
+ }
+ function change(){
+  const k=$("path").value,reg=g.regeln[k];
+  const rows=selectedRows();
+  const amount=v=>v.pfade[k].brutto_cent.mittel;
+  $("pathText").textContent="Alle erfassten Jobs halten die Grenze ein."+
+    (reg.kuerzung?" Die Stunden sinken um 10 %.":" Die Stunden bleiben bei der Anhebung gleich.")+
+    (reg.zusatzaustritt?" Das monatliche Austrittsrisiko steigt im Hauptjob um 0,7 Prozentpunkte.":" Das Austrittsrisiko bleibt gleich.");
+  $("effects").innerHTML=bars(rows,amount);
+  $("dist").innerHTML=table(["Profil","Anzahl","Mit Job in Prozentpunkten","Stunden","Mehr","Gleich","Weniger"],rows.map(([label,v])=>{
+   const h=v.pfade[k];
+   return [label,v.n,num(h.beschaeftigt_pp.mittel),num(h.stunden.mittel),pct(h.gewinn_prozent.mittel),pct(h.gleich_prozent.mittel),pct(h.verlust_prozent.mittel)];
+  }));
+  const c=g.kontraste_cent;
+  $("gaps").textContent=[["Vollzeit minus Minijob","voll_0-kurz_0"],["Teilzeit minus Minijob","teil_0-kurz_0"],["Zwei Jobs minus ein Job","alle_2-alle_1"]].map(([label,key])=>label+" "+eur(c[key][k].mittel)+" (Simulationsfehler "+eur(c[key][k].mcse)+").").join(" ")+" Diese Vergleiche verwenden alle Profile des gewählten Reaktionsszenarios.";
+  mixture();family();
+ }
+ $("path").onchange=$("jobcount").onchange=change;
+ for(const id of [...lists,"familyForm"])$(id).onchange=family;
+ $("reverse").onclick=()=>{[$("single").value,$("couple").value]=[$("couple").value,$("single").value];family();};
+ $("same").onclick=()=>{$("single").value=$("couple").value="50";family();};
+ $("different").onclick=()=>{$("single").value="75";$("couple").value="25";family();};
+ change();
+}
 cases.forEach((v,i)=>$("who").add(new Option(v.titel+" · "+v.id,i)));
 $("population").textContent="Januar 2016 · Erster Lauf · "+d.betroffen+" ursprünglich Betroffene unter "+num(d.n,0)+" Personen in "+d.regionen+" erfundenen Regionen. Alle abhängigen Jobs zählen.";
 function update(){

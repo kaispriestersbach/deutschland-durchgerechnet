@@ -162,11 +162,14 @@ def schocks(seed, regionen):
     return {(r, m): rng.choice((-3, 0, 0, 3)) for r in range(regionen) for m in NACH}
 
 
-def verlauf(p, seed, regel, umfeld):
+def verlauf(p, seed, regel, umfeld, *, paar=None):
     """Alle Zufallszahlen auch für inaktive Zustände ziehen, pro Person fester Strom."""
-    rng = Random(f"person/{seed}/{p.id}")
+    rng = Random(f"person/{seed}/{p.id if paar is None else paar}")
     jobs = p.vor[-1]
     lose = {j.id: rng.randrange(100) for j in jobs}
+    if paar is not None and len(jobs) == 1:
+        # Auch ohne Nebenjob dessen Los verbrauchen, damit die Monatslose übereinstimmen.
+        rng.randrange(100)
     for m in NACH:
         # Feste Reihenfolge unabhängig von früheren Ereignissen in beiden Welten.
         ab, ein, wechsel, formwechsel, zweit, ende = (rng.randrange(10000) for _ in range(6))

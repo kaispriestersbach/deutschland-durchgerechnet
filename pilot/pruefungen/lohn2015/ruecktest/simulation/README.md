@@ -6,6 +6,8 @@
 
 **Erweiterung** · [Fünf Schätzverfahren unter zehn Bedingungen vergleichen](Robustheit.md)
 
+**Gruppenwirkungen** · [Minijob, Teilzeit, Vollzeit, Mehrfachbeschäftigung und mögliche Betreuungskonflikte](Gruppen.md). Mit `--gruppen` den Grundlauf um den Gruppenvergleich ergänzen. `--voll` schließt ihn ebenfalls ein.
+
 ## Ausprobieren
 
 Im Projektstamm mit Python ab 3.9 und der Standardbibliothek starten. Die vollständige Variante berechnet zusätzlich 32 Modellläufe, zwei Präzisionsversuche und den Methodenvergleich. Die Ausgabe landet unter `output/forschung/lohnlabor/`. Weitere Läufe im selben Ordner ersetzen die drei Ergebnisse. Für abweichende Einstellungen einen eigenen Ausgabeordner wählen.
