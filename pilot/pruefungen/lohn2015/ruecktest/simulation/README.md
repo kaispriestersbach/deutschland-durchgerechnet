@@ -8,6 +8,8 @@
 
 **[Zwei Vertiefungen](Vertiefung.md)** · Wann verändern Steuerabzüge den Kinderzuschlag? Wie abhängig ist die geschätzte Reformwirkung vom Vergleichsmarkt?
 
+**[Zwei Gegenproben mit Offline-Ansicht](Gegenproben.md)** · Die [23 gegenläufigen Änderungen im Haushaltsbudget](Budgetursachen.md) einzeln nachrechnen und die [Auswahl eines Vergleichsmarkts](Vergleichsgruppen.md) vor dem Zielzeitraum prüfen.
+
 **Erweiterung** · [Fünf Schätzverfahren unter zehn Bedingungen vergleichen](Robustheit.md)
 
 **Gruppenwirkungen** · [Minijob, Teilzeit, Vollzeit, Mehrfachbeschäftigung und mögliche Betreuungskonflikte](Gruppen.md). Mit `--gruppen` den Grundlauf um den Gruppenvergleich ergänzen. `--voll` schließt ihn ebenfalls ein.

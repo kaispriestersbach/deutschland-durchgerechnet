@@ -4,6 +4,8 @@
 
 **Die Beispiele sind künstlich.** Die folgenden Gegenrechnungen prüfen die Programmabläufe und Annahmen. Die historischen Hauptregeln bleiben unverändert. Es fehlt eine unabhängige fachliche Beurteilung anhand damaliger Fälle. Auch die Vergleiche zur Reformwirkung haben keine empirische Freigabe.
 
+Die [anschließenden Gegenproben](Gegenproben.md) erklären die 23 verbleibenden Budgetdifferenzen und prüfen, wann sich ein zusätzlicher Vergleichsmarkt auswählen lässt.
+
 ## 1 · Wie aus einem Steuerunterschied ein Leistungswechsel wird
 
 Im Beispiel 12741/12742 steigt der Bruttolohn einer alleinerziehenden Person mit einem vierjährigen Kind von 1.760 auf 1.770 € im Monat. Der angenommene Warmmietbetrag im Juli 2016 ist 340 €. Das Beispiel stammt aus dem [Budgetabgleich](Budgetabgleich.md). Das Budget ist das verfügbare Einkommen nach Warmmiete.
