@@ -4,6 +4,7 @@ from itertools import product
 from math import sqrt
 from statistics import mean, stdev
 
+from . import haushalte
 from .modell import (B, FORMEN, MECHANISCH, OHNE, VOR, ZIEL, Job, Person, Regel,
                      brutto, schocks, verlauf, zuteilung)
 from .robustheit import schaetzen
@@ -55,18 +56,21 @@ def ziele(profil, seed, umfeld):
         *_, jobs = verlauf(profil.person, seed, regel, umfeld, paar=profil.paar)
         return jobs
 
-    basis = ziel(OHNE)
-    return {k: differenz(basis, ziel(regel)) for k, regel in PFADE.items()}
+    return {"ohne": ziel(OHNE), **{k: ziel(regel) for k, regel in PFADE.items()}}
 
 
-def summen(panel, seed, regionen):
+def summen(panel, seed, regionen, konten=None):
     """Sechs disjunkte Zellen. Die Einstufung ändert sich nach B nie."""
     umfeld = schocks(seed, regionen)
     zellen = {(f, j): {k: [0]*len(FELDER) for k in PFADE}
               for f, j in product(FORMEN, (1, 2))}
     for p in panel:
         zelle = zellen[p.form, p.jobs]
-        for k, delta in ziele(p, seed, umfeld).items():
+        jobs = ziele(p, seed, umfeld)
+        if konten is not None:
+            konten.append({k: haushalte.zustand(v) for k, v in jobs.items()})
+        for k in PFADE:
+            delta = differenz(jobs["ohne"], jobs[k])
             for i, wert in enumerate(delta):
                 zelle[k][i] += wert
     return zellen
@@ -167,16 +171,21 @@ def gegenproben():
                 wirkung_lokale_reform_cent=w1, wirkung_lokale_krise_cent=w2)
 
 
-def gruppenversuch(seed=2015, regionen=24, wiederholungen=32):
+def gruppenversuch(seed=2015, regionen=24, wiederholungen=32, *, mit_haushalten=False):
     if any(type(n) is not int or n < 2 for n in (regionen, wiederholungen)):
         raise ValueError("Mindestens zwei Kunstregionen und zwei Läufe erforderlich")
     panel = tuple(profile(regionen))
-    laeufe = [summen(panel, seed+nr, regionen) for nr in range(wiederholungen)]
+    konten = [[] if mit_haushalten else None for _ in range(wiederholungen)]
+    laeufe = [summen(panel, seed+nr, regionen, lauf) for nr, lauf in enumerate(konten)]
     gruppen, kontraste = auswerten(laeufe, regionen * 2 * len(SATZ))
-    return dict(status="Kunstprofile", empirisch=None, freigabe=False, seed=seed,
+    bericht = dict(status="Kunstprofile", empirisch=None, freigabe=False, seed=seed,
                 regionen=regionen, laeufe=wiederholungen, n=len(panel), basis=B, ziel=ZIEL,
                 regeln={k: asdict(r) for k, r in PFADE.items()},
                 gruppen=gruppen, kontraste_cent=kontraste, gegenproben=gegenproben())
+    if mit_haushalten:
+        basis = [haushalte.zustand(p.person.vor[-1]) for p in panel]
+        bericht["haushalte"] = haushalte.auswerten(basis, konten, PFADE)
+    return bericht
 
 
 if __name__ == "__main__":

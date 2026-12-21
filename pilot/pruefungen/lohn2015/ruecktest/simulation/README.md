@@ -8,6 +8,8 @@
 
 **Gruppenwirkungen** · [Minijob, Teilzeit, Vollzeit, Mehrfachbeschäftigung und mögliche Betreuungskonflikte](Gruppen.md). Mit `--gruppen` den Grundlauf um den Gruppenvergleich ergänzen. `--voll` schließt ihn ebenfalls ein.
 
+**Haushaltsebene** · [Vom Lohn zum Budget und zur verfügbaren Zeit](Haushalte.md). Mit `--haushalte` oder `--voll` vier Haushaltstypen, zwei Betreuungstarife und drei Transferannahmen am selben Gruppenpanel vergleichen.
+
 ## Ausprobieren
 
 Im Projektstamm mit Python ab 3.9 und der Standardbibliothek starten. Die vollständige Variante berechnet zusätzlich 32 Modellläufe, zwei Präzisionsversuche und den Methodenvergleich. Die Ausgabe landet unter `output/forschung/lohnlabor/`. Weitere Läufe im selben Ordner ersetzen die drei Ergebnisse. Für abweichende Einstellungen einen eigenen Ausgabeordner wählen.

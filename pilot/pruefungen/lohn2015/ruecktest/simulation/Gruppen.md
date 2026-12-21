@@ -71,6 +71,8 @@ Wie weit könnten sich die Wirkungen bei Alleinerziehenden und Eltern in einem H
 
 Die Annahme, dass ein Konflikt mit beiden Reaktionen verbunden ist, ist bewusst stark und unbelegt. Die Differenz von 22,48 Euro folgt aus der vorgegebenen Mischung. Die Modellrechnung kennt weder echte Dienstpläne noch Öffnungszeiten oder Hilfen Dritter. Vor einer empirischen Anwendung brauchen wir datierte, vergleichbare Betreuungsfenster, tatsächliche Verfügbarkeit, Arbeitszeitwünsche, Veränderungen im Haushalt und Ausfälle nach Jobverlust. Einkommen des Haushalts, Lebenszufriedenheit und Zeitstress bleiben eigene Fragen nach [P07](../../../../../forschung/p07/README.md).
 
+Die [ergänzende Haushaltsrechnung](Haushalte.md) verwendet dieselben Profile mit einem eigenen Szenario für Zweitverdienst, Transfers und Betreuungsaufteilung. Die Konfliktanteile aus diesem Abschnitt gehen dort nicht als zusätzliche Reaktion ein.
+
 ## 5 · Gegenproben mit bekannten Ursachen
 
 Zwei getrennte Rechenproben verwenden den [Schätzer aus dem Methodenvergleich](robustheit.py). Die erste setzt zwei gleich große Gruppen mit +25 und −25 Euro an. Ihr Gesamteffekt ist null, ihre Effekte unterscheiden sich um 50 Euro.
