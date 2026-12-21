@@ -4,6 +4,8 @@
 
 **Entwicklungsversuch 1 · ausschließlich erfundene Daten.** Die Software prüft, ob ein Verfahren unter bekannten Bedingungen die richtige Antwort liefert. Sämtliche Häufigkeiten, Löhne, Reaktionen und Abhängigkeiten sind konstruiert. Aus ihnen lässt sich keine Wirkung für Deutschland ableiten. Die historischen Eingaben, die Prüfung durch unabhängige Personen und die Zustimmung zur Datennutzung fehlen weiterhin.
 
+**[Blindprobe, Haushaltsvergleich und soziale Folgen](Versuche.md)** · Acht künstliche Welten, vollständige Budgetvergleiche mit EUROMOD, gemeinsame Geld- und Zeitverteilung und interaktive Offline-Auswertung.
+
 **Erweiterung** · [Fünf Schätzverfahren unter zehn Bedingungen vergleichen](Robustheit.md)
 
 **Gruppenwirkungen** · [Minijob, Teilzeit, Vollzeit, Mehrfachbeschäftigung und mögliche Betreuungskonflikte](Gruppen.md). Mit `--gruppen` den Grundlauf um den Gruppenvergleich ergänzen. `--voll` schließt ihn ebenfalls ein.
