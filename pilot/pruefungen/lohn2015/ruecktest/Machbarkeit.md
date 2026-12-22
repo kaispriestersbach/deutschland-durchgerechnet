@@ -4,7 +4,7 @@
 
 **Die bisher geprüften Standardquellen reichen einzeln für die geplante Hauptfrage nicht aus.** Der SOEP-Fragebogen erfasst den Vormonat des Interviews. Das Tagesentgelt in den Beschäftigungsmeldungen verteilt dagegen einen Gesamtbetrag über einen Meldezeitraum. Beide Größen können vom tatsächlich im Januar 2016 verdienten Brutto über alle abhängigen Jobs abweichen. Eine Verknüpfung oder ergänzende Abrechnung ist weder belegt noch bewilligt.
 
-**Für eine der drei angefragten Stellen liegen die Erstauskunft und eine Antwort auf unsere Nachfrage vor.** Das [FDZ der Statistischen Ämter](#auskunft-der-statistischen-ämter) bestätigt zwei unabhängige Ausschlussgründe für die damaligen Verdiensterhebungen. Der Januar 2016 fehlt und die ursprünglich Betroffenen lassen sich nicht weiterverfolgen. Die Anfragen an das IAB und das SOEP sind getrennt zu bewerten.
+**Von drei Voranfragen ist hier eine Antwort ausgewertet.** Das [FDZ der Statistischen Ämter](#auskunft-der-statistischen-ämter) bestätigt zwei unabhängige Ausschlussgründe für die damaligen Verdiensterhebungen. Der Januar 2016 fehlt und die ursprünglich Betroffenen lassen sich nicht weiterverfolgen. Die Anfragen an das IAB und das SOEP sind getrennt zu bewerten.
 
 Es gab keinen Zugriff auf Forschungsdaten und keine unabhängige Freigabe. Der [Methodenvergleich](simulation/Robustheit.md) verwendet ausschließlich Kunstfälle. Die zehn Arbeitstage im Konzept sind ein Plan. Die beiden offenen Abnahmekriterien bleiben offen.
 
@@ -48,7 +48,7 @@ Belege sind jeweils Tabelle 2.1 und ihre Fußnoten im [Methodenbericht 2013](htt
 
 ### Auskunft der Statistischen Ämter
 
-**Standort Hessen, 22.12.2026 · Fachliche Zusammenfassung.** Für die angefragten Einzeldaten setzt das FDZ eine wissenschaftliche Einrichtung voraus. Für veröffentlichte Aggregate verweist es auf [GENESIS](https://www-genesis.destatis.de/). Auch mit einem bewilligten Zugang blieben die folgenden Messgrenzen bestehen.
+**Standort Hessen, 22.12.2026 · Erstauskunft und Antwort auf die Nachfrage.** Für die angefragten Einzeldaten setzt das FDZ eine wissenschaftliche Einrichtung voraus. Für veröffentlichte Aggregate verweist es auf [GENESIS](https://www-genesis.destatis.de/). Auch mit einem bewilligten Zugang blieben die folgenden Messgrenzen bestehen.
 
 | Prüfpunkt | Befund für den Rücktest 2015 |
 |---|---|
@@ -75,7 +75,7 @@ Das FDZ hat zwei Haushaltsbefragungen vorgeschlagen. Wir haben anhand der veröf
 
 Auch für die [beiden Zielmonate 2023](../../lohn2022/README.md#was-das-beschäftigtenpanel-ergänzen-kann) gibt es eine zeitliche Grenze. Juli liegt im dritten Quartal, Oktober im vierten. Kein einzelnes EVS-Haushaltsbuch deckt beide Monate ab. Ein Vergleich der Quartale würde unterschiedliche Haushalte gegenüberstellen.
 
-Diese Einordnung beruht auf den Erhebungsunterlagen. Wir haben keine Einzeldaten ausgewertet. Die Fragen nach vollständigen Personenverläufen und echten Monatsabrechnungen bleiben für IAB, SOEP und mögliche Abrechnungspartner offen.
+Diese Einordnung beruht auf den Erhebungsunterlagen. Wir haben keine Einzeldaten ausgewertet. Für den Rücktest bräuchten wir weiterhin eine Quelle, die den monatlichen Verdienst derselben Personen auch über Betriebswechsel hinweg vollständig erfasst.
 
 ## 4 · Technische Gegenproben mit erfundenen Daten
 
