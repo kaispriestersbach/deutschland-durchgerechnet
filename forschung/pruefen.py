@@ -75,6 +75,7 @@ def main():
           flush=True)
     subprocess.run([sys.executable, HERE / "programmauftrag" / "pruefen.py"], check=True)
     subprocess.run([sys.executable, HERE / "programmauftrag" / "r0" / "pruefen.py"], check=True)
+    subprocess.run([sys.executable, HERE / "programmauftrag" / "r0" / "zweit" / "abgleich.py"], check=True)
     subprocess.run([sys.executable, HERE / "p01" / "pruefung.py"], check=True)
     check_models(registry)
     sys.stdout.flush()

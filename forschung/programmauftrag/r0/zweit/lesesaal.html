@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Die Wahlprogramme im Abgleich · R0</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{font:16px/1.53 system-ui,sans-serif;color:#142f3a;background:#f4f4ef;margin:0}
+main{width:min(1120px,94%);margin:38px auto 60px}h1{font:normal clamp(31px,5vw,54px)/1.07 Georgia,serif;letter-spacing:-.03em;margin:12px 0}
+h2{font-size:17px;margin:0 0 7px}small,.hint,summary{font-size:14px;color:#425969}
+.kicker,label{font-weight:680;letter-spacing:.065em;font-size:12px;text-transform:uppercase}
+.filters,.cols,.counts{display:grid;gap:12px}.filters{grid-template-columns:repeat(4,1fr);margin:22px 0 12px}.cols{grid-template-columns:1fr 1fr}
+input,select,button{background:#fff;font:normal 15px system-ui;color:inherit;border:1px solid #90a4a8;border-radius:4px;padding:10px 12px;width:100%;margin-top:5px}
+button{color:white;background:#125758;cursor:pointer;border:none;font-weight:600;width:auto}button:hover{background:#1b444a}button:disabled{opacity:.5;cursor:default}
+#search{grid-column:span 2}label,section{min-width:0}article{padding:21px 24px;border:1px solid #d5dad6;background:white;margin:15px 0;border-radius:6px;overflow-wrap:anywhere}
+a{color:#07595a;text-underline-offset:3px}p{margin:8px 0}article header,nav{display:flex;justify-content:space-between;align-items:center;gap:9px;flex-wrap:wrap}
+.counts{grid-template-columns:repeat(4,1fr);margin-top:24px}.counts div{border-top:3px solid #457574;padding-top:5px}
+strong.count{display:block;font:normal 32px Georgia,serif;font-variant-numeric:tabular-nums}
+.auszug{font:normal 20px/1.48 Georgia,serif;margin:16px 0}
+section{background:#f3f5f6;padding:14px 16px}.box{padding:12px 16px;margin-top:12px;background:#e8f4ec;border-left:3px solid #348155}
+.offen{background:#fff4de;border-color:#bb721a}.label{color:#844509;font-size:14px;font-weight:600}
+summary{cursor:pointer}details{margin:10px 0}#mehr{display:block;margin:auto}[hidden]{display:none!important}
+@media(max-width:720px){.filters,.counts{grid-template-columns:repeat(2,1fr)}.cols{grid-template-columns:1fr}#search{grid-column:1/-1}article{padding:15px}main{margin-top:20px}}
+</style>
+<main>
+<div class="kicker">Deutschland durchgerechnet · R0 · Lokaler Lesesaal</div>
+<h1>Wo unterscheiden sich die Lesungen?</h1>
+<p>Die Zählung bezieht sich auf Textteile. Beide Lesungen können eine Forderung erkennen und trotzdem verschiedene Regeln daraus ableiten. Alle Entscheidungen zur Überarbeitung sind vorläufig.</p>
+<div class="counts" id="zahlen"></div>
+<div class="filters">
+<label>Programm<select id="partei"><option value="">Alle Programme</option></select></label>
+<label>Thema in A oder B<select id="feld"><option value="">Alle Themen</option></select></label>
+<label>Vergleich<select id="vergleich"><option value="">Alle Textteile</option></select></label>
+<label>Bearbeitung<select id="stand"><option value="">Alle Bearbeitungen</option><option value="plus">Mit Nachtrag</option></select></label>
+<label>Textauswahl<select id="abschnitt"><option value="">Alle Abschnitte</option></select></label>
+<label id="search">Text, Lesart, Kennung oder Regel<input id="suche" type="search" placeholder="z. B. Rentenniveau oder bsw-017-004"></label>
+<button id="reset">Filter zurücksetzen</button>
+</div>
+<nav><strong id="treffer" aria-live="polite"></strong><button id="export">Prüfliste als CSV</button></nav>
+<p class="hint">A ist die Erstlesung, B die blinde Zweitcodierung. Die zusätzliche Einzeltextkontrolle C kann den Kontext verfehlen. Die Prüfliste enthält Kennungen und Entscheidungen ohne Originaltext.</p>
+<div id="liste"></div><button id="mehr">Weitere 20 anzeigen</button>
+</main>
+<script type="application/json" id="daten">__DATEN__</script>
+<script>
+const $=id=>document.getElementById(id);
+const {rows,felder}=JSON.parse($('daten').textContent);
+const namen={afd:'AfD',bsw:'BSW',fdp:'FDP',gruene:'Grüne',linke:'Die Linke',spd:'SPD',union:'CDU/CSU'};
+const typen={M:'Maßnahme',Z:'Ziel',A:'Ablehnung',E:'Erhalt',P:'Prüfung',W:'Wiederholung',B:'Begründung oder Beispiel',F:'Fortsetzung',X:'Rahmen',K:'Kontext'};
+const zahl=n=>n.toLocaleString('de-DE');
+const node=(tag,txt,cls='')=>{let e=document.createElement(tag);e.className=cls;e.textContent=txt;return e};
+function auswahl(id,werte){for(let [k,v] of Object.entries(werte)) $(id).add(new Option(v,k))}
+auswahl('partei',namen);auswahl('feld',felder);
+for(let f of ['vergleich','stand','abschnitt'])auswahl(f,Object.fromEntries([...new Set(rows.map(r=>r[f]))].sort().map(x=>[x,x])));
+function codes(s){return s.split(' ').map(t=>(typen[t[0]]||'Offen')+(t.length>1?' · '+(felder[t.slice(1)]||t.slice(1)):'')).join(' / ')}
+let gefiltert=[],anzahl=0;
+function karte(i){
+ const r=rows[i], [partei,seite]=r.k.split('-'),a=node('article',''),h=node('header','');
+ const link=node('a',namen[partei]+' · PDF S. '+Number(seite));link.href='../../../btw2025/programme/'+partei+'.pdf#page='+Number(seite);link.target='_blank';link.rel='noopener';
+ h.append(link,node('small',r.k+' · '+r.abschnitt),node('span',r.vergleich,'label'));a.append(h);
+ a.append(node('p',r.text,'auszug'));
+ const um=node('details','');um.append(node('summary','Davor und danach'));
+ for(let j of [i-2,i-1,i,i+1,i+2])if(rows[j]?.k.startsWith(partei+'-'))um.append(node(j===i?'strong':'p',rows[j].k+' · '+rows[j].text));
+ a.append(um);
+ const cols=node('div','','cols');
+ for(let [titel,s,notizen] of [['A · Erstlesung',r.a,r.alt],['B · Zweitcodierung',r.b,[r.notiz]]]){
+  const sec=node('section','');sec.append(node('h2',titel),node('strong',codes(s)));
+  for(let n of notizen)if(n)sec.append(node('p',n));
+  cols.append(sec)
+ }
+ a.append(cols);
+ const res=node('div','','box'+(r.offen?' offen':''));
+ res.append(node('strong',r.stand),node('p',r.grund));a.append(res);
+ if(r.z)a.append(node('p','Zahlenkontrolle · '+r.z));
+ const c=node('details','');c.append(node('summary','C · Zusätzliche Einzeltextkontrolle'),node('p',r.c));a.append(c);
+ return a
+}
+function mehr(){
+ const neu=gefiltert.slice(anzahl,anzahl+20);
+ $('liste').append(...neu.map(karte));anzahl+=neu.length;
+ $('mehr').hidden=anzahl>=gefiltert.length;
+}
+const index=rows.map(r=>Object.values(r).join(' ').toLowerCase());
+function filtern(){
+ const [p,f,v,s,q,a]=['partei','feld','vergleich','stand','suche','abschnitt'].map(id=>$(id).value.trim());
+ gefiltert=[];const counts={'Beide':0,'Nur A':0,'Nur B':0,'Keine':0};
+ rows.forEach((r,i)=>{
+  if(p&&!r.k.startsWith(p+'-')||f&&!(r.a+' '+r.b).split(' ').some(t=>t.slice(1)===f)||v&&r.vergleich!==v||
+     (s==='plus'?!r.plus:s&&r.stand!==s)||a&&r.abschnitt!==a||q&&!index[i].includes(q.toLowerCase()))return;
+  gefiltert.push(i);counts[r.fund]++
+ });
+ $('zahlen').replaceChildren();
+ for(const [k,n] of Object.entries(counts)){let el=node('div',k==='Keine'?'Beide ohne Position':k);el.append(node('strong',zahl(n),'count'));$('zahlen').append(el)}
+ $('treffer').textContent=zahl(gefiltert.length)+' von '+zahl(rows.length)+' Textteilen';
+ $('liste').replaceChildren();anzahl=0;mehr();$('export').disabled=!gefiltert.length;
+}
+for(let sel of document.querySelectorAll('select,input'))sel.oninput=filtern;
+$('mehr').onclick=mehr;
+$('reset').onclick=()=>{for(let sel of document.querySelectorAll('select,input'))sel.value='';filtern()};
+$('export').onclick=()=>{
+ const zeilen=[['Textteil','A','B','Vergleich','Stand','Grund'],...gefiltert.map(i=>{let r=rows[i];return [r.k,r.a,r.b,r.vergleich,r.stand,r.grund]})];
+ const csv=zeilen.map(z=>z.map(w=>'"'+w.replaceAll('"','""')+'"').join(';')).join('\r\n');
+ const a=node('a','');a.href=URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv;charset=utf-8'}));a.download='pruefliste-r0.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+};
+filtern();
+</script>
+</html>

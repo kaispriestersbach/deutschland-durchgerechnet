@@ -115,6 +115,13 @@ def export(ordner):
     return tabelle([SPALTEN] + [z for k in texte for z in abgaben[k]])
 
 
+def codes(daten):
+    """Im Projekt nur maschinelle Signale veröffentlichen, keine ungeprüften Modelltexte."""
+    zeilen = csv.DictReader(io.StringIO(daten.decode("utf-8")), delimiter=";")
+    kopf = ["Textteil", "Nr", "Typ", "Feld", "Vorbehalt"]
+    return tabelle([kopf] + [[z[f] for f in kopf] for z in zeilen])
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("ordner", type=Path)
@@ -125,4 +132,6 @@ if __name__ == "__main__":
     else:
         daten = export(args.ordner)
         (args.ordner / "kontrolle.csv").write_bytes(daten)
+        (args.ordner / "signale.csv").write_bytes(codes(daten))
         print("Export", sha(daten))
+        print("Signale", sha(codes(daten)))
