@@ -1,0 +1,93 @@
+[
+  {
+    "id": "zins_mai",
+    "datum": "2013-05-02",
+    "belegt_am": "2013-05-02",
+    "titel": "EZB kündigt Senkung des Hauptrefinanzierungssatzes auf 0,50 % an",
+    "achse": "gemeinsam",
+    "reichweite": "Eurogebiet, unterschiedliche Finanzierungslaufzeiten",
+    "pruefung": "Ab 8. Mai. Abhängigkeit von Bankkrediten und Zinsbindung bereits vor der Veränderung prüfen.",
+    "quelle": "https://www.ecb.europa.eu/press/pr/date/2013/html/pr130502.en.html",
+    "fundstelle": "EZB, Monetary policy decisions, Nr. 1",
+    "kanal": "zins",
+    "grenze_cent": null
+  },
+  {
+    "id": "aufbau",
+    "datum": "2013-06-24",
+    "belegt_am": "2013-06-24",
+    "titel": "Gesetzentwurf der Bundesregierung zur Aufbauhilfe nach dem Hochwasser",
+    "achse": "region",
+    "reichweite": "Betroffene Orte und für den Wiederaufbau tätige Betriebe",
+    "pruefung": "Datum der Bundesratsdrucksache. Schäden im Mai und Juni sowie Wiederaufbau können gegenläufig wirken. Standort vor dem Hochwasser, Auftragsstruktur und tatsächlich betroffene Orte prüfen.",
+    "quelle": "https://dserver.bundestag.de/brd/2013/0524-13.pdf",
+    "fundstelle": "BR-Drs. 524/13, A und Art. 1 § 2",
+    "kanal": "flut",
+    "grenze_cent": null
+  },
+  {
+    "id": "zins_november",
+    "datum": "2013-11-07",
+    "belegt_am": "2013-11-07",
+    "titel": "EZB kündigt Senkung des Hauptrefinanzierungssatzes auf 0,25 % an",
+    "achse": "gemeinsam",
+    "reichweite": "Eurogebiet, unterschiedlich zinsabhängige Betriebe",
+    "pruefung": "Ab 13. November. Refinanzierungstermine, Festzins und Währungsräume vergleichen.",
+    "quelle": "https://www.ecb.europa.eu/press/pr/date/2013/html/pr131107.en.html",
+    "fundstelle": "EZB, Monetary policy decisions, Nr. 1",
+    "kanal": "zins",
+    "grenze_cent": null
+  },
+  {
+    "id": "einlage",
+    "datum": "2014-06-05",
+    "belegt_am": "2014-06-05",
+    "titel": "EZB kündigt negativen Einlagesatz von −0,10 % an",
+    "achse": "gemeinsam",
+    "reichweite": "Banken im Eurosystem und ihre Kunden",
+    "pruefung": "Ab 11. Juni. Bankbeziehungen und Abhängigkeit von kurzfristigem Kredit prüfen, gleichzeitige Senkung des Hauptrefinanzierungssatzes mitführen.",
+    "quelle": "https://www.ecb.europa.eu/press/pr/date/2014/html/pr140605.en.html",
+    "fundstelle": "EZB, Monetary policy decisions, Nr. 1 und 3",
+    "kanal": "zins",
+    "grenze_cent": null
+  },
+  {
+    "id": "ausfuhr",
+    "datum": "2014-07-31",
+    "belegt_am": "2014-07-31",
+    "titel": "Veröffentlichung der EU-Regeln für Ausfuhren bestimmter Ausrüstung für die russische Ölindustrie",
+    "achse": "branche",
+    "reichweite": "Maschinenbau und Zulieferer mit betroffenen Aufträgen",
+    "pruefung": "Produkte aus Anhang II, Lieferziele, Vertragsdaten und Genehmigungen abgleichen. Genehmigungspflicht und tatsächlichen Lieferausfall getrennt ermitteln.",
+    "quelle": "https://eur-lex.europa.eu/eli/reg/2014/833/oj/deu/pdf#page=3",
+    "fundstelle": "ABl. L 229, Verordnung 833/2014, Art. 3 und Anhang II",
+    "kanal": "handel",
+    "grenze_cent": null
+  },
+  {
+    "id": "einfuhr",
+    "datum": "2014-08-07",
+    "belegt_am": "2014-08-30",
+    "titel": "Russland untersagt die Einfuhr bestimmter EU-Produkte, darunter Obst und Gemüse",
+    "achse": "gekreuzt",
+    "reichweite": "Anbaugebiete, Lager, Fracht und Handel mit betroffenen Produkten",
+    "pruefung": "Exportanteile, Saison und Verderblichkeit vor dem Ereignis bestimmen. EU-Hilfen, Umlenkung der Lieferungen und gemeinsame Lieferketten berücksichtigen.",
+    "quelle": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32014R0932#page=1",
+    "fundstelle": "ABl. L 259, Verordnung 932/2014, Erwägungsgründe 1 bis 4",
+    "kanal": "handel",
+    "grenze_cent": null
+  },
+  {
+    "id": "zins_september",
+    "datum": "2014-09-04",
+    "belegt_am": "2014-09-04",
+    "titel": "EZB kündigt Senkung des Hauptrefinanzierungssatzes auf 0,05 % an",
+    "achse": "gemeinsam",
+    "reichweite": "Eurogebiet, Betriebe mit Anschlussfinanzierung",
+    "pruefung": "Ab 10. September. Vorherige Zinsänderungen und Ankündigungen weiterer Maßnahmen bei der Abgrenzung berücksichtigen.",
+    "quelle": "https://www.ecb.europa.eu/press/pr/date/2014/html/pr140904.en.html",
+    "fundstelle": "EZB, Monetary policy decisions, Nr. 1",
+    "kanal": "zins",
+    "grenze_cent": null
+  }
+]

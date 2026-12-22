@@ -4,6 +4,14 @@
 
 **Entwicklungsversuch 1 · ausschließlich erfundene Daten.** Die Software prüft, ob ein Verfahren unter bekannten Bedingungen die richtige Antwort liefert. Sämtliche Häufigkeiten, Löhne, Reaktionen und Abhängigkeiten sind konstruiert. Aus ihnen lässt sich keine Wirkung für Deutschland ableiten. Die historischen Eingaben, die Prüfung durch unabhängige Personen und die Zustimmung zur Datennutzung fehlen weiterhin.
 
+**[Blindprobe, Haushaltsvergleich und soziale Folgen](Versuche.md)** · Acht künstliche Welten, vollständige Budgetvergleiche mit EUROMOD, gemeinsame Geld- und Zeitverteilung und interaktive Offline-Auswertung.
+
+**[Zwei Vertiefungen](Vertiefung.md)** · Wann verändern Steuerabzüge den Kinderzuschlag? Wie abhängig ist die geschätzte Reformwirkung vom Vergleichsmarkt?
+
+**[Zwei Gegenproben mit Offline-Ansicht](Gegenproben.md)** · Die [23 gegenläufigen Änderungen im Haushaltsbudget](Budgetursachen.md) einzeln nachrechnen und die [Auswahl eines Vergleichsmarkts](Vergleichsgruppen.md) vor dem Zielzeitraum prüfen.
+
+**[Zahlungszeitpunkte und Krisen im Zeitverlauf](Dynamik.md)** · Wie viel Rücklage braucht ein Haushalt bei [verspäteten Leistungen](Leistungsverlauf.md)? Wann führen [gemeinsame Schocks in Regionen und Branchen](Schocktest.md) zu Fehlalarmen? Beide Versuche lassen sich offline erkunden.
+
 **Erweiterung** · [Fünf Schätzverfahren unter zehn Bedingungen vergleichen](Robustheit.md)
 
 **Gruppenwirkungen** · [Minijob, Teilzeit, Vollzeit, Mehrfachbeschäftigung und mögliche Betreuungskonflikte](Gruppen.md). Mit `--gruppen` den Grundlauf um den Gruppenvergleich ergänzen. `--voll` schließt ihn ebenfalls ein.

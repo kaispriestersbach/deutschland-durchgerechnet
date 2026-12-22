@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Wenn das Geld später kommt · Deutschland durchgerechnet</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#15323a;background:#faf9f4;font:16px/1.53 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header,main{width:min(1010px,92%);margin:auto}header{padding:42px 0 16px}h1,h2,h3{font:normal clamp(32px,5vw,54px)/1.12 Georgia,serif;letter-spacing:-.03em;margin:12px 0}
+h2{font-size:clamp(28px,4vw,36px)}h3{font-size:24px;margin-top:24px}p{max-width:82ch}
+strong,summary,a,small{color:#006963}small{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+nav,.reihe{display:flex;flex-wrap:wrap;gap:14px;margin:16px 0}section{border-top:2px solid;padding:26px 0 38px}
+nav a,select{padding:10px 12px;border:1px solid #9cadac;border-radius:6px;color:#143841;background:white;font:inherit;cursor:pointer;text-decoration:none}
+label,.wert{flex:1;min-width:min(100%,206px);font-size:14px;font-weight:600}select{font-weight:400;margin-top:4px;width:100%}
+.wert{background:#dfeee8;padding:14px;border-radius:6px;font-weight:400}.wert b{display:block;font:normal 30px Georgia,serif}
+.tafel{overflow:auto}table{width:100%;border-collapse:collapse;font-size:15px;white-space:nowrap}td,th{text-align:right;border-bottom:1px solid #c5d0cf;padding:8px}td:first-child,th:first-child{text-align:left}
+th{font-weight:600;background:#e6ebe7}summary{cursor:pointer;font-weight:650}details{margin:12px 0}
+.rot{color:#9e3b1a}.info{padding:14px 16px;background:#f8eddf;border-left:4px solid #ac4821}
+#kurve{display:grid;grid-template-columns:repeat(13,1fr);gap:4px;margin:22px 0 12px}
+button{color:#15323a;cursor:pointer;font:inherit;font-size:13px;border:0;background:transparent;padding:0;min-width:0}
+button span{display:block;position:relative;height:130px;border-bottom:1px solid #94aba7}
+button i{position:absolute;bottom:0;background:#b24921;left:12%;width:76%;border-radius:4px 4px 0 0}
+button[aria-pressed=true],button:hover,nav a:hover,tr:hover{background:#dcece8}button[aria-pressed=true]{outline:2px solid #006963}
+.balken{display:flex;height:14px;background:#c1d5d3;margin:3px 0 10px}.balken i{background:#00766b}.balken i:nth-child(2){background:#b24921}.balken i:nth-child(3){background:#c1d5d3}.balken i:nth-child(4){background:#536976}
+#monat{padding:12px 14px;background:white;border:1px solid #d5dad6}#monat p{margin:4px 0;max-width:none}
+@media(max-width:600px){header{padding-top:22px}small, button{font-size:11px}.wert{min-width:137px;padding:10px}.wert b{font-size:24px}td,th{font-size:13px;padding:6px}label{min-width:100%}}
+</style>
+<header><small>Deutschland durchgerechnet &nbsp; / &nbsp; Mindestlohn 2015</small>
+<h1>Wenn das Geld später kommt</h1>
+<p>Eine Nachzahlung kann den Saldo ausgleichen. Reichte das Geld auch in den Monaten davor? Und wie lässt sich eine Reformwirkung von einer Krise unterscheiden? Zwei getrennte Versuche mit künstlichen Daten.</p>
+<nav><a href="#geld">01 · Zahlungsverlauf</a><a href="#schocks">02 · Wirtschaftliche Schocks</a></nav></header>
+<main><section id="geld"><small>01 &nbsp; / &nbsp; Januar 2015 bis Januar 2016</small>
+<h2>Wie viel muss am Anfang verfügbar sein?</h2>
+<p>Das Modell vergleicht jeden Monat die Zahlungseingänge nach Rückzahlungen mit dem Bedarf einschließlich Warmmiete. Es gibt keinen Kredit. Die Rechnung zeigt die kleinste Rücklage, mit der der Haushalt alle 13 Monate überbrücken könnte.</p>
+<div class="reihe">
+<label>Beispielhaushalt<select id="typ"><option value="alleinerziehend">Ein Elternteil, ein Kind</option><option value="allein">Alleinlebend</option></select></label>
+<label>Bezug der drei Leistungen<select id="bezug"><option value="verzoegert">Zwei Monate Wartezeit</option><option value="sofort">Sofortige Zahlung</option><option value="spaet">Antrag zusätzlich verspätet</option><option value="kein">Kein Antrag</option></select></label>
+<label>Von Überschüssen zurücklegen<select id="sparen"><option>100 %</option><option>50 %</option><option>0 %</option></select></label></div>
+<div class="reihe" aria-live="polite" id="werte"></div>
+<h3>Was fehlt vor dem Griff zur Rücklage?</h3>
+<div id="kurve" aria-label="Monat auswählen"></div><div id="monat" aria-live="polite"></div>
+<p>Monat anklicken, um die Beträge zu sehen. Die Balken zeigen die Lücke vor Entnahme in der jeweiligen Reihe. Die Skala passt sich dem Beispiel an. Kindergeld ist im verfügbaren Einkommen enthalten. Die drei Leistungen sind ALG II einschließlich Sozialgeld, Wohngeld und Kinderzuschlag.</p>
+<details><summary>Alle Monate und Buchungen in Euro</summary><div class="tafel" id="konto"></div></details>
+<h3>Was ergibt sich über viele Erwerbsverläufe?</h3>
+<p>Separater Versuch mit 4.608 gepaarten Profilen von Alleinerziehenden je Variante. Bei voller Übertragung der Überschüsse vergleichen wir unterschiedliche Zahlungsabläufe.</p>
+<label>Erwerbsverlauf<select id="pfad"><option value="beides">Lohnanhebung mit Stundenkürzungen und Austritten</option><option value="anhebung">Nur Lohnanhebung</option><option value="ohne">Ohne zusätzliche Lohnuntergrenze</option></select></label>
+<div id="panel" class="tafel"></div>
+<p class="info">Gleichzeitige Neuanträge im Januar können den Zahlungsengpass überzeichnen. Im gestaffelten Bestand laufen zu Beginn schon Bewilligungen mit unterschiedlichen Restlaufzeiten. Die Wartezeiten sind frei gewählte Annahmen.</p></section>
+<section id="schocks"><small>02 &nbsp; / &nbsp; Acht Regionen und acht Branchen</small>
+<h2>Kann eine Krise wie eine Reform wirken?</h2>
+<p>Der Versuch prüft fünf Verfahren an denselben künstlichen Verläufen. Drei frühere Fenster bestimmen die Wahl des Vergleichsmarkts. Das vierte Fenster kann ihn ausschließen. Erst danach wird der Zielzeitraum ausgewertet.</p>
+<label>Abhängigkeiten der Störungen<select id="umfeld"><option value="gesamt">Branchen, Regionen, zeitliche und gemeinsame Störung</option><option value="serie">Branchen, Regionen und zeitliche Abhängigkeit</option><option value="kreuz">Branchen und Regionen</option><option value="branche">Nur Branchen</option></select></label>
+<h3>Wie oft weicht der Vergleich scheinbar von null ab?</h3>
+<p id="zulassung"></p><div id="roh" class="tafel"></div>
+<h3>Wie oft erkennt das Verfahren die richtige Wirkung?</h3>
+<p>Jetzt zählen alle 5.000 Läufe, auch die abgelehnten. Zusätzlich berücksichtigen wir mögliche Übertragungen von 0 bis 30 € auf die Vergleichsgruppe und einen begrenzten Trendunterschied.</p>
+<div class="reihe"><label>Szenario<select id="welt"><option value="plus">+40 € Reformwirkung</option><option value="null">Keine Wirkung, kein Trend</option><option value="minus">−40 € Reformwirkung</option><option value="uebertragung">+40 € mit 30 € Übertragung</option><option value="rand">Keine Wirkung, +20 € Trend</option><option value="krise">Keine Wirkung, +35 € Trend</option><option value="regionalbruch">Bruch in vier Regionen</option><option value="branchenbruch">Bruch in vier Branchen</option><option value="zwilling">−40 € und +80 € Trend</option></select></label>
+<label>Zugelassene Trendabweichung<select id="grenze"><option value="eng">±20 €</option><option value="weit">±80 €</option></select></label></div>
+<div id="muster" aria-live="polite"></div>
+<p id="hinweis" class="info"></p>
+<p>„Offen“ bedeutet, dass das Intervall null enthält. Das Veto steht für eine gescheiterte Vorprüfung. Die Zeitkorrektur kennt die zeitliche Abhängigkeit. Die Hülle berücksichtigt zwei Annahmen zur zeitlichen Abhängigkeit und eine gemeinsame Streuung bis 12 €. Die Referenz kennt die eingebauten Zufallsparameter.</p>
+<p>Für eine historische Aussage fehlen geeignete Daten, ein belegter Vergleichsmarkt und die unabhängige Prüfung der Annahmen.</p>
+</section></main>
+<script>
+"use strict";
+const d=/*DATEN*/null;
+const el=id=>document.getElementById(id), w=id=>el(id).value;
+const num=(n,x=0)=>n.toLocaleString("de-DE",{minimumFractionDigits:x,maximumFractionDigits:x});
+const eur=n=>num(n/100,2)+" €";
+const tabelle=(kopf,zeilen)=>"<table><thead><tr>"+kopf.map(x=>"<th>"+x+"</th>").join("")+"</tr></thead><tbody>"+zeilen.map(z=>"<tr>"+z.map(x=>"<td>"+x+"</td>").join("")+"</tr>").join("")+"</tbody></table>";
+let monat=0;
+function konto(){
+ const a=d.haushalte[w("typ")][w("bezug")], v=a.monate, s=parseInt(w("sparen")), max=Math.max(1,...v.map(z=>z.luecke_cent));
+ const k=v[monat], p=k.laufend_cent+k.nachzahlung_cent-k.rueckzahlung_cent;
+ el("werte").innerHTML=[["Nötige Anfangsreserve",eur(a.reserve[s])],["Monate mit Lücke",v.filter(z=>z.luecke_cent>0).length+" von 13"],["Größte Monatslücke",eur(Math.max(...v.map(z=>z.luecke_cent)))]].map(([n,b])=>'<div class="wert">'+n+"<b>"+b+"</b></div>").join("");
+ el("kurve").innerHTML=v.map((z,i)=>'<button aria-pressed="'+(monat===i)+'" aria-label="'+z.monat+' · Lücke '+eur(z.luecke_cent)+'"><span><i style="height:'+100*z.luecke_cent/max+'%"></i></span>'+["Jan","Feb","Mär","Apr","Mai","Jun","Jul","Aug","Sep","Okt","Nov","Dez","Jan"][i]+"</button>").join("");
+ el("kurve").querySelectorAll("button").forEach((b,i)=>b.onclick=()=>{monat=i; konto();el("kurve").children[i].focus({preventScroll:true});});
+ el("monat").innerHTML='<strong>'+k.monat+' · '+eur(k.luecke_cent)+' fehlen vor Entnahme</strong><p>'+eur(k.netto_cent)+' netto + '+eur(k.kindergeld_cent)+' Kindergeld + ('+eur(p)+') aus Leistungen = '+eur(k.verfuegbar_cent)+' verfügbar. Der Bedarf beträgt '+eur(k.bedarf_cent)+'.</p><p>Modellanspruch '+eur(k.anspruch_cent)+' · laufend '+eur(k.laufend_cent)+' · nachgezahlt '+eur(k.nachzahlung_cent)+' · zurückgezahlt '+eur(k.rueckzahlung_cent)+'</p>';
+ el("konto").innerHTML=tabelle(["Monat","Anspruch","Laufend","Nachzahlung","Rückzahlung","Offen","Schuld","Lücke"],v.map(z=>[z.monat,...["anspruch","laufend","nachzahlung","rueckzahlung","offen","schuld","luecke"].map(n=>num(z[n+"_cent"]/100,2))]));
+}
+function panel(){
+ const namen={sofort:"Sofort",verzoegert:"Neuanträge mit Wartezeit",bestand:"Gestaffelter Bestand",spaet:"Später Antrag",quoten:"Feste Bezugsquoten",kein:"Kein Bezug"};
+ el("panel").innerHTML=tabelle(["Zahlungsablauf","Ø Anfangsreserve","500 € reichen nicht","Ø Monate mit Lücke"],Object.entries(namen).map(([k,t])=>{const a=d.panel.mittel[k][w("pfad")];return [t,eur(a.reserve_cent),num(100*a.reserve_500_fehlt,2)+" %",num(a.monate_unter_bedarf,2)];}));
+}
+function schocks(){
+ const a=d.umgebungen[w("umfeld")],t=a.zugelassen,g=w("grenze"),z=w("welt");
+ const label={branche:"Nur Branchen",kreuz:"Branchen und Regionen",zeit:"Mit Zeitkorrektur",huelle:"Vorsichtige Hülle",referenz:"Referenz mit bekannten Parametern"};
+ const rows=Object.entries(a.methoden);
+ el("zulassung").textContent="Bei einem wahren Kontrast von null zählen wir die Fehlalarme unter den "+num(t)+" zugelassenen von "+num(d.n)+" Läufen. Diese Prüfung betrifft nur den Gruppenvergleich.";
+ el("roh").innerHTML=tabelle(["Verfahren","Fehlalarme","Anteil"],rows.map(([m,r])=>[label[m],num(r.roh),num(100*r.roh/t,2)+" %"]));
+ el("muster").innerHTML=rows.map(([m,r])=>{const x=r.wirkung[g][z];return "<b>"+label[m]+"</b><br><strong>"+num(x[0])+" richtig</strong> · <span class='rot'>"+num(x[1])+" falsch</span> · "+num(x[2])+" offen · "+num(x[3])+" Veto<div class='balken' aria-hidden='true'>"+x.map(n=>"<i style='width:"+100*n/d.n+"%'></i>").join("")+"</div>";}).join("");
+ el("hinweis").textContent=g==="weit"?"Die weite Grenze lässt in diesem Versuch jede Wirkungsrichtung offen.":z==="plus"||z==="zwilling"?"Eine Wirkung von +40 € erzeugt dieselben Beobachtungen wie −40 € mit +80 € zusätzlichem Trend. Jede richtige Entscheidung im ersten Szenario ist im zweiten falsch.":["krise","regionalbruch","branchenbruch"].includes(z)?"Der zusätzliche Trend beträgt im Mittel +35 € und überschreitet die zugelassenen ±20 €. Jede Richtungsentscheidung ist hier ein Fehlalarm.":"Eine offene Richtung belegt keine Nullwirkung. Bei einer wahren Wirkung von null ist jede Richtungsentscheidung falsch.";
+}
+for(const [f,ids] of [[konto,["typ","bezug","sparen"]],[panel,["pfad"]],[schocks,["umfeld","welt","grenze"]]]){for(const id of ids) el(id).onchange=f;f();}
+</script>
+</html>

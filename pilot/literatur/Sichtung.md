@@ -1,0 +1,9 @@
+# Eigene Sichtung von Titeln und Kurzfassungen
+
+Nur die im eigenen Paket bezeichnete Rolle bearbeiten. Frühere Einsicht, Beteiligung und Interessenkonflikte vor dem Start mit der Koordination dokumentieren. Getrennte Ablage, keine gemeinsame Tabelle. Die fünf CSV-Dateien als UTF-8 und alle Spalten als Text importieren. Kennungen, Titel, Adressen und DOI unverändert lassen. Bei einer verkürzten Angabe die Originalquelle aufsuchen. Im vierten Bogen ist die Adresse die der zitierenden Arbeit, die letzte Zahl der Kennung die Position im Literaturverzeichnis des Registers.
+
+Die Fragen betreffen die Änderung des Monatsbruttos aller ursprünglich Betroffenen zwölf Monate nach einer Mindestlohnanhebung und die ungedeckten Betreuungsminuten je Kind sechs Monate nach der Angebotsänderung. Arbeitsstunden, Abgänge, Zufriedenheit, Belastung, Zeitfenster und andere soziale Folgen getrennt erfassen. Fachlich einschlägige Arbeiten aus anderen Ländern separat prüfen. Publikationszeit 01.01.2000 bis 20.12.2026, Deutsch oder Englisch. Verfügbarkeit am 22.02.2025 im Volltext gesondert klären. Keine Auswahl nach Vorzeichen, Signifikanz oder freiem Volltextzugang.
+
+Für jede Zeile unter votum genau weiter, ausschluss oder unklar eintragen. Unter grund die eigene Begründung und unter beleg die konkrete Fundstelle angeben. Bei Unsicherheit unklar verwenden. Unter rolle A oder B und unter zeitpunkt das Datum mit Uhrzeit und Zeitzone nach ISO 8601 eintragen. Alle 1.359 Referenzen einzeln prüfen. Wiederfunde, verschiedene Fassungen, mögliche gemeinsame Stichproben und fehlende Texte kenntlich machen. Die Zuordnung zu Studienfamilien folgt erst im Volltextverfahren.
+
+Abgabe vor jedem Austausch datiert und unverändert sichern. Die Koordination übergibt Streitfälle getrennt zur Schlichtung. Keine Veröffentlichung der Unterlagen oder der persönlichen Prüfvermerke.

@@ -1,0 +1,111 @@
+{
+  "fassung": 1,
+  "freigabe": false,
+  "empirisch": null,
+  "karten": [
+    {
+      "id": "Q25",
+      "studie": "Gülal und Ayaita (2018, Zeitschriftenfassung 2020)",
+      "link": "https://link.springer.com/article/10.1007/s10902-019-00189-5",
+      "fundstelle": "Verlagsabstract und Anmerkung 12. Vorfassung SOEPpapers 969, Tabellen 2 und 5 laut Q25.",
+      "datenfamilie": "SOEP",
+      "kontext": "Deutschland, Lohn vor Einführung, Hauptvergleich 2014/15, Nachbeobachtung 2016.",
+      "design": "Differenz der Veränderungen bei niedrig und knapp darüber entlohnten Beschäftigten.",
+      "messung": ["S1", "A3", "A4"],
+      "befund": "Die Autoren berichten für Lebens-, Einkommens- und Arbeitszufriedenheit jeweils eine günstigere Entwicklung in der betroffenen Gruppe.",
+      "grenze": "Abweichende frühere Trends und Auswahl durch Weiterbeschäftigung prüfen. Unterschiedliche Skalen. Kein Effekt je Euro Budget.",
+      "parameter": null
+    },
+    {
+      "id": "Q26",
+      "studie": "Bossler und Broszeit (2016)",
+      "link": "https://doku.iab.de/discussionpapers/2016/dp1516.pdf",
+      "fundstelle": "IAB Discussion Paper 15/2016, Abschnitte 2 und 3, Tabelle 2. Abgleich mit der Endfassung offen.",
+      "datenfamilie": "LPP",
+      "kontext": "Deutschland, größere Betriebe, durchgehend Beschäftigte, 2013 und 2015.",
+      "design": "Differenz der Veränderungen nach Zuordnung zum Mindestlohn.",
+      "messung": ["A3", "A4"],
+      "befund": "Die Lohnzufriedenheit steigt im Gruppenvergleich stärker als die Arbeitszufriedenheit.",
+      "grenze": "Wenige Betroffene, eine Vorwelle, keine kleinen Betriebe. Keine Aussage über Ausgeschiedene oder die allgemeine Lebenszufriedenheit.",
+      "parameter": null
+    },
+    {
+      "id": "EL-090",
+      "studie": "Pusch und Rehm (2017)",
+      "link": "https://www.wirtschaftsdienst.eu/inhalt/jahr/2017/heft/6/beitrag/positive-effekte-des-mindestlohns-auf-arbeitsplatzqualitaet-und-arbeitszufriedenheit.html",
+      "fundstelle": "Wirtschaftsdienst 97, S. 409–414, Stichprobenauswahl und Ergebnisvergleich.",
+      "datenfamilie": "PASS",
+      "kontext": "Deutschland, 2014 und 2015 im gleichen Arbeitsverhältnis.",
+      "design": "Gruppenvergleich der Veränderungen anhand tatsächlicher Arbeitsstunden zur Lohnzuordnung.",
+      "messung": ["A4", "Z1"],
+      "befund": "Bei den im Arbeitsverhältnis Verbliebenen verbessert sich die Arbeitszufriedenheit relativ zur Vergleichsgruppe.",
+      "grenze": "Vertragswechsel und Abgänge fehlen. Tatsächliche Stunden und Zeitverwendung per Tagebuch getrennt halten.",
+      "parameter": null
+    },
+    {
+      "id": "HL",
+      "studie": "Hafner und Lochner (2022)",
+      "link": "https://link.springer.com/article/10.1007/s00181-021-02114-3",
+      "fundstelle": "Empirical Economics 62, S. 2989–3014, Datenabschnitt und Zusammenfassung.",
+      "datenfamilie": "PASS",
+      "kontext": "Deutschland, PASS-ADIAB 2011–2016, wahrscheinlich betroffene Beschäftigte.",
+      "design": "Differenz der Veränderungen mit statistisch angeglichenen Vergleichsgruppen.",
+      "messung": ["E3", "L3", "A3"],
+      "befund": "Die Studie berichtet bessere selbst eingeschätzte Gesundheit. Weniger Zeitdruck und höhere Lohnzufriedenheit werden als mögliche Mechanismen diskutiert.",
+      "grenze": "Unbeobachtete Unterschiede bleiben möglich. Vermittlung offen. Selbstbericht zur Gesundheit erlaubt keine Aussage über depressive Symptome.",
+      "parameter": null
+    },
+    {
+      "id": "Q37",
+      "studie": "Nagler und Winkler (2026)",
+      "link": "https://www.iza.org/publications/dp/18398/minimum-wages-and-work-pressure",
+      "fundstelle": "IZA DP 18398, Zusammenfassung und Q37 zu Tabelle 2. Erst nach dem Projektstichtag 22.02.2025 erschienen.",
+      "datenfamilie": "BIBB-BAuA",
+      "kontext": "Deutschland, 2006, 2012 und 2018, Hauptauswahl ab 20 Wochenstunden.",
+      "design": "Veränderung nach beruflicher Betroffenheit, wiederholte Querschnitte.",
+      "messung": ["L3"],
+      "befund": "Die Autoren berichten einen stärkeren Anstieg des Druckindex in stärker betroffenen Berufen.",
+      "grenze": "Andere Zusammensetzung und Zeitspanne als bei HL. Berufswechsel und zeitgleiche Schocks möglich. Kein Wert für den Januar 2016.",
+      "parameter": null
+    },
+    {
+      "id": "EL-042",
+      "studie": "Dallmeyer und Breuer (2024)",
+      "link": "https://link.springer.com/article/10.1007/s10754-024-09375-2",
+      "fundstelle": "International Journal of Health Economics and Management, Zusammenfassung.",
+      "datenfamilie": "SOEP",
+      "kontext": "Deutschland, 2013–2017, Häufigkeit körperlicher Aktivität.",
+      "design": "Differenz der Veränderungen nach Matching und Regressionsanpassung.",
+      "messung": ["Z5", "G3"],
+      "befund": "Unmittelbar nach Einführung sinkt im Vergleich die berichtete Aktivitätshäufigkeit trotz kürzerer Arbeitszeit.",
+      "grenze": "Nur benachbarte Messung. Aktivität kann allein stattfinden und liefert weder freie Minuten noch eine allgemeine Teilhabeskala.",
+      "parameter": null
+    },
+    {
+      "id": "EL-030",
+      "studie": "Backhaus und Müller (2019)",
+      "link": "https://www.diw.de/documents/publikationen/73/diw_01.c.623948.de/dp1805.pdf",
+      "fundstelle": "DIW Discussion Paper 1805, Abstract und Datenabschnitt. Spätere Fassungen separat abgleichen.",
+      "datenfamilie": "SOEP",
+      "kontext": "Deutschland, SOEP 33.1 und EVA-MIN, Haushalte um die Einführung 2015.",
+      "design": "Deskriptiver Vergleich und Simulation möglicher Einkommensänderungen.",
+      "messung": ["S2", "S6", "R1"],
+      "befund": "Betroffene Haushalte finden sich auch in der Mitte der Verteilung. Ein niedriger Stundenlohn allein bestimmt die Position des Haushalts nur unvollständig.",
+      "grenze": "Haushaltsauswahl, Gewichte und Jahresbezug prüfen. Verfügbares Einkommen vor Fixkosten ist keine direkte Messung von S2.",
+      "parameter": null
+    },
+    {
+      "id": "PTS",
+      "studie": "Pusch, Tobsch, Schmidt und Santoro (2021)",
+      "link": "https://www.wsi.de/de/wsi-mitteilungen-effekte-des-gesetzlichen-mindestlohns-auf-die-haushaltsnettoeinkommen-31497.htm",
+      "fundstelle": "WSI-Mitteilungen 74, S. 116–126, Verlagszusammenfassung. DOI 10.5771/0342-300X-2021-2-116.",
+      "datenfamilie": "PASS",
+      "kontext": "Deutschland, Beschäftigte, Übergänge 2014/15 und 2015/16 sowie Verteilung bis 2018.",
+      "design": "Deskriptive Übergänge, Quantilsregressionen und Panelmodelle.",
+      "messung": ["S2", "R7"],
+      "befund": "Die Studie berichtet weniger ergänzenden Transferbezug unter Beschäftigten nach der Einführung.",
+      "grenze": "Bedarfsgeprüfte Leistungen umfassen mehrere Programme. Keine isolierte Wohngeldquote, kein Nachweis der individuellen Inanspruchnahme bei bekanntem Anspruch.",
+      "parameter": null
+    }
+  ]
+}

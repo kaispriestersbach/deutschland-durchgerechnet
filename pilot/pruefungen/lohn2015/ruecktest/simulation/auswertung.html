@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mindestlohn 2015 · Deutschland durchgerechnet</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142e38;background:#f9f8f3;font:16px/1.53 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main,header{width:min(1060px,93%);margin:auto}header{padding:42px 0 25px}h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.13;letter-spacing:-.03em}h1{font-size:clamp(34px,6vw,65px);margin:14px 0}h2{font-size:clamp(27px,4vw,40px);margin:4px 0 16px}
+strong,summary,a,small{color:#006863}small{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+p{max-width:83ch}section{border-top:2px solid #142e38;padding:32px 0 42px}nav,.fields,.metrics{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0}
+nav a,button,select{background:white;border:1px solid #9cadac;border-radius:6px;color:#143841;text-decoration:none;padding:9px 12px;font:inherit;cursor:pointer}
+nav a:hover,button:hover{background:#e2f0e9}label{flex:1;min-width:min(100%,165px);font-size:14px;font-weight:600}
+select{max-width:100%;width:100%;margin-top:5px;font-weight:400}input{width:100%;accent-color:#006863;cursor:pointer}
+.metric{background:#e2f0e9;padding:16px;flex:1;min-width:180px;border-radius:6px}.metric b{display:block;font:normal 30px Georgia,serif}
+table{width:100%;font-size:15px;border-collapse:collapse;white-space:nowrap}th,td{text-align:right;border-bottom:1px solid #c5d0cf;padding:9px}th:first-child,td:first-child{text-align:left}
+th{font-weight:600}thead th{background:#e7eae8}.table{overflow:auto;margin:15px 0}summary{cursor:pointer;font-weight:650}details{margin:10px 0;padding:12px 0;border-bottom:1px solid #c5d0cf}
+.note{border-left:4px solid #a34a24;background:#f7ecde;padding:12px 16px}.neg{color:#95381b}.pos{color:#006863}svg{width:100%;display:block}
+@media(max-width:600px){th,td{font-size:13px;padding:7px}.metric{padding:11px;min-width:138px}.metric b{font-size:24px}header{padding-top:22px}}
+</style>
+<header><small>Deutschland durchgerechnet &nbsp; / &nbsp; Mindestlohn 2015</small>
+<h1>Was bleibt vom höheren Lohn?</h1>
+<p>Eine Modellrechnung mit künstlichen Erwerbsverläufen. Alle Beträge gelten für die gewählten Fälle. Sie erlauben keine Hochrechnung auf Deutschland.</p>
+<nav><a href="#vergleich">A · Blindprobe</a><a href="#geld">B · Haushaltsbudget</a><a href="#zeit">C · Geld und Zeit</a><a href="#quellen">Studien</a></nav></header>
+<main>
+<section id="vergleich"><small>A / Acht künstliche Welten</small><h2>Gleiche Daten, gegensätzliche Wirkung</h2>
+<p>In 2.000 Paaren sind die beobachteten Verdienste identisch. Im ersten Fall bringt die Reform 40 € im Monat. Im zweiten wären die Löhne ohne Reform stärker gestiegen, sodass sie durch die Reform um 40 € niedriger ausfallen. Die Beobachtungen allein lassen die Richtung offen.</p>
+<div id="probe" class="table"></div>
+<p>Je 2.000 Wiederholungen. Der Kontrast misst die Veränderung des Verdienstabstands zwischen zwei Gruppen. Die letzten Spalten zeigen den mittleren absoluten Prognosefehler beim Monatsbrutto der Betroffenen. R1 hebt nur den Stundenlohn auf die Untergrenze an. Kleinere Fehler sind besser. Ein Strich steht für fehlende Auswertbarkeit.</p>
+<p class="note" id="krise"></p>
+</section>
+<section id="geld"><small>B / Interne Grenzprüfung</small><h2>Wenn das Brutto um 10 € steigt</h2>
+<p>Verändere das Monatsbrutto im ersten Job. Die Kurve zeigt das erwartete Haushaltsbudget nach Warmmiete. Der Nebenjob und ein möglicher zweiter Verdienst im Haushalt bleiben konstant.</p>
+<div class="fields">
+<label>Haushalt<select id="typ"></select></label>
+<label>Monat<select id="monat"><option value="2015-01">Januar 2015</option><option value="2016-01" selected>Januar 2016</option><option value="2016-07">Juli 2016</option></select></label>
+<label>Miete<select id="miete"><option value="guenstig">200 € günstiger</option><option value="basis">Ausgangsmiete</option></select></label>
+<label>Nebenjob<select id="neben"><option value="0">Keiner</option><option value="20000">200 €</option></select></label>
+<label>Bezug der Transfers<select id="bezug"><option value="voll">Vollständig</option><option value="kein">Keiner</option><option value="konstant">Feste Quoten</option><option value="betrag">Betragsabhängig</option><option value="hoch">Höhere Quoten</option></select></label>
+</div>
+<div class="metrics" id="bilanz" aria-live="polite"></div>
+<svg viewBox="0 0 960 192" id="linie" role="img" aria-label="Erwartetes Monatsbudget in Euro über dem Brutto des ersten Jobs von null bis 3.000 Euro"></svg>
+<label for="lohn">Erster Job vor Erhöhung</label> <output id="brutto" for="lohn"></output><input type="range" min="0" max="299" value="201" id="lohn">
+<button id="minimum">Kleinste Budgetänderung finden</button>
+<p id="sprung"></p><div id="konto" class="table"></div>
+<p>Die drei Transfers sind ALG II einschließlich Sozialgeld, Wohngeld und Kinderzuschlag. Kindergeld bleibt im Szenario ohne Transferbezug erhalten. Die Quoten sind Modellannahmen. Jeder Punkt unterstellt gleichbleibende Monatslöhne bei Neuantrag.</p>
+<h3>Wie gut stimmen die Budgets mit EUROMOD überein?</h3>
+<div id="extern" class="table"></div><p class="note" id="warnung"></p>
+</section>
+<section id="zeit"><small>C / Januar 2016</small><h2>Wer gewinnt Zeit und verliert Geld?</h2>
+<p>Hier vergleichen wir denselben Haushalt mit und ohne zusätzliche Lohnuntergrenze. Die Zeit bezieht sich auf die erste erwachsene Person. Die Annahmen gelten unabhängig von der Grenzprüfung oben.</p>
+<div class="fields"><label>Haushalt<select id="gruppe"></select></label>
+<label>Reformpfad<select id="pfad"><option value="beides">Kürzungen und Austritte</option><option value="anhebung">Nur Lohnanhebung</option></select></label>
+<label>Kosten und Bezug<select id="variante"><option value="basis">Nur Warmmiete</option><option value="stunden">Wege und Betreuung je Stunde</option><option value="pauschale">Wege und Betreuung pauschal</option><option value="kein_bezug">Ohne die drei Transfers</option><option value="guenstig">200 € weniger Miete</option></select></label></div>
+<div id="mittel" class="metrics" aria-live="polite"></div>
+<div class="table" id="matrix"></div><p id="zaehler"></p>
+<p>Bei beiden Betriebsreaktionen sinkt das Stundenangebot bei bindender Untergrenze um 10 %. Bei einer Lohnlücke im bisherigen Hauptjob steigt das monatliche Austrittsrisiko um 0,7 Prozentpunkte. Für die Kostenvarianten gelten 4 € je Wegpaar und bei einem Kind 3 € je Betreuungsstunde oder 240 € monatlich.</p>
+<p class="note">Restzeit ist die rechnerisch verbleibende Zeit nach Arbeit, Wegen, Sorgearbeit, Schlaf und sonstigen Tätigkeiten. Ein Jobverlust kann sie erhöhen. Ob sie als Freizeit erlebt wird, bleibt offen.</p>
+</section>
+<section id="quellen"><small>C / Forschungsstand</small><h2>Was die Studien tatsächlich messen</h2>
+<p>Explorative Sichtung. Studien mit derselben Datenbasis können dieselben Personen enthalten. Keine der acht Arbeiten liefert hier einen Modellparameter.</p><div id="literatur"></div></section>
+</main>
+<script>
+const {a,b,c,s,e}=/*DATEN*/null;
+const el=id=>document.getElementById(id), val=id=>el(id).value;
+const zahl=(x,p=0)=>x.toLocaleString("de-DE",{minimumFractionDigits:p,maximumFractionDigits:p});
+const euro=x=>zahl(Math.abs(x)<0.00001?0:x/100,2)+" €";
+const tabelle=(id,kopf,zeilen)=>{
+ const reihe=(r,h)=>"<tr>"+r.map((v,i)=>h||!i?"<th>"+v+"</th>":"<td>"+v+"</td>").join("")+"</tr>";
+ el(id).innerHTML="<table><thead>"+reihe(kopf,true)+"</thead><tbody>"+zeilen.map(r=>reihe(r,false)).join("")+"</tbody></table>";
+};
+const kennzahlen=(id,liste)=>el(id).innerHTML=liste.map(([k,v])=>'<div class="metric">'+k+'<b>'+v+'</b></div>').join("");
+const welten={untergrenze:"Nur Lohnanhebung",zwilling:"Gleiche Beobachtungen",krise:"Krise ohne Reformwirkung",boom:"Branchenboom",austritte:"Austritte",luecken:"Fehler und Lücken",vorziehen:"Vorziehen",ausstrahlung:"Lohnplus in Vergleichsgruppe"};
+tabelle("probe",["Szenario","Eingebaute Wirkung","Kontrast","Fehler Modell","Fehler R1"],Object.entries(welten).map(([k,name])=>{
+ const v=a.versuche[k],d=v.verdienst;
+ return [name,euro(v.wirkung_cent.mittel),v.haupt?euro(v.haupt.c_cent.mittel):"–",d?euro(d.mae_m_cent.mittel):"–",d?euro(d.mae_r1_cent.mittel):"–"];
+}));
+el("krise").textContent="Im Krisenfall schließt das Intervall für den Gruppenvergleich in "+zahl(a.versuche.krise.haupt.null_ausserhalb.mittel*100,1)+" % der Durchläufe die Null aus. Wer den Unterschied allein der Reform zuschreibt, liegt hier falsch. Mit den weit gefassten Annahmen zu anderen Einflüssen bleibt die Richtung in allen 14.000 berechenbaren Fällen offen. Eine unabhängige Verblindung steht aus.";
+const typen={allein:"Alleinlebend",ein_elternteil:"Alleinerziehend",paar_teil:"Paar · zweiter Lohn 1.000 €",paar_voll:"Paar · zweiter Lohn 2.600 €"};
+for(const id of ["typ","gruppe"]){
+ for(const [k,v] of Object.entries(typen)) el(id).add(new Option(v,k));
+ el(id).value="ein_elternteil";
+}
+const reihe=()=>s.reihen.find(r=>r.typ===val("typ")&&r.monat===val("monat")&&r.miete===val("miete")&&r.neben_cent===+val("neben"));
+function geld(){
+ const r=reihe(),i=+val("lohn"),y=r.budget_millicent[val("bezug")].map(x=>x/1000),d=y[i+1]-y[i];
+ const x=j=>3.1*j+15,lo=Math.min(...y),hi=Math.max(...y),h=w=>165-128*(w-lo)/(hi-lo);
+ el("brutto").textContent=euro(i*1000);el("lohn").setAttribute("aria-valuetext",euro(i*1000));
+ kennzahlen("bilanz",[["Budget vorher",euro(y[i])],["Budget danach",euro(y[i+1])],["Änderung",euro(d)],["Warmmiete",euro(r.warm_cent)]]);
+ el("linie").innerHTML='<polyline stroke="#006863" stroke-width="3" fill="none" points="'+y.map((w,j)=>x(j)+","+h(w)).join(" ")+'"/><path d="M'+x(i)+' 24 V169" stroke="#a34a24" stroke-dasharray="5 4"/><circle cx="'+x(i)+'" cy="'+h(y[i])+'" r="6" fill="#a34a24"/><text x="15" y="188">0 €</text><text x="945" y="188" text-anchor="end">3.000 €</text><text x="15" y="19">Budget von '+euro(lo)+' bis '+euro(hi)+'</text>';
+ el("sprung").textContent="Bei "+r.bilanz[val("bezug")].rueckgang+" von 300 Schritten sinkt das Budget. Diese Anzahl beschreibt nur das gewählte Raster.";
+ const z=j=>Object.fromEntries(s.spalten.map((f,k)=>[f,r.werte_cent[j][k]]));
+ const liste=[["Brutto im Haushalt",t=>t.brutto],["Beiträge und Steuern",t=>-t.beitraege-t.steuer-t.soli],["Kindergeld",t=>t.kindergeld],["ALG II · Anspruch",t=>t.alg2],["Wohngeld · Anspruch",t=>t.wohngeld],["Kinderzuschlag · Anspruch",t=>t.kinderzuschlag],["Drei Transfers · erwartete Zahlung",(t,j)=>y[j]+r.warm_cent-t.netto-t.kindergeld]];
+ tabelle("konto",["Pro Monat","Vorher","Nachher","Änderung"],liste.map(([k,f])=>{
+ const u=f(z(i),i),v=f(z(i+1),i+1);return [k,euro(u),euro(v),euro(v-u)];}));
+}
+el("minimum").onclick=()=>{el("lohn").value=reihe().bilanz[val("bezug")].minimum/1000;geld()};
+tabelle("extern",["Separate Vergleichsreihen","Fälle","Mittlerer absoluter Abstand","Über 10 € Abstand"],[["Ursprüngliche Fälle",b.serie.budget],["Anerkannte Mieten angeglichen¹",b.serie.wohnvariante],["Zusatzraster mit gleichen Wohnkosten",b.raster.budget]].map(([k,v])=>[k,zahl(v.n),euro(v.mae_cent),zahl(v.ueber_10_euro)]));
+el("warnung").textContent="¹ Diagnose an denselben Haushalten. Im gesonderten Zusatzraster zeigen "+b.gegenlaeufig+" von "+zahl(b.schritte.n)+" Bruttoschritten entgegengesetzte Budgetrichtungen. Die Modelle verwenden teils unterschiedliche Regeln. Keines ist ein geprüfter Bescheid.";
+function zeit(){
+ const r=c.haushalte[val("gruppe")][val("pfad")],v=r.varianten[val("variante")],z=v.budget_nach_restzeit;
+ kennzahlen("mittel",[["Budget im Mittel",euro(v.budget_cent.delta)],["Budget im Median",euro(v.budget_cent.dezile_delta[4])],["Restzeit im Mittel",zahl(r.ziel.rest_min.delta)+" min"],["Monate ohne Job · Änderung über 13 Monate",zahl(r.verlauf.monate_ohne_job.delta,2)]]);
+ const keys=["weniger","gleich","mehr"];
+ tabelle("matrix",["Budget","Weniger Restzeit","Gleich viel","Mehr Restzeit","Gesamt"],keys.map((k,i)=>[["Weniger","Gleich viel","Mehr"][i],...keys.map(j=>zahl(z[k][j])),zahl(v.budget_cent.anzahl[k])]));
+ el("zaehler").textContent=zahl(z.weniger.mehr)+" von "+zahl(c.n)+" Profil-Lauf-Paaren haben weniger Budget und mehr Restzeit. Die "+zahl(c.profile)+" künstlichen Profile werden jeweils "+c.laeufe+" Mal simuliert.";
+}
+for(const k of e.karten){
+ const block=document.createElement("details"),titel=document.createElement("summary");
+ titel.textContent=k.studie+" · "+k.datenfamilie;block.append(titel);
+ for(const t of [k.kontext,k.design,k.befund,k.grenze,k.fundstelle]){const p=document.createElement("p");p.textContent=t;block.append(p)}
+ const link=document.createElement("a");link.textContent="Studie öffnen";link.href=k.link;block.append(link);el("literatur").append(block);
+}
+el("geld").oninput=geld;el("zeit").oninput=zeit;geld();zeit();
+</script>
+</html>

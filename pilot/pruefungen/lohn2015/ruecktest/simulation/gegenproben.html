@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Zwei Gegenproben · Deutschland durchgerechnet</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f9f8f3;color:#142e38;font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main,header{width:min(980px,92%);margin:auto}header{padding:42px 0 22px}
+small,strong,a,summary{color:#006863}small{font-weight:bold;letter-spacing:.1em;text-transform:uppercase}
+h1,h2{font:normal clamp(30px,5vw,52px)/1.1 Georgia,serif;letter-spacing:-.03em;margin:14px 0}h2{font-size:clamp(26px,4vw,36px)}
+p{max-width:79ch}section{border-top:2px solid;padding:28px 0 40px}nav,.flex{display:flex;flex-wrap:wrap;gap:14px;margin:18px 0}
+nav a,select{color:#143841;background:white;border:1px solid #9cadac;border-radius:6px;padding:10px;font:inherit;cursor:pointer;text-decoration:none}
+label{display:block;flex:1;min-width:min(100%,240px);font-size:14px;font-weight:650}select{width:100%;margin-top:5px;font-weight:400}
+.note,details{padding:14px 18px;background:#e2f0e9;border-left:4px solid #006863}details{background:#eeefeb;margin:12px 0}
+summary{font-weight:bold;cursor:pointer}.bars{margin:22px 0}.row{display:grid;grid-template-columns:26% 1fr 18%;align-items:center;gap:6px;min-height:44px;border-bottom:1px solid #cfdbd6}
+.track{height:20px;position:relative;background:linear-gradient(to right,transparent calc(50% - 1px),#728587 calc(50% - 1px),#728587 50%,transparent 50%)}
+.track i{position:absolute;height:100%;background:#00756c}.track i.neg{background:#a13c22}b{text-align:right}
+.scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-size:15px}th,td{padding:9px 5px;text-align:right;border-bottom:1px solid #c5d0cf}th:first-child,td:first-child{text-align:left}
+thead{background:#e7eae8}tbody tr:hover,nav a:hover{background:#e2f0e9}
+.wrong{color:#97391d}.right{color:#006863}.strip{display:flex;height:18px;margin:4px 0 15px}
+.strip i{display:block;background:#00756c}.strip i:nth-child(2){background:#ae4526}.strip i:nth-child(3){background:#bbcfcf}.strip i:nth-child(4){background:#465968}
+@media(max-width:600px){header{padding-top:25px}th,td{font-size:13px}.row{font-size:14px;grid-template-columns:32% 1fr 24%}small{font-size:11px}}
+</style>
+<header><small>Deutschland durchgerechnet &nbsp; / &nbsp; Mindestlohn 2015</small>
+<h1>Wann kippt das Ergebnis?</h1>
+<p>Zwei Gegenproben mit künstlichen Daten. Beide untersuchen, wie Annahmen die Richtung verändern. Die historische Wirkung für Deutschland bleibt offen.</p>
+<nav><a href="#lohn">01 · Haushaltsbudget</a><a href="#markt">02 · Vergleichsgruppe</a></nav></header>
+<main>
+<section id="lohn"><small>01 &nbsp; / &nbsp; Haushalt mit einem Elternteil und einem Kind</small>
+<h2>10 € mehr brutto. Wie viel bleibt?</h2>
+<p>Bei 23 von 1.056 Lohnschritten weisen die beiden Modellvarianten in verschiedene Richtungen. Wir vergleichen das Monatsbudget nach Warmmiete bei angeglichenen Steuern und Zuschlagsgrenzen.</p>
+<label>Lohnschritt und Fallnummern<select id="fall"></select></label>
+<div aria-live="polite"><p id="kennung"></p><div class="bars" id="balken"></div><p id="befund" class="note"></p></div>
+<p>Die mittleren drei Zeilen ersetzen im Projekt die gestufte Kürzung des Kinderzuschlags durch eine gleitende Kürzung, die Wohngeldrechnung durch die externe Variante oder beides. Rechts von der Mitte steigt das Budget, links sinkt es. Die Skala passt sich dem Fall an.</p>
+<details><summary>Die Differenz auf den Cent nachrechnen</summary><div id="konten"></div></details>
+<details><summary>Wie verändert die Höhe des Lohnschritts den Befund?</summary>
+<p>Alle möglichen Startlöhne zwischen 860 und 3.500 € in vier Reihen, soweit auch der höhere Lohn vorliegt. Die Paare überlappen sich. Nullbeträge zählen separat.</p>
+<label>Rechenregel für den Vergleich mit EUROMOD<select id="weg"><option value="projekt">Angeglichene Projektvariante</option><option value="kiz">Gleitender Kinderzuschlag</option><option value="wg">Externe Wohngeldregel</option><option value="beide">Beide Regeln ersetzt</option></select></label>
+<div class="scroll" id="sprung"></div><p>Die Spalte „Über 1 €“ zählt gegenläufige Änderungen, deren Betrag auf beiden Seiten größer als 1 € ist.</p></details>
+</section>
+<section id="markt"><small>02 &nbsp; / &nbsp; Je 10.000 künstliche Läufe</small>
+<h2>Wie verlässlich ist der Vergleichsmarkt?</h2>
+<p>Drei frühere Zeitfenster bestimmen die Wahl. Ein viertes Fenster kann die Wahl verwerfen. Ein Ersatzkandidat rückt dann nicht nach. Erst danach wird die Wirkung im Zielzeitraum geprüft.</p>
+<div class="flex">
+<label>Auswahl über<select id="regel"><option value="block">Acht Branchen einzeln</option><option value="mittel">Gesamtmittel je Fenster</option></select></label>
+<label>Erlaubter Trendunterschied<select id="grenze"><option value="eng">±20 € im Monat</option><option value="weit">±80 € im Monat</option></select></label>
+</div>
+<p id="wahl"></p><div id="erfolg" aria-live="polite"></div>
+<p>Jeder Balken umfasst alle Läufe. „Offen“ bedeutet, dass das Intervall null enthält. „Veto“ bedeutet, dass der frühere Vergleich die Prüfung verfehlt hat.</p>
+<details><summary>Alle neun Szenarien vergleichen</summary><div class="scroll" id="alle"></div></details>
+<p class="note">Beim Zwilling verdeckt ein zusätzlicher Trend von +80 € eine Wirkung von −40 €. Seine Beobachtungen sind identisch mit denen bei +40 €. Keine Auswahl anhand der Vorperioden kann diese beiden Fälle auseinanderhalten.</p>
+<p>Für die Kontrollgruppe im ersten Markt sind Lohnübertragungen von 0 bis 30 € zugelassen. Beide Trendgrenzen sind Versuchsannahmen. Ein geeigneter historischer Vergleichsmarkt ist bislang unbelegt.</p>
+</section></main>
+<script>
+"use strict";
+const d=/*DATEN*/null;
+const el=id=>document.getElementById(id);
+const zahl=n=>n.toLocaleString("de-DE");
+const euro=n=>(n/100).toLocaleString("de-DE",{minimumFractionDigits:2,signDisplay:"exceptZero"})+" €";
+function tabelle(kopf,zeilen){
+ return "<table><thead><tr>"+kopf.map(x=>"<th>"+x+"</th>").join("")+"</tr></thead><tbody>"+zeilen.map(z=>"<tr>"+z.map(x=>"<td>"+x+"</td>").join("")+"</tr>").join("")+"</tbody></table>";
+}
+d.faelle.forEach((f,i)=>{
+ const b=f.brutto_cent/100;
+ el("fall").add(new Option(f.jahr+" · "+zahl(b)+" → "+zahl(b+10)+" € · "+f.kalt_cent/100+" € Bruttokaltmiete · "+f.von+"–"+f.bis,i));
+});
+function fall(){
+ const f=d.faelle[Number(el("fall").value)], v=f.varianten_cent;
+ el("kennung").textContent="Fälle "+f.von+" und "+f.bis+" · "+f.kalt_cent/100+" € Bruttokaltmiete";
+ const werte=[["Projekt",v.projekt],["Nur Kinderzuschlag",v.kiz],["Nur Wohngeld",v.wg],["Beide Regeln",v.beide],["EUROMOD",v.extern]];
+ const max=Math.max(...werte.map(z=>Math.abs(z[1])));
+ el("balken").innerHTML=werte.map(([a,b])=>{
+  const w=Math.abs(b)*50/max;
+  return '<div class="row"><span>'+a+'</span><div class="track"><i class="'+(b<0?'neg':'')+'" style="left:'+(b<0?50-w:50)+'%;width:'+w+'%"></i></div><b>'+euro(b)+'</b></div>';
+ }).join("");
+ el("befund").textContent=f.einzeln==="wg"?"Der Wechsel der Wohngeldregel genügt. Die Zehn-Euro-Klassen von 2015 verschieben den Wegfall der Zahlung um einen Lohnschritt.":f.einzeln==="kiz"?"Der gleitende Kinderzuschlag allein genügt, damit die Richtung mit EUROMOD übereinstimmt.":v.beide===0?"Beide Änderungen zusammen ergeben genau null. Die ungerundete Zuschlagsbasis reicht dann schon aus, um den letzten Cent zu erklären.":"Erst beide Änderungen gemeinsam ergeben dieselbe Richtung wie EUROMOD.";
+ const p=f.beitraege_cent;
+ el("konten").innerHTML=tabelle(["Beitrag","Projekt minus EUROMOD"],[["Kinderzuschlag",p.kiz],["Wohngeld",p.wg],["SGB II",p.alg],["Sozialbeiträge",f.sv_cent],["Summenrundung",f.summenrundung_cent],["Gesamtdifferenz",v.projekt-v.extern]].map(([k,x])=>[k,euro(x)]));
+}
+function sprung(){
+ el("sprung").innerHTML=tabelle(["Brutto mehr","Paare","Gegenläufig","Über 1 €","Einseitig null"],Object.entries(d.schritte).map(([k,z])=>{const r=z[el("weg").value];return [k+" €",zahl(r.n),r.gegen,r.deutlich,r.einseitig_null];}));
+}
+const namen={plus:"+40 € Wirkung",zwilling:"Zwilling mit −40 € Wirkung",falsche_kontrolle:"Krise nur im Vergleichsmarkt",null:"Keine Wirkung",minus:"−40 € Wirkung",trend:"+40 € mit Trend",uebertragung:"+40 € mit Übertragung",gemeinsame_krise:"Gemeinsame Krise",lokale_krise:"Krise nur im ersten Markt"};
+function markt(){
+ const m=d.methoden[el("regel").value], z=m.ziel[el("grenze").value];
+ el("wahl").textContent="Die Auswahl trifft in "+zahl(m.wahl.A)+" Läufen den ähnlichsten zulässigen Markt. Insgesamt bestehen "+zahl(m.zugelassen.ruhig)+" Läufe die ruhige Vorprüfung. Ein simulierter früher Bruch lässt "+zahl(m.zugelassen.bruch)+" durch.";
+ const zeilen=Object.entries(namen).map(([k,name])=>[name,z[k].richtig,z[k].falsch,z[k].offen_trotz_wahl,z[k].gesperrt]);
+ el("erfolg").innerHTML=zeilen.slice(0,3).map(([name,...r])=>"<b>"+name+"</b><br><span class='right'>"+zahl(r[0])+" richtig</span> · <span class='wrong'>"+zahl(r[1])+" falsch</span> · "+zahl(r[2])+" offen · "+zahl(r[3])+" Veto<div class='strip' aria-hidden='true'>"+r.map(v=>"<i style='width:"+v/100+"%'></i>").join("")+"</div>").join("");
+ el("alle").innerHTML=tabelle(["Szenario","Richtig","Falsch","Offen","Veto"],zeilen.map(([s,...r])=>[s,...r.map(zahl)]));
+}
+el("fall").onchange=fall;el("weg").onchange=sprung;el("regel").onchange=el("grenze").onchange=markt;
+fall();sprung();markt();
+</script>
+</html>

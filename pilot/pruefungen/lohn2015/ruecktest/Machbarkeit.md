@@ -1,10 +1,12 @@
 # F1 · Lässt sich der Januarverdienst der ursprünglich Betroffenen messen?
 
-**Zwischenstand vom 20.12.2026 · Arbeitspaket 0 begonnen** · [Konzept](README.md) · [Prüfbogen](Arbeitsbogen.md) · [#21](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/21) · [#72, Punkte 30 und 31](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/72)
+**Zwischenstand vom 22.12.2026 · Arbeitspaket 0 begonnen** · [Konzept](README.md) · [Prüfbogen](Arbeitsbogen.md) · [#21](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/21) · [#72, Punkte 30 und 31](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/72)
 
 **Die bisher geprüften Standardquellen reichen einzeln für die geplante Hauptfrage nicht aus.** Der SOEP-Fragebogen erfasst den Vormonat des Interviews. Das Tagesentgelt in den Beschäftigungsmeldungen verteilt dagegen einen Gesamtbetrag über einen Meldezeitraum. Beide Größen können vom tatsächlich im Januar 2016 verdienten Brutto über alle abhängigen Jobs abweichen. Eine Verknüpfung oder ergänzende Abrechnung ist weder belegt noch bewilligt.
 
-Dies ist eine erste Prüfung öffentlicher Dokumentation und erfundener Fälle. Die drei Voranfragen an die Datenstellen wurden inzwischen verschickt. Es gab keinen Zugriff auf Forschungsdaten und keine unabhängige Freigabe. Der [Methodenvergleich](simulation/Robustheit.md) verwendet ausschließlich Kunstfälle. Die zehn Arbeitstage im Konzept sind ein Plan. Die beiden offenen Abnahmekriterien bleiben offen.
+**Von drei Voranfragen ist hier eine Antwort ausgewertet.** Das [FDZ der Statistischen Ämter](#auskunft-der-statistischen-ämter) bestätigt zwei unabhängige Ausschlussgründe für die damaligen Verdiensterhebungen. Der Januar 2016 fehlt und die ursprünglich Betroffenen lassen sich nicht weiterverfolgen. Die Anfragen an das IAB und das SOEP sind getrennt zu bewerten.
+
+Es gab keinen Zugriff auf Forschungsdaten und keine unabhängige Freigabe. Der [Methodenvergleich](simulation/Robustheit.md) verwendet ausschließlich Kunstfälle. Die zehn Arbeitstage im Konzept sind ein Plan. Die beiden offenen Abnahmekriterien bleiben offen.
 
 ## 1 · Vorwissen und Daten, die verdeckt bleiben müssen
 
@@ -40,9 +42,25 @@ Belege sind jeweils Tabelle 2.1 und ihre Fußnoten im [Methodenbericht 2013](htt
 | Zeitraum | Derselbe Report unterscheidet begorig/endorig der Originalmeldung von begepi/endepi der aufgeteilten Episode. | Für Ausgangsinformationen, die über die Originalmeldung gemittelt sind, deren Ende prüfen. Eine im Oktober endende Teilepisode kann aus einer bis Dezember reichenden Meldung stammen. |
 | Geld | [SIAB, Abschnitt 5.5.1](https://doku.iab.de/fdz/reporte/2025/DR_02-25.pdf#page=46) leitet tentgelt in der Beschäftigtenhistorik aus Zeitraumentgelt und Kalendertagen ab. Kappung und Einmalzahlungen beachten. | Laufende Bruttobeträge nach Verdienstmonat und Job mit Korrekturen und belegten Nullen. Das Rechenbeispiel unten zeigt die Lücke. |
 | Stunden | [SIAB 7521, Datenreport 02/2023](https://doku.iab.de/fdz/reporte/2023/DR_02-23.pdf#page=12) dokumentiert korrigierte Zusatzangaben für 2010–2014. | Zeitbezug, Messart, tatsächlich 2014 verfügbare Fassung und gesonderte Stundenquelle 2016. Eine spätere Dokumentation belegt keinen damaligen Zugang. |
-| Vergleich der Verdienststruktur | [VSE 2014, Metadaten](https://www.forschungsdatenzentrum.de/sites/default/files/vse_2014_on-site_mdr2.pdf#page=47) beschreiben MVERDIENSTGESAMT für April, ARBEITSSTUNDENBEZAHLT ohne Überstunden und UEBERSTUNDENBEZAHLT. Fehlende Stunden konnten aus Wochenstunden mal 4,345 ergänzt werden. | Herkunft der Zeitwerte, anderer Berichtsmonat und fehlender Nachweis vollständiger Personenverläufe. Allenfalls Strukturvergleich. |
+| Vergleich der Verdienststruktur | [VSE 2014, Metadaten](https://www.forschungsdatenzentrum.de/sites/default/files/vse_2014_on-site_mdr2.pdf#page=47) beschreiben MVERDIENSTGESAMT für April, ARBEITSSTUNDENBEZAHLT ohne Überstunden und UEBERSTUNDENBEZAHLT. Fehlende Stunden konnten aus Wochenstunden mal 4,345 ergänzt werden. | Laut FDZ lassen sich gemeldete, geschätzte und aus Wochenstunden berechnete Werte von ARBEITSSTUNDENBEZAHLT nicht unterscheiden. Eine Auswertung nur gemeldeter Stunden ist damit ausgeschlossen. |
 | Geltungsbereich | [Historische §§ 20, 22 und 24](https://media.offenegesetze.de/bgbl1/2014/bgbl1_2014_39.pdf#page=9) und [Fallunterscheidungen in F1](../../../f1/README.md). | Nachweis je Job und Zeitraum für Alter, Abschluss, Ausbildung, Praktikumsart, Vorbeschäftigung, Langzeitarbeitslosigkeit, vorrangige Tarife und Zustellung. Unbekannte Ansprüche nicht als Kontrolle zählen. |
 | Soziale Messung | [SOEP 2013, Frage 158](https://www.diw.de/documents/publikationen/73/diw_01.c.570648.de/diw_ssp0180.pdf) und [2016, Frage 175](https://www.diw.de/documents/publikationen/73/diw_01.c.571045.de/diw_ssp0345.pdf) fragen nach gegenwärtiger Lebenszufriedenheit. | Gleiche Personen, Teilnahme nach Arbeitsplatzverlust, Filter, Modus und Vergleichbarkeit der Skala gemäß [P07](../../../../forschung/p07/README.md). Der Interviewzeitpunkt ist kein Verdienstmonat. |
+
+### Auskunft der Statistischen Ämter
+
+**Standort Hessen, 22.12.2026 · Fachliche Zusammenfassung.** Für die angefragten Einzeldaten setzt das FDZ eine wissenschaftliche Einrichtung voraus. Für veröffentlichte Aggregate verweist es auf [GENESIS](https://www-genesis.destatis.de/). Auch mit einem bewilligten Zugang blieben die folgenden Messgrenzen bestehen.
+
+| Prüfpunkt | Befund für den Rücktest 2015 |
+|---|---|
+| Zeitpunkt | Die VSE 2014 und 2018 sowie die freiwilligen Erhebungen 2015, 2016, 2017 und 2019 beziehen sich beim Monatsverdienst auf April. Damit fehlen die zwölf monatlichen Vorwerte und der Januar 2016. Siehe [FDZ-Übersicht](https://www.forschungsdatenzentrum.de/de/sonstige-wirtschaftsstatistiken/vse) und [Produktbericht 2016/17, EF14U1](https://www.forschungsdatenzentrum.de/sites/default/files/ve_2016_2017_on-site_mdr2.pdf#page=57). |
+| Personen | Die Erhebungen erfassen eine Auswahl der Beschäftigten. Laut FDZ lassen sich diese weder über die Zeit noch zwischen Betrieben verfolgen. Selbst ein Wechsel des Zielmonats auf April würde die Frage nach denselben Menschen und allen ihren Jobs offenlassen. |
+| Betriebe | Betriebe lassen sich grundsätzlich verknüpfen. Die jeweils rund 10.000 Betriebe der freiwilligen Erhebungen sind keine Angabe zur Zahl der mit der VSE verknüpfbaren Betriebe. Für einen Vergleich wären Überschneidung, freiwillige Teilnahme, Gewichte und Wechsel in der Belegschaft zu prüfen. |
+
+**Mögliche Zusatzfrage.** Wie veränderte sich die Verteilung der Stundenverdienste in den wiederholt erfassten Betrieben von April 2014 bis April 2016? Scheiden beispielsweise niedrig bezahlte Kräfte aus, kann der Durchschnitt steigen, obwohl niemand mehr verdient. Dieser Vergleich erlaubt weder eine Aussage über den Januarverdienst der Ausgangsgruppe noch für sich genommen über den Reformbeitrag.
+
+**Für spätere Reformen.** Das [VE-Beschäftigtenpanel 2022–2024](https://www.forschungsdatenzentrum.de/de/10-21242-62361-2024-00-01-1-1-0) ermöglicht monatliche Vergleiche innerhalb eines Beschäftigungsverhältnisses. In die Kennung EF3 fließen Betrieb, pseudonymisierte Personalnummer und Geburtsdatum ein. Mehrere Jobs einer Person können mehrfach vorkommen. EF3 allein reicht daher nicht aus, um Verdienste über Arbeitgeber hinweg zu summieren oder nach einem Abgang null Euro anzusetzen. Siehe [Methodenbericht, Abschnitte 2.5.2 und 2.7](https://www.forschungsdatenzentrum.de/sites/default/files/ve_beschaeftigtenpanel_2022_2024_mdr_teil1.pdf#page=13) und [Produktbericht, EF3 und EF4](https://www.forschungsdatenzentrum.de/sites/default/files/ve_beschaeftigtenpanel_2022_2024_mdr_teil2_0.pdf#page=8).
+
+Für den [Rücktest 2022](../../lohn2022/README.md#was-das-beschäftigtenpanel-ergänzen-kann) ergibt sich daraus eine eigene Frage zu fortbestehenden Minijobs. Der dort benötigte Vorlauf beginnt bereits 2019.
 
 ## 4 · Technische Gegenproben mit erfundenen Daten
 

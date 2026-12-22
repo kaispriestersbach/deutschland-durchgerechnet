@@ -1,0 +1,93 @@
+[
+  {
+    "id": "schiff",
+    "datum": "2015-01-01",
+    "belegt_am": "2012-11-27",
+    "titel": "Schwefelgrenze für Schiffskraftstoffe sinkt in SOx-Überwachungsgebieten auf 0,10 Prozent",
+    "fundstelle": "ABl. L 327, Richtlinie 2012/33/EU, Art. 1 Nr. 6 Buchst. b, neuer Art. 4a Abs. 1",
+    "quelle": "https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX%3A32012L0033",
+    "achse": "gekreuzt",
+    "reichweite": "Seeverkehr in den erfassten Gewässern, potenziell einzelne Hafenstandorte und ihre Zubringer",
+    "kanal": "Treibstoffwechsel oder alternative Technik könnten Kosten und Verlagerungen zwischen See- und Landwegen beeinflussen.",
+    "pruefung": "Routen, technische Ausstattung und Frachtanteile vor B vergleichen. Vorwegnahme vor B und Überschneidung mit der Straßenmaut prüfen.",
+    "grenze_cent": null
+  },
+  {
+    "id": "franken",
+    "datum": "2015-01-15",
+    "belegt_am": "2015-01-15",
+    "titel": "Schweizerische Nationalbank hebt Euro-Mindestkurs von 1,20 Franken auf",
+    "fundstelle": "SNB, Medienmitteilung zur Aufhebung des Mindestkurses und Zinssenkung, S. 1",
+    "quelle": "https://www.snb.ch/public/asset/de/www-snb-ch/publications/communication/press-releases/2015/pre_20150115/publications0/pre_20150115.de.pdf",
+    "achse": "region",
+    "reichweite": "Schweizer Vergleichsmarkt, deutsche Grenzkreise und Betriebe mit Frankenumsätzen auch außerhalb dieser Kreise",
+    "kanal": "Ein veränderter Wechselkurs könnte Einkaufstourismus, Pendelanreize und den Euro-Gegenwert von Vergleichslöhnen zugleich verschieben.",
+    "pruefung": "Umrechnung und reale Anpassung trennen. Vor B gemessene Pendler-, Kunden- und Exportanteile je Gruppe vergleichen und gleichzeitige Zinsentscheidung berücksichtigen.",
+    "grenze_cent": null
+  },
+  {
+    "id": "ankaeufe",
+    "datum": "2015-01-22",
+    "belegt_am": "2015-01-22",
+    "titel": "EZB kündigt erweitertes Ankaufprogramm einschließlich Staatsanleihen an",
+    "fundstelle": "EZB, ECB announces expanded asset purchase programme, Pressemitteilung",
+    "quelle": "https://www.ecb.europa.eu/press/pr/date/2015/html/pr150122_1.en.html",
+    "achse": "gemeinsam",
+    "reichweite": "Euroraum, potenziell unterschiedliche Übertragung in und außerhalb der Währungsunion",
+    "kanal": "Finanzierungskosten und Investitionsnachfrage könnten Betriebe mit unterschiedlicher Kreditabhängigkeit verschieden treffen.",
+    "pruefung": "Frühere Kreditbindung, Laufzeiten und Währungsräume vergleichen. Ankündigung und tatsächliche Käufe trennen, gemeinsame Wechselkurseffekte mit dem Franken prüfen.",
+    "grenze_cent": null
+  },
+  {
+    "id": "milch",
+    "datum": "2015-04-01",
+    "belegt_am": "2013-12-20",
+    "titel": "Erster Tag nach Auslaufen der EU-Milchquotenregelung",
+    "fundstelle": "ABl. L 347, Verordnung (EU) Nr. 1308/2013, Art. 230 Abs. 1 Buchst. a, Fortgeltung bis 31. März 2015",
+    "quelle": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A32013R1308",
+    "achse": "branche",
+    "reichweite": "EU-Milchviehhaltung, potenziell auch Verarbeitung und Logistik",
+    "kanal": "Unterschiedliche Kapazitätsgrenzen und frühere Quotenauslastung könnten die Nachfrage nach Arbeitsstunden verschieben.",
+    "pruefung": "Anteile der Milchwirtschaft, frühere Quotenauslastung und Lieferverflechtungen beider Märkte vor B prüfen. Investitionen im Vorgriff einbeziehen.",
+    "grenze_cent": null
+  },
+  {
+    "id": "abgas",
+    "datum": "2015-09-18",
+    "belegt_am": "2015-09-18",
+    "titel": "US-Umweltbehörde veröffentlicht Beanstandung zu Dieselfahrzeugen von Volkswagen und Audi",
+    "fundstelle": "EPA, EPA, California Notify Volkswagen of Clean Air Act Violations, Mitteilung zum Notice of Violation",
+    "quelle": "https://www.epa.gov/archive/epa/newsreleases/epa-california-notify-volkswagen-clean-air-act-violations-carmaker-allegedly-used.html",
+    "achse": "branche",
+    "reichweite": "Genannte Hersteller und betroffene Modelle für den US-Markt, mögliche Lieferketten in Deutschland",
+    "kanal": "Veränderte Bestellungen könnten Schichten oder befristete Einsätze bei Herstellern und Zulieferern beeinflussen.",
+    "pruefung": "Vor B bekannte Kundenbindung, Modellreihen und US-Absatzanteile vergleichen. Standortkonzentration und indirekte Zulieferung gesondert absichern.",
+    "grenze_cent": null
+  },
+  {
+    "id": "maut",
+    "datum": "2015-10-01",
+    "belegt_am": "2015-06-19",
+    "titel": "Gesetzlicher Wechsel der Lkw-Mautschwelle von 12 auf 7,5 Tonnen nach Übergangsfrist",
+    "fundstelle": "BGBl. I 2015 S. 922, Art. 1 Nr. 1 und 2, insbesondere § 13a Abs. 1 und 3 BFStrMG",
+    "quelle": "https://www.hwk-osnabrueck.de/wp-content/uploads/Drittes-Gesetz-%C3%84nderung-Fernstra%C3%9Fenmautgesetz.pdf",
+    "achse": "gekreuzt",
+    "reichweite": "Bestimmte Güterfahrzeuge und Fahrzeugkombinationen ab 7,5 bis unter 12 Tonnen zulässigem Gesamtgewicht auf mautpflichtigen Strecken",
+    "kanal": "Mehrkosten könnten die Wahl von Fahrzeugen und Routen und damit die Arbeitszeiten bestimmter Fahrergruppen verändern.",
+    "pruefung": "Flotten und Routen vor B, Ausnahmen, etwaige Fristverschiebung und Streckenausweitung getrennt prüfen. Mautsätze messen keine Lohnänderung.",
+    "grenze_cent": null
+  },
+  {
+    "id": "grenze",
+    "datum": "2016-01-04",
+    "belegt_am": "2016-01-04",
+    "titel": "Dänemark führt vorübergehende Grenzkontrollen an der Grenze zu Deutschland ein",
+    "fundstelle": "Dänisches Staatsministerium, Presseerklärung des Ministerpräsidenten zu Grenzkontrollen ab 12 Uhr",
+    "quelle": "https://stm.dk/en/press/press-releases/llr-statement-of-danish-prime-minister-lars-loekke-rasmussen-at-press-briefing-concerning-the-current-migration-situation-in-denmark-january-4-2016/",
+    "achse": "region",
+    "reichweite": "Grenzüberschreitende Verbindungen nach Dänemark im Zielmonat",
+    "kanal": "Wartezeiten könnten Schichtbeginn oder Tourenplanung verändern. Zusätzliche Wegezeit muss keine bezahlte Zeit sein.",
+    "pruefung": "Grenzübertritte nach Richtung und Pendleranteile vor B vergleichen. Teilmonat, Fährverkehr und gleichzeitige schwedische Maßnahmen berücksichtigen.",
+    "grenze_cent": null
+  }
+]
