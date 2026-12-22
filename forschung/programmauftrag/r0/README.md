@@ -2,6 +2,8 @@
 
 **Bundestagswahl 2025 · Arbeitsstand vom 22. Dezember 2026 · [Aufgabe #79](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/79) bleibt offen.**
 
+**Aktuelle Arbeitsfassung** · [Konsolidierung beider Lesungen](konsens/README.md) · [10.309 Positionen](konsens/register.csv) · [Auslegungsfragen und Gegenproben](konsens/fragen.csv) · [Zuordnung der bisherigen Kennungen](konsens/herkunft.csv)
+
 **Für alle 13.882 Textteile gibt es eine Erstentscheidung.** Die [9.485 Profile in 35 Themen](profile.md) unterscheiden konkrete Maßnahmen, Ziele, Erhalt, Ablehnungen und Prüfaufträge. Die [Herleitung](#wo-das-modell-entscheidungen-braucht) zeigt, welche Angaben wir einzeln ausgearbeitet haben und wo das Modell zunächst einen regelbasierten Vorschlag macht. Die [blinde KI-Zweitcodierung und der Abgleich](zweit/README.md) liegen separat vor. Die folgenden Register und Zahlen beschreiben den eingefrorenen Erststand. Die fachliche Abnahme und die Freigabe zur Berechnung stehen aus.
 
 [Alle Einträge](regeln.csv) · [Parameter](parameter.csv) · [7 Programme × 35 Felder](matrix.csv) · [Alle Textteile](passagen.csv) · [Stichprobe](stichprobe.csv) · [Was die Simulation leisten muss](../README.md)

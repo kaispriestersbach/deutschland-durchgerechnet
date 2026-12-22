@@ -2,6 +2,8 @@
 
 **Bundestagswahl 2025 · 22. Dezember 2026 · [#79](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/79) · Arbeitsergebnis der KI-Gegenprüfung**
 
+Die [konsolidierte Arbeitsfassung](../konsens/README.md) zeigt, wie die folgenden Vorschläge in das [Register](../konsens/register.csv) eingegangen sind. Die [Änderungsliste](../konsens/aenderungen.csv) verbindet jeden Nachtrag und Zusatzbefund mit den betroffenen Regeln.
+
 Alle **13.882 Textteile** aus sieben Programmen wurden ein zweites Mal ohne Einsicht in die erste Erfassung codiert. Drei KI-Agenten teilten sich die sieben Programme. Jeder Textteil erhielt ein zweites Urteil. Anschließend prüfte jeweils eine andere Gruppe die Unterschiede. Beide Lesungen bleiben unverändert.
 
 **Am wichtigsten für den Modellbau sind die [78 Nachträge](nachtraege.csv).** Sie schlagen an 65 Stellen 35 Ergänzungen, 23 Verknüpfungen, 17 Präzisierungen, zwei Teile einer Aufspaltung und eine andere Feldzuordnung vor. Die Auswahl umfasst alle Fälle der [engen Auslassungsliste](auslassungen.csv), in denen die gewählte Seite eine Maßnahme oder Prüfung codiert hat. Hinzu kommen Fälle aus bereits erkannten Bündeln und aus übereinstimmenden Codes. Die 78 Zeilen enthalten auch Ziele und Bedingungen. Man darf sie weder als 78 neue Ausgaben noch pauschal als Zuwachs zu den 9.485 Profilen zählen.

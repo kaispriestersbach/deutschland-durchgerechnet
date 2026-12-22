@@ -1,0 +1,246 @@
+Programm;Feld;Thema;Positionen;M;E;P;A;Z;P1;P2;P3;Stand;Erstanker
+afd;HA;Staat und Finanzierung;24;11;3;1;2;7;2;14;8;Arbeitsbeleg;afd-018-002
+afd;ST;Einkommen und Verbrauchsteuern;31;21;2;0;1;7;9;15;7;Arbeitsbeleg;afd-015-016
+afd;VE;Vermögen und Erbschaften;3;2;0;0;1;0;1;2;0;Arbeitsbeleg;afd-061-001
+afd;SO;Grundsicherung und Transfers;27;14;2;0;1;10;4;13;10;Arbeitsbeleg;afd-011-004
+afd;MI;Schutz, Aufenthalt und Rückkehr;68;53;1;0;6;8;15;47;6;Arbeitsbeleg;afd-026-008
+afd;ZI;Einwanderung und Integration;34;19;0;0;1;14;1;20;13;Arbeitsbeleg;afd-016-002
+afd;RE;Alterssicherung;25;17;0;0;0;8;3;15;7;Arbeitsbeleg;afd-011-005
+afd;PF;Pflege;8;4;0;0;1;3;0;5;3;Arbeitsbeleg;afd-023-010
+afd;LO;Arbeit, Lohn und Tarif;29;20;1;0;0;8;4;17;8;Arbeitsbeleg;afd-016-002
+afd;FA;Familie und Kinderleistungen;40;15;0;0;0;25;1;14;25;Arbeitsbeleg;afd-016-006
+afd;KI;Betreuung und Zeit;10;5;0;0;0;5;0;5;5;Arbeitsbeleg;afd-021-009
+afd;BI;Schule, Ausbildung und Studium;65;32;5;0;5;23;0;42;23;Arbeitsbeleg;afd-012-003
+afd;GE;Gesundheit und Versicherung;61;29;6;1;8;17;0;43;18;Arbeitsbeleg;afd-022-008
+afd;UN;Betriebe und Investitionen;27;8;3;0;1;15;0;12;15;Arbeitsbeleg;afd-011-001
+afd;FI;Finanzmarkt und Sparen;7;1;1;0;2;3;0;4;3;Arbeitsbeleg;afd-017-012
+afd;FO;Forschung und Innovation;31;10;2;1;1;17;0;13;18;Arbeitsbeleg;afd-011-011
+afd;IN;Infrastruktur und Regionen;10;7;0;1;0;2;0;7;3;Arbeitsbeleg;afd-015-004
+afd;BE;Verwaltung und Vollzug;35;24;2;0;0;9;0;26;9;Arbeitsbeleg;afd-014-015
+afd;WO;Miete, Wohngeld und Neubau;24;14;0;0;4;6;0;18;6;Arbeitsbeleg;afd-017-012
+afd;EN;Strom, Wärme und Versorgung;40;22;2;0;5;11;0;29;11;Arbeitsbeleg;afd-014-003
+afd;KL;Klima, Emissionen und Ausgleich;10;4;0;0;5;1;0;9;1;Arbeitsbeleg;afd-015-002
+afd;MO;Verkehr und Mobilität;48;24;6;0;6;12;0;36;12;Arbeitsbeleg;afd-015-002
+afd;AG;Landwirtschaft und Ernährung;49;17;4;1;6;21;0;27;22;Arbeitsbeleg;afd-073-001
+afd;NA;Natur, Tiere und Schutz vor Schäden;41;13;3;0;9;16;0;25;16;Arbeitsbeleg;afd-014-012
+afd;EU;EU, Zuständigkeit und Binnenmarkt;30;12;3;0;12;3;0;27;3;Arbeitsbeleg;afd-014-011
+afd;GA;Währung, Geld und Zahlungsverkehr;30;15;2;3;3;7;3;18;9;Arbeitsbeleg;afd-048-003
+afd;AU;Außenwirtschaft, Diplomatie und Entwicklung;69;24;5;0;6;34;0;35;34;Arbeitsbeleg;afd-015-009
+afd;VW;Verteidigung und Dienstpflicht;20;5;3;0;3;9;0;11;9;Arbeitsbeleg;afd-088-003
+afd;SI;Innere Sicherheit und Katastrophenschutz;45;25;0;0;1;19;0;26;19;Arbeitsbeleg;afd-027-005
+afd;JU;Recht, Verfahren und Sanktionen;67;45;5;2;3;12;0;53;14;Arbeitsbeleg;afd-030-003
+afd;VI;Gleichstellung, Inklusion und Selbstbestimmung;17;4;2;0;7;4;0;13;4;Arbeitsbeleg;afd-023-008
+afd;DE;Demokratie und Institutionen;56;29;6;0;11;10;0;46;10;Arbeitsbeleg;afd-017-004
+afd;KU;Kultur, Medien und Religion;52;19;9;0;10;14;0;38;14;Arbeitsbeleg;afd-037-007
+afd;SP;Sport, Vereine und Ehrenamt;0;0;0;0;0;0;0;0;0;Nur Schulsport unter BI;
+afd;DI;Digitales, Daten und Grundrechte;34;16;1;0;10;7;0;27;7;Arbeitsbeleg;afd-014-014
+bsw;HA;Staat und Finanzierung;12;5;0;1;2;4;2;5;5;Arbeitsbeleg;bsw-006-020
+bsw;ST;Einkommen und Verbrauchsteuern;18;10;0;0;1;7;5;7;6;Arbeitsbeleg;bsw-012-027
+bsw;VE;Vermögen und Erbschaften;3;2;0;0;0;1;2;0;1;Arbeitsbeleg;bsw-016-029
+bsw;SO;Grundsicherung und Transfers;23;15;2;0;0;6;4;13;6;Arbeitsbeleg;bsw-017-010
+bsw;MI;Schutz, Aufenthalt und Rückkehr;17;10;1;0;1;5;5;8;4;Arbeitsbeleg;bsw-003-010
+bsw;ZI;Einwanderung und Integration;2;0;0;0;0;2;0;0;2;Arbeitsbeleg;bsw-037-023
+bsw;RE;Alterssicherung;16;8;0;0;2;6;9;2;5;Arbeitsbeleg;bsw-003-004
+bsw;PF;Pflege;11;6;0;0;0;5;0;6;5;Arbeitsbeleg;bsw-026-021
+bsw;LO;Arbeit, Lohn und Tarif;40;21;0;0;3;16;2;22;16;Arbeitsbeleg;bsw-002-017
+bsw;FA;Familie und Kinderleistungen;7;1;0;0;0;6;0;1;6;Arbeitsbeleg;bsw-015-018
+bsw;KI;Betreuung und Zeit;18;12;1;0;0;5;0;13;5;Arbeitsbeleg;bsw-015-018
+bsw;BI;Schule, Ausbildung und Studium;54;30;2;1;2;19;0;34;20;Arbeitsbeleg;bsw-002-017
+bsw;GE;Gesundheit und Versicherung;49;19;3;2;3;22;0;25;24;Arbeitsbeleg;bsw-002-017
+bsw;UN;Betriebe und Investitionen;33;15;2;1;1;14;0;18;15;Arbeitsbeleg;bsw-002-018
+bsw;FI;Finanzmarkt und Sparen;5;5;0;0;0;0;0;5;0;Arbeitsbeleg;bsw-012-009
+bsw;FO;Forschung und Innovation;22;4;3;0;1;14;0;8;14;Arbeitsbeleg;bsw-002-018
+bsw;IN;Infrastruktur und Regionen;17;8;0;0;0;9;1;7;9;Arbeitsbeleg;bsw-002-018
+bsw;BE;Verwaltung und Vollzug;35;20;0;1;3;11;0;23;12;Arbeitsbeleg;bsw-014-027
+bsw;WO;Miete, Wohngeld und Neubau;28;18;1;1;1;7;0;20;8;Arbeitsbeleg;bsw-015-018
+bsw;EN;Strom, Wärme und Versorgung;40;19;3;1;7;10;0;29;11;Arbeitsbeleg;bsw-009-015
+bsw;KL;Klima, Emissionen und Ausgleich;12;5;1;0;3;3;0;9;3;Arbeitsbeleg;bsw-003-006
+bsw;MO;Verkehr und Mobilität;32;10;1;1;1;19;0;12;20;Arbeitsbeleg;bsw-010-012
+bsw;AG;Landwirtschaft und Ernährung;32;14;2;1;3;12;0;19;13;Arbeitsbeleg;bsw-011-025
+bsw;NA;Natur, Tiere und Schutz vor Schäden;11;6;1;0;0;4;0;7;4;Arbeitsbeleg;bsw-012-027
+bsw;EU;EU, Zuständigkeit und Binnenmarkt;16;3;0;0;5;8;0;8;8;Arbeitsbeleg;bsw-008-015
+bsw;GA;Währung, Geld und Zahlungsverkehr;5;4;1;0;0;0;0;5;0;Arbeitsbeleg;bsw-044-008
+bsw;AU;Außenwirtschaft, Diplomatie und Entwicklung;49;12;0;0;8;29;0;20;29;Arbeitsbeleg;bsw-002-009
+bsw;VW;Verteidigung und Dienstpflicht;32;9;2;0;14;7;0;25;7;Arbeitsbeleg;bsw-002-015
+bsw;SI;Innere Sicherheit und Katastrophenschutz;18;4;0;0;4;10;0;8;10;Arbeitsbeleg;bsw-002-017
+bsw;JU;Recht, Verfahren und Sanktionen;19;13;1;0;1;4;0;15;4;Arbeitsbeleg;bsw-003-011
+bsw;VI;Gleichstellung, Inklusion und Selbstbestimmung;24;9;1;0;2;12;0;12;12;Arbeitsbeleg;bsw-021-005
+bsw;DE;Demokratie und Institutionen;32;12;5;0;4;11;0;21;11;Arbeitsbeleg;bsw-003-012
+bsw;KU;Kultur, Medien und Religion;23;11;4;0;3;5;0;18;5;Arbeitsbeleg;bsw-003-012
+bsw;SP;Sport, Vereine und Ehrenamt;6;2;1;0;0;3;0;3;3;Arbeitsbeleg;bsw-024-026
+bsw;DI;Digitales, Daten und Grundrechte;23;11;2;0;4;6;0;17;6;Arbeitsbeleg;bsw-008-025
+fdp;HA;Staat und Finanzierung;19;11;3;1;1;3;2;13;4;Arbeitsbeleg;fdp-008-010
+fdp;ST;Einkommen und Verbrauchsteuern;44;34;0;0;1;9;8;27;9;Arbeitsbeleg;fdp-010-005
+fdp;VE;Vermögen und Erbschaften;7;4;0;0;2;1;4;2;1;Arbeitsbeleg;fdp-014-022
+fdp;SO;Grundsicherung und Transfers;29;22;0;1;0;6;1;21;7;Arbeitsbeleg;fdp-019-020
+fdp;MI;Schutz, Aufenthalt und Rückkehr;20;12;0;1;0;7;1;11;8;Arbeitsbeleg;fdp-022-009
+fdp;ZI;Einwanderung und Integration;24;16;1;2;0;5;0;17;7;Arbeitsbeleg;fdp-009-026
+fdp;RE;Alterssicherung;16;14;1;0;0;1;5;11;0;Arbeitsbeleg;fdp-019-008
+fdp;PF;Pflege;16;9;1;0;0;6;0;10;6;Arbeitsbeleg;fdp-021-024
+fdp;LO;Arbeit, Lohn und Tarif;44;23;1;0;3;17;2;26;16;Arbeitsbeleg;fdp-005-022
+fdp;FA;Familie und Kinderleistungen;10;5;0;0;0;5;2;3;5;Arbeitsbeleg;fdp-014-023
+fdp;KI;Betreuung und Zeit;15;9;0;0;0;6;0;9;6;Arbeitsbeleg;fdp-007-017
+fdp;BI;Schule, Ausbildung und Studium;84;69;2;0;0;13;0;71;13;Arbeitsbeleg;fdp-007-005
+fdp;GE;Gesundheit und Versicherung;44;21;4;3;1;15;0;28;16;Arbeitsbeleg;fdp-018-025
+fdp;UN;Betriebe und Investitionen;32;12;1;2;1;16;0;14;18;Arbeitsbeleg;fdp-011-015
+fdp;FI;Finanzmarkt und Sparen;23;10;1;1;3;8;0;14;9;Arbeitsbeleg;fdp-010-012
+fdp;FO;Forschung und Innovation;29;15;1;0;0;13;0;16;13;Arbeitsbeleg;fdp-007-012
+fdp;IN;Infrastruktur und Regionen;4;3;0;0;0;1;0;4;0;Arbeitsbeleg;fdp-024-025
+fdp;BE;Verwaltung und Vollzug;94;62;0;2;2;28;0;65;29;Arbeitsbeleg;fdp-005-023
+fdp;WO;Miete, Wohngeld und Neubau;25;16;2;0;1;6;1;18;6;Arbeitsbeleg;fdp-020-008
+fdp;EN;Strom, Wärme und Versorgung;31;18;1;0;5;7;0;24;7;Arbeitsbeleg;fdp-012-015
+fdp;KL;Klima, Emissionen und Ausgleich;19;15;0;0;1;3;1;15;3;Arbeitsbeleg;fdp-017-017
+fdp;MO;Verkehr und Mobilität;44;28;2;1;3;10;0;33;11;Arbeitsbeleg;fdp-031-023
+fdp;AG;Landwirtschaft und Ernährung;18;6;3;0;1;8;0;10;8;Arbeitsbeleg;fdp-039-038
+fdp;NA;Natur, Tiere und Schutz vor Schäden;17;9;2;0;3;3;0;14;3;Arbeitsbeleg;fdp-041-003
+fdp;EU;EU, Zuständigkeit und Binnenmarkt;36;20;1;0;5;10;0;26;10;Arbeitsbeleg;fdp-013-027
+fdp;GA;Währung, Geld und Zahlungsverkehr;6;2;1;1;1;1;0;4;2;Arbeitsbeleg;fdp-017-007
+fdp;AU;Außenwirtschaft, Diplomatie und Entwicklung;59;28;5;1;4;21;0;37;22;Arbeitsbeleg;fdp-011-022
+fdp;VW;Verteidigung und Dienstpflicht;34;15;4;0;2;13;0;21;13;Arbeitsbeleg;fdp-032-023
+fdp;SI;Innere Sicherheit und Katastrophenschutz;38;17;1;3;1;16;0;19;19;Arbeitsbeleg;fdp-016-001
+fdp;JU;Recht, Verfahren und Sanktionen;46;29;3;4;1;9;0;33;13;Arbeitsbeleg;fdp-011-021
+fdp;VI;Gleichstellung, Inklusion und Selbstbestimmung;23;8;2;0;1;12;0;11;12;Arbeitsbeleg;fdp-021-028
+fdp;DE;Demokratie und Institutionen;9;5;1;1;0;2;0;6;3;Arbeitsbeleg;fdp-013-018
+fdp;KU;Kultur, Medien und Religion;29;15;4;1;2;7;0;21;8;Arbeitsbeleg;fdp-011-013
+fdp;SP;Sport, Vereine und Ehrenamt;15;9;1;0;0;5;0;10;5;Arbeitsbeleg;fdp-024-028
+fdp;DI;Digitales, Daten und Grundrechte;34;17;3;0;8;6;0;28;6;Arbeitsbeleg;fdp-011-008
+gruene;HA;Staat und Finanzierung;50;37;3;0;0;10;2;38;10;Arbeitsbeleg;gruene-028-017
+gruene;ST;Einkommen und Verbrauchsteuern;39;28;2;1;0;8;9;22;8;Arbeitsbeleg;gruene-011-011
+gruene;VE;Vermögen und Erbschaften;12;5;1;4;0;2;6;1;5;Arbeitsbeleg;gruene-073-016
+gruene;SO;Grundsicherung und Transfers;25;7;1;1;0;16;0;8;17;Arbeitsbeleg;gruene-008-006
+gruene;MI;Schutz, Aufenthalt und Rückkehr;80;38;10;0;12;20;6;54;20;Arbeitsbeleg;gruene-067-006
+gruene;ZI;Einwanderung und Integration;48;29;0;0;3;16;0;32;16;Arbeitsbeleg;gruene-020-009
+gruene;RE;Alterssicherung;35;21;3;0;1;10;9;16;10;Arbeitsbeleg;gruene-067-003
+gruene;PF;Pflege;30;19;0;0;0;11;0;19;11;Arbeitsbeleg;gruene-066-021
+gruene;LO;Arbeit, Lohn und Tarif;105;50;2;1;2;50;4;50;51;Arbeitsbeleg;gruene-011-011
+gruene;FA;Familie und Kinderleistungen;37;24;2;0;1;10;5;22;10;Arbeitsbeleg;gruene-026-021
+gruene;KI;Betreuung und Zeit;23;12;0;0;0;11;0;12;11;Arbeitsbeleg;gruene-011-009
+gruene;BI;Schule, Ausbildung und Studium;110;58;1;3;0;48;0;59;51;Arbeitsbeleg;gruene-011-009
+gruene;GE;Gesundheit und Versicherung;149;93;2;1;1;52;0;97;52;Arbeitsbeleg;gruene-051-003
+gruene;UN;Betriebe und Investitionen;67;36;1;1;0;29;0;37;30;Arbeitsbeleg;gruene-010-013
+gruene;FI;Finanzmarkt und Sparen;34;17;2;0;0;15;0;19;15;Arbeitsbeleg;gruene-018-021
+gruene;FO;Forschung und Innovation;73;42;1;0;1;29;0;45;28;Arbeitsbeleg;gruene-015-006
+gruene;IN;Infrastruktur und Regionen;32;14;0;2;0;16;0;14;18;Arbeitsbeleg;gruene-011-019
+gruene;BE;Verwaltung und Vollzug;106;74;3;0;0;29;0;77;29;Arbeitsbeleg;gruene-010-017
+gruene;WO;Miete, Wohngeld und Neubau;102;69;0;1;1;31;0;71;31;Arbeitsbeleg;gruene-011-006
+gruene;EN;Strom, Wärme und Versorgung;102;67;4;3;6;22;0;81;21;Arbeitsbeleg;gruene-011-006
+gruene;KL;Klima, Emissionen und Ausgleich;64;39;3;0;3;19;0;46;18;Arbeitsbeleg;gruene-010-020
+gruene;MO;Verkehr und Mobilität;90;45;4;4;1;36;0;54;36;Arbeitsbeleg;gruene-011-006
+gruene;AG;Landwirtschaft und Ernährung;77;42;6;1;2;26;0;52;25;Arbeitsbeleg;gruene-031-015
+gruene;NA;Natur, Tiere und Schutz vor Schäden;137;73;7;0;6;51;0;91;46;Arbeitsbeleg;gruene-010-020
+gruene;EU;EU, Zuständigkeit und Binnenmarkt;64;37;0;0;3;24;0;40;24;Arbeitsbeleg;gruene-012-009
+gruene;GA;Währung, Geld und Zahlungsverkehr;3;1;0;0;1;1;0;2;1;Arbeitsbeleg;gruene-032-014
+gruene;AU;Außenwirtschaft, Diplomatie und Entwicklung;177;77;9;3;8;80;0;94;83;Arbeitsbeleg;gruene-011-015
+gruene;VW;Verteidigung und Dienstpflicht;53;19;6;0;3;25;0;28;25;Arbeitsbeleg;gruene-104-011
+gruene;SI;Innere Sicherheit und Katastrophenschutz;114;71;0;2;2;39;0;73;41;Arbeitsbeleg;gruene-045-013
+gruene;JU;Recht, Verfahren und Sanktionen;116;74;2;9;3;28;2;79;35;Arbeitsbeleg;gruene-018-009
+gruene;VI;Gleichstellung, Inklusion und Selbstbestimmung;120;62;4;2;0;52;0;66;54;Arbeitsbeleg;gruene-011-004
+gruene;DE;Demokratie und Institutionen;70;44;2;5;0;19;0;46;24;Arbeitsbeleg;gruene-011-017
+gruene;KU;Kultur, Medien und Religion;65;38;4;3;0;20;0;42;23;Arbeitsbeleg;gruene-050-016
+gruene;SP;Sport, Vereine und Ehrenamt;39;27;0;0;0;12;0;28;11;Arbeitsbeleg;gruene-052-006
+gruene;DI;Digitales, Daten und Grundrechte;95;56;4;1;4;30;0;64;31;Arbeitsbeleg;gruene-023-008
+linke;HA;Staat und Finanzierung;47;30;0;0;2;15;4;28;15;Arbeitsbeleg;linke-005-004
+linke;ST;Einkommen und Verbrauchsteuern;45;41;1;0;0;3;7;35;3;Arbeitsbeleg;linke-005-023
+linke;VE;Vermögen und Erbschaften;33;30;0;0;0;3;19;11;3;Arbeitsbeleg;linke-005-024
+linke;SO;Grundsicherung und Transfers;25;14;1;0;0;10;5;10;10;Arbeitsbeleg;linke-011-013
+linke;MI;Schutz, Aufenthalt und Rückkehr;41;23;2;0;12;4;1;36;4;Arbeitsbeleg;linke-005-003
+linke;ZI;Einwanderung und Integration;21;16;1;0;0;4;0;17;4;Arbeitsbeleg;linke-026-039
+linke;RE;Alterssicherung;28;24;1;0;1;2;11;15;2;Arbeitsbeleg;linke-004-034
+linke;PF;Pflege;22;16;0;0;1;5;0;18;4;Arbeitsbeleg;linke-004-035
+linke;LO;Arbeit, Lohn und Tarif;184;133;6;0;3;42;7;136;41;Arbeitsbeleg;linke-004-010
+linke;FA;Familie und Kinderleistungen;24;21;0;0;0;3;0;21;3;Arbeitsbeleg;linke-004-030
+linke;KI;Betreuung und Zeit;16;12;0;0;0;4;0;12;4;Arbeitsbeleg;linke-016-005
+linke;BI;Schule, Ausbildung und Studium;102;74;2;0;4;22;0;80;22;Arbeitsbeleg;linke-013-024
+linke;GE;Gesundheit und Versicherung;78;55;1;1;0;21;0;57;21;Arbeitsbeleg;linke-004-035
+linke;UN;Betriebe und Investitionen;84;56;0;1;0;27;0;57;27;Arbeitsbeleg;linke-005-001
+linke;FI;Finanzmarkt und Sparen;28;21;0;0;3;4;0;24;4;Arbeitsbeleg;linke-006-030
+linke;FO;Forschung und Innovation;26;20;0;0;2;4;0;22;4;Arbeitsbeleg;linke-019-034
+linke;IN;Infrastruktur und Regionen;33;18;2;0;1;12;0;22;11;Arbeitsbeleg;linke-009-039
+linke;BE;Verwaltung und Vollzug;30;26;0;0;0;4;0;26;4;Arbeitsbeleg;linke-006-035
+linke;WO;Miete, Wohngeld und Neubau;78;61;0;1;0;16;3;59;16;Arbeitsbeleg;linke-004-010
+linke;EN;Strom, Wärme und Versorgung;73;54;0;0;4;15;0;58;15;Arbeitsbeleg;linke-004-028
+linke;KL;Klima, Emissionen und Ausgleich;39;20;0;0;4;15;0;25;14;Arbeitsbeleg;linke-004-012
+linke;MO;Verkehr und Mobilität;90;54;4;0;11;21;0;71;19;Arbeitsbeleg;linke-004-044
+linke;AG;Landwirtschaft und Ernährung;48;29;1;0;1;17;0;33;15;Arbeitsbeleg;linke-004-010
+linke;NA;Natur, Tiere und Schutz vor Schäden;65;48;0;1;1;15;0;51;14;Arbeitsbeleg;linke-004-014
+linke;EU;EU, Zuständigkeit und Binnenmarkt;24;14;0;0;1;9;0;15;9;Arbeitsbeleg;linke-020-032
+linke;GA;Währung, Geld und Zahlungsverkehr;17;13;2;0;1;1;0;16;1;Arbeitsbeleg;linke-013-033
+linke;AU;Außenwirtschaft, Diplomatie und Entwicklung;82;30;3;3;10;36;0;43;39;Arbeitsbeleg;linke-004-011
+linke;VW;Verteidigung und Dienstpflicht;35;14;0;0;14;7;0;28;7;Arbeitsbeleg;linke-004-036
+linke;SI;Innere Sicherheit und Katastrophenschutz;27;15;0;0;4;8;0;19;8;Arbeitsbeleg;linke-033-011
+linke;JU;Recht, Verfahren und Sanktionen;72;60;1;1;4;6;0;66;6;Arbeitsbeleg;linke-008-036
+linke;VI;Gleichstellung, Inklusion und Selbstbestimmung;70;34;4;1;3;28;0;41;29;Arbeitsbeleg;linke-004-013
+linke;DE;Demokratie und Institutionen;55;31;5;1;3;15;0;39;16;Arbeitsbeleg;linke-005-010
+linke;KU;Kultur, Medien und Religion;44;20;5;0;2;17;0;27;17;Arbeitsbeleg;linke-050-010
+linke;SP;Sport, Vereine und Ehrenamt;14;8;0;0;0;6;0;8;6;Arbeitsbeleg;linke-012-003
+linke;DI;Digitales, Daten und Grundrechte;56;26;3;0;14;13;0;43;13;Arbeitsbeleg;linke-017-014
+spd;HA;Staat und Finanzierung;36;19;0;0;2;15;2;19;15;Arbeitsbeleg;spd-004-013
+spd;ST;Einkommen und Verbrauchsteuern;22;13;2;1;0;6;2;14;6;Arbeitsbeleg;spd-005-011
+spd;VE;Vermögen und Erbschaften;12;7;1;0;0;4;6;2;4;Arbeitsbeleg;spd-016-019
+spd;SO;Grundsicherung und Transfers;14;4;1;0;0;9;0;5;9;Arbeitsbeleg;spd-012-032
+spd;MI;Schutz, Aufenthalt und Rückkehr;34;10;6;0;4;14;2;20;12;Arbeitsbeleg;spd-044-026
+spd;ZI;Einwanderung und Integration;20;13;0;1;0;6;0;13;7;Arbeitsbeleg;spd-010-022
+spd;RE;Alterssicherung;29;11;4;0;2;12;7;10;12;Arbeitsbeleg;spd-020-009
+spd;PF;Pflege;34;15;2;0;0;17;0;17;17;Arbeitsbeleg;spd-004-012
+spd;LO;Arbeit, Lohn und Tarif;113;53;4;1;3;52;3;57;53;Arbeitsbeleg;spd-004-010
+spd;FA;Familie und Kinderleistungen;17;9;3;0;0;5;3;9;5;Arbeitsbeleg;spd-026-006
+spd;KI;Betreuung und Zeit;24;7;1;1;0;15;0;9;15;Arbeitsbeleg;spd-004-012
+spd;BI;Schule, Ausbildung und Studium;61;27;3;0;0;31;0;31;30;Arbeitsbeleg;spd-004-012
+spd;GE;Gesundheit und Versicherung;77;31;1;0;1;44;0;37;40;Arbeitsbeleg;spd-004-012
+spd;UN;Betriebe und Investitionen;37;15;4;0;1;17;0;20;17;Arbeitsbeleg;spd-004-015
+spd;FI;Finanzmarkt und Sparen;3;1;0;0;0;2;0;1;2;Arbeitsbeleg;spd-009-023
+spd;FO;Forschung und Innovation;26;9;0;0;0;17;0;9;17;Arbeitsbeleg;spd-006-010
+spd;IN;Infrastruktur und Regionen;36;16;2;0;1;17;0;19;17;Arbeitsbeleg;spd-004-008
+spd;BE;Verwaltung und Vollzug;84;45;2;3;0;34;0;47;37;Arbeitsbeleg;spd-005-020
+spd;WO;Miete, Wohngeld und Neubau;71;43;3;0;0;25;0;48;23;Arbeitsbeleg;spd-004-010
+spd;EN;Strom, Wärme und Versorgung;32;14;2;0;0;16;0;17;15;Arbeitsbeleg;spd-004-015
+spd;KL;Klima, Emissionen und Ausgleich;31;9;6;0;1;15;1;15;15;Arbeitsbeleg;spd-004-018
+spd;MO;Verkehr und Mobilität;58;33;3;0;1;21;0;37;21;Arbeitsbeleg;spd-007-025
+spd;AG;Landwirtschaft und Ernährung;22;11;0;0;0;11;0;11;11;Arbeitsbeleg;spd-004-010
+spd;NA;Natur, Tiere und Schutz vor Schäden;15;6;1;0;0;8;0;7;8;Arbeitsbeleg;spd-011-018
+spd;EU;EU, Zuständigkeit und Binnenmarkt;56;35;2;2;2;15;0;39;17;Arbeitsbeleg;spd-007-022
+spd;GA;Währung, Geld und Zahlungsverkehr;0;0;0;0;0;0;0;0;0;Offen;
+spd;AU;Außenwirtschaft, Diplomatie und Entwicklung;114;25;27;1;4;57;0;56;58;Arbeitsbeleg;spd-004-019
+spd;VW;Verteidigung und Dienstpflicht;37;19;3;0;2;13;0;24;13;Arbeitsbeleg;spd-005-016
+spd;SI;Innere Sicherheit und Katastrophenschutz;73;26;2;4;0;41;0;28;45;Arbeitsbeleg;spd-005-016
+spd;JU;Recht, Verfahren und Sanktionen;43;27;6;0;1;9;0;34;9;Arbeitsbeleg;spd-009-017
+spd;VI;Gleichstellung, Inklusion und Selbstbestimmung;65;21;4;1;1;38;0;30;35;Arbeitsbeleg;spd-004-018
+spd;DE;Demokratie und Institutionen;30;15;5;0;0;10;0;20;10;Arbeitsbeleg;spd-005-016
+spd;KU;Kultur, Medien und Religion;55;10;9;1;0;35;0;19;36;Arbeitsbeleg;spd-041-011
+spd;SP;Sport, Vereine und Ehrenamt;16;7;3;0;0;6;0;10;6;Arbeitsbeleg;spd-028-006
+spd;DI;Digitales, Daten und Grundrechte;36;20;3;0;0;13;0;23;13;Arbeitsbeleg;spd-005-012
+union;HA;Staat und Finanzierung;30;7;4;1;3;15;1;13;16;Arbeitsbeleg;union-010-026
+union;ST;Einkommen und Verbrauchsteuern;37;28;1;1;1;6;7;23;7;Arbeitsbeleg;union-003-015
+union;VE;Vermögen und Erbschaften;6;4;1;0;1;0;5;1;0;Arbeitsbeleg;union-010-008
+union;SO;Grundsicherung und Transfers;20;12;1;0;0;7;6;7;7;Arbeitsbeleg;union-005-014
+union;MI;Schutz, Aufenthalt und Rückkehr;60;41;0;0;1;18;9;33;18;Arbeitsbeleg;union-006-022
+union;ZI;Einwanderung und Integration;40;22;4;0;2;12;0;28;12;Arbeitsbeleg;union-007-005
+union;RE;Alterssicherung;28;11;2;0;2;13;3;13;12;Arbeitsbeleg;union-005-020
+union;PF;Pflege;27;9;0;0;0;18;0;9;18;Arbeitsbeleg;union-009-023
+union;LO;Arbeit, Lohn und Tarif;57;17;7;2;1;30;3;24;30;Arbeitsbeleg;union-005-015
+union;FA;Familie und Kinderleistungen;24;10;3;0;0;11;0;13;11;Arbeitsbeleg;union-008-031
+union;KI;Betreuung und Zeit;12;4;1;0;0;7;0;5;7;Arbeitsbeleg;union-008-034
+union;BI;Schule, Ausbildung und Studium;80;39;6;2;0;33;0;45;35;Arbeitsbeleg;union-009-009
+union;GE;Gesundheit und Versicherung;53;18;6;0;1;28;0;25;28;Arbeitsbeleg;union-009-019
+union;UN;Betriebe und Investitionen;59;23;3;0;1;32;0;27;32;Arbeitsbeleg;union-003-010
+union;FI;Finanzmarkt und Sparen;33;12;2;1;1;17;0;16;17;Arbeitsbeleg;union-010-025
+union;FO;Forschung und Innovation;98;54;2;0;0;42;0;57;41;Arbeitsbeleg;union-004-019
+union;IN;Infrastruktur und Regionen;14;5;2;0;0;7;0;7;7;Arbeitsbeleg;union-007-021
+union;BE;Verwaltung und Vollzug;127;88;1;2;0;36;0;90;37;Arbeitsbeleg;union-004-006
+union;WO;Miete, Wohngeld und Neubau;33;25;1;0;1;6;0;27;6;Arbeitsbeleg;union-010-001
+union;EN;Strom, Wärme und Versorgung;53;26;4;3;2;18;1;32;20;Arbeitsbeleg;union-004-015
+union;KL;Klima, Emissionen und Ausgleich;25;17;1;0;0;7;1;18;6;Arbeitsbeleg;union-022-028
+union;MO;Verkehr und Mobilität;32;10;1;1;3;17;0;14;18;Arbeitsbeleg;union-010-013
+union;AG;Landwirtschaft und Ernährung;46;16;4;0;5;21;0;25;21;Arbeitsbeleg;union-005-028
+union;NA;Natur, Tiere und Schutz vor Schäden;49;21;1;1;2;24;0;24;25;Arbeitsbeleg;union-006-006
+union;EU;EU, Zuständigkeit und Binnenmarkt;67;22;9;0;9;27;0;41;26;Arbeitsbeleg;union-004-009
+union;GA;Währung, Geld und Zahlungsverkehr;9;0;3;1;1;4;0;4;5;Arbeitsbeleg;union-054-004
+union;AU;Außenwirtschaft, Diplomatie und Entwicklung;91;37;9;2;2;41;0;48;43;Arbeitsbeleg;union-003-010
+union;VW;Verteidigung und Dienstpflicht;58;22;5;0;0;31;0;33;25;Arbeitsbeleg;union-008-001
+union;SI;Innere Sicherheit und Katastrophenschutz;78;38;0;0;2;38;0;40;38;Arbeitsbeleg;union-003-010
+union;JU;Recht, Verfahren und Sanktionen;48;30;3;2;1;12;0;34;14;Arbeitsbeleg;union-006-007
+union;VI;Gleichstellung, Inklusion und Selbstbestimmung;30;7;2;0;4;17;0;13;17;Arbeitsbeleg;union-009-003
+union;DE;Demokratie und Institutionen;14;8;2;0;1;3;0;11;3;Arbeitsbeleg;union-003-010
+union;KU;Kultur, Medien und Religion;53;28;11;0;0;14;0;39;14;Arbeitsbeleg;union-042-012
+union;SP;Sport, Vereine und Ehrenamt;34;21;1;0;0;12;0;23;11;Arbeitsbeleg;union-008-026
+union;DI;Digitales, Daten und Grundrechte;64;36;1;1;0;26;0;37;27;Arbeitsbeleg;union-004-031

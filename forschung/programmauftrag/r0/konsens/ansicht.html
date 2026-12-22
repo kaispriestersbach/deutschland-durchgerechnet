@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Regelregister · Deutschland durchgerechnet</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{background:#f5f4ee;color:#192f37;margin:0;font:16px/1.5 system-ui,sans-serif}
+main{width:min(1120px,93%);margin:38px auto 68px}h1{font:normal clamp(33px,5vw,54px)/1.07 Georgia,serif;letter-spacing:-.03em;margin:12px 0}
+h2{font:normal 23px/1.25 Georgia,serif;margin:9px 0}p{margin:8px 0}label,.tag,strong{font-size:13px;font-weight:650;letter-spacing:.03em}
+.tag{color:#246059;text-transform:uppercase;letter-spacing:.08em}form,.paar{display:grid;gap:12px;grid-template-columns:repeat(4,1fr)}
+.paar{grid-template-columns:1fr 1fr}.paar p{margin:0}form{margin:20px 0}label{min-width:0}label:first-child,label:nth-child(2){grid-column:span 2}
+select,input,button{display:block;width:100%;margin-top:5px;border:1px solid #879f9f;border-radius:4px;padding:10px;font:15px system-ui;color:inherit;background:white}
+button{color:white;background:#185653;cursor:pointer;width:auto;font-weight:600}button:hover{background:#103937}
+nav{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}nav div{display:flex;flex-wrap:wrap;gap:10px}
+article{background:white;padding:20px 24px;border:1px solid #d5dad6;margin:15px 0;border-radius:5px;overflow-wrap:anywhere}
+article.P1{border-left:4px solid #ab611a}section{background:#e5efeb;padding:12px 18px;margin:12px 0}
+summary{cursor:pointer;color:#185653;font-weight:600;margin:9px 0}small{color:#415862;font-size:14px}
+#mehr{margin:auto}[hidden]{display:none!important}.grund{border-top:1px solid #cdd7d4;padding-top:10px}
+@media(max-width:720px){form{grid-template-columns:repeat(2,1fr)}.paar{grid-template-columns:1fr}article{padding:14px}main{margin-top:20px}}
+</style>
+<main>
+<div class="tag">Deutschland durchgerechnet · Bundestagswahl 2025 · R0</div>
+<h1>Regeln und offene Fragen</h1>
+<p>Die Priorität gibt an, wann eine Frage zu klären ist. Sie bewertet weder die Partei noch die Größe der Wirkung. Ein Fragezeichen steht für eine fehlende Festlegung. Alle Profile warten auf die fachliche Freigabe.</p>
+<form id="filter">
+<label>Suche nach Regel, Kennung oder Annahme<input id="s" type="search" placeholder="z. B. Duldung, N70, Rentenniveau"></label>
+<label>Auslegungsfrage<select id="q"><option value="">Alle Fragen und Einzelpositionen</option></select></label>
+<label>Priorität<select id="p"><option value="">Alle Prioritäten</option><option value="P1" selected>P1 · vor dem Vergleich</option><option value="P2">P2 · vor der Modulrechnung</option><option value="P3">P3 · bei Konkretisierung</option></select></label>
+<label>Programm<select id="a"><option value="">Alle sieben</option></select></label>
+<label>Thema<select id="f"><option value="">Alle Themen</option></select></label>
+<label>Art<select id="t"><option value="">Alle Arten</option></select></label>
+</form>
+<div id="frage"></div>
+<nav><span id="stand" role="status"></span><div><button id="alles">Alle anzeigen</button><button id="csv">Auswahl als CSV</button></div></nav>
+<div id="liste"></div><button id="mehr">Mehr anzeigen</button>
+</main>
+<script type="application/json" id="quelle">__DATEN__</script>
+<script>
+const $=id=>document.getElementById(id), {tab,fragen,felder,texte}=JSON.parse($('quelle').textContent)
+const kopf=tab.shift(), daten=tab.map(row=>Object.fromEntries(kopf.map((k,i)=>[k,row[i]])))
+const parteien={afd:'AfD',bsw:'BSW',fdp:'FDP',gruene:'Grüne',linke:'Die Linke',spd:'SPD',union:'CDU/CSU'}
+const num=x=>x.toLocaleString('de-DE')
+function elem(parent,name,txt){let e=document.createElement(name);parent.append(e);if(txt!=null)e.textContent=txt;return e}
+function option(id,v,txt){$(id).add(new Option(txt,v))}
+Object.entries(parteien).forEach(([v,txt])=>option('a',v,txt))
+Object.entries(felder).forEach(([v,txt])=>option('f',v,txt))
+Object.entries(fragen).forEach(([v,x])=>option('q',v,x.Priorität+' · '+v+' · '+x.Thema))
+Array.from(new Set(daten.map(x=>x.Art))).sort().forEach(x=>option('t',x,x))
+const suche=daten.map(x=>[x.ID,x.Lesart,x.Nachträge,x.Belege,x.Offene_Annahme,x.Hinweise,x.Quellen_A,x.Zielgruppe,x.Fragen,x.Rolle].join(' ').toLowerCase())
+function absatz(parent,t,x){if(!x)return;let p=elem(parent,'p');elem(p,'strong',t+' · ');p.append(x)}
+function frage(parent,x){let s=elem(parent,'section');elem(s,'strong',x.Frage+' · '+x.Paket+' · '+x.Thema);elem(s,'p',x.Entscheidung);absatz(s,'Folge',x.Folge);absatz(s,'Gegenprobe',x.Gegenprobe);absatz(s,'Abnahme',x.Abnahme)}
+let auswahl=[],anzahl=0
+function mehr(){
+  for(const z of auswahl.slice(anzahl,anzahl+15)){
+    const c=elem($('liste'),'article');c.className=z.Priorität
+    elem(c,'small',[z.Priorität,parteien[z.Programm],felder[z.Feld],z.Art,z.Rolle,z.ID,'PDF S. '+z.PDF].join(' · '))
+    elem(c,'h2',z.Lesart);absatz(c,'Offen',z.Offene_Annahme);absatz(c,'Hinweis',z.Hinweise)
+    if(z.Wert!=='?')absatz(c,'Angabe',[z.Operator,z.Wert,z.Einheit,z.Bezugsgröße].join(' · '))
+    absatz(c,'Teilwerte der Erstlesung',z.Teilwerte_A)
+    const d=elem(c,'details');elem(d,'summary','Parameter und Gegenprobe · '+z.Herleitung)
+    let pair=elem(d,'div');pair.className='paar'
+    for(const k of ['Zielgruppe','Operator','Wert','Einheit','Bezugsgröße','Zeit','Bedingung_oder_Ausnahme','Zuständigkeit','Finanzierung','Nachträge'])absatz(pair,k.replaceAll('_',' '),z[k])
+    absatz(d,'Modelltest',z.Modelltest);absatz(d,'Zahlenhinweis zum Textumfeld',z.Zahlenhinweis)
+    for(const q of z.Fragen.split(' ').filter(Boolean))frage(d,fragen[q])
+    let b=elem(c,'details');elem(b,'summary','Original und Herkunft · '+z.Textteil)
+    absatz(b,'Erstregister',z.Quellen_A);absatz(b,'Nachprüfung',z.Zusatzprüfung)
+    for(const k of new Set([z.Textteil,...(z.Belege+' '+z.Zusatzprüfung).split(' ').filter(Boolean)]))absatz(b,k,texte[k])
+    anzahl++
+  }
+  $('mehr').hidden=anzahl>=auswahl.length
+}
+function anzeigen(){
+  const [a,p,t,f,q]=['a','p','t','f','q'].map(k=>$(k).value),s=$('s').value.trim().toLowerCase()
+  auswahl=daten.filter((x,i)=>(!a||a===x.Programm)&&(!p||p===x.Priorität)&&(!t||t===x.Art)&&(!f||f===x.Feld)&&(!q||q==='Q01'||x.Fragen.split(' ').includes(q))&&(!s||suche[i].includes(s)))
+  $('frage').replaceChildren()
+  if(q)frage($('frage'),fragen[q])
+  else elem($('frage'),'small','Für alle Regeln gilt Q01. Quellenstand, Inkrafttreten und Vergleichspfad separat belegen.')
+  $('stand').textContent=num(auswahl.length)+' von '+num(daten.length)+' Positionen'
+  $('csv').disabled=!auswahl.length
+  $('liste').replaceChildren();anzahl=0;mehr()
+  if(!auswahl.length)elem($('liste'),'p','Keine Treffer. Mit „Alle anzeigen“ die Filter zurücksetzen.')
+}
+$('filter').onsubmit=e=>e.preventDefault()
+$('filter').oninput=e=>{if(e.target.id==='q')$('p').value='';anzeigen()}
+$('alles').onclick=()=>{$('filter').reset();$('p').value='';anzeigen()}
+$('mehr').onclick=mehr
+$('csv').onclick=()=>{
+ const zeile=row=>row.map(x=>'"'+String(x).replaceAll('"','""')+'"').join(';')
+ const csv=[zeile(kopf),...auswahl.map(x=>zeile(kopf.map(k=>x[k])))].join('\r\n')
+ const link=document.createElement('a');link.href=URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv;charset=utf-8'}))
+ link.download='r0-auswahl.csv';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),2000)
+}
+anzeigen()
+</script>
+</html>

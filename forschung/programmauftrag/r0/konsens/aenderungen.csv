@@ -1,0 +1,93 @@
+ID;Typ;Textteil;Primärregel;Regeln;Priorität;Fragen;Entscheidung
+N01;Aufteilen;afd-028-003;N01;N01 N02;P2;Q19;Übergangsvergütung bis zur Umstellung klären.
+N02;Aufteilen;afd-028-003;N02;N01 N02;P2;Q19;Budgethöhe und Einführungsjahr klären.
+N03;Ergänzen;afd-039-009;N03;N03 afd-40.2;P3;Q32;Projektumfang und Vergleichszeit offen. Reparaturen bleiben separat.
+N04;Ergänzen;afd-059-003;N04;N04 afd-49.1 afd-z059004.1;P1;Q08;Welcher Index und welche Referenzperiode gelten?
+N05;Präzisieren;afd-109-002;N05;N05 afd-74.8;P1;Q04;Prüfbeginn bedeutet keinen bestimmten Ausgang. Recht, Vollzug, freiwillige Rückkehr und Abgänge separat prüfen.
+N06;Umordnen;afd-163-002;N06;N06;P2;Q25;Schulsport als Querverweis belassen. Hieraus folgt keine Änderung von Vereinsbeiträgen.
+N07;Präzisieren;bsw-010-005;N07;N07 bsw-z010005.1;P2;Q22;Wie wird Benachteiligung gemessen und welche Systemgrenzen gelten?
+N08;Ergänzen;bsw-015-022;N08;N08 bsw-18.1;P1;Q02;Umfang, Mittelabfluss und Überlappungen mit Fachprogrammen offen.
+N09;Verknüpfen;bsw-017-003;N09;N09;P2;Q21;Zehn Jahre sind eine Referenz. Definition der Selbstnutzung und Übergangsrecht offen.
+N10;Verknüpfen;bsw-017-024;N10;N10;P1;Q07;Grenzsatz und Satz auf das volle Vermögen als Varianten trennen. Keine Addition der drei Sätze.
+N11;Ergänzen;bsw-019-029;N11;N11 bsw-25.1;P2;Q27;Wann beginnt die Frist und welche Betriebe sind erfasst?
+N12;Ergänzen;bsw-019-029;N12;N12 bsw-25.1;P2;Q27;Förderhöhe, Zugang und Inanspruchnahme offen.
+N13;Ergänzen;bsw-020-007;N13;N13 bsw-26.2;P2;Q27;Prüfmaßstäbe und Verfahrenskosten klären. Bezahlbarkeit ist ein Ziel.
+N14;Ergänzen;fdp-007-018;N14;N14 N15 fdp-3.1;P2;Q20;Berufsgruppen und Stellenumfang offen. Von Teams an Schulen abgrenzen.
+N15;Präzisieren;fdp-007-018;N15;N15;P2;Q20;Zeitanteile fehlen. Bürokratieabbau gesondert testen.
+N16;Ergänzen;fdp-018-022;N16;N16 fdp-17.1;P1;Q10;Keine eigene Mindestlohnhöhe ableiten.
+N17;Verknüpfen;fdp-020-008;;fdp-19.6 fdp-19.7;P1;Q09;Folgesatz erläutert den Anreiz. Keine dritte Leistung, Zusammenwirken offen.
+N18;Ergänzen;fdp-048-016;N18;N18 fdp-48.2 fdp-48.3;P2;Q29;Alter, Verfahren, Rechtsgrundlage und Löschfristen offen.
+N19;Präzisieren;gruene-020-007;N19;N19 gruene-8.1 gruene-8.2 gruene-8.3;P1;Q08;Abgrenzungsstichtag, Dauerbindung und Wahlverhalten offen.
+N20;Ergänzen;gruene-044-017;N20;N20 gruene-29.3;P2;Q22;Regulierungsform, Preisbestandteile und Beginn offen. Keine automatische Preissenkung.
+N21;Präzisieren;gruene-053-002;N21;N21 gruene-34.3 gruene-34.4;P2;Q27;Kein pauschaler Abschuss. Zulässigkeit, Definition und Vollzug klären.
+N22;Ergänzen;gruene-059-021;N22;N22 gruene-37.4;P2;Q27;Einzelinstrumente und Flächendefinition offen.
+N23;Ergänzen;gruene-059-021;N23;N23 gruene-37.4;P2;Q27;Keine Budgethöhe vorgegeben. Bestehende Agrarförderung abgrenzen.
+N24;Verknüpfen;gruene-119-003;N24;N24 gruene-z119009.1;P1;Q13;Prüfung und spätere Einführung als verschiedene Zustände führen. Ausgang und Reihenfolge offen.
+N25;Ergänzen;linke-009-008;N25;N25 linke-7.3 linke-z009010.1;P1;Q14;Konzernzurechnung, Organisation und Entschädigung gesondert bestimmen.
+N26;Ergänzen;linke-012-032;N26;N26 linke-19.1 linke-19.2 linke-19.3;P2;Q23;Anteile und heutige Hinzurechnung beachten. Nicht den vollen Aufwand doppelt ansetzen.
+N27;Ergänzen;linke-013-028;N27;N27 linke-16.2;P1;Q02;Referenzjahr und Verteilungsformel klären. Keine zusätzliche Einnahme für den Gesamtstaat unterstellen.
+N28;Ergänzen;linke-027-031;N28;N28 linke-37.6 linke-37.7 linke-40.1;P2;Q24;Welche Branchen und Ausnahmen bleiben zulässig?
+N29;Ergänzen;linke-042-005;N29;N29 linke-62.1;P2;Q27;Beginn und Ausnahmen offen. Das Jahr 2030 gehört zur Mengenreduktion.
+N30;Ergänzen;linke-042-005;N30;N30 linke-62.1;P2;Q27;Abgrenzung, Beginn und verbleibende Anwendungsmöglichkeiten offen.
+N31;Ergänzen;spd-015-013;N31;N31 spd-15.3 spd-z015013.1;P2;Q20;Bindungswirkung und Zuständigkeit für den Vollzug offen. Keine sechste Personalaufstockung.
+N32;Präzisieren;spd-022-029;N32;N32 spd-z022027.1 spd-z022027.2;P2;Q21;Referenzzins, Laufzeit und Kredithöhe offen. Nur zusätzliche Förderung gegen Referenz zählen.
+N33;Präzisieren;spd-022-029;N33;N33 spd-z022027.1 spd-z022027.2;P2;Q21;Kombinierbarkeit und Förderhöhe offen, keine unabhängige Neuzusage annehmen.
+N34;Verknüpfen;spd-026-017;N34;K-spd-026-015.1 K-spd-026-016.1 N34;P1;Q11;Gleichzeitiger Bezug und Sonderfälle offen. Keine weiteren 18 Monate addieren.
+N35;Verknüpfen;spd-036-016;N35;N35;P2;Q26;Gültigkeitsdauer und einlösbare Ausgaben offen. Keine zweite Auszahlung.
+N36;Verknüpfen;union-024-029;N36;N36 union-13.4 union-13.5;P1;Q02 Q12;Aufteilung und Rest für Klimabonus offen. Vorrang nicht als dritte Entlastung buchen.
+N37;Verknüpfen;union-034-015;N37;K-union-034-015.1 N37 union-z034015.1 union-z034015.2;P2;Q23;Betrag und Bindefrist klären.
+N38;Ergänzen;union-043-025;N38;N38 union-31.6;P1;Q04;Zuständigkeit, Fälle und Kapazitäten offen. Keine automatische Rückführung.
+N39;Ergänzen;union-051-024;N39;N39 union-34.4;P2;Q29;Vergleichbare Einheit, Zeitaufwand und Realisierbarkeit offen.
+N40;Ergänzen;union-051-024;N40;N40 union-34.4;P2;Q29;Materialbedarf und Beschaffungstempo getrennt von Ausbildung klären.
+N41;Verknüpfen;union-009-009;N41;N41 union-45.1 union-z065010.1;P2;Q20;Die Diagnose bei Drei- bis Vierjährigen ist nicht zwingend derselbe Test. Kriterien und Zeitpunkt offen.
+N42;Verknüpfen;afd-056-005;N42;N42;P2;Q30;Höhe und betroffene Zuwendungen offen. Anzahl nicht mit Kürzungsvolumen gleichsetzen.
+N43;Ergänzen;bsw-043-004;N43;K-bsw-043-004.1 N43;P2;Q28;Datenkategorien, Geltungsbereich und Ausnahmen klären.
+N44;Ergänzen;bsw-043-004;N44;K-bsw-043-004.1 N44;P2;Q28;Übergang für vorhandene Bestände und Löschpflichten offen.
+N45;Ergänzen;fdp-034-001;N45;N45;P2;Q19;Inhalt, Budget und Reichweite offen. Keinen Anspruch auf eine App unterstellen.
+N46;Ergänzen;gruene-085-014;N46;N46 gruene-z085013.1 gruene-z085013.2;P2;Q25;Art der Anerkennung unbestimmt. Keine pauschale Vergütung einsetzen.
+N47;Präzisieren;linke-014-005;N47;N47 linke-22.1;P2;Q28;Annahmepflicht und Reichweite offen.
+N48;Ergänzen;linke-014-005;N48;N48 linke-22.1;P2;Q28;Limit je Person oder Konto und Nutzung offen. Keine vollständige Verlagerung der Bankeinlagen annehmen.
+N49;Präzisieren;spd-015-021;N49;N49 spd-z015020.1;P2;Q20;Qualitätskriterien und Landesumsetzung offen. Anspruch und tatsächlicher Platz sind zwei Größen.
+N50;Ergänzen;union-029-026;N50;N50 union-17.4 union-z029027.1;P2;Q23;Umfang und Auswahl offen. Von der Beratung in 025 trennen.
+N51;Verknüpfen;spd-029-025;N51;N51;P2;Q19;Dauer, Höhe, Nachweis und Verantwortlichkeit offen. Anspruch erst in 025.
+N52;Verknüpfen;spd-029-024;N52;N51 N52 spd-34.4 spd-z028024.1;P2;Q19;Welche Fachrichtungen und welcher Verteilungswert gelten als Vergleich?
+N53;Verknüpfen;linke-020-014;N53;N53;P2;Q24;Tarifgruppen und Stundenbezug offen. Rund 300 Euro sind keine zugesagte Pauschale.
+N54;Ergänzen;union-022-008;N54;N54 union-z022009.1;P2;Q22;Prüfumfang und Entlastungsspielraum offen. Keine automatische Senkung.
+N55;Verknüpfen;union-042-023;N55;N55 union-30.2;P1;Q04;Recht, Kontrollintensität, Vollzug und Mehrfachkontakte getrennt prüfen.
+N56;Präzisieren;union-047-021;N56;N56 union-z047022.1;P2;Q29;Rollen und Mittel offen. Keine zusätzliche Zusage von Hilfen.
+N57;Verknüpfen;union-051-022;N57;N57 union-34.4 union-z051023.1;P2;Q29;Personalbestand, Verfügbarkeit und Ausbildungsbedarf offen.
+N58;Ergänzen;union-051-022;N58;N58 union-z051023.1;P2;Q29;Ausgestaltung offen. Keinen Anspruch auf neue Bezüge unterstellen.
+N59;Ergänzen;gruene-038-013;N59;N59;P2;Q22;Abgrenzung gegenüber Einzelprogrammen, Förderart und Kosten offen.
+N60;Ergänzen;gruene-038-013;N60;N60;P2;Q22;Einkommensgrenzen, förderfähige Ausgaben und Überschneidungen offen.
+N61;Ergänzen;gruene-038-013;N61;N61;P2;Q22;Keine konkrete Verbotsnorm ableiten. Einzelvorgaben zuordnen.
+N62;Verknüpfen;gruene-156-005;;gruene-z029012.1;P2;Q29;Kriterien, Budget und Reichweite offen. Keine zusätzliche Förderlinie unterstellen.
+N63;Ergänzen;gruene-156-005;N63;N63;P2;Q29;Bestandsangabe ist kein Ausbauziel. Gemeinsame Projekte nur einmal zählen.
+N64;Verknüpfen;fdp-043-011;;fdp-z043010.1 fdp-z043012.2 fdp-z043013.1;P2;Q26;Höhe und Dauer der Finanzierung offen. Die Übersicht nicht als weiteren Haushaltstitel führen.
+N65;Verknüpfen;spd-028-018;N65;N65 spd-34.1 spd-34.4 spd-z029007.1;P2;Q19;Obergrenze und Einkommensbezug offen. Keine feste Quote aus der Zusammenfassung ableiten.
+N66;Ergänzen;afd-049-004;N66;N66 afd-44.3;P2;Q28;Geräteklassen, Schnittstellen und Ausnahmen offen. Die Nutzerentscheidung bleibt separat.
+N67;Verknüpfen;afd-048-003;N67;N67 afd-44.1 afd-57.1 afd-z068008.1 afd-z068008.2;P2;Q28;Annahmebedingungen und tatsächliche Nutzung trennen. Keine zweite Regel aus Wiederaufnahme ableiten.
+N68;Verknüpfen;linke-053-036;N68;N68 linke-z051017.1;P2;Q30;Kreis der Berechtigten vereinigen. Höhe und Überschneidungen offen.
+N69;Präzisieren;union-031-030;N69;N69 union-z031030.2;P1;Q09;Prüfhäufigkeit, Verstoß, Sanktion und Ausnahmen getrennt modellieren. Kein pauschaler Leistungsentzug.
+N70;Verknüpfen;afd-021-008;N70;N70;P1;Q11;Beitragskonto, Verrechnung bei Teilbeträgen und ungenutzte Gutschriften offen. S. 148 löst keine weitere Zahlung aus.
+N71;Präzisieren;afd-018-009;N71;N71;P1;Q05;Länderauswahl, Messkonzept und Pfad offen. Keine Garantie je Person aus dem Vergleich ableiten.
+N72;Präzisieren;afd-102-004;N72;N72 afd-74.1 afd-z102004.1 afd-z102004.3;P1;Q04;Einzelfall, Vollziehbarkeit, Kapazität und Rücknahme klären. Aus dem Programm keine Fallzahl oder Erfolgsquote ableiten.
+N73;Verknüpfen;afd-102-005;N73;N73 afd-74.10 afd-z109005.1;P1;Q04;Anreizform, Nutzung und Ausreisen offen. Eine Person mit mehreren Verfahrenswegen je Abgang nur einmal berücksichtigen.
+N74;Präzisieren;bsw-017-004;N74;N74;P1;Q06;Freigrenze oder Freibetrag, Haushaltsbezug und Behandlung eines Euro Nebeneinkommen prüfen.
+N75;Präzisieren;bsw-023-003;N75;N75 bsw-30.4;P1;Q05 Q06;Gewichtung, Aufwertung und Reihenfolge mit Mindestrenten klären. Keine zusätzliche individuelle Ersatzrate festlegen.
+N76;Verknüpfen;linke-015-023;N76;N76 linke-24.3;P1;Q05 Q16;Referenzjahr und Rückwirkung auf Anwartschaften offen. Höhere Beiträge nicht vollständig als freie Finanzierung verbuchen.
+N77;Präzisieren;spd-025-003;N77;N77;P1;Q05;Nenner, Referenzpfad und Finanzierung klären. Keine pauschale individuelle Ersatzquote.
+N78;Präzisieren;gruene-097-010;N78;N78;P1;Q05;Zeitraum, Referenz und Finanzierung gesondert bestimmen. Gleicher Mindestwert legt keine gleiche Finanzierung fest.
+afd-083-015;Ziel;afd-083-015;;afd-z083016.1;P3;;Fachkundige Bewirtschaftung als Voraussetzung für Walderhalt festhalten. Fachstandard und konkrete Instrumente bleiben offen.
+afd-092-001;Verknüpfung;afd-092-001;;afd-z088002.1;P3;;Mit Satzbeginn 091-010 den Erhalt der europäischen Rechts- und Friedensordnung vom Aufbau einer gemeinsamen Ordnung unterscheiden. Kein zusätzlicher Vertrag belegt.
+bsw-027-026;Abgrenzung;bsw-027-026;;bsw-35.4;P3;;Kritik an Studienzugang und Auslandsanwerbung mit dem Prüfvotum zu 027-025 lesen. Dort Medizinplätze, Psychotherapieplätze, Pflegeausbildung und Vergütung trennen. Kein allgemeines Anwerbeverbot ableiten.
+bsw-037-012;Offen;bsw-037-012;;bsw-z037013.1;P1;Q04;Die Formulierung zur Duldung lässt den betroffenen Personenkreis offen. Vor einer Modellierung klären, wen der Rückbezug in 037-013 einschließt. Die vorangehende Bestandszahl ist keine Ausreisezahl.
+fdp-033-023;Abgrenzung;fdp-033-023;;fdp-z033022.1;P3;;Digitalisierung der Branche als genannte Voraussetzung der Rückverlagerung einordnen. Kein eigener Förderbetrag.
+gruene-033-003;Verknüpfung;gruene-033-003;;gruene-z033004.1;P2;;Bundesweite Einheitlichkeit als Ziel der folgenden Zuständigkeitsregel prüfen. Die Erwartung der Bürger allein ist keine neue Bundeskompetenz.
+gruene-036-003;Abgrenzung;gruene-036-003;;K-gruene-036-004.1 gruene-z036002.1;P1;Q02;Negative Beurteilung einer schwarzen Null als Begründung der Investitionspolitik behandeln. Kein numerisches Defizitziel setzen.
+gruene-058-002;Abgrenzung;gruene-058-002;;gruene-z058003.1;P3;;Kritik an industrieller Tierhaltung und Billigexporten einbeziehen. Kein Exportverbot und keine Exportquote belegt.
+gruene-095-004;Ziel;gruene-095-004;;K-gruene-095-005.1 gruene-60.3 gruene-z095005.1 gruene-z095008.1;P2;;Im Folgesatz auch mehr Hilfen neben der Entstigmatisierung erfassen. Wartezeit als vorgeschlagene Messgröße für Zugang führen. Keine Frist vorgegeben.
+gruene-155-003;Ziel;gruene-155-003;;gruene-86.4 gruene-z155004.1;P2;;Menschenrechtsverletzungen und die Unterstützung autoritärer Regime verhindern. Die Ziele der Exportkontrolle legen keine abschließende Empfängerliste fest.
+linke-019-007;Verknüpfung;linke-019-007;;linke-30.4;P2;;Gemeinsame Verwaltung der Zentren als Ausgestaltungsvariante führen. Eingesparte Zeit empirisch prüfen und nicht als sichere Entlastung buchen.
+linke-037-010;Abgrenzung;linke-037-010;;linke-55.3 linke-z037013.1;P2;;Kritik an der gewinnorientierten Aktiengesellschaft bei der Bürgerbahn dokumentieren. Eine bestimmte neue Rechtsform bleibt offen.
+linke-037-047;Abgrenzung;linke-037-047;;linke-z037046.1;P3;;Abhängigkeit und Sicherheit als Einwand gegen Privatisierung festhalten. Kein bindendes Veräußerungsverbot aus der Risikobeschreibung ableiten.
+spd-005-005;Ziel;spd-005-005;;spd-z014027.2;P3;;Positive Haltung zur Erwerbszuwanderung festhalten. Daraus folgen keine Zulassungsvoraussetzungen oder Personenzahlen.

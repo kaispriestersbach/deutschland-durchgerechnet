@@ -1,6 +1,8 @@
 # Sieben Wahlprogramme als Auftrag an die Simulation
 
-**Erstlesung und KI-Zweitcodierung · Bundestagswahl 2025 · 22. Dezember 2026**
+**Konsolidiertes Regelregister · Bundestagswahl 2025 · 22. Dezember 2026**
+
+Für den Modellbau ist die [gemeinsame Arbeitsfassung](r0/konsens/README.md) der Einstieg. Im [Register](r0/konsens/register.csv) sind 10.309 Positionen aus beiden Lesungen mit ihrer Herkunft und offenen Annahmen erfasst. Der [Prüfplan](r0/konsens/fragen.csv) bündelt 32 Auslegungsfragen. 18 haben vor dem jeweiligen Vergleich Vorrang. Die folgenden Zahlen zur Erstlesung beschreiben den Ausgangsstand.
 
 Die [Erstlesung in R0](r0/README.md) ordnet alle 13.882 Textteile ein. Die [9.485 Profile nach Thema](r0/profile.md) zeigen für jede erfasste Position die Programmstelle, die vorgeschlagene Übersetzung ins Modell und eine offene Frage. 400 Profile enthalten einen Zahlenwert. Zielgrößen, Beispiele, Fristen und Tarifregeln haben unterschiedliche Funktionen. Der [Bearbeitungsstand nach Programm und Feld](r0/matrix.csv) weist auch die noch offene Kombination aus.
 
@@ -14,7 +16,7 @@ Welche Politik verändert das verfügbare Einkommen, wer bezahlt sie und was ver
 
 Für die erste gemeinsame Rechenprobe brauchen wir einen Haushalt mit Erwerbs- und Kapitaleinkommen, einen Betrieb mit ausgewiesener Eigentümerschaft und eine öffentliche Kasse. Dieselben Personen altern, können ein Kind bekommen, zuziehen, ausreisen oder in Rente gehen. Für jeden Eingriff führen wir den Weg über die Beteiligten bis zum Budget und zum tatsächlichen Zugang zu Leistungen nach.
 
-1. **Regel und Referenz sichern.** R0 und R1 beginnen parallel. Die getrennt erfassten Lesarten und die vorgeschlagenen Korrekturen am Original fachlich prüfen. Verknüpfungen und Parameter je strittiger Regel bestätigen oder mit Begründung ändern. R1 gleicht Einnahmen und Ausgaben für denselben Rechtsstand ab. R7 und R8 prüfen von Beginn an, welche institutionellen und rechtlichen Voraussetzungen den Pfad verändern oder ausschließen.
+1. **Regel und Referenz sichern.** R0 und R1 beginnen parallel. Zuerst Quellenstand, Referenz, Finanzierung und Währung klären. Dann die [priorisierten Regeln](r0/konsens/README.md) mit ihren Verknüpfungen und Parametern am Original fachlich prüfen. R1 gleicht Einnahmen und Ausgaben für denselben Rechtsstand ab. R7 und R8 prüfen von Beginn an, welche institutionellen und rechtlichen Voraussetzungen den Pfad verändern oder ausschließen.
 2. **Verteilung und Bevölkerung gemeinsam testen.** R2 und R3 bilden den ersten verbundenen Fall. Für die heute Betroffenen, die spätere Wohnbevölkerung und die öffentlichen Kassen kann dasselbe Paket unterschiedlich ausfallen.
 3. **Reale Anpassung ergänzen.** R4 bis R6 führen Arbeitsstunden, Nachfrage der Betriebe, Investitionen, Preise und knappe Leistungen ein. R7 ergänzt Partnerreaktionen und alternative Vertragslagen. Zuerst direkte Rechnung, dann jeweils ein zusätzlicher Mechanismus, zuletzt der gemeinsame Lauf.
 4. **Je Aussage entscheiden.** R9 verlangt unabhängige Gegenproben, Umfang, Datenweg, Zuständigkeit und Aufwand. An einzelnen Mechanismen können wir schon früher arbeiten. Eine gemeinsame Rangliste ist für unterschiedliche Reichweiten und ungeklärte Rechte ungeeignet.
