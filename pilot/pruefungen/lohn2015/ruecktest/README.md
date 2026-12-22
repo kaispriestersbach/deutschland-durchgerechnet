@@ -69,7 +69,7 @@ Wir folgen dem [Lohnprotokoll L1](https://github.com/kaispriestersbach/deutschla
 
 ## 04 · Welche Daten den Test tragen könnten
 
-**Keine der bisher geprüften Standardquellen belegt allein den vollständigen Verlauf.** Die erste Aufgabe besteht darin, eine echte monatliche Abrechnung von einem rechnerischen Monatswert zu unterscheiden. Drei gezielte Voranfragen können diese Entscheidung vorbereiten.
+**Keine der bisher geprüften Standardquellen belegt allein den vollständigen Verlauf.** Die erste Aufgabe besteht darin, eine echte monatliche Abrechnung von einem rechnerischen Monatswert zu unterscheiden. Den Stand der drei Voranfragen dokumentiert die [Machbarkeitsprüfung](Machbarkeit.md).
 
 ### 1 · IAB und Forschungsdatenzentrum der Bundesagentur für Arbeit
 
@@ -87,7 +87,9 @@ Die Personenfragebögen [2013, Frage 77](https://www.diw.de/documents/publikatio
 
 ### 3 · Statistische Ämter und mögliche Abrechnungspartner
 
-[Verdienststrukturerhebung 2014](https://www.forschungsdatenzentrum.de/de/sonstige-wirtschaftsstatistiken/vse) und [Ohlerts Betriebspanel 2014/15](https://doi.org/10.1515/jbnst-2024-0025) bieten Vergleichsmöglichkeiten für Lohn und Zeit. Ein Betriebsvergleich verfolgt Personen bei Arbeitgeberwechsel nicht vollständig. Klären, ob eine genehmigungsfähige Ergänzung mit echten Monatsabrechnungen und vollständigen Wechseln existiert. Eine einzelne Lohnbuchhaltung kann daraus allein keine Erwerbslosigkeit ableiten.
+**Nachtrag vom 22.12.2026.** Laut [FDZ-Auskunft](Machbarkeit.md#auskunft-der-statistischen-ämter) scheiden die damaligen Verdiensterhebungen als Quelle für den Januarverdienst der Ausgangsgruppe aus. Sie erfassen den April und erlauben nur die Verknüpfung von Betrieben über die Zeit. Für einen eigenen Betriebsvergleich siehe [Ohlerts Betriebspanel 2014/15](https://doi.org/10.1515/jbnst-2024-0025).
+
+Offen bleibt, ob andere Stellen echte Monatsabrechnungen einschließlich paralleler Jobs und Betriebswechsel bereitstellen können. Aus dem Ausscheiden aus einer einzelnen Lohnbuchhaltung lässt sich keine Erwerbslosigkeit ableiten.
 
 > **Vorschlag für die kleinere IAB-Studie.** Aus den in B aktiven Meldungen einen Niedriglohnindikator mit dokumentierter Stundenkorrektur bilden. Bei gleicher Personenkennung jede gemeldete Beschäftigung am 31. Januar 2016 suchen. Anteil mit Meldung und Anteil mit Betriebswechsel getrennt ausweisen. Meldelücken sind keine belegte Erwerbslosigkeit. Eine nachträglich korrigierte Fassung erlaubt nur diesen rückblickenden Vergleich.
 

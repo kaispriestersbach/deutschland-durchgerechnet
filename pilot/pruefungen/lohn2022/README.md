@@ -29,6 +29,15 @@ Je Fenster berechnen wir zweimal die prozentuale Änderung zum Startwert. Die le
 
 Die einbezogenen Stundenlöhne liegen in den drei Monaten bei 9,77–9,86, 10,40–10,49 und 11,95–12,04 Euro. Deshalb bleibt der ausgewiesene Vollzeitwert 11,99 € im Oktober stehen. Eine Stundenkürzung derselben Personen lässt sich aus Mittelwerten wechselnder Jobs nicht ableiten. Je Band können andere Jobs hinzukommen oder wegfallen. Gleichzeitig stieg im Oktober die [Minijobgrenze von 450 auf 520 Euro](https://www.bmas.de/DE/Service/Gesetze-und-Gesetzesvorhaben/mindestlohnerhoehungsgesetz.html). Ankündigung, Saisonalität und Veränderungen der Zusammensetzung bleiben mögliche Erklärungen. Anders als bei Q35 fehlt der Vergleich mit einer höheren Lohnklasse. Die Verdiensterhebung überschneidet sich als Datenquelle mit den früheren Arbeiten.
 
+## Was das Beschäftigtenpanel ergänzen kann
+
+**Nachtrag vom 22.12.2026 zur [FDZ-Auskunft](../lohn2015/ruecktest/Machbarkeit.md#auskunft-der-statistischen-ämter).** Mit dem [VE-Beschäftigtenpanel 2022–2024](https://www.forschungsdatenzentrum.de/de/10-21242-62361-2024-00-01-1-1-0) ließe sich prüfen, ob der Unterschied zwischen Stundenlohn und Monatsverdienst auch bei denselben fortbestehenden Minijobs auftritt. Dafür würden wir die im April 2022 ausgewählten Jobs im selben Betrieb bis Juli und Oktober verfolgen, auch wenn sie das jeweilige Lohnband verlassen. Für jedes Zeitfenster wären die Veränderungen von Monatsbrutto, bezahlten Stunden und Stundenlohn gemeinsam auszuweisen. Fehlende Folgemeldungen und ergänzte Werte müssten wir gesondert zählen. Dieser Vergleich ist ein Vorschlag. Es liegt kein Datenzugang vor.
+
+Zwei Grenzen bleiben für [F6](../../f6/README.md) entscheidend.
+
+- **Personenbezug.** Die Kennung EF3 hängt vom Betrieb ab. Parallele Jobs bei anderen Arbeitgebern und der Verdienst nach einem Wechsel bleiben damit offen. Ein Vergleich der durchgehend beobachteten Jobs kann durch selektive Abgänge verzerrt sein. Siehe [FDZ-Methodenbericht, Abschnitte 2.5.2 und 2.7](https://www.forschungsdatenzentrum.de/sites/default/files/ve_beschaeftigtenpanel_2022_2024_mdr_teil1.pdf#page=13).
+- **Zeitbezug.** Juli und Oktober 2023 liegen im Panelzeitraum. Der [geplante Vorlauf](../vorlauf/lohn2022.md) von Juni 2019 bis Mai 2020 einschließlich Scheintermin im November 2019 fehlt vollständig. Die Aprilgruppe 2022 kann deshalb nur die Zusatzfrage beantworten. Die ursprüngliche Ausgangsgruppe und die getrennten Wirkungen beider Stufen bleiben offen.
+
 ## Wohin führen Abgänge?
 
 Bekhtiar et al., IHS im Auftrag der Mindestlohnkommission, Januar 2025, [Kapitel 5.1, Tabelle 5.1, S. 54–56](https://www.mindestlohn-kommission.de/shareddocs/downloads/de/Abgeschlossene-Forschungsprojekte/2025/Auswirkungen-Beschaeftigungsbewegung-Lohnstruktur.pdf?__blob=publicationFile&v=3#page=54). Das zweite Quartal 2022 liegt vor der Julistufe. Die gewichteten Betriebsquoten beziehen sich auf die **gesamte Beschäftigung am Quartalsende**. 18.976 Betriebe in der Tabelle. SV steht für sozialversicherungspflichtige, geB für geringfügige Beschäftigung einschließlich Nebenjobs. AL bezeichnet Arbeitslosigkeit.
