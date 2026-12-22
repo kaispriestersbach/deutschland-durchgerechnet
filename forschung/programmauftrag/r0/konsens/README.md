@@ -10,6 +10,8 @@ Das Register führt **10.309 Positionen** zusammen. Darunter sind 5.541 Maßnahm
 
 ## Welche Fragen zuerst zu entscheiden sind
 
+Für die [18 P1-Fragen](../p1/README.md) liegen jetzt Arbeitsvorschläge, Varianten, Datenbedarf und Gegenproben vor. [Referenzszenario und Gegenfinanzierung](../p1/Rahmen.md) zeigen, wie sich die Annahmen auf den Vergleich auswirken. Die [262 Positionen](../p1/positionen.csv) behalten ihre ursprünglichen Kennungen und die offene fachliche Prüfung.
+
 Die Priorität gilt für die jeweils betroffene Aussage. Eine offene Währungsumstellung begrenzt beispielsweise den Vergleich von Geldbeträgen, während sich Verfahrensrechte getrennt prüfen lassen. Die Reihenfolge ist ein fachlicher Vorschlag der KI. Kriterien sind die Abhängigkeit anderer Rechnungen, mögliche Änderungen der betroffenen Bevölkerung, Rechtsfolgen, Verteilungs- und Budgetrisiken sowie Doppelzählungen. Empirische Wirkungsgrößen und politische Bewertungen fließen hier nicht ein.
 
 | Priorität | Wann wir eine Entscheidung brauchen | Leitfragen | Positionen |

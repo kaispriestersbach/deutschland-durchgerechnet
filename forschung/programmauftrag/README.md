@@ -2,6 +2,8 @@
 
 **Konsolidiertes Regelregister · Bundestagswahl 2025 · 22. Dezember 2026**
 
+**Ausarbeitung der 18 vorrangigen Fragen** · [Gemeinsames Referenzszenario und Gegenfinanzierung](r0/p1/Rahmen.md) · [108 Auslegungsfälle mit offenen Annahmen](r0/p1/README.md)
+
 Für den Modellbau ist die [gemeinsame Arbeitsfassung](r0/konsens/README.md) der Einstieg. Im [Register](r0/konsens/register.csv) sind 10.309 Positionen aus beiden Lesungen mit ihrer Herkunft und offenen Annahmen erfasst. Der [Prüfplan](r0/konsens/fragen.csv) bündelt 32 Auslegungsfragen. 18 haben vor dem jeweiligen Vergleich Vorrang. Die folgenden Zahlen zur Erstlesung beschreiben den Ausgangsstand.
 
 Die [Erstlesung in R0](r0/README.md) ordnet alle 13.882 Textteile ein. Die [9.485 Profile nach Thema](r0/profile.md) zeigen für jede erfasste Position die Programmstelle, die vorgeschlagene Übersetzung ins Modell und eine offene Frage. 400 Profile enthalten einen Zahlenwert. Zielgrößen, Beispiele, Fristen und Tarifregeln haben unterschiedliche Funktionen. Der [Bearbeitungsstand nach Programm und Feld](r0/matrix.csv) weist auch die noch offene Kombination aus.
