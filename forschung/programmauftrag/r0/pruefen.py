@@ -6,6 +6,7 @@ import io
 import json
 import re
 import sys
+from functools import lru_cache
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -18,6 +19,9 @@ else:
 
 ARTEN = {"Maßnahme", "Begründung", "Erhalt", "Ablehnung", "Prüfung", "Ziel",
          "Mehrfachnennung", "Beispiel"}
+POSITIONEN = {"Maßnahme", "Erhalt", "Ablehnung", "Prüfung", "Ziel"}
+KONTEXT = {"Begründung", "Beispiel", "Gliederung", "Fortsetzung", "Appell", "Kontext", "Rückbezug"}
+HERLEITUNG = {"Einzellesung", "Einzelwert mit Modellvorschlag", "Modellvorschlag"}
 STATUS = {"Erstlesung", "Suchvorschlag"}
 
 
@@ -43,7 +47,8 @@ def laden():
     return dict(felder=felder, befunde=befunde, seiten=seiten, vergleiche=vergleiche,
                 fragen=lesen("feldfragen", "Feld"), regeln=lesen("regeln", "ID"),
                 parameter=lesen("parameter", "ID"), probe=lesen("stichprobe", "Textteil"),
-                enden=lesen("fortsetzungen", "ID"))
+                enden=lesen("fortsetzungen", "ID"), zusatz=lesen("zusatzanker", "ID"),
+                kontext=lesen("kontext", "Textteil"))
 
 
 def textindex():
@@ -55,16 +60,32 @@ def textindex():
     return index
 
 
-def belege(regel, enden):
+@lru_cache(maxsize=1)
+def reihenfolge():
+    return tuple(textindex())
+
+
+def belege(regel, enden, zusatz=None):
+    stellen = folge(regel, enden)
+    if zusatz and regel["ID"] in zusatz:
+        extra = zusatz[regel["ID"]]["Textteil"]
+        verlange(extra not in stellen and extra.startswith(regel["Programm"] + "-")
+                 and abs(int(extra.split("-")[1]) - int(regel["PDF"])) <= 1,
+                 "Zusatzanker " + regel["ID"])
+        stellen.append(extra)
+    return stellen
+
+
+def folge(regel, enden):
     anfang = regel["Textteil"]
     ende = enden.get(regel["ID"], {}).get("Bis_Textteil", anfang)
     basis, von = anfang.rsplit("-", 1)
     if ende != anfang and not ende.startswith(basis + "-"):
-        index = list(textindex())
+        index = reihenfolge()
         start, stop = index.index(anfang), index.index(ende)
         verlange(0 < stop - start <= 10 and anfang.split("-")[0] == ende.split("-")[0],
                  "Ungültiger Seitenwechsel " + regel["ID"])
-        return index[start:stop+1]
+        return list(index[start:stop+1])
     bis = int(ende.rsplit("-", 1)[1])
     verlange(ende.startswith(basis + "-") and int(von) <= bis <= int(von) + 10,
              "Keine fortlaufende Belegstelle " + regel["ID"])
@@ -81,14 +102,18 @@ def pruefen(d):
     verlange(enden.keys() <= regeln.keys(), "Unbekannte Fortsetzung")
     verlange(parameter.keys() <= regeln.keys(), "Parameter ohne Regel")
     verlange({index[t][0] for t in d["probe"]} == set(quelle.QUELLEN), "Stichprobe unvollständig")
+    verlange(d["zusatz"].keys() <= regeln.keys(), "Zusatzanker ohne Eintrag")
+    belegt = set()
     for i, r in regeln.items():
         k, p, f, u = r["Programm"], int(r["PDF"]), r["Feld"], r["Fundstelle"]
         verlange(i == r["ID"] and re.fullmatch(fr"{k}-(?:[1-9]\d*|z\d{{6}})\.[1-9]\d*", i),
                  "Kennung " + i)
         verlange(r["Art"] in ARTEN and r["Ankerstatus"] in STATUS and f in d["felder"],
                  "Klassifikation " + i)
-        for t in belege(r, enden):
-            verlange(t in index and index[t][0] == k and index[t][2] == "Inhalt"
+        for t in belege(r, enden, d["zusatz"]):
+            if r["Ankerstatus"] == "Erstlesung":
+                belegt.add(t)
+            verlange(t in index and index[t][0] == k and index[t][2] in {"Inhalt", "K"}
                      and (t != r["Textteil"] or index[t][1] == p), "Textanker " + i)
         if u == "Zusatz":
             verlange(i.split(".")[0] == k + "-z" + r["Textteil"][-7:].replace("-", ""),
@@ -97,18 +122,28 @@ def pruefen(d):
             verlange(fund[u] in d["seiten"][k, p], "Seite außerhalb der Fundstelle " + i)
         if r["Art"] == "Mehrfachnennung":
             ziel = regeln.get(r["Bezug"], {})
-            verlange(ziel.get("Programm") == k and ziel["Art"] != "Mehrfachnennung"
+            verlange(ziel.get("Programm") == k and ziel["Art"] in POSITIONEN
+                     and ziel["Ankerstatus"] == "Erstlesung"
                      and i not in parameter, "Mehrfachnennung " + i)
         else:
             verlange(r["Bezug"] == "–", "Unerwarteter Bezug " + i)
+        if r["Ankerstatus"] == "Erstlesung" and r["Art"] in POSITIONEN:
+            verlange(i in parameter, "Profil fehlt " + i)
         if i in parameter:
             q = parameter[i]
             verlange(r["Ankerstatus"] == "Erstlesung" and r["Art"] not in {"Beispiel", "Begründung"}
                      and q["ID"] == i and q["Offene_Annahme"] != "?" and q["Zielgruppe"] != "?"
                      and q["Bezugsgröße"] != "?" and q["Operator"] != "?", "Parameterstatus " + i)
+            verlange(q["Herleitung"] in HERLEITUNG, "Unbekannte Herleitung " + i)
             if q["Wert"] != "?":
+                verlange(q["Herleitung"] != "Modellvorschlag", "Unbelegter Modellwert " + i)
                 verlange(q["Einheit"] != "?" and re.fullmatch(r"\d+(?:,\d+)?(?: bis \d+)?", q["Wert"]),
                          "Wert ohne Einheit oder Zahlenformat " + i)
+    for t, eintrag in d["kontext"].items():
+        verlange(eintrag["Entscheidung"] in KONTEXT and eintrag["Grund"] != "?",
+                 "Kontextentscheidung " + t)
+    rest = {t for t, (_, _, art) in index.items() if art != "X"} - belegt
+    verlange(rest == set(d["kontext"]), "Kontext fehlt oder überschneidet sich mit einem Erstanker")
     gegenproben(regeln, parameter)
     return index
 
@@ -118,6 +153,14 @@ def gegenproben(regeln, parameter):
     def wert(i):
         return int(parameter[i]["Wert"])
 
+    verlange(parameter["spd-z034003.1"]["Zeit"] == "2025"
+             and wert("spd-z034003.1") == 55 and wert("spd-z034003.2") == 65
+             and parameter["spd-z034003.2"]["Zeit"] == "2026"
+             and parameter["spd-z034003.2"]["Operator"] == "höchstens", "CO₂-Preispfad")
+    verlange(regeln["gruene-72.1"]["Art"] == "Prüfung"
+             and regeln["gruene-z119009.1"]["Art"] == "Maßnahme", "Unterschiedliche Aussagearten")
+    verlange(parameter["afd-15.1"]["Operator"] == parameter["linke-25.5"]["Operator"]
+             == "nicht anrechnen", "Verneinung bei Einkommensanrechnung")
     for n, i in enumerate(["afd-93.6", "afd-93.7", "afd-z148015.1"], 1):
         verlange(regeln[i]["Bezug"] == f"afd-16.{n}", "Geburtsprämie doppelt")
     verlange(wert("afd-16.1") == wert("afd-16.2") == 20000, "Alternative bei Geburt")
@@ -148,66 +191,97 @@ def matrix(d):
 
 
 def profile(d):
-    """Vergleich nach modelliertem Feld, ohne vollständige PDF-Texte."""
-    gruppen = defaultdict(list)
-    for i, eintrag in d["parameter"].items():
-        r = d["regeln"][i]
-        gruppen[r["Feld"]].append((r, eintrag))
+    """Einstieg mit stabilen Sprungmarken und kleinen, getrennt lesbaren Fachtabellen."""
     zeilen = ["# Einzelregeln mit offenen Annahmen", "",
-              "Arbeitsstand zu [R0](README.md) · [Parameter](parameter.csv) · [alle Einträge](regeln.csv)", "",
-              "Die erste Spalte verlinkt auf die PDF-Seite der jeweiligen Langfassung. "
-              "Die mittlere Spalte gibt unsere Lesart wieder. Rechts steht, was vor einer "
-              "Rechnung zu klären ist. Jede Zeile bleibt fachlich offen. Eine hier fehlende "
-              "Partei kann weitere Einträge im Regelregister haben.", ""]
+              "[Erstlesung](README.md) · [Parameter](parameter.csv) · [alle Einträge](regeln.csv)", "",
+              "Ein Profil beschreibt eine Position. Die Zahlen in der Tabelle zählen Profile. "
+              "Die Wertspalte zählt auch Fristen, Altersgrenzen, Ziele und ausdrücklich freie Zugänge. "
+              "Offen bedeutet, dass im jeweiligen Profil noch keine Angabe hinterlegt ist. "
+              "Ob eine Finanzierung oder ein Datum im Einzelfall erforderlich ist, muss fachlich "
+              "geprüft werden.", "",
+              "| Modellfeld | Profile | Mit Zahlenwert | Zeit offen | Zuständigkeit offen | Finanzierung offen |",
+              "|---|---:|---:|---:|---:|---:|"]
     for f, x in d["felder"].items():
-        if gruppen[f]:
-            zeilen.append(f"- [{x['Thema']}](#{f.lower()}) · {len(gruppen[f])}")
-    for f, x in d["felder"].items():
-        if not gruppen[f]:
-            continue
-        zeilen.extend(["", f'<a id="{f.lower()}"></a>', "", "## " + x["Thema"], "",
-                       "**Leitfrage** · " + d["fragen"][f]["Offene_Annahme"], "",
-                       "| Programm und PDF | Lesart | Offene Annahme |", "|---|---|---|"])
-        for r, q in sorted(gruppen[f], key=lambda paar: paar[0]["Programm"]):
-            programm = quelle.QUELLEN[r["Programm"]]
-            url = programm["url"] + "#page=" + r["PDF"]
-            label = programm["name"] + " · S. " + r["PDF"]
-            zeilen.append(f"| [{label}]({url}) <br> \x60{r['ID']}\x60 | **{r['Art']}** · "
-                          f"{r['Lesart']} | {q['Offene_Annahme']} |")
+        profile_im_feld = [q for i, q in d["parameter"].items() if d["regeln"][i]["Feld"] == f]
+        werte = sum(q["Wert"] != "?" for q in profile_im_feld)
+        offen = [sum(q[spalte] == "?" for q in profile_im_feld)
+                 for spalte in ("Zeit", "Zuständigkeit", "Finanzierung")]
+        zeilen.append(f'| <a id="{f.lower()}"></a>[{x["Thema"]}](profile/{f}.md) '
+                      f'| {len(profile_im_feld)} | {werte} | ' + " | ".join(map(str, offen)) + " |")
     return "\n".join(zeilen) + "\n"
 
 
+def fachprofile(d, feld):
+    frage = d["fragen"][feld]
+    zeilen = ["# " + d["felder"][feld]["Thema"], "",
+              "[Alle Themen](../profile.md) · [Leseschlüssel](../README.md) · [Parameter](../parameter.csv)", "",
+              frage["Offene_Annahme"] + " " + frage["Empfindlichkeit"] + ".", "",
+              "Die erste Spalte führt zum Original, die zweite enthält die Erstlesart. "
+              "Die dritte nennt die vorgeschlagene Zielgruppe und Bezugsgröße sowie erfasste Bedingungen. "
+              "Die letzte zeigt die offene Modellfrage. Modellvorschläge sind regelbasiert zugeordnet "
+              "und können zu breit sein. Eine Zahl kann ein Ziel oder eine Grenze sein. "
+              "Keine Zeile ist zur Berechnung freigegeben.", ""]
+    for k, programm in quelle.QUELLEN.items():
+        zeilen.extend(["## " + programm["name"], ""])
+        gruppe = [(d["regeln"][i], q) for i, q in d["parameter"].items()
+                  if d["regeln"][i]["Feld"] == feld and d["regeln"][i]["Programm"] == k]
+        if not gruppe:
+            zeilen.extend(["Offen. In dieser Lesung fehlt ein zugeordneter Erstbeleg.", ""])
+            continue
+        zeilen.extend(["| PDF und ID | Lesart | Modellansatz | Offene Annahme |", "|---|---|---|---|"])
+        for r, q in gruppe:
+            url = programm["url"] + "#page=" + r["PDF"]
+            ansatz = [q["Zielgruppe"], q["Bezugsgröße"]]
+            if q["Wert"] != "?":
+                ansatz.append(f'{q["Operator"]} · {q["Wert"]} {q["Einheit"]}')
+            for spalte in ("Zeit", "Bedingung_oder_Ausnahme", "Zuständigkeit", "Finanzierung"):
+                if q[spalte] != "?":
+                    ansatz.append(spalte.replace("_", " ") + " · " + q[spalte])
+            links = [f'[S. {r["PDF"]}]({url})']
+            for t in belege(r, d["enden"], d["zusatz"]):
+                seite = str(int(t.split("-")[1]))
+                link = f'[S. {seite}]({programm["url"]}#page={seite})'
+                if link not in links:
+                    links.append(link)
+            zeilen.append(f'| {" / ".join(links)} <br> `{r["ID"]}` | **{r["Art"]}** · '
+                          f'{r["Lesart"]} | {" <br> ".join(ansatz)} | '
+                          f'{q["Offene_Annahme"]} <br> *{q["Herleitung"]}* |')
+        zeilen.append("")
+    return "\n".join(zeilen)
+
+
+def entscheidung(d, t, art, treffer):
+    arten = {d["regeln"][i]["Art"] for i in treffer
+             if d["regeln"][i]["Ankerstatus"] == "Erstlesung"}
+    if art == "X":
+        return "Rahmen", "Seitenregister X"
+    if arten:
+        return " + ".join(sorted(arten)), "Erstanker"
+    kontext = d["kontext"][t]
+    return kontext["Entscheidung"], kontext["Grund"]
+
+
+def rueckverweise(d):
+    rueck = defaultdict(list)
+    for i, r in d["regeln"].items():
+        for t in belege(r, d["enden"], d["zusatz"]):
+            rueck[t].append(i)
+    return rueck
+
+
 def inventar(d, daten):
-    """Ohne Volltext veröffentlichbar. Suchvorschläge führen nie zur Erledigung."""
-    zuordnung = defaultdict(list)
-    for r in d["regeln"].values():
-        for t in belege(r, d["enden"]):
-            zuordnung[t].append(r)
+    """Das Stichprobenprotokoll bleibt unabhängig von der aktuellen Einordnung erhalten."""
+    zuordnung = rueckverweise(d)
     zeilen = []
     for s in daten:
         for t in s["teile"]:
             i = t["id"]
             treffer = zuordnung[i]
-            lesarten = sorted({r["Art"] for r in treffer if r["Ankerstatus"] == "Erstlesung"})
             if i in d["probe"]:
                 verlange(not t["signale"] and s["art"] == "Inhalt", "Stichprobe mit Signal " + i)
-                art, grund = d["probe"][i]["Entscheidung"], "Stichprobe"
-            elif lesarten:
-                art, grund = " + ".join(lesarten), "Erstanker"
-            elif s["art"] == "X":
-                art, grund = "Rahmen", "Seitenregister X"
-            elif s["art"] == "K":
-                art, grund = "offen", "Kurzfassung abgleichen"
-            elif treffer:
-                art, grund = "offen", "Zuordnung prüfen"
-            elif not t["signale"]:
-                art, grund = "offen", "Kein Feldsignal"
-            elif "Absicht" in t["marken"]:
-                art, grund = "offen", "Mögliche weitere Forderung"
-            else:
-                art, grund = "offen", "Kontext prüfen"
+            art, grund = entscheidung(d, i, s["art"], treffer)
             zeilen.append([i, hashlib.sha256(t["text"].encode()).hexdigest()[:20], art, grund,
-                           " ".join(r["ID"] for r in treffer) or "–"])
+                           " ".join(treffer) or "–"])
     verlange([z[0] for z in zeilen] == list(textindex()), "Abweichende Textteile")
     return tabelle("Textteil Textkennung Entscheidung Grund Einträge", zeilen)
 
@@ -221,7 +295,7 @@ def lokal(d, daten):
     neutral = [[s["programm"], s["seite"], t["id"], t["text"]] + [""] * (len(kopf.split())-4)
                for s in daten for t in s["teile"]]
     (ziel / "lesebogen.csv").write_text(tabelle(kopf, neutral), encoding="utf-8")
-    obj = {k: d[k] for k in ["felder", "fragen", "regeln", "parameter", "enden"]}
+    obj = {k: d[k] for k in ["felder", "fragen", "regeln", "parameter", "enden", "zusatz"]}
     obj.update(quellen=quelle.QUELLEN, seiten=daten)
     html = (ORT / "regeln.html").read_text(encoding="utf-8")
     payload = json.dumps(obj, ensure_ascii=False).replace("<", "\\u003c")
@@ -256,23 +330,21 @@ def main():
         parser.error("--archiv erforderlich")
     abgleich("matrix.csv", matrix(d), args.inventar_schreiben)
     abgleich("profile.md", profile(d), args.inventar_schreiben)
+    if args.inventar_schreiben:
+        (ORT / "profile").mkdir(exist_ok=True)
+    for f in d["felder"]:
+        abgleich(f"profile/{f}.md", fachprofile(d, f), args.inventar_schreiben)
     register = lesen("passagen", "Textteil")
     verlange(list(register) == list(index), "Textteilinventar unvollständig")
-    rueck = defaultdict(list)
-    for i, r in d["regeln"].items():
-        for t in belege(r, d["enden"]):
-            rueck[t].append(i)
+    rueck = rueckverweise(d)
     for t, eintrag in register.items():
         verlange(eintrag["Einträge"] == (" ".join(rueck[t]) or "–"), "Rückverweise " + t)
-        if eintrag["Grund"] == "Erstanker":
-            arten = {d["regeln"][i]["Art"] for i in rueck[t]
-                     if d["regeln"][i]["Ankerstatus"] == "Erstlesung"}
-            verlange(arten and " + ".join(sorted(arten)) == eintrag["Entscheidung"],
-                     "Abweichende Lesart " + t)
+        soll = entscheidung(d, t, index[t][2], rueck[t])
+        verlange(soll == (eintrag["Entscheidung"], eintrag["Grund"]), "Abweichende Lesart " + t)
     print(len(d["regeln"]), "Einträge,", len(d["parameter"]), "Parameterprofile,",
           len(d["probe"]), "Stichproben ohne Feldsignal")
     print(Counter(r["Ankerstatus"] for r in d["regeln"].values()))
-    print(len(register), "Textteile", Counter(x["Grund"] for x in register.values()))
+    print(len(register), "Textteile", Counter(x["Entscheidung"] for x in register.values()))
 
 
 if __name__ == "__main__":

@@ -35,7 +35,7 @@ class Regeln(unittest.TestCase):
 
     def test_keine_parameter_aus_suchvorschlag(self):
         data = deepcopy(self.d)
-        data["regeln"]["spd-47.1"]["Ankerstatus"] = "Suchvorschlag"
+        data["regeln"]["fdp-z016009.1"]["Ankerstatus"] = "Suchvorschlag"
         with self.assertRaisesRegex(ValueError, "Parameterstatus"):
             r.pruefen(data)
 
@@ -125,4 +125,93 @@ class Regeln(unittest.TestCase):
     def test_pruefauftrag_ist_keine_beschlossene_aenderung(self):
         for i in ("fdp-12.3", "fdp-12.4", "gruene-72.1"):
             self.assertEqual(self.d["regeln"][i]["Art"], "Prüfung")
-            self.assertNotIn(i, self.p)
+            self.assertEqual(self.p[i]["Operator"], "Option prüfen")
+            self.assertEqual(self.p[i]["Wert"], "?")
+        self.assertEqual(self.d["regeln"]["gruene-z119009.1"]["Art"], "Maßnahme")
+        self.assertEqual(self.p["gruene-72.1"]["Paket"], self.p["gruene-z119009.1"]["Paket"])
+
+    def test_jede_position_hat_genau_ein_profil(self):
+        self.assertEqual(set(self.p), {i for i, x in self.d["regeln"].items() if x["Art"] in r.POSITIONEN})
+        data = dict(self.d, parameter=self.p.copy())
+        del data["parameter"]["fdp-z016009.1"]
+        with self.assertRaisesRegex(ValueError, "Profil fehlt"):
+            r.pruefen(data)
+
+    def test_kontext_und_belege_bilden_partition(self):
+        data = dict(self.d, kontext=self.d["kontext"].copy())
+        zeile = data["kontext"].pop("afd-024-009")
+        with self.assertRaisesRegex(ValueError, "Kontext fehlt"):
+            r.pruefen(data)
+        data["kontext"]["afd-024-009"] = zeile
+        data["kontext"]["union-009-003"] = dict(zeile, Textteil="union-009-003")
+        with self.assertRaisesRegex(ValueError, "überschneidet"):
+            r.pruefen(data)
+
+    def test_getrennte_satzteile_ohne_fremden_zwischenraum(self):
+        for i, soll in [
+            ("linke-z018002.1", ["linke-018-002", "linke-018-026"]),
+            ("spd-z034003.2", ["spd-034-003", "spd-033-038"]),
+        ]:
+            self.assertEqual(r.belege(self.d["regeln"][i], self.d["enden"], self.d["zusatz"]), soll)
+
+    def test_kurzfassung_mit_eigenen_eingriffen(self):
+        for kurz, lang, seite in [("union-z009009.1", "union-45.1", "65"),
+                                  ("union-z009003.1", "union-43.2", "64")]:
+            self.assertEqual(self.d["regeln"][kurz]["PDF"], "9")
+            self.assertEqual(self.d["regeln"][lang]["PDF"], seite)
+            self.assertNotEqual(self.p[kurz]["Bezugsgröße"], self.p[lang]["Bezugsgröße"])
+
+    def test_keine_verweiskette(self):
+        data = deepcopy(self.d)
+        data["regeln"]["afd-93.7"]["Bezug"] = "afd-93.6"
+        with self.assertRaisesRegex(ValueError, "Mehrfachnennung"):
+            r.pruefen(data)
+
+    def test_kein_zahlenwert_aus_einem_modellvorschlag(self):
+        data = deepcopy(self.d)
+        data["parameter"]["fdp-z016009.1"]["Wert"] = "1000"
+        with self.assertRaisesRegex(ValueError, "Unbelegter Modellwert"):
+            r.pruefen(data)
+
+    def test_bedingungen_digitaler_euro_sind_keine_einfuehrung(self):
+        gruppe = [i for i, q in self.p.items()
+                  if i.startswith("union-") and q["Paket"] == "Digitaler Euro"]
+        self.assertEqual(len(gruppe), 5)
+        self.assertEqual({self.d["regeln"][i]["Art"] for i in gruppe}, {"Prüfung"})
+        self.assertEqual([i for i in gruppe if self.p[i]["Wert"] != "?"], ["union-z079013.4"])
+        self.assertEqual(f.wert(self.p, "union-z079013.4"), 0)
+        self.assertEqual(self.d["regeln"]["union-z079012.1"]["Bezug"], "union-56.3")
+
+    def test_foerderdauer_und_hoehe_getrennt(self):
+        dauer, hoehe = self.p["gruene-29.2"], self.p["gruene-29.4"]
+        self.assertEqual(dauer["Paket"], hoehe["Paket"])
+        self.assertEqual((dauer["Einheit"], hoehe["Einheit"]), ("Jahre", "EUR"))
+        self.assertEqual((dauer["Wert"], hoehe["Wert"]), ("?", "?"))
+
+    def test_kurzstrecken_grenzwerte_und_oder(self):
+        for km, stunden, gilt in [(499, 5, True), (500, 4, True), (499, 4, True), (500, 5, False)]:
+            self.assertIs(f.kurzstrecke(self.p, km, stunden), gilt)
+
+    def test_sportbudget_ist_keine_jahresrate(self):
+        self.assertEqual(f.sportbudget(self.p, [1, 2, 1, 0]), [250000000, 500000000, 250000000, 0])
+        self.assertEqual(self.p["union-z061005.1"]["Zeit"], "täglich")
+        self.assertEqual(self.d["regeln"]["union-z061005.1"]["Art"], "Ziel")
+        with self.assertRaises(ValueError):
+            f.sportbudget(self.p, [0, 0])
+
+    def test_garantierente_nur_wartezeit(self):
+        self.assertFalse(f.wartezeit_erfuellt(self.p, 359))
+        self.assertTrue(f.wartezeit_erfuellt(self.p, 360))
+
+    def test_kindergeld_anrechnung(self):
+        self.assertEqual(f.unterhaltsvorschuss(self.p, 350, 250), 225)
+        self.assertEqual(f.unterhaltsvorschuss(self.p, 100, 250), 0)
+        self.assertEqual(self.p["linke-25.6"]["Wert"], "?")
+
+    def test_obergrenze_ist_kein_preis(self):
+        self.assertEqual(f.co2_preis(self.p, 2025), 55)
+        self.assertEqual(f.co2_preis(self.p, 2026, angenommen=60), 60)
+        self.assertEqual(f.co2_preis(self.p, 2026, angenommen=65), 65)
+        for jahr, annahme in [(2026, None), (2026, 66), (2027, 65)]:
+            with self.assertRaises(ValueError):
+                f.co2_preis(self.p, jahr, angenommen=annahme)

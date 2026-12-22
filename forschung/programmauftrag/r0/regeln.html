@@ -26,13 +26,13 @@ mark{background:#ddefe8;color:inherit}footer{margin-top:1rem;font-size:.9rem}
 <main>
 <header>Deutschland durchgerechnet · Bundestagswahl 2025 · R0</header>
 <h1>Vom Programm zur Einzelregel</h1>
-<p>Erstlesung ausgewählter Passagen. Für die Rechnung sind besonders die offenen Angaben im jeweiligen Parameterprofil wichtig. Alle Annahmen bleiben fachlich zu prüfen.</p>
+<p>Erstlesung aller sieben Programme. Zu jeder Position gibt es ein Profil. Die Modellvorschläge sind regelbasiert zugeordnet und fachlich zu prüfen. Ein Zahlenwert kann auch ein Ziel oder eine Grenze sein. Keine Regel ist zur Berechnung freigegeben.</p>
 <form id="filter">
 <label>Suche<input id="q" type="search" placeholder="Regel, ID, Text oder Annahme"></label>
 <label>Programm<select id="partei"><option value="">Alle Programme</option></select></label>
 <label>Thema<select id="feld"><option value="">Alle Themen</option></select></label>
 <label>Art<select id="art"><option value="">Alle Arten</option></select></label>
-<label>Bearbeitung<select id="stand"><option value="">Alle Einträge</option><option>Finanzierung offen</option><option>Zuständigkeit offen</option><option>Zeitraum offen</option><option>Mit Parametern</option><option>Ohne Parameter</option></select></label>
+<label>Bearbeitung<select id="stand"><option value="">Alle Einträge</option><option>Finanzierung offen</option><option>Zuständigkeit offen</option><option>Zeitraum offen</option><option>Mit Zahlenwert</option><option>Mit eigenem Profil</option><option>Ohne eigenes Profil</option><option>Einzellesung</option><option>Einzelwert mit Modellvorschlag</option><option>Modellvorschlag</option></select></label>
 <button type="reset">Zurücksetzen</button>
 </form>
 <p id="count" aria-live="polite"></p>
@@ -44,6 +44,8 @@ const d=/*DATEN*/;
 const el=id=>document.getElementById(id), alle=Object.values(d.regeln), teile=d.seiten.flatMap(s=>s.teile);
 const pos=new Map(teile.map((t,i)=>[t.id,i]));
 const span=r=>[pos.get(r.Textteil),pos.get(d.enden[r.ID]?.Bis_Textteil||r.Textteil)];
+const extra=r=>teile[pos.get(d.zusatz[r.ID]?.Textteil)];
+const profil=r=>d.parameter[r.ID]||d.parameter[r.Bezug];
 function put(target,tag,txt,cls=''){
  const e=document.createElement(tag);e.textContent=txt;e.className=cls;target.append(e);return e;
 }
@@ -54,23 +56,24 @@ function label(r){return d.quellen[r.Programm].name+' · S. '+r.PDF+' · '+r.Art
 function show(r,button){
  el('liste').querySelector('[aria-current]')?.removeAttribute('aria-current');
  button.setAttribute('aria-current','true');
- const a=el('blatt'),f=d.felder[r.Feld],g=d.fragen[r.Feld],p=d.parameter[r.ID], [l,h]=span(r);
+ const a=el('blatt'),f=d.felder[r.Feld],g=d.fragen[r.Feld],p=profil(r), [l,h]=span(r);
  a.replaceChildren();a.scrollTop=0;
  put(a,'small',label(r)+' · '+r.ID+' · '+r.Ankerstatus);
  put(a,'h2',r.Lesart);
  if(r.Ankerstatus==='Suchvorschlag')put(a,'p','Die Textstelle ist automatisch vorgeschlagen. Das Original und den Zusammenhang vor einer Übernahme prüfen.','offen');
  if(r.Bezug!=='–')put(a,'p','Überschneidung mit '+r.Bezug+' · '+d.regeln[r.Bezug].Lesart+'. Reichweite abgleichen und nicht doppelt zählen.');
  if(p){
-  put(a,'h3','Was für die Rechnung offen ist');
+  put(a,'h3','Was für die Rechnung offen ist · '+p.ID);
+  put(a,'small',p.Herleitung);
   put(a,'p',p.Offene_Annahme,'offen');
   const dl=put(a,'dl','');
-  for(const [k,v] of Object.entries(p))if(!['ID','Offene_Annahme'].includes(k)){
+  for(const [k,v] of Object.entries(p))if(!['ID','Offene_Annahme','Herleitung'].includes(k)){
    put(dl,'dt',k.replaceAll('_',' '));put(dl,'dd',v==='?'?'?  offen':v);
   }
-  const peers=alle.filter(x=>x.Programm===r.Programm&&x!==r&&d.parameter[x.ID]?.Paket===p.Paket);
+  const peers=alle.filter(x=>x.Programm===r.Programm&&x.ID!==p.ID&&d.parameter[x.ID]?.Paket===p.Paket);
   if(peers.length)put(a,'p','Im selben Paket prüfen · '+peers.map(x=>x.ID).join(', '));
  }else{
-  put(a,'p','Einzelparameter noch offen. Leitfrage zum Thema „'+f.Thema+'“ für die Einheit „'+g.Modelleinheit+'“','offen');
+  put(a,'p','Kein eigenes Profil. Leitfrage zum Thema „'+f.Thema+'“ für die Einheit „'+g.Modelleinheit+'“','offen');
   put(a,'p',g.Offene_Annahme);
  }
  put(a,'h3','Original im Zusammenhang · '+r.Textteil);
@@ -78,27 +81,46 @@ function show(r,button){
  for(let i=l-1;i<=h+1;i++)if(teile[i]?.id.startsWith(r.Programm+'-')){
   put(b,i>=l&&i<=h?'mark':'span',teile[i].text.replace(/\x84/g,'•')+' ');
  }
+ if(extra(r)){
+  put(a,'h3','Getrennter Satzteil · '+extra(r).id);
+  put(a,'blockquote',extra(r).text);
+ }
  const link=put(a,'a','PDF ab Seite '+r.PDF+' öffnen ↗');link.href=d.quellen[r.Programm].url+'#page='+r.PDF;link.target='_blank';link.rel='noopener';
  put(a,'h3','Gegenprobe im Feld '+f.Thema);
  put(a,'p',g.Empfindlichkeit+'.');put(a,'p',f.Gegenprobe);
 }
 const suche=alle.map(r=>{
  const [l,h]=span(r);
- return [...Object.values(r),...Object.values(d.parameter[r.ID]||{}),...teile.slice(l,h+1).map(t=>t.text)].join(' ').toLowerCase();
+ return [...Object.values(r),...Object.values(profil(r)||{}),extra(r)?.text,...teile.slice(l,h+1).map(t=>t.text)].join(' ').toLowerCase();
 });
 const luecken={'Finanzierung offen':'Finanzierung','Zuständigkeit offen':'Zuständigkeit','Zeitraum offen':'Zeit'};
 if(alle.some(r=>r.Ankerstatus==='Suchvorschlag'))el('stand').add(new Option('Suchvorschlag'));
+function passt(r,s){
+ const p=d.parameter[r.ID];
+ if(!s||s===r.Ankerstatus)return true;
+ if(s==='Ohne eigenes Profil')return !p;
+ return p&&(s==='Mit eigenem Profil'||s===p.Herleitung||
+  (s==='Mit Zahlenwert'&&p.Wert!=='?')||p[luecken[s]]==='?');
+}
 function filter(){
  const q=el('q').value.trim().toLowerCase(),k=el('partei').value,f=el('feld').value,t=el('art').value,s=el('stand').value;
  const result=alle.filter((r,i)=>(!k||r.Programm===k)&&(!f||r.Feld===f)&&(!t||r.Art===t)&&
- (!s||s===r.Ankerstatus||d.parameter[r.ID]?.[luecken[s]]==='?'||(s==='Mit Parametern'&&d.parameter[r.ID])||(s==='Ohne Parameter'&&!d.parameter[r.ID]))&&
+ passt(r,s)&&
  (!q||suche[i].includes(q)));
  el('count').textContent=result.length+' von '+alle.length+' Einträgen · '+result.filter(r=>d.parameter[r.ID]).length+' mit Parametern';
  const nav=el('liste');nav.replaceChildren();nav.scrollTop=0;
- for(const r of result){
-  const btn=put(nav,'button','');put(btn,'small',label(r)+' · '+r.Ankerstatus);put(btn,'span',r.Lesart);
-  btn.onclick=()=>show(r,btn);
+ function weiter(start){
+  const ende=Math.min(start+120,result.length);
+  for(const r of result.slice(start,ende)){
+   const btn=put(nav,'button','');put(btn,'small',label(r)+' · '+r.ID);put(btn,'span',r.Lesart);
+   btn.onclick=()=>show(r,btn);
+  }
+  if(ende<result.length){
+   const mehr=put(nav,'button','Weitere Einträge laden · '+(result.length-ende)+' verbleiben');
+   mehr.onclick=()=>{mehr.remove();weiter(ende);nav.children[ende].focus()};
+  }
  }
+ weiter(0);
  if(result.length)show(result[0],nav.firstChild);else el('blatt').textContent='Kein Treffer für diese Auswahl. Eine fehlende Position lässt sich daraus nicht ableiten.';
 }
 el('filter').oninput=filter;el('filter').onreset=()=>setTimeout(filter,0);el('filter').onsubmit=e=>e.preventDefault();filter();

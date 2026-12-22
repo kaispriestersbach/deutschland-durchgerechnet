@@ -1,75 +1,906 @@
 ID;Bis_Textteil;Grund
+afd-z011011.1;afd-012-001;Fortsetzung des Satzes
+afd-1.2;afd-012-001;Fortsetzung des Satzes
 afd-15.3;afd-020-012;Bedingungen, Endalter und Betrag stehen in drei Teilen
 afd-15.4;afd-020-014;Satz endet nach der Altersangabe
 afd-15.5;afd-020-016;Auszahlplan und Verfügungsbeschränkung
+afd-z022009.1;afd-023-001;Fortsetzung des Satzes
+afd-21.2;afd-023-001;Fortsetzung des Satzes
+afd-z028007.1;afd-028-008;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z028013.1;afd-029-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z030009.1;afd-030-010;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 afd-z031003.1;afd-031-004;Datum und Gegenstand der Ablehnung
-bsw-21.3;bsw-017-025;Satzbruch nach der Abkürzung für Milliarde
-union-22.4;union-035-020;Monatsbetrag folgt auf Altersangaben
-union-z035021.1;union-035-022;Ende der privaten Sparphase
-afd-93.3;afd-149-006;Bezug auf früheres Nettoeinkommen
-afd-100.1;afd-163-003;Sportunterricht als Beispiel der Ablehnung
-afd-z148016.1;afd-148-017;Dritter Geburtstag
-bsw-20.6;bsw-017-006;Schließung der Lücke
-union-18.3;union-031-019;Bedingung und Folge
-linke-4.1;linke-007-006;Stichtag der Rückwirkung und Jahresbetrag
-spd-21.1;spd-019-005;Fortführung des Solidaritätszuschlags
-spd-38.3;spd-036-016;Altersbezug und Betrag
-afd-75.2;afd-110-015;Erstattung der Kosten selbstverschuldet gescheiterter Maßnahmen
-fdp-18.1;fdp-019-006;Positivkriterien
-union-30.2;union-043-001;Voraussetzungen für Zurückweisung stehen auf der Folgeseite
 afd-30.4;afd-031-007;Aussage und zugehöriger Kontext über mehrere Textteile
 afd-31.1;afd-031-011;Aussage und zugehöriger Kontext über mehrere Textteile
 afd-31.2;afd-031-011;Aussage und zugehöriger Kontext über mehrere Textteile
+afd-z033014.1;afd-034-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 afd-32.4;afd-034-005;Aussage und zugehöriger Kontext über mehrere Textteile
+afd-z038004.1;afd-038-005;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z044009.1;afd-044-010;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z044009.2;afd-044-010;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z045013.1;afd-046-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 afd-44.2;afd-048-006;Aussage und zugehöriger Kontext über mehrere Textteile
 afd-44.7;afd-051-005;Aussage und zugehöriger Kontext über mehrere Textteile
 afd-54.2;afd-066-007;Aussage und zugehöriger Kontext über mehrere Textteile
+afd-z074014.1;afd-075-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z074014.2;afd-075-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z075014.1;afd-075-015;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z076012.1;afd-077-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z077013.1;afd-078-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z078007.1;afd-078-009;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z079013.1;afd-080-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 afd-63.1;afd-082-009;Aussage und zugehöriger Kontext über mehrere Textteile
 afd-64.3;afd-083-001;Aussage und zugehöriger Kontext über mehrere Textteile
+afd-z084009.1;afd-084-010;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 afd-66.2;afd-089-008;Aussage und zugehöriger Kontext über mehrere Textteile
 afd-70.1;afd-096-004;Aussage und zugehöriger Kontext über mehrere Textteile
+afd-z096009.1;afd-096-010;Fortsetzung des Satzes
+afd-70.3;afd-096-010;Fortsetzung des Satzes
+afd-z096013.1;afd-097-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z096013.2;afd-097-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z097004.1;afd-097-006;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z097004.2;afd-097-006;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z097004.3;afd-097-006;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z107012.1;afd-108-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-75.2;afd-110-015;Erstattung der Kosten selbstverschuldet gescheiterter Maßnahmen
 afd-76.2;afd-112-001;Aussage und zugehöriger Kontext über mehrere Textteile
 afd-76.3;afd-112-001;Aussage und zugehöriger Kontext über mehrere Textteile
 afd-76.4;afd-112-003;Aussage und zugehöriger Kontext über mehrere Textteile
+afd-z112004.1;afd-112-005;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z112012.1;afd-113-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z114012.1;afd-114-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z114012.2;afd-114-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z114012.3;afd-114-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-80.2;afd-119-007;Altersgrenze reicht in den nächsten Textteil
+afd-z119015.3;afd-120-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z120008.1;afd-120-009;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z121008.1;afd-121-009;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z121012.1;afd-121-013;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z121012.2;afd-121-013;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z123008.1;afd-123-010;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z123008.2;afd-123-010;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z124002.1;afd-124-003;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 afd-83.1;afd-124-005;Aussage und zugehöriger Kontext über mehrere Textteile
+afd-z125010.1;afd-125-011;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z125010.2;afd-125-011;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z125010.3;afd-125-011;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z126007.1;afd-126-008;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z126007.2;afd-126-008;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z133001.1;afd-133-002;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z134009.1;afd-134-010;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z134011.1;afd-134-012;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z134013.1;afd-134-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 afd-91.1;afd-139-004;Aussage und zugehöriger Kontext über mehrere Textteile
+afd-z139006.1;afd-139-007;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z140001.1;afd-140-002;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z145001.1;afd-145-003;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z145012.1;afd-145-013;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z148007.1;afd-148-008;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z148016.1;afd-149-001;Fortsetzung des Satzes
+afd-93.3;afd-149-006;Bezug auf früheres Nettoeinkommen
 afd-96.3;afd-152-017;Aussage und zugehöriger Kontext über mehrere Textteile
+afd-100.1;afd-163-003;Sportunterricht als Beispiel der Ablehnung
+afd-z163012.1;afd-164-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z167014.1;afd-168-002;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z167014.2;afd-168-002;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z167014.3;afd-168-002;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+afd-z174009.1;afd-174-010;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z006020.1;bsw-006-021;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z006020.2;bsw-006-021;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z006020.3;bsw-006-021;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z010028.1;bsw-010-029;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z011030.1;bsw-011-031;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z011033.1;bsw-012-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z011033.2;bsw-012-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z011033.3;bsw-012-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z011033.4;bsw-012-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z012022.1;bsw-012-023;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 bsw-16.1;bsw-013-003;Aussage und zugehöriger Kontext über mehrere Textteile
+bsw-z014015.1;bsw-014-017;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z014027.1;bsw-015-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-20.6;bsw-017-006;Schließung der Lücke
+bsw-z017014.1;bsw-017-015;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z017014.2;bsw-017-015;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-21.3;bsw-017-025;Satzbruch nach der Abkürzung für Milliarde
+bsw-z018016.1;bsw-018-017;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z018016.2;bsw-018-017;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z018025.1;bsw-018-027;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z018025.2;bsw-018-027;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z018025.3;bsw-018-027;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z019003.1;bsw-019-004;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z021026.1;bsw-022-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z022007.1;bsw-022-008;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z024011.1;bsw-024-012;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z024011.2;bsw-024-012;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z024011.3;bsw-024-012;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z024029.1;bsw-025-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z024029.2;bsw-025-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z026023.1;bsw-026-025;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z026027.1;bsw-026-028;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z026030.1;bsw-027-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 bsw-34.4;bsw-027-004;Aussage und zugehöriger Kontext über mehrere Textteile
+bsw-z029002.1;bsw-029-004;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z029014.1;bsw-029-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z030023.1;bsw-030-024;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z030023.2;bsw-030-024;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z030026.1;bsw-030-027;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z030026.2;bsw-030-027;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z030026.3;bsw-030-027;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z031020.1;bsw-031-021;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z032008.1;bsw-032-009;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 bsw-43.2;bsw-032-011;Aussage und zugehöriger Kontext über mehrere Textteile
+bsw-z032015.1;bsw-032-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z032028.1;bsw-033-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z033012.1;bsw-033-013;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z033035.1;bsw-034-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 bsw-47.1;bsw-034-005;Aussage und zugehöriger Kontext über mehrere Textteile
 bsw-47.3;bsw-034-012;Aussage und zugehöriger Kontext über mehrere Textteile
+bsw-z034014.1;bsw-034-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z034028.1;bsw-035-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z034028.2;bsw-035-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 bsw-48.1;bsw-035-003;Aussage und zugehöriger Kontext über mehrere Textteile
+bsw-z036003.1;bsw-036-004;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z036031.1;bsw-037-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z036031.2;bsw-037-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 bsw-53.1;bsw-039-004;Aussage und zugehöriger Kontext über mehrere Textteile
+bsw-z039021.1;bsw-039-022;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 bsw-53.2;bsw-040-001;Aussage und zugehöriger Kontext über mehrere Textteile
+bsw-z040017.1;bsw-040-018;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z040028.1;bsw-041-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z041028.1;bsw-042-002;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 bsw-57.1;bsw-043-004;Aussage und zugehöriger Kontext über mehrere Textteile
 bsw-57.2;bsw-043-004;Aussage und zugehöriger Kontext über mehrere Textteile
+bsw-z043019.1;bsw-043-020;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z043022.1;bsw-044-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z043022.2;bsw-044-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z044017.1;bsw-044-018;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+bsw-z044017.2;bsw-044-018;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z003015.1;union-003-017;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z003028.1;union-003-029;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z005021.1;union-005-022;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z005023.1;union-005-024;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z007001.1;union-007-002;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z008001.1;union-008-002;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z008013.1;union-008-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z008028.1;union-008-029;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z009005.1;union-009-006;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z009032.1;union-009-033;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z010010.1;union-010-011;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z010015.1;union-010-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z010015.2;union-010-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z014011.1;union-014-012;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z014028.1;union-014-030;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 union-9.2;union-017-026;Aussage und zugehöriger Kontext über mehrere Textteile
+union-z019026.1;union-019-027;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z023029.1;union-023-030;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z024015.1;union-024-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z025032.1;union-025-033;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z026003.1;union-026-004;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z027004.1;union-027-005;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z027013.1;union-027-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z027013.2;union-027-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z027033.1;union-028-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 union-17.4;union-029-026;Aussage und zugehöriger Kontext über mehrere Textteile
+union-z029031.1;union-030-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z031015.1;union-031-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-18.3;union-031-019;Bedingung und Folge
+union-z031030.1;union-032-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z031030.2;union-032-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z032012.1;union-032-013;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z032017.1;union-032-018;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z033026.1;union-034-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z034015.1;union-034-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z034015.2;union-034-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z034033.1;union-035-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-22.4;union-035-020;Monatsbetrag folgt auf Altersangaben
+union-z035021.1;union-035-022;Ende der privaten Sparphase
+union-z038022.1;union-038-023;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z038024.1;union-038-025;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z038026.1;union-039-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z039007.1;union-039-009;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z040010.1;union-040-011;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z040010.2;union-040-011;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z041004.1;union-041-005;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z041017.1;union-041-018;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z041028.1;union-041-029;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z042012.1;union-042-013;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z042012.2;union-042-013;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z042012.3;union-042-013;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z042012.4;union-042-013;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-30.2;union-043-001;Voraussetzungen für Zurückweisung stehen auf der Folgeseite
+union-z043016.1;union-043-017;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z043020.1;union-043-021;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z044012.1;union-044-013;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z045007.1;union-045-008;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z045007.2;union-045-008;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z045007.3;union-045-008;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z045024.1;union-045-025;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z046001.1;union-046-002;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z047001.1;union-047-002;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z047015.1;union-047-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z048002.1;union-048-003;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z048006.1;union-048-007;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z048027.1;union-049-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z049014.1;union-049-015;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z049024.1;union-049-026;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z050009.1;union-050-010;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z051006.1;union-051-008;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z053016.1;union-053-017;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z053016.2;union-053-017;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z053016.3;union-053-017;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z054002.1;union-054-003;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z055007.1;union-055-008;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z055010.1;union-055-011;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z055015.1;union-055-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z055018.1;union-055-019;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z056022.1;union-056-023;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z057031.1;union-057-033;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z058011.1;union-058-012;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z058011.2;union-058-012;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z060018.1;union-060-019;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z060029.1;union-060-030;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z061015.1;union-061-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z061023.1;union-061-024;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z062021.1;union-062-023;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z063024.1;union-063-025;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z063024.2;union-063-025;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z063030.1;union-063-031;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z063038.1;union-064-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 union-43.2;union-064-019;Aussage und zugehöriger Kontext über mehrere Textteile
+union-z064021.1;union-064-022;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z065011.1;union-065-012;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z067018.1;union-067-019;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z068001.1;union-068-003;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z068021.1;union-068-022;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z068021.2;union-068-022;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z068026.1;union-068-028;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 union-46.2;union-068-031;Aussage und zugehöriger Kontext über mehrere Textteile
+union-z069023.1;union-069-024;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z069027.1;union-070-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z071014.1;union-071-015;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z072029.1;union-073-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z074018.1;union-074-019;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z075008.1;union-075-009;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 union-53.1;union-076-023;Aussage und zugehöriger Kontext über mehrere Textteile
+union-z076024.1;union-076-025;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z077004.1;union-077-005;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z077029.1;union-077-031;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z078016.3;union-078-017;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+union-z080006.1;union-080-007;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 fdp-2.1;fdp-006-002;Aussage und zugehöriger Kontext über mehrere Textteile
 fdp-2.2;fdp-006-002;Aussage und zugehöriger Kontext über mehrere Textteile
+fdp-z008020.1;fdp-008-021;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z008020.2;fdp-008-021;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z009018.1;fdp-009-020;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z009018.2;fdp-009-020;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z010029.1;fdp-011-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z010029.2;fdp-011-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z013035.1;fdp-014-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z014004.1;fdp-014-005;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z015010.1;fdp-015-011;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z015023.1;fdp-015-024;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z016003.1;fdp-016-004;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z018027.1;fdp-019-002;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z018027.2;fdp-019-002;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-18.1;fdp-019-006;Positivkriterien
+fdp-z019008.1;fdp-019-009;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z019020.1;fdp-019-021;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z019022.1;fdp-019-023;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z019026.1;fdp-019-027;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z021028.1;fdp-021-029;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z021035.1;fdp-022-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z022004.1;fdp-022-005;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z022013.1;fdp-022-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z022016.1;fdp-022-017;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z022026.1;fdp-022-027;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z022026.2;fdp-022-027;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z022031.1;fdp-023-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z023009.1;fdp-023-010;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z024010.1;fdp-024-011;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z024013.2;fdp-024-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z025007.1;fdp-025-008;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z025023.1;fdp-026-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z026017.1;fdp-026-018;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z026025.1;fdp-027-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z027008.1;fdp-027-009;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z028027.1;fdp-029-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z029025.1;fdp-030-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z029025.2;fdp-030-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z030008.1;fdp-030-009;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z030011.1;fdp-030-012;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z030015.1;fdp-030-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z030015.2;fdp-030-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z030015.3;fdp-030-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z030015.4;fdp-030-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z030015.5;fdp-030-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z030024.1;fdp-030-025;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z031017.1;fdp-031-018;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z032021.1;fdp-032-023;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z032026.1;fdp-033-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z033014.1;fdp-033-015;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z033026.1;fdp-033-027;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 fdp-34.3;fdp-034-002;Aussage und zugehöriger Kontext über mehrere Textteile
+fdp-z034008.1;fdp-034-009;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z034023.1;fdp-034-024;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z034031.1;fdp-035-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z035014.1;fdp-035-015;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z035018.1;fdp-035-019;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z036016.1;fdp-036-017;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z036019.1;fdp-036-020;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z036023.1;fdp-037-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 fdp-39.1;fdp-039-001;Aussage und zugehöriger Kontext über mehrere Textteile
+fdp-39.3;fdp-039-001;Aussage und zugehöriger Kontext über mehrere Textteile
+fdp-z039003.1;fdp-039-004;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z039029.1;fdp-039-030;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z039033.1;fdp-039-034;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z040019.1;fdp-040-020;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z042012.1;fdp-042-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z042018.1;fdp-042-019;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z042018.2;fdp-042-019;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z042018.3;fdp-042-019;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z043006.1;fdp-043-007;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z043006.2;fdp-043-007;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z043020.1;fdp-043-021;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z043028.1;fdp-044-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 fdp-45.3;fdp-044-022;Aussage und zugehöriger Kontext über mehrere Textteile
+fdp-z044033.1;fdp-045-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z045005.1;fdp-045-006;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z045014.1;fdp-045-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z046013.1;fdp-046-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z046013.2;fdp-046-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z047008.1;fdp-047-009;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z047013.1;fdp-047-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z047024.1;fdp-048-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z048008.1;fdp-048-010;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z048025.1;fdp-049-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z049012.1;fdp-049-013;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z049022.1;fdp-049-023;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z049022.2;fdp-049-023;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z049029.1;fdp-050-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z050006.1;fdp-050-008;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z051003.1;fdp-051-005;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z051012.1;fdp-051-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+fdp-z051025.1;fdp-052-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z010020.1;gruene-010-023;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z011019.1;gruene-011-020;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z011022.1;gruene-011-023;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z012005.1;gruene-012-006;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z016013.1;gruene-016-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z018021.1;gruene-019-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z019011.1;gruene-019-012;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z019011.2;gruene-019-012;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z020022.1;gruene-021-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z022020.1;gruene-023-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 gruene-13.1;gruene-023-004;Aussage und zugehöriger Kontext über mehrere Textteile
+gruene-z023018.1;gruene-024-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z024007.1;gruene-024-008;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z024011.1;gruene-024-012;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z024016.1;gruene-025-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z026022.1;gruene-027-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z027019.1;gruene-028-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 gruene-17.1;gruene-029-005;Aussage und zugehöriger Kontext über mehrere Textteile
+gruene-z031011.1;gruene-031-013;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z031017.1;gruene-031-018;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z031017.2;gruene-031-018;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z031017.3;gruene-031-018;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z031021.1;gruene-032-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z033001.1;gruene-033-002;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z033006.1;gruene-033-007;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z033011.1;gruene-033-012;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z033011.2;gruene-033-012;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z033020.1;gruene-034-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z034016.1;gruene-034-017;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z035009.1;gruene-035-010;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z035009.2;gruene-035-010;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z035020.1;gruene-036-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z035020.2;gruene-036-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z036020.1;gruene-037-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z037010.1;gruene-037-011;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z038007.1;gruene-038-008;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z038007.2;gruene-038-008;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z038011.1;gruene-038-012;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z038023.1;gruene-039-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z038023.2;gruene-039-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z039017.1;gruene-040-002;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z040003.1;gruene-040-004;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z040007.1;gruene-040-008;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z040017.1;gruene-040-018;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z040017.2;gruene-040-018;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z040023.1;gruene-041-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z041018.1;gruene-042-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z041018.2;gruene-042-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z041018.3;gruene-042-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z041018.4;gruene-042-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z042007.1;gruene-042-008;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z042007.2;gruene-042-008;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z042021.1;gruene-043-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z043003.1;gruene-043-004;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z044019.1;gruene-045-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z045020.1;gruene-046-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 gruene-31.2;gruene-047-001;Aussage und zugehöriger Kontext über mehrere Textteile
 gruene-32.3;gruene-048-006;Aussage und zugehöriger Kontext über mehrere Textteile
+gruene-z048012.1;gruene-048-013;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z049019.1;gruene-050-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z050002.1;gruene-050-003;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z050023.1;gruene-051-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z050023.2;gruene-051-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z052014.1;gruene-052-015;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z053020.1;gruene-053-021;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z054014.1;gruene-054-015;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z054016.1;gruene-054-017;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z054016.2;gruene-054-017;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z054018.1;gruene-054-019;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z056017.1;gruene-056-018;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z056017.2;gruene-056-018;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z057006.1;gruene-057-007;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z058003.1;gruene-058-004;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z059014.1;gruene-059-015;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z059019.1;gruene-059-020;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z059022.1;gruene-060-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z060011.1;gruene-060-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z060017.1;gruene-060-018;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 gruene-38.4;gruene-062-005;Aussage und zugehöriger Kontext über mehrere Textteile
+gruene-z066012.1;gruene-066-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z066012.2;gruene-066-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z066012.3;gruene-066-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z066012.4;gruene-066-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z066022.1;gruene-067-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z068006.1;gruene-068-007;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z068017.1;gruene-068-018;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z068017.2;gruene-068-018;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z068017.3;gruene-068-018;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z068023.1;gruene-068-024;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z068025.1;gruene-069-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z069025.1;gruene-070-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z069025.2;gruene-070-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z071003.1;gruene-071-005;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z071006.1;gruene-071-007;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 gruene-42.2;gruene-071-011;Aussage und zugehöriger Kontext über mehrere Textteile
+gruene-z071016.1;gruene-071-017;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z071023.1;gruene-072-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z071023.2;gruene-072-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z072009.1;gruene-072-010;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z072009.2;gruene-072-010;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z072023.1;gruene-073-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z073016.1;gruene-073-017;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z074016.1;gruene-074-017;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z075020.1;gruene-076-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z076002.1;gruene-076-003;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z077001.1;gruene-077-002;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z077012.1;gruene-077-013;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z077015.1;gruene-077-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z077015.2;gruene-077-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z077019.1;gruene-078-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z079020.1;gruene-079-021;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z080020.2;gruene-081-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z081012.1;gruene-081-013;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z081017.1;gruene-082-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z085013.1;gruene-085-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z085013.2;gruene-085-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z085018.1;gruene-085-019;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z085018.2;gruene-085-019;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z085018.3;gruene-085-019;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z086003.1;gruene-086-004;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z087010.1;gruene-087-012;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z087017.1;gruene-087-019;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z087017.2;gruene-087-019;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z088001.1;gruene-088-002;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z089018.1;gruene-090-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z089018.2;gruene-090-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z089018.3;gruene-090-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z090014.1;gruene-090-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z090022.1;gruene-091-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z091011.1;gruene-091-012;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z091016.1;gruene-091-017;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z092021.1;gruene-093-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z093015.1;gruene-093-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z095009.1;gruene-095-010;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z095009.2;gruene-095-010;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z095009.3;gruene-095-010;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z095019.1;gruene-095-020;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z095022.2;gruene-096-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z096002.1;gruene-096-003;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z096008.1;gruene-096-009;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z096008.2;gruene-096-009;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z096011.1;gruene-096-012;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z097003.1;gruene-097-004;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z097008.1;gruene-097-009;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z097019.1;gruene-098-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z097019.2;gruene-098-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z098016.1;gruene-098-018;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z098020.1;gruene-099-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z098020.2;gruene-099-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z098020.3;gruene-099-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z099012.1;gruene-099-013;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z103012.1;gruene-104-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z104010.1;gruene-104-011;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z104024.1;gruene-105-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 gruene-64.2;gruene-105-012;Aussage und zugehöriger Kontext über mehrere Textteile
+gruene-z106008.1;gruene-106-009;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z106016.1;gruene-107-001;Einbezug fortgesetzten Unrechts nach 1945
+gruene-z108003.1;gruene-108-004;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z108009.1;gruene-108-010;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z108009.2;gruene-108-010;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z110010.1;gruene-110-011;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z110019.1;gruene-111-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 gruene-67.4;gruene-111-004;Aussage und zugehöriger Kontext über mehrere Textteile
+gruene-z111007.3;gruene-111-008;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z112018.1;gruene-112-019;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z114006.1;gruene-114-007;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z114023.1;gruene-115-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z114023.2;gruene-115-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z115010.1;gruene-115-011;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 gruene-70.2;gruene-115-013;Aussage und zugehöriger Kontext über mehrere Textteile
+gruene-z115017.1;gruene-115-018;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z115017.2;gruene-115-018;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z115021.1;gruene-115-022;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z116001.1;gruene-116-002;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z116001.2;gruene-116-002;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z116001.3;gruene-116-002;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z116001.4;gruene-116-002;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z116004.1;gruene-116-005;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z116024.1;gruene-117-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z116024.2;gruene-117-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z117005.1;gruene-117-006;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z117014.1;gruene-117-015;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z118021.1;gruene-119-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z118021.2;gruene-119-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z118021.3;gruene-119-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z118021.4;gruene-119-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z120015.1;gruene-121-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z121023.1;gruene-122-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z121023.2;gruene-122-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z122007.1;gruene-122-008;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z122011.1;gruene-122-013;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z122018.1;gruene-123-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z122018.2;gruene-123-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z123023.1;gruene-124-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z124016.1;gruene-124-017;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z126022.1;gruene-127-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z126022.2;gruene-127-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z127008.1;gruene-127-009;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z127008.2;gruene-127-009;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z127011.1;gruene-127-012;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z128013.2;gruene-128-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z128013.3;gruene-128-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z129016.1;gruene-129-017;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z130020.1;gruene-131-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z131009.1;gruene-131-010;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z131009.2;gruene-131-010;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z131023.1;gruene-132-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z132024.1;gruene-133-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 gruene-78.4;gruene-135-017;Aussage und zugehöriger Kontext über mehrere Textteile
+gruene-z135020.1;gruene-135-021;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z135022.1;gruene-136-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z136020.1;gruene-136-021;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z136022.1;gruene-137-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z138013.1;gruene-138-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z138013.2;gruene-138-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z139017.1;gruene-139-018;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z139017.2;gruene-139-018;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z140017.1;gruene-141-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z141008.1;gruene-141-009;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z141014.1;gruene-141-018;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z141023.1;gruene-142-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z141023.2;gruene-142-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z141023.3;gruene-142-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z141023.4;gruene-142-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z142002.1;gruene-142-003;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z142019.1;gruene-143-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z143009.1;gruene-143-010;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z143013.1;gruene-143-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z143013.2;gruene-143-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z145020.1;gruene-146-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z146007.1;gruene-146-008;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z146018.1;gruene-146-019;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z147017.1;gruene-147-019;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z147017.2;gruene-147-019;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z147023.1;gruene-148-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z148003.1;gruene-148-004;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z148021.1;gruene-149-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z148021.2;gruene-149-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z148021.3;gruene-149-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z150017.2;gruene-151-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z150017.3;gruene-151-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 gruene-85.4;gruene-151-006;Aussage und zugehöriger Kontext über mehrere Textteile
+gruene-z151009.1;gruene-151-011;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z151018.1;gruene-152-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z151018.2;gruene-152-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z153008.1;gruene-153-009;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z153015.1;gruene-153-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z153020.1;gruene-154-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z155019.1;gruene-156-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z156012.1;gruene-156-013;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z156012.2;gruene-156-013;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z156018.1;gruene-157-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+gruene-z156018.2;gruene-157-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z004045.1;linke-005-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z006015.1;linke-006-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z006055.1;linke-007-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z006055.2;linke-007-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-4.1;linke-007-006;Stichtag der Rückwirkung und Jahresbetrag
+linke-z007032.1;linke-007-033;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z008036.1;linke-008-037;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z008038.1;linke-008-039;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z008038.2;linke-008-039;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z009037.1;linke-009-038;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z009043.1;linke-010-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z010012.1;linke-010-013;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z010018.1;linke-010-019;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-9.5;linke-010-040;Fortsetzung des Satzes
+linke-z011001.1;linke-011-002;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z011043.1;linke-012-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z012005.1;linke-012-007;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z012016.1;linke-012-017;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z013022.1;linke-013-023;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z013025.1;linke-013-026;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 linke-22.1;linke-014-006;Aussage und zugehöriger Kontext über mehrere Textteile
+linke-z014013.1;linke-014-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z014017.1;linke-014-019;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z015027.1;linke-015-028;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z015029.1;linke-015-032;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z016003.1;linke-016-004;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z016012.1;linke-016-013;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z016012.2;linke-016-013;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-25.7;linke-016-017;Fortsetzung des Satzes
+linke-z016020.1;linke-016-021;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z016029.1;linke-016-030;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z017002.1;linke-017-003;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z018003.1;linke-018-004;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z018003.2;linke-018-004;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z019012.1;linke-019-013;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z019023.1;linke-019-024;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 linke-30.5;linke-019-035;Aussage und zugehöriger Kontext über mehrere Textteile
+linke-z019037.1;linke-019-039;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z020013.1;linke-020-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z021003.1;linke-021-006;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z021011.1;linke-021-012;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z021032.1;linke-021-033;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z021041.1;linke-022-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z022009.1;linke-022-010;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z022039.1;linke-022-040;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z022043.1;linke-022-044;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z023039.1;linke-024-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z024015.1;linke-024-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z024015.2;linke-024-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z026008.1;linke-026-010;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z026042.1;linke-027-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z027040.1;linke-028-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z028008.1;linke-028-009;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z029002.1;linke-029-004;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z029015.1;linke-029-018;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 linke-43.1;linke-030-012;Aussage und zugehöriger Kontext über mehrere Textteile
+linke-z030019.1;linke-030-020;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z030038.1;linke-031-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z031018.1;linke-031-019;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z031018.2;linke-031-019;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z031020.1;linke-031-021;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z031033.1;linke-031-034;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z032004.1;linke-032-006;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z032022.1;linke-032-023;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z032028.1;linke-032-029;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z032030.1;linke-032-031;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z034009.1;linke-034-010;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z034014.1;linke-034-015;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z034014.2;linke-034-015;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z034021.1;linke-034-022;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z034023.1;linke-034-025;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z034044.1;linke-034-045;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z035014.1;linke-035-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z035014.2;linke-035-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z035014.3;linke-035-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z035018.1;linke-035-019;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z035044.1;linke-035-045;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z036028.1;linke-036-029;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z036045.1;linke-037-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z037021.1;linke-037-022;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z037024.1;linke-037-025;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z037044.1;linke-037-045;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z038005.1;linke-038-008;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z038022.1;linke-038-023;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z038026.1;linke-038-028;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z038026.2;linke-038-028;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z039002.1;linke-039-004;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z039011.1;linke-039-012;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z039043.1;linke-040-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z040018.1;linke-040-019;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z040026.1;linke-040-028;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z040036.1;linke-040-037;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z040036.2;linke-040-037;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z041010.1;linke-041-011;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z041020.1;linke-041-021;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z042015.1;linke-042-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z042020.1;linke-042-021;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z042025.1;linke-042-026;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z042039.1;linke-043-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z043006.1;linke-043-007;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z043017.1;linke-043-019;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z043020.1;linke-043-022;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z043023.1;linke-043-024;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z044012.1;linke-044-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z044019.1;linke-044-021;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z044024.1;linke-044-025;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z044043.1;linke-044-044;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z045010.1;linke-045-012;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z045016.1;linke-045-017;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z046015.1;linke-046-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z046021.1;linke-046-022;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z047007.1;linke-047-008;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z047020.1;linke-047-021;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z047024.1;linke-047-025;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z047044.1;linke-048-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z048002.1;linke-048-003;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z048007.1;linke-048-008;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z048015.1;linke-048-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z048027.1;linke-048-028;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z049029.1;linke-049-030;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z050021.1;linke-050-022;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z050025.1;linke-050-026;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z050031.1;linke-050-032;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z050031.2;linke-050-032;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z051006.1;linke-051-007;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z051013.1;linke-051-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z051024.1;linke-051-025;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z052002.1;linke-052-003;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z052005.1;linke-052-006;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z052013.1;linke-052-015;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z053006.1;linke-053-007;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z053006.2;linke-053-007;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z053032.1;linke-053-033;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z053036.1;linke-054-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z054011.1;linke-054-013;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z054023.1;linke-054-024;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z054025.1;linke-054-026;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z054027.1;linke-054-028;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z055006.1;linke-055-008;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z055026.1;linke-055-027;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z055029.1;linke-055-030;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z055037.1;linke-055-038;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z055039.1;linke-056-001;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z056009.1;linke-056-011;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z056040.1;linke-056-042;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z057002.1;linke-057-004;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z057008.1;linke-057-009;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+linke-z057012.1;linke-057-013;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z005018.1;spd-005-019;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z006008.1;spd-006-009;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z006021.1;spd-006-024;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z007030.1;spd-007-031;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z008011.1;spd-008-012;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z008014.1;spd-008-015;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z008027.1;spd-008-028;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z008031.1;spd-009-003;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z009025.1;spd-009-026;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z009032.1;spd-010-003;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z009032.2;spd-010-003;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z010009.1;spd-010-010;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z010029.1;spd-010-030;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z011004.1;spd-011-005;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z011008.1;spd-011-009;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z012010.1;spd-012-011;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z012014.1;spd-012-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z012022.1;spd-012-023;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z012028.1;spd-012-030;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z013011.1;spd-013-012;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z013028.1;spd-013-029;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z015020.1;spd-015-021;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z015022.1;spd-015-024;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 spd-16.3;spd-016-003;Aussage und zugehöriger Kontext über mehrere Textteile
+spd-z016011.1;spd-016-012;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z016014.1;spd-016-015;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z017020.1;spd-017-021;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z017023.1;spd-017-025;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-21.1;spd-019-005;Fortführung des Solidaritätszuschlags
+spd-z019027.1;spd-019-028;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z019029.1;spd-019-030;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z020017.1;spd-020-019;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z021009.1;spd-021-010;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z021014.1;spd-021-015;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z021025.1;spd-021-026;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z023005.1;spd-023-008;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z023013.1;spd-023-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z024027.1;spd-024-028;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z025012.1;spd-025-013;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z025012.2;spd-025-013;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z027009.1;spd-027-010;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z027021.1;spd-027-022;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z027026.1;spd-027-027;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z028014.1;spd-028-015;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z029016.1;spd-029-017;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z029016.2;spd-029-017;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z029016.3;spd-029-017;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z029016.4;spd-029-017;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z029016.5;spd-029-017;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 spd-34.5;spd-029-025;Aussage und zugehöriger Kontext über mehrere Textteile
+spd-z030009.1;spd-030-010;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z030017.1;spd-030-019;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z031012.1;spd-031-013;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z031025.1;spd-031-026;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z032026.1;spd-032-027;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z033008.1;spd-033-009;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z033011.1;spd-033-013;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z033017.1;spd-033-018;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z034017.1;spd-034-018;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z035027.1;spd-035-028;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z035032.1;spd-035-033;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-38.3;spd-036-016;Altersbezug und Betrag
+spd-z036024.1;spd-036-025;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z036036.1;spd-037-003;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z037008.1;spd-037-012;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z038014.1;spd-038-015;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z038030.1;spd-038-031;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z038032.1;spd-038-033;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z039003.1;spd-039-004;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z039023.1;spd-039-024;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z039025.1;spd-039-026;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z040015.1;spd-040-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z040029.1;spd-040-030;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z040033.1;spd-040-035;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z040033.2;spd-040-035;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z041010.1;spd-041-011;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z041013.1;spd-041-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z041027.1;spd-041-028;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z041027.2;spd-041-028;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z043015.1;spd-043-017;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z043018.1;spd-043-020;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 spd-44.1;spd-044-008;Aussage und zugehöriger Kontext über mehrere Textteile
+spd-z044016.1;spd-044-017;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z044016.2;spd-044-017;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z044016.3;spd-044-017;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z044016.4;spd-044-017;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z044021.1;spd-044-022;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z044024.1;spd-044-025;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z044027.1;spd-044-030;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
 spd-43.2;spd-045-007;Aussage und zugehöriger Kontext über mehrere Textteile
-afd-80.2;afd-119-007;Altersgrenze reicht in den nächsten Textteil
+spd-z045009.1;spd-045-010;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z045017.1;spd-045-019;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z046014.1;spd-046-015;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z046020.1;spd-046-021;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z046024.1;spd-046-025;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z047012.1;spd-047-013;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z048009.1;spd-048-010;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z048009.2;spd-048-010;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z048013.1;spd-048-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z048013.2;spd-048-014;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z049004.1;spd-049-005;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z049004.2;spd-049-005;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z049022.1;spd-049-023;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z050009.1;spd-050-010;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z050014.1;spd-050-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z051008.1;spd-051-009;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z051022.1;spd-051-023;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z051032.1;spd-051-033;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z052008.1;spd-052-011;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z052012.1;spd-052-013;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z053014.1;spd-053-015;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z054006.1;spd-054-007;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z055021.1;spd-055-022;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z056003.1;spd-056-004;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z056016.1;spd-056-017;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z056023.1;spd-056-024;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z057016.1;spd-057-017;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z057018.1;spd-057-019;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z057025.1;spd-057-026;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z057025.2;spd-057-026;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z057027.1;spd-057-028;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z058017.1;spd-058-018;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z058017.2;spd-058-018;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z058023.1;spd-058-027;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z058028.1;spd-058-029;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z058032.1;spd-058-034;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z058035.1;spd-058-036;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z059014.1;spd-059-015;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z059017.1;spd-059-018;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z059017.2;spd-059-018;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z059017.3;spd-059-018;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z059017.4;spd-059-018;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z059020.1;spd-059-021;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z059022.1;spd-059-024;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z060003.1;spd-060-004;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z060016.1;spd-060-017;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z060033.1;spd-061-003;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z061006.1;spd-061-009;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z061010.1;spd-061-015;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z062006.1;spd-062-007;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z062011.1;spd-062-012;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung
+spd-z065015.1;spd-065-016;Zusammengehörige Aussage einschließlich Bedingung oder Satzfortsetzung

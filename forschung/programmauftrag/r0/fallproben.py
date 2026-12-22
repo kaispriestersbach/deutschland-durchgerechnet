@@ -94,3 +94,44 @@ def sprachfoerderung(profil, alter, *, foerderbedarf, bisheriger_beitrag):
     if bisheriger_beitrag is None:
         return True, 1, 0
     return True, 0, bisheriger_beitrag - wert(profil, "bsw-32.7")
+
+
+def kurzstrecke(profil, kilometer, zugstunden):
+    """Linke. Eine Verbindung kann beide Kriterien zugleich erfüllen."""
+    if min(kilometer, zugstunden) < 0:
+        raise ValueError("Negative Strecke oder Dauer")
+    return kilometer < wert(profil, "linke-z037052.1") or zugstunden < wert(profil, "linke-z037052.2")
+
+
+def sportbudget(profil, gewichte):
+    """Union. Frei vorgegebene Verteilung des gesamten Budgets über die Wahlperiode."""
+    q = profil["union-z061003.1"]
+    if q["Zeit"] != "kommende Wahlperiode" or q["Einheit"] != "Milliarde EUR":
+        raise ValueError("Bezugszeit oder Einheit geändert")
+    gesamt = wert(profil, q["ID"]) * 10**9
+    anteile = [Decimal(str(g)) for g in gewichte]
+    if sum(anteile) <= 0 or min(anteile) < 0:
+        raise ValueError("Ungültige Verteilung")
+    return [gesamt * g / sum(anteile) for g in anteile]
+
+
+def wartezeit_erfuellt(profil, anerkannte_monate):
+    """Grüne. Annahme von zwölf anerkannten Monaten je Versicherungsjahr."""
+    return anerkannte_monate >= 12 * wert(profil, "gruene-z097012.1")
+
+
+def unterhaltsvorschuss(profil, vor_anrechnung, kindergeld):
+    """Grüne. Ein Kind. Im Test bleibt der Anspruch mindestens null."""
+    if min(vor_anrechnung, kindergeld) < 0:
+        raise ValueError("Negative Leistung")
+    return max(0, vor_anrechnung - kindergeld * wert(profil, "gruene-z083005.1") / 100)
+
+
+def co2_preis(profil, jahr, *, angenommen=None):
+    """SPD. Nur den beschriebenen Preis und die Obergrenze prüfen, keine Prognose."""
+    if str(jahr) == profil["spd-z034003.1"]["Zeit"] and angenommen is None:
+        return wert(profil, "spd-z034003.1")
+    if (str(jahr) == profil["spd-z034003.2"]["Zeit"] and angenommen is not None
+            and 0 <= angenommen <= wert(profil, "spd-z034003.2")):
+        return angenommen
+    raise ValueError("Preisannahme fehlt, überschreitet die Grenze oder passt nicht zum Jahr")
