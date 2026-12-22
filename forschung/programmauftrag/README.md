@@ -2,6 +2,8 @@
 
 **Konsolidiertes Regelregister · Bundestagswahl 2025 · 22. Dezember 2026**
 
+**Gemeinsames Referenzmodell** · [Sieben Testhaushalte, zwei Betriebe und öffentliche Konten](r1/README.md) · [Rechenweg und Grenzen](r1/Methode.md) · [Annahmen in 40 Läufen](r1/annahmen.csv)
+
 **Ausarbeitung der 18 vorrangigen Fragen** · [Gemeinsames Referenzszenario und Gegenfinanzierung](r0/p1/Rahmen.md) · [108 Auslegungsfälle mit offenen Annahmen](r0/p1/README.md)
 
 Für den Modellbau ist die [gemeinsame Arbeitsfassung](r0/konsens/README.md) der Einstieg. Im [Register](r0/konsens/register.csv) sind 10.309 Positionen aus beiden Lesungen mit ihrer Herkunft und offenen Annahmen erfasst. Der [Prüfplan](r0/konsens/fragen.csv) bündelt 32 Auslegungsfragen. 18 haben vor dem jeweiligen Vergleich Vorrang. Die folgenden Zahlen zur Erstlesung beschreiben den Ausgangsstand.

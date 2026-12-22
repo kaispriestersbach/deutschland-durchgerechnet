@@ -4,6 +4,8 @@
 
 ## 1 · Was gilt für alle sieben Programme?
 
+Das [Referenzmodell in R1](../../r1/README.md) verbindet ausgewählte Eingriffe mit den Konten von Haushalten, Betrieben und Staat. Die [Zuordnung zu Q01–Q18](../../r1/annahmen.csv) zeigt, welche Aussagen bereits als synthetische Rechnung geprüft werden und wo nur die Grenzen eines Vergleichs feststehen.
+
 **Q01 · Gemeinsame Referenz.** Wir vergleichen dieselben Menschen und Betriebe im selben Monat mit und ohne das jeweilige Paket. Für den Wahlvergleich gilt der Wissensstand vom 22.02.2025. Der [Jahrespfad](pfad.csv) beginnt 2025, der Vergleich umfasst 2026 bis 2029. Die [Quellen](belege.csv) reichen bei Wachstum und Verbraucherpreisen bis zum Prognosejahr 2027. Die Fortführung beider Raten 2028 und 2029 ist eine Modellannahme. 2035 und 2045 erfordern eigene Pfade. Bei allen [sieben PDF-Fassungen](fassungen.csv) fehlt ein sicherer Nachweis der frühesten Veröffentlichung genau dieser Datei. Für einen historischen Vergleich kann eine rechtzeitig belegte einzelne Passage genügen.
 
 **Q02 · Gegenfinanzierung.** Der erste Lauf zeigt die nach belegten Finanzierungszusagen verbleibende Lücke. Anschließend prüfen wir getrennt eine zusätzliche Steuer, eine Ausgabenkürzung und einen Kredit. Jede Variante braucht eine Angabe dazu, wer wann zahlt. Im [synthetischen Beispiel](Rahmen.md#2--derselbe-testfall-vier-finanzierungswege) belasten Steuer und Kürzung die beiden Haushalte zusammen mit jeweils 80 Einheiten. Die Aufteilung wechselt von 60 und 20 auf 0 und 80. Beim Kredit bleibt die Finanzierung des späteren Schuldendiensts offen. Die [Konten](konten.csv) trennen Bund, Länder, Kommunen und Sozialkassen.
