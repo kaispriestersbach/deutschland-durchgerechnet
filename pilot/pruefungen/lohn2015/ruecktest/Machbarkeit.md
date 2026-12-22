@@ -48,7 +48,7 @@ Belege sind jeweils Tabelle 2.1 und ihre Fußnoten im [Methodenbericht 2013](htt
 
 ### Auskunft der Statistischen Ämter
 
-**Standort Hessen, 22.12.2026 · Fachliche Zusammenfassung.** Für die angefragten Einzeldaten setzt das FDZ eine wissenschaftliche Einrichtung voraus. Für veröffentlichte Aggregate verweist es auf [GENESIS](https://www-genesis.destatis.de/). Auch mit einem bewilligten Zugang blieben die folgenden Messgrenzen bestehen.
+**Standort Hessen, 22.12.2026 · Erstauskunft und Antwort auf die Nachfrage.** Für die angefragten Einzeldaten setzt das FDZ eine wissenschaftliche Einrichtung voraus. Für veröffentlichte Aggregate verweist es auf [GENESIS](https://www-genesis.destatis.de/). Auch mit einem bewilligten Zugang blieben die folgenden Messgrenzen bestehen.
 
 | Prüfpunkt | Befund für den Rücktest 2015 |
 |---|---|
@@ -58,9 +58,24 @@ Belege sind jeweils Tabelle 2.1 und ihre Fußnoten im [Methodenbericht 2013](htt
 
 **Mögliche Zusatzfrage.** Wie veränderte sich die Verteilung der Stundenverdienste in den wiederholt erfassten Betrieben von April 2014 bis April 2016? Scheiden beispielsweise niedrig bezahlte Kräfte aus, kann der Durchschnitt steigen, obwohl niemand mehr verdient. Dieser Vergleich erlaubt weder eine Aussage über den Januarverdienst der Ausgangsgruppe noch für sich genommen über den Reformbeitrag.
 
-**Für spätere Reformen.** Das [VE-Beschäftigtenpanel 2022–2024](https://www.forschungsdatenzentrum.de/de/10-21242-62361-2024-00-01-1-1-0) ermöglicht monatliche Vergleiche innerhalb eines Beschäftigungsverhältnisses. In die Kennung EF3 fließen Betrieb, pseudonymisierte Personalnummer und Geburtsdatum ein. Mehrere Jobs einer Person können mehrfach vorkommen. EF3 allein reicht daher nicht aus, um Verdienste über Arbeitgeber hinweg zu summieren oder nach einem Abgang null Euro anzusetzen. Siehe [Methodenbericht, Abschnitte 2.5.2 und 2.7](https://www.forschungsdatenzentrum.de/sites/default/files/ve_beschaeftigtenpanel_2022_2024_mdr_teil1.pdf#page=13) und [Produktbericht, EF3 und EF4](https://www.forschungsdatenzentrum.de/sites/default/files/ve_beschaeftigtenpanel_2022_2024_mdr_teil2_0.pdf#page=8).
+**Nachfrage zum Arbeitgeberwechsel.** Das FDZ bestätigt, dass sich Beschäftigte nach einem Arbeitgeberwechsel auch dann nicht weiterverfolgen lassen, wenn beide Betriebe zur Stichprobe gehören. Einen zusätzlichen Weg zur Zusammenführung paralleler Jobs hat das FDZ in der Antwort nicht genannt.
+
+Das [VE-Beschäftigtenpanel 2022–2024](https://www.forschungsdatenzentrum.de/de/10-21242-62361-2024-00-01-1-1-0) ermöglicht monatliche Vergleiche innerhalb eines Beschäftigungsverhältnisses. In die Kennung EF3 fließen Betrieb, pseudonymisierte Personalnummer und Geburtsdatum ein. Eine Person mit mehreren Jobs kann daher mehrfach im Panel erscheinen. EF3 allein reicht daher nicht aus, um Verdienste über Arbeitgeber hinweg zu summieren oder nach einem Abgang null Euro anzusetzen. Siehe [Methodenbericht, Abschnitte 2.5.2 und 2.7](https://www.forschungsdatenzentrum.de/sites/default/files/ve_beschaeftigtenpanel_2022_2024_mdr_teil1.pdf#page=13) und [Produktbericht, EF3 und EF4](https://www.forschungsdatenzentrum.de/sites/default/files/ve_beschaeftigtenpanel_2022_2024_mdr_teil2_0.pdf#page=8).
 
 Für den [Rücktest 2022](../../lohn2022/README.md#was-das-beschäftigtenpanel-ergänzen-kann) ergibt sich daraus eine eigene Frage zu fortbestehenden Minijobs. Der dort benötigte Vorlauf beginnt bereits 2019.
+
+### Was EVS und Mikrozensus beitragen können
+
+Das FDZ hat zwei Haushaltsbefragungen vorgeschlagen. Wir haben anhand der veröffentlichten Unterlagen geprüft, ob sich damit der Bruttoverdienst derselben Personen über alle abhängigen Jobs im Januar 2016 bestimmen lässt.
+
+| Quelle | Grenze für den Rücktest 2015 | Mögliche ergänzende Prüfung |
+|---|---|---|
+| [Einkommens- und Verbrauchsstichprobe (EVS)](https://www.forschungsdatenzentrum.de/de/haushalte/evs) | Die Erhebung findet [alle fünf Jahre](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Vermoegen-Schulden/aktuell_evs2023.html) statt. Zwischen den Erhebungen 2013 und 2018 fehlt der Januar 2016. | Jeder Haushalt führt ein Quartal lang Buch über Einnahmen und Ausgaben. Für vergleichbare Haushaltstypen ließen sich einzelne Ausgaben im [Haushaltsmodell](simulation/Haushalte.md) auf Plausibilität prüfen. |
+| [Mikrozensus, Produktbericht 2014](https://www.forschungsdatenzentrum.de/sites/default/files/mz_2014_on-site_mdr2_produkt.pdf#page=7) | Die Jahrgänge 2012 bis 2015 lassen sich auf Personenebene verknüpfen. Die [vollständig neue Stichprobe 2016](https://www.forschungsdatenzentrum.de/sites/default/files/mz_ab_2005_on-site_mdr1_statistik_v3.pdf#page=17) unterbricht diese Verbindung vor dem Zielmonat. | Das [persönliche Nettoeinkommen 2022](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Haushalte-Familien/Methoden/Downloads/mikrozensus-glossar-2022.pdf?__blob=publicationFile&v=4#page=11) ermöglicht Vergleiche nach Einkommensklassen. Die Angabe für den Vormonat umfasst neben Erwerbseinkommen etwa Renten und Wohngeld. Daraus lässt sich der genaue Bruttoverdienst aus Beschäftigung nicht ablesen. |
+
+Auch für die [beiden Zielmonate 2023](../../lohn2022/README.md#was-das-beschäftigtenpanel-ergänzen-kann) gibt es eine zeitliche Grenze. Juli liegt im dritten Quartal, Oktober im vierten. Kein einzelnes EVS-Haushaltsbuch deckt beide Monate ab. Ein Vergleich der Quartale würde unterschiedliche Haushalte gegenüberstellen.
+
+Diese Einordnung beruht auf den Erhebungsunterlagen. Wir haben keine Einzeldaten ausgewertet. Für den Rücktest bräuchten wir weiterhin eine Quelle, die den monatlichen Verdienst derselben Personen auch über Betriebswechsel hinweg vollständig erfasst.
 
 ## 4 · Technische Gegenproben mit erfundenen Daten
 
