@@ -1,0 +1,36 @@
+Feld;Modelleinheit;Offene_Annahme;Empfindlichkeit
+HA;Haushalt je Ebene und Jahr;Welche Ausgaben fallen unter die Regel und welche ersetzen bestehende Titel?;Finanzierung über Kredit, Einnahmen und Umschichtung getrennt ausweisen
+ST;Steuerfall oder Kauf;Welche Bemessungsgrundlage, Tarifzone und Veranlagung gelten?;Grenzfall unter und über der Schwelle, Überwälzung separat
+VE;Eigentümer oder Erwerber;Welche Vermögensarten, Schulden und Bewertungen gelten je Person?;Spitzenvermögen, Liquidität, Ausweichen und Stundung variieren
+SO;Leistungsfall im Haushalt;Welche Einkommen und Vermögen werden bei wem angerechnet?;Anspruch und tatsächliche Inanspruchnahme getrennt führen
+MI;Person je Status und Verfahren;Welche Entscheidung ist wann wirksam, wer ist zuständig und was verhindert Vollzug?;Statuswechsel, Rechtsbehelf, freiwillige und erzwungene Ausreise getrennt führen
+ZI;Person und Einreiseweg;Welche Qualifikation, Frist und Anerkennung öffnen den Zugang?;Zu- und Fortzüge sowie verzögerte Anerkennung variieren
+RE;Person und Versicherungsmonat;Welche Jahrgänge, Beitragszeiten und Übergangsrechte zählen?;Bestand und Neuzugang, Beiträge, Steuern und Leistungsrechte getrennt prüfen
+PF;Pflegefall je Setting;Welche Kostenarten, Pflegegrade und Versorgungsformen sind einbezogen?;Auslastung und verfügbare professionelle oder familiäre Pflege variieren
+LO;Arbeitsverhältnis und Stunde;Welche Verträge, Entgeltteile und Ausnahmen sind erfasst?;Bei gleichen Stunden beginnen, anschließend Stunden, Preise und Beschäftigung variieren
+FA;Kind und berechtigte Person;Wie werden Alter, Haushaltszugehörigkeit und Aufteilung abgebildet?;Getrennte Haushalte, Alleinerziehende und Anrechnung auf andere Leistungen prüfen
+KI;Kind je Einrichtung und Tag;Welche Öffnungszeiten und welcher Personalschlüssel sind erforderlich?;Freie Plätze und Personalengpass gegenüberstellen
+BI;Lernende je Bildungsgang;Für welche Jahrgänge, Länder und Träger gilt die Änderung?;Platzmangel und Ausbildungsdauer variieren
+GE;Versicherungs- oder Behandlungsfall;Welche Kasse und welche Leistungs- oder Beitragsbasis sind betroffen?;Zahlung und tatsächlichen Versorgungszugang trennen
+UN;Unternehmen und Wirtschaftsgut;Welche Betriebe, Gewinne oder Investitionsarten sind begünstigt?;Mitnahme, Verlustfälle und Übertragung auf Löhne, Preise und Eigentümer prüfen
+FI;Anlage oder Vertrag;Wer trägt Risiko, Kosten und eventuelle Garantien?;Rendite, Ausfall und Verteilung der Eigentumsrechte variieren
+FO;Forschungsvorhaben;Wie werden öffentliche und private Mittel abgegrenzt?;Zusätzlichkeit, Personal und zeitliche Verzögerung variieren
+IN;Vorhaben und Region;Welche Kapazität wird wann tatsächlich nutzbar?;Planungszeit, Ersatz bestehender Mittel und Baukosten variieren
+BE;Verfahren je zuständiger Stelle;Welche Schritte, Fallzahlen und Bearbeitungsstunden entfallen oder kommen hinzu?;Übergangskosten und Verlagerung auf andere Stellen getrennt messen
+WO;Wohnung und Haushalt;Welche Lage, Vertragsart, Baujahre und Kosten zählen?;Bestand und Neuvertrag, Rechtsdurchsetzung und Neubau getrennt führen
+EN;Anlage oder Verbraucher;Welche Energieträger, Lastprofile und Vertragsbestandteile sind betroffen?;Netzengpässe, Preise, Auslastung und Ersatzkapazität variieren
+KL;Emissionsquelle und Jahr;Welche Sektoren, Emissionsgrenzen und Referenzjahre zählen?;Preis, Mengenpfad, Ausnahmen und Rückverteilung getrennt prüfen
+MO;Weg, Fahrzeug oder Verkehrsträger;Für welche Strecken und Nutzungsgruppen gilt die Änderung?;Angebot, Nachfrage, Ausweichverkehr und Preisweitergabe variieren
+AG;Betrieb, Fläche oder Lebensmittel;Welche Produkte, Haltungsformen und Flächen sind einbezogen?;Erträge, Mengen und Importersatz variieren
+NA;Schutzgut und Gebiet;Welche räumliche Abgrenzung und welcher Schutzstandard gelten?;Rechte, Flächen und Zielkonflikte ohne pauschale Geldbewertung darstellen
+EU;Rechtsakt und Mitgliedstaat;Welche Vertragsänderung oder Mehrheit wäre Voraussetzung?;Blockade, Teilumsetzung und gemeinsamen Beschluss trennen
+GA;Währungsraum und Zahlung;Welche Forderungen, Verträge und Umstellungsfristen wären betroffen?;Übergang und dauerhaften Zustand getrennt prüfen
+AU;Partnerland und Instrument;Welche Partner, Güter und Abkommen sind erfasst?;Einseitiges Handeln, Kooperation und Gegenreaktion trennen
+VW;Personal oder Beschaffungsvorhaben;Welche Ausgaben und Einsatzarten zählen zum Ziel?;Verfügbare Kräfte und tatsächlichen Mittelabfluss variieren
+SI;Einsatz oder betroffene Person;Welche Schwelle löst den Eingriff aus und welche Kontrolle gilt?;Kapazität, Fehlentscheidungen und betroffene Rechte einzeln prüfen
+JU;Rechtsfall und Verfahrensstufe;Welche Tatbestände, Rechtsmittel und Übergänge sind vorgesehen?;Rechtliche Zulässigkeit, Umsetzung und Folgen getrennt prüfen
+VI;Person und Zugang;Welche Lebenslagen und Barrieren sind berührt?;Zugang, Diskriminierungsrisiken und Beschwerdemöglichkeiten getrennt dokumentieren
+DE;Institution oder Beteiligungsfall;Welche Wahlen, Ämter, Mehrheiten und Personenkreise sind betroffen?;Beteiligungsrechte und institutionelle Voraussetzungen separat bewerten
+KU;Angebot, Einrichtung oder Beitragsfall;Welche Träger und Inhalte wären berechtigt oder verpflichtet?;Reichweite und Freiheitsrechte neben Haushaltskosten prüfen
+SP;Mitglied, Verein oder Sportstätte;Welche Angebote, Beiträge und Träger sind förderfähig?;Neue und bestehende Teilnahme sowie Kapazitätsgrenzen unterscheiden
+DI;Nutzung oder Datenverarbeitung;Welche Daten, Netze, Akteure und Speicherfristen sind erfasst?;Analogen Zugang, technische Umsetzbarkeit und Grundrechte gesondert prüfen

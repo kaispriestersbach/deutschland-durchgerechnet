@@ -2,6 +2,8 @@
 
 **Erste Auswertung · Bundestagswahl 2025 · 22. Dezember 2026**
 
+Weiter zu [R0 und den Einzelregeln](r0/README.md). Die [202 vertieften Einträge](r0/profile.md) stellen jeder Lesart die offenen Annahmen gegenüber. Der [Bearbeitungsstand nach Programm und Feld](r0/matrix.csv) unterscheidet die erste Prüfung am Text von noch offenen Zuordnungen.
+
 Welche Politik verändert das verfügbare Einkommen, wer bezahlt sie und was verändert sich selbst dann, wenn das Einkommen gleich bleibt? Zur Beantwortung brauchen wir gemeinsam geführte Haushalte, Betriebe, öffentliche Konten und Bevölkerungsverläufe. Ein Verlust von Aufenthaltsrechten oder der Zugang zu Pflege braucht neben Geldgrößen eine eigene Auswertung.
 
 [35 Themen mit PDF-Fundstellen](themen.md) · [105 Antworten auf 15 Vergleichsfragen](vergleich.csv) · [34 Prüffälle](prueffaelle.csv) · [Entwicklungsplan 0.3](../../konzept/Entwicklungsplan-0.3.md) · [Aufgaben auf GitHub](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/72)

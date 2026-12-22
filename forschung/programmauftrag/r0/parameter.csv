@@ -1,0 +1,203 @@
+ID;Paket;Zielgruppe;Operator;Wert;Einheit;Bezugsgröße;Zeit;Bedingung_oder_Ausnahme;Zuständigkeit;Finanzierung;Offene_Annahme
+afd-14.1;Rentenmittel;Versicherte;umbuchen;?;EUR;versicherungsfremde Leistungen;?;?;Bund;Bundeshaushalt;Katalog und Umfang der Leistungen sowie bisherige Zuschüsse abgleichen
+afd-14.2;Rentenmittel;Politiker;einbeziehen;?;?;gesetzliche Rentenversicherung;?;?;?;?;Ämter, Altansprüche und Übergangsjahrgänge bestimmen
+afd-14.3;Rentenzugang;Versicherte;ab;45;Jahre;beitragsberechtigte Arbeitszeit;Renteneintritt;abschlagsfrei;?;?;Anrechenbare Zeiten und etwaige Altersuntergrenze festlegen
+afd-14.4;Rentenziel;Vergleichsbevölkerung;Vergleich gut;70;Prozent;letztes Netto;langfristig;westeuropäischer Durchschnitt;?;?;Bezugsfälle und Vergleichsländer klären, kein individueller Anspruch
+afd-15.3;Depot;neugeborene deutsche Kinder;Einzahlung;100;EUR;je Kind und Monat;bis 18;dauerhafter Aufenthalt in Deutschland;?;Steuermittel;Stichtag, Wegzug, Gebühren und Renditepfade festlegen
+afd-15.4;Depot;Depotinhaber;ab;18;Jahre;Alter;ab Geburtstag;freiwillige eigene Einzahlungen;?;Eigenbeiträge;Einzahlungsverhalten und Beitragsobergrenze variieren
+afd-15.5;Depot;Depotinhaber;ab;65;Jahre;Alter;Auszahlplan;Kapital vorher gesperrt;?;Depot;Auszahlungsdauer und Vererbung offen
+afd-16.1;Geburt;Eltern;Erstattung;20000;EUR;je Geburt;Geburt;mindestens so hohe frühere Rentenbeiträge;?;Steuermittel;Individuelle oder gemeinsame Beiträge und erneute Nutzung bei Folgegeburt klären
+afd-16.2;Geburt;Eltern;Gutschrift;20000;EUR;je Geburt;zukünftige Beiträge;falls Erstattungsvoraussetzung fehlt;?;Steuermittel;Rest bei geringer Beitragssumme als offenen Bestand führen, Verfall klären
+afd-16.3;Geburt;Eltern;erhalten;?;?;Rentenanspruch;später;beide Wege;?;Steuermittel;Gutschrift im Beitragskonto führen, erworbene Anwartschaften nicht kürzen
+afd-16.4;Erziehung;Eltern;Dauer;3;Jahre;Lebensalter des Kindes;ab Geburt;Eigenbetreuung;?;?;Abgrenzung zum Betreuungsgehalt und zur Kita-Nutzung offen
+afd-17.1;Weiterarbeit;Rentner;zusätzlicher Freibetrag;12000;EUR;Steuergrundfreibetrag;?;Arbeitsanreiz;?;?;Erwerbsbedingung, Bezugsperiode und Zusammenwirken mit Grundfreibetrag klären
+afd-49.1;Einkommen;Steuerpflichtige;Zielbetrag;15000;EUR;Grundfreibetrag;?;?;?;?;Folgezonen und gemeinsame Veranlagung bestimmen
+afd-52.1;Sparen;Sparer;Zielbetrag;6672;EUR;Sparerpauschbetrag;?;Kopplung an Geringfügigkeitsgrenze;?;?;Fortschreibung und gemeinsame Veranlagung bestimmen
+afd-71.1;Rückkehr;vollziehbar Ausreisepflichtige;vollziehen;?;Personen;einzelner Ausreisefall;?;Vollziehbarkeit;?;?;Zulässigkeit, Rücknahme, Hindernisse und Kapazität prüfen, keine Zahl aus dem Bestand ableiten
+afd-71.2;Rückkehr;freiwillig Rückkehrende;Anreize erhöhen;?;?;einzelner Ausreisefall;?;freiwillig;?;?;Teilnahme und zusätzliche Ausreisen gegenüber Status quo trennen
+afd-71.3;Rückkehr;Schutzberechtigte;Verfahren einleiten;?;Verfahren;Schutzstatus;bei Wegfall des Fluchtgrunds;Einzelfall;?;?;Ausgang, Dauer, Rechtsbehelf und sonstige Titel separat prüfen
+afd-71.4;Rückkehr;Herkunftsländer;verhandeln;?;?;Rücknahme;bei Wegfall des Fluchtgrunds;?;?;?;Annahme, Ablehnung und zeitliche Verzögerung getrennt führen
+afd-71.5;Rückkehr;genannte ausländische Gefährder, Extremisten und schwere Straftäter;priorisieren;?;Personen;vollziehbarer Fall;?;Gruppen können sich überschneiden;?;?;Rechtlich geprüfte Fallmerkmale nötig, Reihenfolge ändert keine Berechtigung und keine Kapazität
+afd-71.6;Rückkehr;ausländische Straftäter;Ausweisung erleichtern;?;?;Ausweisungsentscheidung;?;insbesondere benannte Delikte;?;?;Tatbestände, Rechtskraft und weitere Verfahrensschritte klären
+afd-72.3;Aufnahme;freiwillige Afghanistan-Programme;beenden;?;Aufnahmen;Programmplätze;?;freiwillige Programme;?;?;Bereits erteilte Zusagen und laufende Anträge gesondert prüfen
+afd-72.17;Einreise;Asyl- und subsidiär Schutzberechtigte;untersagen;?;?;Wiedereinreise;nach Reise ins Herkunftsland;?;?;?;Ausnahmen und Rechtsmittel getrennt vom Status prüfen
+afd-72.19;Überprüfung;Asylberechtigte;Frequenz;1;Jahr;Intervall;wiederkehrend;Fortbestand der Gründe;?;?;Kapazität, Rückstand und Ausgang je Verfahren getrennt führen
+afd-72.21;Arbeitszugang;Antragsteller und abgelehnte Asylbewerber;untersagen;?;?;Arbeitserlaubnis;während des jeweiligen Status;verpflichtende gemeinnützige Arbeit ausgenommen;?;?;Bestandsfälle und Rückwirkung auf Löhne, Transfers und Arbeitsstunden prüfen
+afd-73.4;Leistungsform;Asylbewerber;Vorrang;?;?;Sachleistung;?;nach Möglichkeit;?;?;Warenkorb, Beschaffungskosten und Verfügbarkeit je Region klären
+afd-73.5;Leistungsform;Asylbewerber;Ersatz;?;?;Bezahlkarte;?;falls Sachleistungen nicht mit vertretbarem Aufwand möglich;?;?;Aufwandsschwelle, Gebühren und Akzeptanzstellen bestimmen
+afd-74.8;Rückkehr;bislang subsidiär geschützte Syrer;Widerruf einleiten;?;Verfahren;Schutzstatus;?;subsidiärer Schutz;?;?;Als Teilmenge möglicher Verfahren abgleichen, kein automatisches Ergebnis
+afd-z108009.1;Rückkehr;genannte ausländische Gefährder, Extremisten und Schwerkriminelle;Rückführung;?;Personen;einzelner Ausreisefall;unverzüglich;Herkunftsland oder aufnahmebereiter Drittstaat;?;?;Aufnahmebereitschaft und Rechtsweg prüfen, dieselbe Ausreise nur einmal verbuchen
+bsw-20.1;Einkommen;Einkommensbezieher;bis;7500;EUR;Bruttoeinkommen;?;?;?;?;Periode und Tarif fehlen, Betrag nicht automatisch als monatliche Grenze verwenden
+bsw-20.2;Rentensteuer;Bezieher gesetzlicher Rente;bis;2000;EUR;gesetzliche Monatsrente;monatlich;ohne weitere Einkommen;?;?;Freigrenze oder Freibetrag, Haushaltsbezug und Bagatelleinkünfte klären
+bsw-21.1;Vermögen;Vermögensinhaber;ab;1;Prozent;Vermögen;?;ab 25 Mio. EUR;?;?;Gesamt- und Stufentarif getrennt prüfen, Bewertung und Schuldenabzug offen
+bsw-21.2;Vermögen;Vermögensinhaber;ab;2;Prozent;Vermögen;?;ab 100 Mio. EUR;?;?;Grenzbetrag oder gesamter Bestand, Schwellenfall separat prüfen
+bsw-21.3;Vermögen;Vermögensinhaber;ab;3;Prozent;Vermögen;?;ab 1 Mrd. EUR;?;?;Satz ersetzt Vorstufe oder gilt nur für Mehrbetrag, Stufen nie addieren
+bsw-21.4;Erbe;Erwerber;gleich besteuern;?;?;übertragene Vermögen;Erbfall;oberhalb Freibeträgen;?;?;Tarif und Bemessung gebundener Unternehmenswerte prüfen
+bsw-22.1;Beitragsfreibetrag;Beitragszahlende;Freibetrag;?;EUR;Sozialabgaben;?;?;?;höhere Beitragsbemessungsgrenzen;Höhe, Versicherungszweige und Verteilung auf beide Beitragsseiten offen
+bsw-22.2;Beitragsfreibetrag;Versicherte;erhalten;?;?;Leistungsansprüche;?;trotz Freibetrag;?;höhere Beitragsbemessungsgrenzen;Separate Bemessung für Beiträge und Leistungen nötig
+bsw-22.3;Beitragsfreibetrag;obere Beitragszahler;anheben;?;EUR;Beitragsbemessungsgrenzen;?;?;?;Mehreinnahmen;Anhebung je Zweig und Finanzierungslücke als Ergebnis ausweisen
+bsw-27.1;Lohnuntergrenze;Beschäftigte;Zielwert;15;EUR;Mindestlohn;unverzüglich;?;?;?;Stichtag, erfasste Stunden und Einhaltung bestimmen
+bsw-z021017.1;Lohnuntergrenze;Beschäftigte;Orientierung;60;Prozent;Medianeinkommen;künftige Anpassungen;?;?;?;Referenzpopulation und Verzögerung klären, keine automatische Indexierung unterstellen
+bsw-30.1;Mindesthöhe;Versicherte;Untergrenze;1200;EUR;Rente;nach 15 Versicherungsjahren;?;?;?;Brutto oder netto, Bezugsperiode und Stufenvorrang klären
+bsw-30.2;Mindesthöhe;Versicherte;Untergrenze;1300;EUR;Rente;nach 30 Versicherungsjahren;?;?;?;Höchste erreichte Untergrenze als Variante, keine Addition
+bsw-30.3;Mindesthöhe;Versicherte;Untergrenze;1500;EUR;Rente;nach 40 Versicherungsjahren;?;?;?;Zusammenwirken mit Anhebung um 120 EUR vor und nach Aufstockung testen
+bsw-30.4;Mindesthöhe;alle Renten;Zuschlag;120;EUR;Rente;monatlich im ersten Schritt;?;?;?;Zahlung je Person oder Rentenfall und Reihenfolge mit Mindesthöhe klären
+bsw-30.5;Rentenzugang;Versicherte;ab;63;Jahre;Alter;Renteneintritt;45 Arbeits- und Beitragsjahre;?;?;Unterbrechungen, Kindererziehung und Pflegezeiten klären
+bsw-31.1;Rentenziel;Vergleichsbevölkerung;mindestens;75;Prozent;im Arbeitsleben erzieltes Netto;Durchschnitt;?;?;?;Gewichtung, Aufwertung und Kohorte klären, kein garantierter individueller Satz
+bsw-33.1;Sport;alle Kinder;höchstens;150;EUR;Zuschuss je Kind;erstes Jahr im Sportverein;?;Bund;Bund;Tatsächlichen Beitrag als weitere Grenze testen, Vereinswechsel und Nichtteilnahme prüfen
+union-2.4;Überstunden;Vollzeitbeschäftigte;steuerfrei;?;?;Überstundenzuschlag;?;Vollzeit;?;?;Nur Zuschlag isolieren, Vollzeitdefinition und Abgrenzung von Zeitkonten klären
+union-7.1;Gewinn;Unternehmen;höchstens;25;Prozent;einbehaltene Gewinne;schrittweise;?;?;?;Einbezogene Steuern, Rechtsformen und Übergangspfad offen
+union-20.1;Ersterwerb;Erwachsene;Freibetrag;250000;EUR;je Erwachsenem;Ersterwerb;Selbstnutzung und Länderoption;Länder;?;Umsetzung je Land und Zuordnung bei Miteigentum klären
+union-20.2;Ersterwerb;Kinder;Zuschlag;150000;EUR;je Kind;Ersterwerb;Selbstnutzung und Länderoption;Länder;?;Kinddefinition, Zurechnung und Obergrenze des Erwerbswerts prüfen
+union-22.1;Rentenzugang;gesetzlich Versicherte;erhalten;?;?;gesetzliches Eintrittsalter;?;?;?;?;Rechtsstand je Geburtsjahr belegen
+union-22.2;Rentenzugang;besonders langjährig Versicherte;erhalten;45;Jahre;Versicherungszeit;?;Sonderregel;?;?;Maßgebliches Alter und Zeiten nach Referenzrecht abgleichen
+union-22.3;Weiterarbeit;freiwillig Weiterarbeitende;steuerfrei bis;2000;EUR;Monatsgehalt;ab gesetzlichem Rentenalter;freiwillige Weiterarbeit;?;?;Mehrfachjobs, Teilmonate und Besteuerung des Mehrbetrags klären
+union-22.4;Depot;jedes Kind;Einzahlung;10;EUR;je Kind;monatlich vom 6. bis zum 18. Lebensjahr;?;?;?;Ersten und letzten Zahlungsmonat sowie Wegzug und Anlagekosten klären
+fdp-8.1;Einkommen;Steuerpflichtige;Zuwachs mindestens;1000;EUR;Grundfreibetrag;schrittweise;im Zuge der Bürgergeldreform;?;?;Erhöhung gegenüber datierter Basis, Staffelung und Tarifverlauf offen
+fdp-8.2;Einkommen;Steuerpflichtige;ab;96600;EUR;Jahreseinkommen;?;Schwelle des Spitzensteuersatzes;?;?;Tarifzonen unterhalb der Schwelle und Veranlagung klären
+fdp-8.4;Überstunden;Vollzeitbeschäftigte;lohnsteuerfrei;?;?;Überstundenzuschlag;?;Vollzeitarbeit;?;?;Jahresveranlagung, Vollzeit und mögliche Höchstbeträge prüfen
+fdp-20.1;Rentenzugang;Versicherte;flexibilisieren;?;?;Renteneintritt;?;?;?;?;Zugang, Zu- und Abschläge sowie Existenzsicherung prüfen
+fdp-27.8;Unterstützung;Ausreisepflichtige;grundsätzlich beenden;?;?;staatliche Unterstützung;?;rechtskräftig, vollziehbar und zumutbare Ausreisemöglichkeit;?;?;Alle Voraussetzungen getrennt testen, verbleibende Ansprüche rechtlich prüfen
+fdp-30.2;Elterngeld;Elternpaare;volle Dauer;14;Monate;Elterngeld;Bezugszeit;mindestens vier Monate je Partner;?;?;Anspruch bei Unterschreitung und für Alleinerziehende klären
+fdp-45.5;Ersterwerb;natürliche Personen;Freibetrag;500000;EUR;Grunderwerbsteuer;erste Immobilie;Selbstnutzung;?;?;Zurechnung je Objekt oder Person bei mehreren Erwerbern offen
+fdp-45.6;Ersterwerb;Familien;Zuschlag;100000;EUR;je Kind;erste Immobilie;Selbstnutzung;?;?;Kinddefinition und Zuordnung bei geteilter Sorge klären
+gruene-5.1;Investition;alle Unternehmen;Prämie;10;Prozent;Investition in Deutschland;fünf Jahre;Gebäudeinvestitionen ausgenommen;?;?;Anschaffungszeitpunkt, Verluste und Zusammenspiel mit Abschreibungen klären
+gruene-8.1;Ehegatten;Neuehen;individuell;?;?;Veranlagung;bei neuer Ehe;?;?;?;Stichtag für Eheschließung prüfen
+gruene-8.2;Ehegatten;Neuehen;übertragbar;?;EUR;Grundfreibetrag;?;neues Modell;?;?;Nur ungenutzten Anteil als Variante prüfen
+gruene-8.3;Ehegatten;bestehende Ehen;Wahlrecht;?;?;Veranlagung;?;freiwilliger Wechsel;?;?;Wahlhäufigkeit, Bindung und tatsächliche Nutzung variieren
+gruene-39.2;Lohnuntergrenze;Beschäftigte;Zielwert;15;EUR;Mindestlohn;schrittweise 2025;auch unter 18;?;?;Schritte innerhalb des Jahres und Anspruchsmonate offen
+gruene-39.3;Lohnuntergrenze;Minderjährige;einbeziehen;18;Jahre;Alter;unter 18;?;?;?;Reichweite bei Praktika und Ausbildungsverträgen prüfen
+gruene-39.4;Lohnuntergrenze;Beschäftigte;Referenz;60;Prozent;Medianlohn;?;gesetzlich verankern;?;?;Verhältnis zum festen Zielwert und Anpassungsrhythmus offen
+gruene-43.1;Erbe;Erwerber;Lebensfreibetrag;?;EUR;je Person;gesamtes Leben;?;?;?;Höhe und frühere Erwerbe einschließlich Schenkungen klären
+gruene-43.2;Erbe;sehr große Erbschaften;Ausnahmen abbauen;?;?;Erwerb;Erbfall;selbst bewohntes Eigentum bleibt ausgenommen;?;?;Schwelle und Umfang der Stundungen beachten
+gruene-43.3;Vermögen;Milliardäre;international anstreben;?;?;Vermögen;?;globale Lösung;?;?;Länderbeteiligung, steuerlicher Wohnsitz und Aufteilung der Einnahmen offen
+gruene-43.4;Vermögen;sehr hohe Vermögen;Option;?;?;Vermögen;?;nationale Lösung;?;?;Keine automatische Einführung, Wechselwirkung mit globalem Ansatz klären
+gruene-61.1;Rentenniveau;gesetzlich Versicherte;mindestens;48;Prozent;gesetzliches Rentenniveau;dauerhaft;?;?;?;Systemkennzahl im Referenzrecht nachweisen, Finanzierungsweg modellieren
+gruene-61.4;Weiterarbeit;Weiterarbeitende;auszahlen;?;EUR;Arbeitgeberbeitrag Arbeitslosenversicherung;bei Weiterarbeit;keine freiwilligen Rentenbeiträge;?;Arbeitgeberbeitrag;Kassenausfall und steuerliche Behandlung klären
+gruene-z098009.1;Weiterarbeit;Weiterarbeitende;auszahlen;?;EUR;Arbeitgeberbeitrag Rentenversicherung;bei Weiterarbeit;keine freiwilligen Rentenbeiträge;?;Arbeitgeberbeitrag;Entgangene Ansprüche und Kassenwirkung je Fall prüfen
+linke-9.1;Vermögen;Privatpersonen;Freibetrag;1000000;EUR;je Person;?;Schulden abziehen;?;?;Schuldenzuordnung, Gemeinschaftsvermögen und Bewertungsstichtag bestimmen
+linke-9.2;Vermögen;Betriebseigentümer;Freibetrag;5000000;EUR;Betriebsvermögen;?;?;?;?;Zurechnung je Betrieb oder Eigentümer offen, Beteiligungen nur einmal zählen
+linke-9.3;Vermögen;Vermögensinhaber;linear;1 bis 5;Prozent;Vermögen;?;1 Mio. bis 50 Mio. EUR;?;?;Tarifbasis vor oder nach Abzug, Grenz- oder Durchschnittssatz und Fortsetzung bis 1 Mrd. klären
+linke-9.4;Vermögen;Vermögensinhaber;Sondersteuersatz;12;Prozent;Vermögen;?;über 1 Mrd. EUR;?;?;Anwendung auf Gesamtwert oder übersteigenden Anteil offen
+linke-11.1;Abgabe;reichste 0,7 Prozent laut Programm;bis;30;Prozent;Vermögensabgabe;einmalig;?;?;?;Tarif und Grenzbetrag fehlen, Raten von einer neuerlichen Abgabe trennen
+linke-12.1;Einkommen;Steuerpflichtige;steuerfrei unter;16800;EUR;zu versteuerndes Einkommen;jährlich;?;?;?;Tarif ab Schwellenwert und Übergang bis 85.000 EUR offen
+linke-12.2;Einkommen;Steuerpflichtige;Satz;53;Prozent;Jahreseinkommen;jährlich;ab 85.000 EUR;?;?;Tarifbasis und Progression unterhalb der Schwelle bestimmen
+linke-12.3;Einkommen;Steuerpflichtige;Satz;60;Prozent;Jahreseinkommen;jährlich;über 250.000 EUR;?;?;Zonen als Grenzsätze nur nach Prüfung ansetzen
+linke-12.4;Einkommen;Steuerpflichtige;Satz;75;Prozent;Jahreseinkommen;jährlich;über 1 Mio. EUR;?;?;Behandlung von Kapitalerträgen und Solidaritätszuschlag klären
+linke-24.2;Rentenniveau;Versicherte;Zielwert;53;Prozent;Rentenniveau;?;?;?;?;Systemkennzahl und Übergangspfad bestimmen, keine individuelle Ersatzquote
+linke-24.3;Rentenniveau;Beitragszahler;Faktor;2;Faktor;Beitragsbemessungsgrenze;?;?;?;?;Folgen für spätere Ansprüche und unterschiedliche Jahrgänge klären
+linke-24.5;Rentenzugang;Versicherte;ab;60;Jahre;Alter;Renteneintritt;40 Arbeitsjahre mit eigenen Beiträgen;?;?;Teilzeit, anrechenbare Jahre und Übergang aus Erwerbsminderung klären
+linke-37.1;Lohnuntergrenze;Beschäftigte;mindestens;60;Prozent;Medianlohn;?;ohne Ausnahmen;?;?;Bezugsjahr und Rangfolge mit festen Mindestwerten klären
+linke-z045033.1;Lohnuntergrenze;Beschäftigte;mindestens;15;EUR;Mindestlohn;erste Stufe;?;?;?;Startmonat und Abgleich mit Medianwert offen
+linke-37.3;Lohnuntergrenze;Beschäftigte;Zielwert;16;EUR;Mindestlohn;spätestens 2026;?;?;?;Mediananpassung und Inflationsuntergrenze nicht als zwei Zuschläge addieren
+linke-39.1;Ausbildung;Auszubildende;mindestens;80;Prozent;tarifliche Ausbildungsvergütung;?;?;?;?;S. 39 nennt Branchendurchschnitt, Geltungsbereich vor Berechnung klären
+linke-78.1;Sport;Sportstätten und Schwimmbäder;Beteiligung;1000000000;EUR;Jahresbetrag;15 Jahre;?;Bund;Bund;Kofinanzierung, regionale Zuteilung, Bauzeiten und zusätzliche Nutzungsplätze klären
+spd-6.1;Investition;Unternehmen;Erstattung;10;Prozent;Anschaffungssumme;?;Maschinen und Geräte;?;Steuererstattung;Anschaffungsstichtag, Ersatzinvestitionen und Verlustfälle klären
+spd-22.1;Vermögen;sehr hohe Vermögen;reaktivieren;?;?;Vermögen;?;?;?;?;Schwelle, Tarif und Bewertung fehlen, keine Übernahme aus anderen Programmen
+spd-24.1;Zimmer;Studierende und Auszubildende;Differenz über;400;EUR;Zimmermiete;?;Mietpreisbremse gilt, Plattform hat geprüft und gegebenenfalls geklagt;?;?;Mietbegriff, Abrechnungsperiode und Verrechnung mit Rückzahlungen klären
+spd-26.1;Lohnuntergrenze;Beschäftigte;Zielwert;15;EUR;Mindestlohn;spätestens ab 2026;?;?;?;Startmonat und Verhältnis zur Medianvorgabe klären
+spd-27.1;Einkommen;Einkommensteuerpflichtige;Ziel etwa;95;Prozent;Anteil entlasteter Steuerpflichtiger;?;?;?;höherer Beitrag der Spitze angestrebt;Bezugsfälle und Tarif getrennt festlegen, Anteil als Ergebnis messen
+spd-28.1;Lohnuntergrenze;Beschäftigte;Orientierung mindestens;60;Prozent;mittleres Einkommen in Deutschland;?;?;?;?;Bezugsgröße und Zeitpunkt statt stiller Gleichsetzung mit Stundenmedian prüfen
+spd-29.2;Überstunden;Beschäftigte;steuerfrei;?;?;Mehrarbeitszuschläge;?;über tariflich vereinbarter Vollzeitarbeit;?;?;Betriebe ohne Tarif, Schwelle und Mehrfachjobs klären
+spd-30.1;Rentenniveau;gesetzlich Versicherte;mindestens;48;Prozent;gesetzliches Rentenniveau;dauerhaft;?;?;?;Referenzrecht und nötige Anpassung von Beiträgen oder Zuschüssen bestimmen
+spd-30.2;Rentenzugang;Versicherte;früher;2;Jahre;Renteneintritt;nach 45 Beitragsjahren;abschlagsfrei;?;?;Kohortenspezifische Altersgrenze und Beitragszeiten bestimmen
+spd-30.3;Weiterarbeit;Beschäftigte ab Rentenalter;auszahlen;?;EUR;Arbeitgeberbeitrag Arbeitslosenversicherung;ab Rentenalter;?;?;Arbeitgeberbeitrag;Vergleich zur Basis und Steuerbehandlung prüfen
+spd-30.4;Weiterarbeit;Beschäftigte ab Rentenalter;auszahlen;?;EUR;Arbeitgeberbeitrag Rentenversicherung;ab Rentenalter;?;?;Arbeitgeberbeitrag;Kassenausfall und spätere Ansprüche prüfen
+spd-31.2;Elterngeld;Eltern;Gesamtdauer;18;Monate;Elterngeld;Bezugszeit;Aufteilung S. 47;?;?;Nur Kontrollsumme zu den beiden Teilregeln, parallelen Bezug prüfen
+spd-35.1;Pflege;stationär Langzeitgepflegte;Deckel;1000;EUR;pflegebezogener Eigenanteil;monatlich;stationäre Langzeitpflege;?;?;Übrige Heimkosten abgrenzen, Bestandsschutz und Finanzierung der Differenz prüfen
+spd-47.1;Elterngeld;Eltern;reserviert;6;Monate;je Elternteil;Bezugszeit;nicht übertragbar;?;?;Umgang mit Alleinerziehenden und nicht genutzten Monaten klären
+spd-47.2;Elterngeld;Eltern;frei verteilbar;6;Monate;gemeinsam;Bezugszeit;zusätzlich zu reservierten Monaten;?;?;Aufteilung und parallelen Bezug prüfen, Gesamtgrenze 18 Monate beachten
+afd-20.1;Arbeitslosengeld;erstmals sozialversicherungspflichtig Beschäftigte ab 2026;mindestens;3;Jahre;volle Beitragsjahre;vor Anspruch;erstmaliger Eintritt;?;?;Teilmonate und Unterbrechungen klären
+afd-20.2;Arbeitslosengeld;erstmals sozialversicherungspflichtig Beschäftigte ab 2026;anfänglich;6;Monate;Bezugsdauer;nach drei vollen Beitragsjahren;?;?;?;Bestandsfälle separat behandeln
+afd-20.3;Arbeitslosengeld;erstmals sozialversicherungspflichtig Beschäftigte ab 2026;Zuwachs;1;Monat;je zwei weitere Beitragsjahre;nach Grundanspruch;?;?;?;Obergrenze und Restzeiten offen
+afd-24.1;Bürgergeld;Erwerbsfähige;nach;6;Monate;Bürgergeldbezug;fortdauernd;?;?;?;Unterbrechungsregel, Stundenumfang und Zahl verfügbarer Einsatzplätze offen
+afd-24.2;Bürgergeld;ausländische Staatsangehörige;mindestens;10;Jahre;sozialversicherungspflichtige Erwerbstätigkeit;vor Leistungszugang;in Deutschland ohne aufstockende Sozialleistungen;?;?;Begriff der Aufstockung, kumulierte Zeiten, Rechtslage und verbleibende Ansprüche prüfen
+afd-24.3;Bürgergeld;ausländische Staatsangehörige;höchstens;1;Jahr;Leistungsbezug;nach Zugang;?;?;?;Pro Bezugsfall oder kumuliert, Folgeleistungen und bestehende Fälle offen
+afd-24.4;Ukraine;ukrainische Kriegsflüchtlinge;ausgliedern;?;?;Bürgergeld;?;?;?;?;Bestandsfälle, Stichtag und Übergang in anderes Leistungssystem klären
+afd-24.5;Ukraine;ukrainische Kriegsflüchtlinge;erhalten;?;?;Arbeitsmöglichkeiten;bei Leistungswechsel;?;?;?;Arbeitszugang konstant führen, Verhaltensänderung separat untersuchen
+afd-z026010.1;Ukraine;ukrainische Kriegsflüchtlinge;angleichen;?;?;Leistungen für Asylbewerber;bei Leistungswechsel;?;?;?;Geld, Sachleistungen und Zuständigkeit nach Referenzrecht abgrenzen
+afd-51.1;Vermögen;Vermögensinhaber;abschaffen;?;?;ausgesetzte Vermögensteuer;?;?;?;?;Bei ausgesetzter Erhebung keine laufenden fiktiven Einnahmen abziehen
+afd-51.2;Erbe;Erwerber;abschaffen;?;?;Erbschaftsteuer;?;?;?;?;Offene Altfälle und Schenkungen prüfen
+afd-100.1;Schulsport;muslimische Schüler;Ablehnung;?;?;Befreiung vom Schwimm- und Sportunterricht;?;religiöse Begründung;?;?;Zuständigkeit und Rechte prüfen, unabhängig vom Vereinsbeitrag führen
+bsw-28.1;Arbeitslosengeld;langjährig Versicherte;Satz;60;Prozent;letztes Nettogehalt;bis zumutbares Angebot oder Arbeitsaufnahme;langjährig versichert;?;?;Mindestzeiten, Zumutbarkeit und Obergrenze offen
+bsw-35.1;Pflege;Pflegebedürftige;einführen;?;?;Pflegevollversicherung;?;?;?;überwiegend Steuern;Leistungskatalog und Abgrenzung zu Unterkunft und Verpflegung klären
+bsw-35.2;Pflege;Pflegeversicherung;überwiegend;?;Prozent;Finanzierungsanteil;?;?;?;Steuermittel;Konkrete Quote und verbleibende Beitragssätze offen
+bsw-44.1;Sport;Schulkinder;kostenfrei;0;EUR;Sportangebote;während der Schulzeit;im beschriebenen Ganztagsmodell;?;?;Kapazität, Trägerkosten und Abgrenzung vom Vereinszuschuss prüfen
+bsw-50.1;Asyl;Einreisende aus sicheren Drittstaaten;ausschließen;?;?;Aufenthaltsrecht;bei Einreise;Drittstaat;?;?;Definition, Prüfung und Rechtsfolgen offen, nicht mit tatsächlicher Rückkehr gleichsetzen
+bsw-50.3;Asyl;Asylverfahren;Ziel binnen;3;Monate;Verfahrensdauer;Normalfall;?;?;?;Normalfall, Instanzen und zusätzliche Stellen für Rückstandsabbau klären
+bsw-50.4;Asyl;Antragstellende;verlagern;?;?;Asylverfahren;?;nach Möglichkeit in sicheren Drittstaaten außerhalb der EU;?;?;Vertrag, Aufnahmebereitschaft und Rechtszugang im jeweiligen Land prüfen
+union-18.3;Grundsicherung;Arbeitsuchende;vollständig streichen;?;?;Grundsicherung;?;grundsätzliche Arbeitsverweigerung;?;?;Feststellung, Dauer, geschützte Bedarfe und andere Haushaltsmitglieder prüfen
+union-18.6;Grundsicherung;Antragstellende;prüfen;1;Tag;Beginn der Vermögensprüfung;ab erstem Tag;?;?;?;Bestandsschutz und Bewertungszeitpunkt bestimmen
+union-18.7;Grundsicherung;Antragstellende;staffeln;?;EUR;Schonvermögen;nach Arbeitsjahren;?;?;?;Stufengrenzen und Berücksichtigung von Sorgezeiten fehlen
+union-21.1;Vermögen;Vermögensinhaber;Ablehnung;?;?;Vermögensteuer;?;?;?;?;Referenzzustand getrennt prüfen, keine automatische Steuersenkung
+union-21.2;Erbe;Erwerber;erhöhen;?;EUR;Erbschaftsteuerfreibeträge;?;?;?;?;Höhe und Unterschiede nach Verwandtschaftsgrad offen
+union-30.2;Asyl;Asylsuchende;zurückweisen;?;?;Einreise;an deutscher Grenze;aus anderem EU- oder Schengenstaat;?;?;Zulässigkeit, Aufnahme durch Nachbarstaat, Kontrolldichte und erneute Versuche prüfen
+union-31.1;Nachzug;Familien subsidiär Schutzberechtigter;aussetzen;?;?;Familiennachzug;?;subsidiärer Schutz;?;?;Dauer, Härtefälle und laufende Anträge offen
+union-31.5;Ukraine;neu ankommende Flüchtlinge aus der Ukraine;umstellen;?;?;Asylbewerberleistungen statt Bürgergeld;ab Neuankunft;?;?;?;Stichtag und Referenzanspruch bestimmen, Bestand gesondert führen
+union-37.1;Ehrenamt;Ehrenamtliche;erhöhen;?;EUR;Ehrenamtspauschale;?;?;?;?;Nicht vergütetes Engagement und steuerfreie Einnahmen auseinanderhalten
+union-37.2;Ehrenamt;Übungsleitende;erhöhen;?;EUR;Übungsleiterpauschale;?;?;?;?;Höhe, tatsächliche Vergütung und Mehrfachfunktionen offen
+fdp-9.1;Vermögen;Vermögensinhaber;Ablehnung;?;?;Vermögensteuer;?;?;?;?;Status quo und Gegenentwurf getrennt prüfen
+fdp-9.2;Abgabe;Vermögensinhaber;Ablehnung;?;?;Vermögensabgabe;?;?;?;?;Kein einmaliger Zahlungsstrom ohne Gegenentwurf
+fdp-10.1;Erbe;Erwerber;indexieren;?;Prozent;Erbschaftsteuerfreibeträge;automatisch;?;?;?;Preisindex, Verzögerung, Rundung und Ausgangsjahr offen
+fdp-10.2;Erbe;Beschenkte;indexieren;?;Prozent;Schenkungsteuerfreibeträge;automatisch;?;?;?;Anrechnung früherer Schenkungen und Preisindex bestimmen
+fdp-27.3;Schutz;anerkannte Flüchtlinge einschließlich Geflüchteter aus der Ukraine;neuer Status;?;?;Sozialleistung statt Bürgergeld;?;?;?;?;Gruppen, Höhe und Übergang bestimmen, kein Verlust des Schutzstatus daraus ableitbar
+fdp-27.5;Schutz;anerkannte Flüchtlinge einschließlich Geflüchteter aus der Ukraine;senken;?;EUR;Sozialleistungen;?;soweit rechtlich zulässig;?;?;Umfang, Rechtsprüfung und fortbestehende Mindestleistungen offen
+fdp-27.11;Rückkehr;Ausreisepflichtige;zentralisieren;?;?;Abschiebung;?;?;Bund;?;Aufgaben- und Kostenübergang ohne automatische Steigerung der Fallzahlen
+fdp-33.1;Ehrenamt;Übungsleitende;anpassen;?;EUR;Übungsleiterpauschale;?;?;?;?;Richtung und Höhe separat klären
+fdp-33.5;Ehrenamt;Vereine;anpassen;?;EUR;relevante Einnahmegrenzen;?;?;?;?;Betroffene Grenzwerte und Umsatzarten offen
+gruene-50.1;Elterngeld;Elterngeldberechtigte;Minimum;500;EUR;Elterngeld;?;?;?;?;Bemessung des Erwerbseinkommens und Anspruchsmonate klären
+gruene-50.2;Elterngeld;Elterngeldberechtigte;Maximum;2400;EUR;Elterngeld;?;?;?;?;Prüfen, wie die höhere Ersatzrate bei niedrigen Einkommen wirkt
+gruene-50.4;Familienstart;Väter und Co-Mütter;Dauer;2;Wochen;Freistellung;ab Geburt;?;?;Lohnersatzleistung;Ersatzquote, Beitragsbasis und Anrechnung auf Elternzeit klären
+gruene-53.1;Sport;berechtigte Familien und Vereine;Direktabruf erleichtern;?;?;Bildung und Teilhabe;?;?;?;?;Anspruch, Abruf und zusätzliche Teilnahme getrennt messen
+gruene-77.2;Rückkehr;Ausreisepflichtige;Vorrang;?;?;freiwillige Rückkehr;?;?;?;?;Beratungszugang, Frist und Teilnahme vor Vollzug prüfen
+gruene-77.3;Rückkehr;Ausreisepflichtige;Ablehnung;?;?;Abschiebung;?;Kriegs- und Krisengebiete;?;?;Zeitbezogene Gebietsabgrenzung und Einzelfallprüfung vorsehen
+gruene-77.4;Rückkehr;Menschen ohne Aufenthaltsrecht;Ausreise;?;?;Ausreisefall;zügig;Einzelprüfung, Rechtsmittel ausgeschöpft, keine Hindernisse;?;?;Dauer und tatsächliche Ausreise gesondert nachweisen
+linke-4.1;Klimageld;Personen;Direktzahlung;320;EUR;je Person;jährlich ab 1. Januar 2025 rückwirkend;?;?;?;Wohnsitzstichtag, unterjähriger Zuzug und Nachzahlung klären
+linke-11.2;Abgabe;Abgabepflichtige;Streckung;20;Jahre;einmalige Abgabe;optional;?;?;?;Raten, Verzinsung und Liquiditätsbedarf separat prüfen
+linke-11.5;Erbe;Erwerber;Spitzensatz;60;Prozent;steuerpflichtiges Erbe;Erbfall;ab 3 Mio. EUR;?;?;Verlauf zwischen Eingangssatz und Spitzensatz offen
+linke-13.3;Erbe;Erwerber;bis;200;m²;eine Immobilie je Erbschaft;Erbfall;selbst genutzt;?;?;Grenzwert als Freigrenze oder anteilige Befreiung prüfen
+linke-24.4;Rentenzugang;Versicherte;Regelalter;65;Jahre;Alter;Renteneintritt;?;?;?;Übergangsjahrgänge und Ausnahmen prüfen
+linke-25.4;Kindergeld;Kinder;Zahlung;350;EUR;je Kind;monatlich;unabhängig vom Elterneinkommen;?;?;Bezugsalter und Wechselwirkung mit Steuerfreibeträgen klären
+linke-26.1;Sport;Kinder und Jugendliche;gebührenfrei;0;EUR;Zugang zu Sportvereinen;?;?;?;?;Kostenerstattung, Beitragsarten, zusätzliche Nachfrage und Plätze offen
+linke-52.3;Wärme;Sanierungsprojekte;Budget;25000000000;EUR;energetische Sanierungen und Heizungstausch zusammen;jährlich;?;?;?;Aufteilung und Überschneidung mit anderen Fonds klären
+linke-73.1;Arbeitszugang;Geflüchtete;erlauben;?;?;Arbeit;ab Ankunft;uneingeschränkt;?;?;Zugang und tatsächlich gefundene Arbeit getrennt modellieren
+linke-73.5;Rückkehr;Ausreisepflichtige;Ablehnung;?;?;Abschiebungen;?;insbesondere benannte Gefahrenlagen;?;?;Status, freiwillige Ausreisen und Bleiberechte eigenständig behandeln
+spd-22.2;Erbe;große Betriebsvermögen;Mindestbesteuerung;?;Prozent;Übertragung;?;im progressiven Tarif;?;?;Schwelle, effektiver Mindestbetrag und Stundung offen
+spd-22.3;Erbe;Erwerber;erhöhen;?;EUR;persönliche Freibeträge;?;?;?;?;Wertsteigerungen und Verwandtschaftsgruppen festlegen
+spd-31.1;Familienstart;Väter oder Partnerinnen und Partner;Dauer;2;Wochen;Freistellung;direkt nach Geburt;volle Lohnfortzahlung;?;Umlage;Umlagesatz, Zahl der Arbeitstage und Anspruchskonkurrenzen klären
+spd-35.2;Pflege;bereits länger stationär Gepflegte;Besitzstand;?;?;pflegebezogener Eigenanteil;bei Einführung;Bestandsfall;?;?;Dauer, Stichtag und Vergleich mit gedeckeltem Betrag bestimmen
+spd-50.1;Sport;Länder, Kommunen und Vereine;unterstützen;?;EUR;Sportstättensanierung;?;?;?;?;Höhe, Eigenanteil, Bauzeiten und zusätzliche Nutzungsstunden offen
+spd-55.1;Rückkehr;Ausreisepflichtige;Vorrang;?;?;freiwillige Ausreise;?;?;?;?;Beratung, Mitnahme und tatsächliche Ausreise unterscheiden
+spd-55.2;Rückkehr;Ausreisepflichtige;Abschiebung;?;?;Ausreisefall;rasch;bei Verweigerung, besonders Straftäter;?;?;Verweigerung, Hindernis und fehlende Aufnahmebereitschaft getrennt prüfen
+spd-z055026.1;Asyl;Asylverfahren;Ziel binnen;6;Monate;Entscheidungsdauer;?;?;?;?;Beginn, Instanz und Rückstand definieren, Vergleich zum Normalfall beim BSW abgrenzen
+linke-46.1;Transformationsfonds;Förderfähige Projekte;ausstatten;65000000000;EUR;Klima- und Transformationsfonds;jährlich;?;?;?;Bestehenden Etat abziehen und verausgabte Mittel je Projekt nur einmal buchen
+fdp-28.1;Orientierungsvisum;Absolventen der 200 besten Universitäten weltweit;befristen;1;Jahr;Visum zur Arbeitsfindung;ab Visumbeginn;?;?;?;Rangliste, Abschlussjahr, Übergang in Beschäftigung und Anschlussstatus klären
+linke-56.2;Betreuungsschlüssel;Kinder unter drei Jahren;höchstens;3;Kinder;je Erziehungskraft;unter drei Jahren;Ausfall, Vorbereitung und Elternarbeit berücksichtigen;?;?;Stunden in Vollzeitstellen und verfügbare Plätze übersetzen, Ausfälle separat ansetzen
+linke-56.3;Betreuungsschlüssel;Kinder ab drei Jahren;höchstens;7,5;Kinder;je Erziehungskraft;ab drei Jahren;Ausfall, Vorbereitung und Elternarbeit berücksichtigen;?;?;Wechselmonat, altersgemischte Gruppen und Rundung auf Gruppenebene klären
+spd-34.4;Termingarantie;gesetzlich Versicherte;garantieren;?;?;Arzttermin;?;?;Krankenkassen und Kassenärztliche Vereinigungen;?;Fristbeginn, Fachrichtung und zumutbare Entfernung festlegen
+spd-34.5;Termingarantie;gesetzlich Versicherte;mindern;?;EUR;Versicherungsbeitrag;bei verfehlter Garantie;Nichteinhaltung der Termingarantie;?;?;Höhe und Dauer je Verstoß sowie Kassenfinanzierung prüfen
+linke-18.1;Finanztransaktionen;Beteiligte an Finanzgeschäften;besteuern;0,1;Prozent;je Finanztransaktion;bei Transaktion;?;?;?;Steuerpflichtige Seite, Bemessung bei Derivaten und Handelsverlagerung klären
+bsw-14.1;Forschungsquote;Forschung und Entwicklung;mindestens;4;Prozent;Wirtschaftsleistung;bis 2030;?;?;?;Nenner und öffentliche sowie private Anteile trennen, Zielabweichung statt automatischer Staatsausgabe
+gruene-31.2;Deutschlandfonds;Schieneninfrastruktur;finanzieren;?;EUR;Ausbau der Schiene;überjährig;?;?;Deutschlandfonds;Fondsanteil, reale Baukapazität und Bauzeit bis Inbetriebnahme variieren
+fdp-7.2;Vergabe;öffentliche Auftraggeber;bis;100000;EUR;Wertgrenze für Direktaufträge;?;?;?;?;Anwendungsbereich, Netto- oder Bruttowert und Zusammenrechnung mehrerer Lose klären
+spd-38.3;Mobilitätspass;junge Menschen;Guthaben;500;EUR;je Person;im 17. Lebensjahr;?;?;?;Geburtsjahrgänge und Abrufquoten festlegen, Restguthaben getrennt von tatsächlichen Ausgaben führen
+linke-62.1;Pflanzenschutz;Anwender von Pflanzenschutzmitteln;mindestens verringern um;50;Prozent;Einsatz von Pflanzenschutzmitteln;bis 2030;?;?;?;Bezugsjahr und Maß für Einsatz klären, Menge und Gefährdung getrennt prüfen
+linke-63.2;Meeresschutz;weltweite Meeresflächen;Zielanteil;30;Prozent;weltweite Meeresfläche;bis 2030;?;?;?;Globales Ziel braucht nationale Zuständigkeit und Instrument, keine pauschale deutsche Fangminderung
+bsw-8.2;EU-Erweiterung;Beitrittskandidaten;stoppen;?;?;EU-Erweiterung;?;einschließlich Ukraine;?;?;Nur abweichenden Beitrittspfad gegenüber der gemeinsamen Referenz bewerten, Entscheidung anderer Staaten offen
+afd-53.2;Währung;Inhaber von Forderungen und Verbindlichkeiten;einführen;?;?;nationale Währung;?;Parallelverwendung bleibt möglich;?;?;Rechtsraum, Umstellungszeitpunkt, Vertragswährung und Wechselkurs offen, Vergleich bis zur Klärung sperren
+gruene-87.4;Entwicklungszusammenarbeit;Empfänger der Entwicklungszusammenarbeit;mindestens;0,7;Prozent;Bruttonationaleinkommen Deutschlands;?;?;Deutschland;?;Anrechenbare Ausgaben und bereits gebundene Mittel klären, Teilquoten nicht addieren
+union-34.2;Bundeswehr;Soldatinnen und Soldaten;Zielbestand;203000;Personen;Personalbestand der Bundeswehr;?;?;?;?;Zielbestand vom jährlichen Rekrutierungsbedarf unterscheiden, Abgänge und Ausbildungsplätze berücksichtigen
+spd-z042030.1;Polizeipension;Polizeivollzugsdienst des Bundes;beibehalten;62;Jahre;Pensionsaltersgrenze;?;?;Bund;?;Referenzjahr und Jahrgangsübergänge prüfen, bei unveränderter Referenz keine zusätzliche Pension
+afd-80.1;Strafrecht;Minderjährige;ab;12;Jahre;Alter für Strafmündigkeit;?;?;?;?;Betroffene Fallzahlen und Übergangsvorschriften prüfen, aus Altersgrenze keine Kriminalitätswirkung ableiten
+linke-z054021.1;Inklusion;Arbeitgeber mit Beschäftigungspflicht;anheben auf;6;Prozent;Beschäftigungspflicht für Menschen mit Behinderungen;?;?;?;?;Betriebsgrößen, Zählweise der Pflichtplätze und Ausgleichsabgabe getrennt prüfen
+gruene-54.1;Wahlrecht;junge Menschen;ab;16;Jahre;Alter für Teilnahme an Bundestagswahlen;bei Bundestagswahl;?;?;?;Wahlberechtigte und tatsächliche Beteiligung trennen, keine Stimmverteilung unterstellen
+fdp-26.2;Rundfunk;junge Menschen in Ausbildung;befreien;?;?;Rundfunkbeitrag;während Ausbildung;?;?;?;Altersgrenze, Ausbildungsarten, Haushaltsbezug und vorhandene Befreiungen klären
+linke-79.1;Internetzugang;Internetnutzer;Anspruch auf;100;Mbit/s;Downloadgeschwindigkeit;?;?;?;?;Messpunkt, garantierte Verfügbarkeit und Investitionskosten je Anschluss bestimmen
+afd-53.3;Währung;Zahlungsverkehr;Option prüfen;?;?;paralleler Euro oder Verrechnungseinheit;bei Währungswechsel;?;?;?;Getrennte Szenarien mit und ohne parallele Nutzung bilden, Konvertierbarkeit nicht voraussetzen
+fdp-34.4;Psychotherapie;Personen auf Therapieplatzsuche;unter;4;Wochen;Wartezeit auf Therapieplatz;?;?;?;?;Erstgespräch und Behandlungsbeginn getrennt zählen, Kapazitätsgrenze der Praxen modellieren
+bsw-32.3;Sprachtest;Kinder ab drei Jahren;verpflichtend ab;3;Jahre;Alter für Deutschtest;?;?;?;?;Testverfahren und Umgang mit Wiederholung festlegen, Förderbedarf erst nach Test bestimmen
+union-45.1;Sprachförderung;Kinder mit sprachlichem Förderbedarf;verpflichten;?;?;vorschulisches Programm;vor Schuleintritt;festgestellter Bedarf;?;?;Feststellungsverfahren, Dauer und Platzangebot offen, keine allgemeine Testpflicht aus der Stelle ableiten
+spd-39.3;Anträge;Antragstellende;automatisch genehmigen;?;?;Antrag;nach Fristablauf;keine Reaktion der Behörde;zuständige Behörde;?;Verfahrensarten, Vollständigkeit des Antrags und Hemmung der Frist bestimmen
+union-34.1;Bundeswehr;Verteidigung;mindestens;2;Prozent;Bruttoinlandsprodukt;?;NATO-Ziel;?;?;NATO-Abgrenzung und Referenzpfad prüfen, Personalaufwand innerhalb des Budgets führen
+bsw-32.6;Sprachtest;Kinder mit festgestellten Deutschdefiziten;verpflichten;?;?;Kita-Besuch mit zusätzlichen Angeboten;nach festgestelltem Defizit;?;?;?;Platzverfügbarkeit, Dauer und zusätzliche Fachkraftstunden ansetzen, bereits betreute Kinder separat zählen
+bsw-32.7;Sprachtest;Kinder mit festgestellten Deutschdefiziten;Nutzungspreis;0;EUR;Beitrag zum verpflichtenden Kita-Besuch;während Pflicht;festgestelltes Defizit;?;?;Ausgangsgebühren je Kommune und Familie bestimmen, Beitragsausfall und neue Betriebskosten getrennt erfassen
