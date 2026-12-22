@@ -4,6 +4,8 @@
 
 **Explorativer Versuch mit erfundenen Haushalten und Regeln.** Im Januar 2016 vergleichen wir die gleichen Erwerbsprofile mit und ohne Mindestlohn. Im Mittelpunkt stehen das Budget nach Fixkosten gemäß S2 und die Zeit jeder erwachsenen Person. Die [historischen Standardfälle](Recht.md) werden separat abgerechnet. Der Versuch liefert keine Schätzung für Deutschland.
 
+**Vorschlag für eine externe Prüfung.** Mit der [Einkommens- und Verbrauchsstichprobe (EVS)](../Machbarkeit.md#was-evs-und-mikrozensus-beitragen-können) ließen sich etwa die angesetzten Wohnkosten für Alleinerziehende vergleichen. Dafür müssten Kinderzahl, Wohnform, Einkommensgruppe, Kostenbestandteile und Preisstand übereinstimmen. Ein Vergleich mit der EVS 2023 wäre eine eigene Prüfung der Modellannahmen. Er würde keinen Wohnkostenwert für Januar 2016 belegen.
+
 ## Ausprobieren
 
 Im Projektstamm mit Python ab 3.9 und der Standardbibliothek starten.

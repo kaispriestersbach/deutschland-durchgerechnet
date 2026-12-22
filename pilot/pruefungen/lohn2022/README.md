@@ -35,8 +35,10 @@ Die einbezogenen Stundenlöhne liegen in den drei Monaten bei 9,77–9,86, 10,40
 
 Zwei Grenzen bleiben für [F6](../../f6/README.md) entscheidend.
 
-- **Personenbezug.** Die Kennung EF3 hängt vom Betrieb ab. Parallele Jobs bei anderen Arbeitgebern und der Verdienst nach einem Wechsel bleiben damit offen. Ein Vergleich der durchgehend beobachteten Jobs kann durch selektive Abgänge verzerrt sein. Siehe [FDZ-Methodenbericht, Abschnitte 2.5.2 und 2.7](https://www.forschungsdatenzentrum.de/sites/default/files/ve_beschaeftigtenpanel_2022_2024_mdr_teil1.pdf#page=13).
+- **Personenbezug.** Das FDZ hat auf Nachfrage bestätigt, dass die Zuordnung über EF3 bei einem Arbeitgeberwechsel endet, selbst wenn beide Betriebe in der Stichprobe sind. Bleibt die Folgemeldung aus, ist der weitere Verdienst unbekannt. Wir setzen ihn nicht auf null. EF3 allein führt auch parallele Jobs bei verschiedenen Arbeitgebern nicht zusammen. Ein Vergleich der durchgehend beobachteten Jobs kann durch selektive Abgänge verzerrt sein. Siehe [FDZ-Methodenbericht, Abschnitte 2.5.2 und 2.7](https://www.forschungsdatenzentrum.de/sites/default/files/ve_beschaeftigtenpanel_2022_2024_mdr_teil1.pdf#page=13).
 - **Zeitbezug.** Juli und Oktober 2023 liegen im Panelzeitraum. Der [geplante Vorlauf](../vorlauf/lohn2022.md) von Juni 2019 bis Mai 2020 einschließlich Scheintermin im November 2019 fehlt vollständig. Die Aprilgruppe 2022 kann deshalb nur die Zusatzfrage beantworten. Die ursprüngliche Ausgangsgruppe und die getrennten Wirkungen beider Stufen bleiben offen.
+
+**Ergänzende Haushaltsdaten.** Die [Prüfung von EVS und Mikrozensus](../lohn2015/ruecktest/Machbarkeit.md#was-evs-und-mikrozensus-beitragen-können) zeigt, welche Vergleiche möglich bleiben. Ein einzelnes EVS-Haushaltsbuch umfasst nur ein Quartal und kann deshalb Juli und Oktober 2023 nicht gemeinsam abbilden. Die persönlichen Nettoeinkommensklassen des Mikrozensus 2022 liefern keinen exakten Bruttolohn.
 
 ## Wohin führen Abgänge?
 
