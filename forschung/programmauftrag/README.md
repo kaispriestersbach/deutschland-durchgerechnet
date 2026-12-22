@@ -2,6 +2,8 @@
 
 **Konsolidiertes Regelregister · Bundestagswahl 2025 · 22. Dezember 2026**
 
+**Steuern, Vermögen, Erbschaften und Transfers** · [Wer gewinnt oder verliert in zwölf Testhaushalten?](r2/README.md) · [Annahmen und Grenzen](r2/Methode.md) · [Programmbelege](r2/ergebnisse/quellen.csv)
+
 **Gemeinsames Referenzmodell** · [Sieben Testhaushalte, zwei Betriebe und öffentliche Konten](r1/README.md) · [Rechenweg und Grenzen](r1/Methode.md) · [Annahmen in 40 Läufen](r1/annahmen.csv)
 
 **Ausarbeitung der 18 vorrangigen Fragen** · [Gemeinsames Referenzszenario und Gegenfinanzierung](r0/p1/Rahmen.md) · [108 Auslegungsfälle mit offenen Annahmen](r0/p1/README.md)
