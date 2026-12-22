@@ -73,6 +73,7 @@ def main():
     check(sum(int(n) for _, n, typ in rows if typ == "extern") == 5, "Externer Aufwand")
     print(f"{len(tasks)} Aufträge, {len(used)} Konzeptquellen und {len(ids)} Indikatoren geprüft.",
           flush=True)
+    subprocess.run([sys.executable, HERE / "programmauftrag" / "pruefen.py"], check=True)
     subprocess.run([sys.executable, HERE / "p01" / "pruefung.py"], check=True)
     check_models(registry)
     sys.stdout.flush()

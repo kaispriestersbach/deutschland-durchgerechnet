@@ -6,7 +6,7 @@ sources=json.loads(Path('quellen.json').read_text())
 def convert(s):
     return sp.run(['pandoc','-f','markdown-simple_tables-multiline_tables-smart','-t','html5','--wrap=none'],input=s,text=True,capture_output=True,check=True).stdout
 pages=[]
-for name in ['Konzept','Phase-0','Entwicklungsplan']:
+for name in ['Konzept-0.3','Phase-0','Entwicklungsplan-0.3']:
     md=Path(name+'.md').read_text().split('\n[Q')[0]
     for part in re.split('^# ',md,flags=re.M)[1:]:
         title,body=part.strip().split('\n',1)
@@ -25,15 +25,15 @@ for n,(title,body) in enumerate(pages,1):
     if n in [1,5,7,11,19,31,41]:links+=f'<strong>{label}</strong>'
     links+=f'<a href="#s{n}"><span>{n:02}</span>{title}</a>'
     if n in [5,6]:body+='<div class="experiment" id="e'+str(n)+'"></div>'
-    content+=f'<section id="s{n}" class="p{n}"><header><b>Deutschland durchgerechnet</b><span>{label} / {n:02}</span></header><div class="body"><h1>{title}</h1>{body}</div><footer><span>Forschungskonzept · Arbeitsfassung 0.2</span><span>{n:02} / {len(pages)}</span></footer></section>\n'
+    content+=f'<section id="s{n}" class="p{n}"><header><b>Deutschland durchgerechnet</b><span>{label} / {n:02}</span></header><div class="body"><h1>{title}</h1>{body}</div><footer><span>Forschungskonzept · Arbeitsfassung 0.3</span><span>{n:02} / {len(pages)}</span></footer></section>\n'
 intro=re.findall(r'<p>.*?</p>',pages[0][1])[1]
 out='''<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Deutschland durchgerechnet · Konzept und Entwicklungsplan</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23102e36'/%3E%3Cpath fill='%238bd9bd' d='M6 20h7v12H6zM17 7h7v25h-7z'/%3E%3Cpath fill='%23ffb16b' d='M28 13h6v19h-6z'/%3E%3C/svg%3E"><meta name="theme-color" content="#102e36">
-<meta name="description" content="Wie viel bringt ein höherer Stundenlohn? Wann entlastet ein Kitaplatz die Familie? Rechne beide Fälle selbst nach und prüfe die Annahmen und Quellen.">
+<meta name="description" content="Welche Folgen hätten sieben Wahlprogramme für Haushalte, Wirtschaft und Gesellschaft? Entwicklungsplan, Quellen und zwei interaktive Rechenbeispiele.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="de_DE">
 <meta property="og:site_name" content="Deutschland durchgerechnet">
-<meta property="og:title" content="Mindestlohn und Kinderbetreuung – Das interaktive Forschungskonzept">
-<meta property="og:description" content="Wie viel bringt ein höherer Stundenlohn? Wann entlastet ein Kitaplatz die Familie? Rechne beide Fälle selbst nach und prüfe die Annahmen und Quellen.">
+<meta property="og:title" content="Sieben Wahlprogramme im Vergleich – Forschungskonzept">
+<meta property="og:description" content="Welche Folgen hätten sieben Wahlprogramme für Haushalte, Wirtschaft und Gesellschaft? Entwicklungsplan, Quellen und zwei interaktive Rechenbeispiele.">
 <meta property="og:url" content="https://kaispriestersbach.github.io/deutschland-durchgerechnet/konzept/Deutschland-durchgerechnet.html">
 <meta property="og:image" content="https://kaispriestersbach.github.io/deutschland-durchgerechnet/assets/og/konzept.png">
 <meta property="og:image:type" content="image/png">

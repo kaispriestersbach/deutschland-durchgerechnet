@@ -1,0 +1,106 @@
+ID;Thema;Programm;Seite;Anker;Feld;Art;Lesart;Zu_pruefen
+V01-afd;Einkommen und Kapitalerträge;afd;59;Grundfreibetrag;ST;D;Grundfreibetrag auf 15.000 € anheben.;Tarifverlauf und Beginn
+V01-bsw;Einkommen und Kapitalerträge;bsw;17;Kapitalerträge;ST;D;Kapitalerträge wie Arbeitseinkommen besteuern.;Einbezug von Verlusten und Freigrenzen
+V01-union;Einkommen und Kapitalerträge;union;14;Spitzensteuersatz;ST;D;Grundfreibetrag und Schwelle zum Spitzensteuersatz erhöhen.;Eckwerte und Verlauf
+V01-fdp;Einkommen und Kapitalerträge;fdp;14;96.600;ST;D;Die Schwelle für den Spitzensteuersatz auf 96.600 € anheben und den Soli abschaffen.;Verschiebung der übrigen Eckwerte
+V01-gruene;Einkommen und Kapitalerträge;gruene;74;Solidaritätszuschlag;ST;D;Grundfreibetrag erhöhen und Soli in den Einkommensteuertarif integrieren.;Höhe und Verlauf der Integration
+V01-linke;Einkommen und Kapitalerträge;linke;11;75 Prozent;ST;D;Für Einkommensteile über 250.000 € bzw. 1 Mio. € Sätze von 60 bzw. 75 % vorsehen.;Tarif zwischen den Stufen, Veranlagung
+V01-spd;Einkommen und Kapitalerträge;spd;19;Kapital;ST;D;Soli fortführen und Kapitaleinkünfte über den Einkommensteuertarif besteuern.;Freibetrag und Quellenabzug
+V02-afd;Vermögen und Erbschaften;afd;61;Erbschaft;VE;D;Vermögen- und Erbschaftsteuer abschaffen. Bei bereits ausgesetzter Vermögensteuer entfällt dadurch zunächst keine laufende Zahlung.;Bestehende Erbfälle und bereits ausgesetzte Steuer trennen
+V02-bsw;Vermögen und Erbschaften;bsw;17;25 Millionen;VE;D;Vermögensteuer ab 25 Mio. € mit Stufen von 1, 2 und 3 % reaktivieren.;Schwellen, Bemessungsart und Verschonung
+V02-union;Vermögen und Erbschaften;union;34;Erbschaftsteuer;VE;D;Vermögensteuer ablehnen, Freibeträge bei Erbschaften erhöhen.;Freibetrag nach Verwandtschaft und Wiederholungsfrist
+V02-fdp;Vermögen und Erbschaften;fdp;14;Vermögensteuer;VE;Q;Vermögensteuer und Vermögensabgabe ablehnen.;Ablehnung einer neuen Abgabe vom geltenden Recht abgrenzen
+V02-gruene;Vermögen und Erbschaften;gruene;73;Lebensfreibetrag;VE;D;Persönlichen Lebensfreibetrag für Erbschaften einführen und Ausnahmen für sehr große Erbschaften beschränken.;Frühere Übertragungen und verbleibende Ausnahmen
+V02-linke;Vermögen und Erbschaften;linke;10;Betriebsvermögen;VE;D;Vermögensteuer mit Freibeträgen von 1 Mio. € pro Person für privates Nettovermögen und 5 Mio. € für Betriebsvermögen einführen.;Abgrenzung von privaten und betrieblichen Werten, Schulden
+V02-spd;Vermögen und Erbschaften;spd;19;Mindestbesteuerung;VE;D;Sehr hohe Vermögen wieder besteuern. Bei Erbschaften eine Mindestbesteuerung großer Betriebsvermögen und höhere persönliche Freibeträge vorsehen.;Schwelle und effektiver Mindestsatz, gestundete Zahlung
+V03-afd;Rente und Erwerbsleben;afd;18;Nettoeinkommens;RE;S;Langfristiges Ziel anhand des letzten Nettoeinkommens formulieren. Die dort angeführten gut 70 % sind eine Programmangabe mit anderer Bezugsgröße.;Vergleichsdefinition, Zugang und Anpassungsweg
+V03-bsw;Rente und Erwerbsleben;bsw;22;Mindestrente;RE;D;Mindestrenten von 1.200, 1.300 bzw. 1.500 € nach 15, 30 bzw. 40 Versicherungsjahren.;Anerkannte Monate, brutto oder netto, Wohngeld
+V03-union;Rente und Erwerbsleben;union;35;Aktivrente;RE;D;Bei freiwilliger Weiterarbeit ab gesetzlichem Rentenalter bis zu 2.000 € Monatsgehalt steuerfrei stellen.;Regelaltersmonat, Erwerbsart und Beitragsrecht
+V03-fdp;Rente und Erwerbsleben;fdp;21;Aktienrente;RE;S;Flexiblen Rentenbeginn ermöglichen und einen Teil der Beiträge am Kapitalmarkt anlegen.;Übergangskosten, Rendite und Verlustträger
+V03-gruene;Rente und Erwerbsleben;gruene;97;Rentenniveau;RE;S;Gesetzliches Rentenniveau bei mindestens 48 % stabilisieren.;Standardbiografie, Bundeszuschuss und Beitragspfad
+V03-linke;Rente und Erwerbsleben;linke;15;Rentenniveau;RE;S;Rentenniveau auf 53 % anheben und Beitragsbemessungsgrenze verdoppeln.;Rentenpunkte oberhalb der alten Grenze und Finanzierung
+V03-spd;Rente und Erwerbsleben;spd;25;48 Prozent;RE;S;Niveau dauerhaft bei mindestens 48 % sichern und eine höhere Regelaltersgrenze ablehnen.;Laufzeit, Zuschuss, Beitrag und Lohnpfad
+V04-afd;Aufenthalt, Rückkehr und Abschiebung;afd;102;Remigration;MI;S;Unter „Remigration“ u. a. Abschiebung vollziehbar Ausreisepflichtiger, Anreize zur freiwilligen Rückkehr und Widerrufsverfahren bei Wegfall des Fluchtgrunds bündeln.;Vollziehbarkeit, Kapazität, Hindernis und Dauer je Verfahren
+V04-bsw;Aufenthalt, Rückkehr und Abschiebung;bsw;37;drei Monaten;MI;S;Abschiebungen durchsetzen und Asylverfahren durch mehr Personal und Straffung in der Regel in drei Monaten abschließen.;Personalbedarf, Rechtsweg und Umsetzungsquote
+V04-union;Aufenthalt, Rückkehr und Abschiebung;union;43;Bundesausreisezentren;MI;S;Bundesausreisezentren einrichten und regelmäßige Abschiebungen nach Afghanistan und Syrien anstreben, vor allem bei Straftätern und Gefährdern.;Zustimmung, Plätze und Einzelfallprüfung
+V04-fdp;Aufenthalt, Rückkehr und Abschiebung;fdp;28;zentralisieren;MI;S;Zuständigkeit für Abschiebungen auf Bundesebene bündeln.;Dauer und Personal vor und nach Aufgabenwechsel
+V04-gruene;Aufenthalt, Rückkehr und Abschiebung;gruene;130;freiwillige Rückkehr;MI;S;Freiwilliger Rückkehr Vorrang geben und Abschiebungen in Kriegs- und Krisengebiete ausschließen.;Abgrenzung der Gebiete, Annahme der Rückkehrhilfe
+V04-linke;Aufenthalt, Rückkehr und Abschiebung;linke;53;Abschiebungen;MI;S;Abschiebungen ablehnen und Bleiberechte bei unsicherem Aufenthaltsstatus stärken.;Statuswechsel, Arbeitszugang und Familie
+V04-spd;Aufenthalt, Rückkehr und Abschiebung;spd;56;Freiwillige Ausreisen;MI;S;Freiwillige Ausreise bevorzugen, bei Verweigerung rasch abschieben, insbesondere bei Straftätern.;Fristen, Rechtsmittel, Vollzugshindernis
+V05-afd;Staatshaushalt und Investitionsspielraum;afd;55;Schuldenbremse;HA;S;Lockerung der Schuldenbremse ablehnen.;Saldo bei fortgeltender Grenze und offenen Ausgaben
+V05-bsw;Staatshaushalt und Investitionsspielraum;bsw;15;ausklammern;HA;S;Bestimmte Investitionen etwa in Schulen, Wohnungen und Netze ausnehmen.;Abgrenzung zusätzlicher Investition und Zinslast
+V05-union;Staatshaushalt und Investitionsspielraum;union;77;Schuldenbremse;HA;S;An der grundgesetzlichen Schuldenbremse festhalten.;Finanzieller Spielraum und Umschichtungen
+V05-fdp;Staatshaushalt und Investitionsspielraum;fdp;35;Schuldenbremse;HA;S;Einhaltung der Schuldenbremse verlangen.;Einsparpfad und Konjunkturkomponente
+V05-gruene;Staatshaushalt und Investitionsspielraum;gruene;36;Deutschlandfonds;HA;S;Schuldenbremse reformieren und Deutschlandfonds einsetzen.;Finanzierungsform und Abruf der Mittel
+V05-linke;Staatshaushalt und Investitionsspielraum;linke;13;Abschaffung;HA;S;Schuldenbremse abschaffen.;Kreditaufnahme und Zinsweg bleiben eigene Annahmen
+V05-spd;Staatshaushalt und Investitionsspielraum;spd;33;Deutschlandfonds;HA;S;Deutschlandfonds und Reform der Schuldenbremse auch für Spielräume der Länder einsetzen.;Eigenkapital, Kredit, Länderanteil und tatsächlicher Abruf
+V06-afd;Unternehmenssteuern und Investitionen;afd;57;rechtsformneutral;UN;D;Unternehmen unabhängig von der Rechtsform besteuern.;Bemessungsgrundlage und Entnahme
+V06-bsw;Unternehmenssteuern und Investitionen;bsw;12;Superabschreibungen;UN;S;Anlagen zur CO₂-Abscheidung mit Speicherung oder Nutzung durch Sonderabschreibungen oder öffentliche Kredite fördern.;Investitionsart, Abzug und Rückzahlung bei Kredit
+V06-union;Unternehmenssteuern und Investitionen;union;16;25 Prozent;UN;D;Unternehmensbesteuerung auf einbehaltene Gewinne schrittweise auf maximal 25 % senken.;Thesaurierung, Übergang und Gewerbesteuer
+V06-fdp;Unternehmenssteuern und Investitionen;fdp;15;25 Prozent;UN;D;Gesamte Unternehmenssteuerbelastung unter 25 % senken, u. a. durch geringere Körperschaftsteuer.;Gesamtlast nach Standort und Rechtsform
+V06-gruene;Unternehmenssteuern und Investitionen;gruene;18;Investitionsprämie;UN;D;Fünf Jahre lang 10 % Investitionsprämie vorsehen, Gebäude ausnehmen.;Förderfähige Anlage, Beginn und Verlustfall
+V06-linke;Unternehmenssteuern und Investitionen;linke;12;Körperschaftsteuer;UN;D;Körperschaftsteuersatz auf 25 % erhöhen.;Bemessungsgrundlage und andere Ertragsteuern
+V06-spd;Unternehmenssteuern und Investitionen;spd;8;Ausrüstungsinvestitionen;UN;D;Anschaffungen von Maschinen und Geräten mit 10 % über die Steuer fördern.;Begünstigtes Gut, Förderperiode und Verrechnung
+V07-afd;Europa, Währung und Handel;afd;63;nationalen Währung;EU;S;Nationale Währung wieder einführen, eventuell mit parallelem Euro oder einer Verrechnungseinheit.;Vertragswährung, Bestandsschulden und Verhandlung
+V07-bsw;Europa, Währung und Handel;bsw;8;Rückverlagerung;EU;Q;Kompetenzen der EU-Kommission an Mitgliedstaaten zurückgeben.;Benannte Kompetenzen und Vertragspfad
+V07-union;Europa, Währung und Handel;union;54;Währungsunion;EU;Q;Eine stabile Wirtschafts- und Währungsunion anstreben.;Keine eigenständige Kursannahme
+V07-fdp;Europa, Währung und Handel;fdp;36;Verschuldungskompetenz;EU;Q;Eigene Verschuldungskompetenz der EU ablehnen.;Blockierte Finanzierung getrennt testen
+V07-gruene;Europa, Währung und Handel;gruene;132;Binnenmarkt;EU;Q;Offenen Binnenmarkt erhalten und dauerhafte stationäre Kontrollen an Binnengrenzen ablehnen.;Grenzwartezeit nur bei belegtem Mechanismus
+V07-linke;Europa, Währung und Handel;linke;24;Verträge;EU;Q;Neue EU-Verträge anstreben und soziale Lebensverhältnisse angleichen.;Reformschritte und Zustimmung
+V07-spd;Europa, Währung und Handel;spd;18;Arbeitslosenrückversicherung;EU;S;Schwere wirtschaftliche Krisen in der Eurozone mit einer europäischen Arbeitslosenrückversicherung abfedern.;Auslöser, Beiträge und Auszahlung im Krisenjahr
+V08-afd;Grundsicherung und Arbeitsanreize;afd;26;6 Monaten;SO;S;Erwerbsfähige nach sechs Monaten im Leistungsbezug zu gemeinnütziger Arbeit heranziehen.;Kapazität der Einsatzstellen und Befreiungen
+V08-bsw;Grundsicherung und Arbeitsanreize;bsw;22;Arbeitslosenversicherung;SO;S;Bürgergeld durch eine stärkere Arbeitslosenversicherung und eine andere Grundsicherung ersetzen.;Bezugsdauer, Einkommen und Ersatzleistung
+V08-union;Grundsicherung und Arbeitsanreize;union;31;Vermittlungsvorrang;SO;S;Neue Grundsicherung mit Vermittlungsvorrang und vollständiger Streichung bei grundsätzlicher Arbeitsverweigerung.;Nachweis, Ausnahmen und Dauer des Entzugs
+V08-fdp;Grundsicherung und Arbeitsanreize;fdp;20;Wohngeld;SO;D;Bürgergeld und Wohngeld in einer Leistung und bei einer Stelle bündeln.;Zusammenführung, Einkommensgrenze und Übergang
+V08-gruene;Grundsicherung und Arbeitsanreize;gruene;100;Qualifizierung;SO;E;Qualifizierung und nachhaltige Vermittlung stärken und Jobcenter-Angebote ausbauen.;Personal, Teilnahme und Erwerbsübergang
+V08-linke;Grundsicherung und Arbeitsanreize;linke;15;sanktionsfreien;SO;D;Individuelle Mindestsicherung ohne Sanktionen einführen.;Bezugsgröße, Bedarfsgemeinschaft und Mietkosten
+V08-spd;Grundsicherung und Arbeitsanreize;spd;14;Qualifizierung;SO;E;Fördern und Fordern beibehalten, Qualifizierung und Weiterbildung unterstützen.;Teilnahme und Einkommen nach Ende der Maßnahme
+V09-afd;Mindestlohn;afd;23;Werkstätten;LO;S;Mindestlohn für Beschäftigte in Werkstätten ermöglichen. Für die allgemeine Höhe liegt in A2 kein Zielbetrag vor.;Werkstattentgelt und Finanzierung getrennt vom allgemeinen Satz
+V09-bsw;Mindestlohn;bsw;21;15 Euro;LO;D;Unverzüglich auf 15 € erhöhen.;Gesetzlicher Beginn und Ausnahmen
+V09-union;Mindestlohn;union;33;Mindestlohnkommission;LO;Q;Entscheidung der Kommission überlassen.;Beschlussverfahren ohne unterstelltes Ergebnis
+V09-fdp;Mindestlohn;fdp;18;Mindestlohnkommission;LO;Q;Kommission unabhängig entscheiden lassen und Dokumentationspflichten vereinfachen.;Aufwand und Verfahren getrennt vom Lohnbetrag
+V09-gruene;Mindestlohn;gruene;67;15 Euro;LO;D;2025 stufenweise auf 15 € anheben und unter 18-Jährige einschließen.;Teilstufen, Wirksamkeit und Ausnahmen
+V09-linke;Mindestlohn;linke;15;16 Euro;LO;D;Mindestens 15 €, spätestens ab 2026 dann 16 €.;Untergrenze und Inkrafttreten nach Jahr
+V09-spd;Mindestlohn;spd;23;15 Euro;LO;D;Spätestens ab 2026 auf 15 € erhöhen.;Erster Geltungsmonat und Ausnahmen
+V10-afd;Kinderbetreuung und Zeit;afd;21;Vorrang;KI;S;Wohnortnahe Plätze mit Vorrang für Familien mit zwei arbeitenden Eltern und für arbeitende Alleinerziehende.;Anteil knapper Plätze und verdrängte Familien
+V10-bsw;Kinderbetreuung und Zeit;bsw;32;Unternehmen;KI;E;Unternehmen stärker an der Bereitstellung von Plätzen beteiligen und steuerlich begünstigen.;Steueranreiz und tatsächlich zusätzliche Plätze
+V10-union;Kinderbetreuung und Zeit;union;65;Sprach-Kitas;KI;E;Unter anderem Sprach-Kitas fördern.;Standort, Zielalter und Fachkraftstunden
+V10-fdp;Kinderbetreuung und Zeit;fdp;7;Betreuungsschlüssel;KI;S;Bundesweite Standards mit bedarfsgerechtem Betreuungsschlüssel einführen.;Zielschlüssel und Umsetzung nach Region
+V10-gruene;Kinderbetreuung und Zeit;gruene;75;Qualitätsstandards;KI;S;Bundesweite Qualitätsstandards für Kitas und Kindertagespflege gesetzlich festlegen.;Mindeststandard und Personallücke
+V10-linke;Kinderbetreuung und Zeit;linke;38;Betreuungsschlüssel;KI;D;Nach Alter unterschiedliche Betreuungsschlüssel und gebührenfreie Kitas vorsehen.;Schlüssel je Alter und Gebühren vor Reform
+V10-spd;Kinderbetreuung und Zeit;spd;15;Schließzeiten;KI;E;Betreuungszeiten ausweiten, Schließzeiten reduzieren und Fachkräfte gewinnen.;Personal, Lage der Stunden und zusätzliche Nutzung
+V11-afd;Wohngeld und Zugang;afd;38;kommunales Wohngeld;WO;D;Kommunal ergänzen, wenn reguläres Wohngeld für den Wohnungszugang nicht reicht.;Kommunale Voraussetzungen und Restlücke
+V11-bsw;Wohngeld und Zugang;bsw;28;Wohngeld;WO;S;Mietendeckel und Neubau einer Wohngelderhöhung vorziehen.;Angebotsreaktion und verbleibendes Wohngeld
+V11-union;Wohngeld und Zugang;union;73;Wohngeld;WO;D;Regelmäßige Anpassung vorsehen.;Index und Anpassungstermine
+V11-fdp;Wohngeld und Zugang;fdp;20;Wohngeld;WO;D;Leistungen einschließlich Wohngeld zusammenführen.;Gemeinsame Leistung nur einmal ansetzen
+V11-gruene;Wohngeld und Zugang;gruene;44;Klimakomponente;WO;D;Klimakomponente stärken.;Staffel und energetische Einstufung
+V11-linke;Wohngeld und Zugang;linke;8;drei Monate;WO;S;Antragsverfahren vereinfachen und Entscheidung innerhalb von drei Monaten verlangen.;Antragsdatum, Bescheid und erste Zahlung
+V11-spd;Wohngeld und Zugang;spd;27;Ansprechstelle;WO;E;Zugang zu Familienleistungen und Wohngeld über eine gemeinsame Stelle vereinfachen.;Erreichbarkeit, Antragsquote und Dauer
+V12-afd;Mietregulierung und Wohnungsangebot;afd;39;Mietpreisbremse;WO;S;Mietpreisbremse und Mietendeckel ablehnen.;Welche bestehenden Verträge ändern sich wann
+V12-bsw;Mietregulierung und Wohnungsangebot;bsw;28;Mietendeckel;WO;S;Bundesweiten Mietendeckel statt Mietpreisbremse einführen.;Deckelhöhe, Vertragsart und Angebot
+V12-union;Mietregulierung und Wohnungsangebot;union;73;Miethöhe;WO;Q;Mieterschutz einschließlich Regeln zur Miethöhe befürworten. Die Passage legt keinen konkreten Deckel fest.;Regelumfang ohne unterstellten Deckel
+V12-fdp;Mietregulierung und Wohnungsangebot;fdp;44;Mietpreisbremse;WO;S;Mietpreisbremse auslaufen lassen und bundesweiten Deckel ablehnen.;Auslauftermin und örtlicher Mietpfad
+V12-gruene;Mietregulierung und Wohnungsangebot;gruene;69;Mietpreisbremse;WO;D;Bremse verlängern, Ausnahmen reduzieren und Wohnungen über fünf Jahre einbeziehen.;Bezugszeitpunkt und verbliebene Ausnahmen
+V12-linke;Mietregulierung und Wohnungsangebot;linke;8;Mietendeckel;WO;S;Bundesweiten Mietendeckel einführen.;Referenzmiete und Vollzug
+V12-spd;Mietregulierung und Wohnungsangebot;spd;20;unbefristet;WO;D;Mietpreisbremse entfristen und auf bis 2019 bezogene Immobilien ausweiten.;Erstbezug, örtliche Geltung und Ausnahmen
+V13-afd;Gesundheit und Pflegefinanzierung;afd;22;Zusammenführung;GE;S;Kranken- und Pflegeversicherung zusammenführen, um Verwaltungskosten zu senken.;Personal, Umstellung und verbleibende Leistungsträger
+V13-bsw;Gesundheit und Pflegefinanzierung;bsw;26;Zusatzbeiträge;GE;S;Zusatzbeiträge abschaffen und Bürgerversicherung einführen.;Wegfall der Einnahmen und neue Beitragsbasis
+V13-union;Gesundheit und Pflegefinanzierung;union;69;privater Krankenversicherung;GE;Q;Gesetzliche und private Krankenversicherung nebeneinander erhalten.;Fortbestand und Entwicklung der Prämien
+V13-fdp;Gesundheit und Pflegefinanzierung;fdp;33;dualen System;GE;Q;Am dualen Versicherungssystem festhalten.;Versicherungsgruppen und Basisentwicklung
+V13-gruene;Gesundheit und Pflegefinanzierung;gruene;93;Bürgerversicherung;GE;S;Privatversicherte in den Solidarausgleich einer Bürgerversicherung einbeziehen.;Finanztransfer und Kreis der Verpflichteten
+V13-linke;Gesundheit und Pflegefinanzierung;linke;18;Beitragsbemessungsgrenze;GE;D;Alle Einkommen ohne Beitragsbemessungsgrenze heranziehen und Privatversicherte übernehmen.;Einkommensarten, Übergang und Leistungsansprüche
+V13-spd;Gesundheit und Pflegefinanzierung;spd;29;Bürgerversicherung;GE;S;Gesetzliche Kassen und private Versicherer an einer solidarischen Bürgerversicherung beteiligen.;Ausgleich und Beitragspflicht nach Einkommen
+V14-afd;CO₂-Kosten und Kaufkraft;afd;58;CO₂-Abgaben;KL;S;CO₂-Abgaben ersatzlos abschaffen.;Geltungsbereich, EU-Pfad und Ausfall der Einnahmen
+V14-bsw;CO₂-Kosten und Kaufkraft;bsw;10;CO2-Preis;KL;S;CO₂-Preis abschaffen.;Sektor, Inkrafttreten und Ersatzfinanzierung
+V14-union;CO₂-Kosten und Kaufkraft;union;24;Leitinstrument;KL;S;CO₂-Bepreisung zentral einsetzen und Einnahmen an Verbraucher und Wirtschaft zurückgeben.;Aufteilung nach Haushalt und Betrieb
+V14-fdp;CO₂-Kosten und Kaufkraft;fdp;40;Klimadividende;KL;D;Einnahmen aus dem Emissionshandel pauschal pro Kopf zurückzahlen.;Erlöse, Berechtigte und Zahlungstermin
+V14-gruene;CO₂-Kosten und Kaufkraft;gruene;40;Klimageld;KL;D;Sozial gestaffeltes Klimageld für niedrige und mittlere Einkommen vorsehen.;Einkommensgrenze und Haushaltsschlüssel
+V14-linke;CO₂-Kosten und Kaufkraft;linke;34;Wärmebereich;KL;S;CO₂-Preise im Wärmebereich ablehnen.;Abgrenzung der Wärme und Alternative
+V14-spd;CO₂-Kosten und Kaufkraft;spd;34;Klimageld;KL;Q;Klimageld als mögliche Maßnahme gegen Überforderung nennen.;Option getrennt von beschlossenen Zahlungen
+V15-afd;Sportvereine und Teilhabe;afd;174;Vereine;SP;Q;Im Kulturkapitel ein Bekenntnis geförderter Vereine zur freiheitlich-demokratischen Grundordnung verlangen. Daraus folgt keine Regel für Sportbeiträge.;Geltungsbereich im Kulturkapitel, keine Übertragung auf Sport
+V15-bsw;Sportvereine und Teilhabe;bsw;24;Sportverein;SP;D;Der Bund soll für alle Kinder im ersten Sportvereinsjahr bis zu 150 € übernehmen.;Mitgliedsbeitrag, Eintrittsdatum und erster Verein
+V15-union;Sportvereine und Teilhabe;union;8;Übungsleiterpauschale;SP;D;Ehrenamts- und Übungsleiterpauschale erhöhen.;Höhe, vergütete Tätigkeit und Steuerpflicht
+V15-fdp;Sportvereine und Teilhabe;fdp;32;Ehrenamtspauschalen;SP;D;Pauschalen für Übungsleitung und Ehrenamt sowie Einnahmegrenzen anpassen.;Einnahmengrenzen und Begünstigte
+V15-gruene;Sportvereine und Teilhabe;gruene;83;Sportvereine;SP;E;Vereinen den direkten Abruf von Leistungen für Bildung und Teilhabe erleichtern.;Vorhandener Anspruch, Antrag und Nutzung
+V15-linke;Sportvereine und Teilhabe;linke;16;Sportvereine;SP;S;Wohnortnahe, barriere- und gebührenfreie Angebote für Kinder und Jugendliche verlangen.;Plätze, Barrieren und Wegezeit
+V15-spd;Sportvereine und Teilhabe;spd;52;Sportstätten;SP;S;Länder, Kommunen und Vereine bei der Sanierung von Sportstätten unterstützen.;Bauzeit, Kofinanzierung und verfügbare Plätze

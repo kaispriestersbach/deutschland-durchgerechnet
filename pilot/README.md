@@ -1,5 +1,7 @@
 # Vorarbeiten zum Pilotversuch
 
+Für den aktuellen Entwicklungsplan gilt der [Programmauftrag aus sieben Wahlprogrammen](../forschung/programmauftrag/README.md). Die 48 bisherigen Aufgaben und die Blindprüfung von 21 Pilotfällen bleiben als eigener Arbeitsstand erhalten.
+
 **Stand 20. Dezember 2026.** Was bleibt von einem höheren Stundenlohn übrig, wenn sich die Zahl der bezahlten Stunden ändert? Welche Betreuungszeit passt tatsächlich zur Schicht? Hier liegen die Testfälle und die Quellen, mit denen wir diese Fragen vorbereiten.
 
 Die [Entscheidung über den Pilotversuch](../forschung/p12/README.md) steht aus. Die folgenden Unterlagen enthalten öffentlich prüfbare Quellenverweise und erfundene Beispiele. Eine bestandene Rechenprobe sagt nichts darüber aus, ob sich die Arbeitszeit der Eltern, die Lebenszufriedenheit oder die Entwicklung eines Kindes tatsächlich ändern.

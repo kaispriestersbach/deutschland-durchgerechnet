@@ -1,6 +1,8 @@
 # Arbeitsunterlagen zu Phase 0
 
-[Zwölf Aufträge und Abnahmekriterien](../konzept/Phase-0.md) · [Entwicklungsplan](../konzept/Entwicklungsplan.md) · [Register](register.json) · [Literatur](../konzept/quellen.json)
+**Vorgelagerte Phase −1** · Der [Programmvergleich](programmauftrag/README.md) bestimmt den Bedarf für die gesamte Simulation. Der hier dokumentierte Methodenpilot hat einen engeren Umfang.
+
+[Zwölf Aufträge und Abnahmekriterien](../konzept/Phase-0.md) · [Entwicklungsplan](../konzept/Entwicklungsplan-0.3.md) · [Register](register.json) · [Literatur](../konzept/quellen.json)
 
 Stand 0.2 ist ein Ausgangsentwurf. Die Pfeile sind zu prüfende Hypothesen. Die Quellenkennungen beziehen sich auf die Reihenfolge im Literaturverzeichnis, beginnend mit Q01. Eine Quelle kann die Messung beschreiben oder die Suche anstoßen, ohne die Wirkung zu belegen. Kein Parameter ist zur Simulation freigegeben.
 

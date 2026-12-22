@@ -1,0 +1,645 @@
+Programm;PDF_Seite;Art;Fundstellen;Textteile;Mit_Absicht;Ohne_Feldsignal;Mit_Zahl;Weitere_Suchsignale
+afd;1;X;afd-001-X;4;0;2;2;DE
+afd;2;X;afd-001-X;3;0;2;3;DE
+afd;3;X;afd-001-X;1;1;0;1;FI GE LO PF RE SO UN VI
+afd;4;X;afd-001-X;1;1;0;1;BE DI EN GE HA IN MO ST UN WO
+afd;5;X;afd-001-X;1;1;0;1;AG DI EN EU FA FI GA HA IN KL LO MI NA PF ST UN VE
+afd;6;X;afd-001-X;1;1;0;1;AU BI EU JU KU LO MI SI VW WO ZI
+afd;7;X;afd-001-X;1;1;0;1;BE BI DE DI EU FA FO JU KI KU SI VI
+afd;8;X;afd-001-X;1;1;0;1;AG BI FO KU NA ST UN ZI
+afd;9;X;afd-009-X;0;0;0;0;–
+afd;10;X;afd-009-X;1;0;0;0;GE
+afd;11;Inhalt;afd-011-UN afd-011-BI afd-011-LO;11;9;2;1;EN EU FO GE RE SO VI
+afd;12;Inhalt;afd-011-UN afd-011-BI afd-011-LO;13;5;2;1;AU DI EN FO GE KL MO ZI
+afd;13;Inhalt;afd-011-UN afd-011-BI afd-011-LO;13;1;1;2;AG GE RE ST WO ZI
+afd;14;Inhalt;afd-014-EN afd-014-UN;16;9;3;1;AG AU BE DI EU GE JU KL ST
+afd;15;Inhalt;afd-015-MO afd-015-IN afd-015-FO afd-015-AU;17;7;2;1;BE BI DI GE KL MI ST UN
+afd;16;Inhalt;afd-016-ZI afd-016-SO afd-016-BI afd-016-UN;8;3;1;1;AU FO GE LO RE SP ST VE
+afd;17;Inhalt;afd-016-ZI afd-016-SO afd-016-BI afd-016-UN;12;3;2;1;AU GE KL RE ST VE WO
+afd;18;Inhalt;afd-018-RE;9;5;2;3;EU GE HA IN LO PF SO ST
+afd;19;Inhalt;afd-018-RE;17;2;4;7;BE EU GE HA LO
+afd;20;Inhalt;afd-020-RE;16;4;6;5;BE FA FI GE HA JU LO ST UN ZI
+afd;21;Inhalt;afd-021-FA afd-021-ST afd-021-KI afd-021-ZI;10;3;0;3;BI GE HA LO RE SO UN WO
+afd;22;Inhalt;afd-022-LO afd-022-GE;9;7;1;5;BE BI HA PF RE SO
+afd;23;Inhalt;afd-023-SO afd-023-LO;11;9;1;1;BE BI GE PF RE VE VI
+afd;24;Inhalt;afd-023-SO afd-023-LO;10;1;1;2;BI FA GE KI MO ST VI WO ZI
+afd;25;Inhalt;afd-023-SO afd-023-LO;11;2;1;5;AU GE ST ZI
+afd;26;Inhalt;afd-026-SO afd-026-MI;12;7;2;2;GE SP ST VI ZI
+afd;27;Inhalt;afd-027-SO afd-027-LO;14;6;2;1;BI DE DI EU GE PF VI
+afd;28;Inhalt;afd-028-GE afd-028-PF;13;4;3;1;BE IN MI ST
+afd;29;Inhalt;afd-028-GE afd-028-PF;11;5;1;1;AU BE FA HA UN
+afd;30;Inhalt;afd-030-GE afd-030-VI;11;7;4;2;DE DI FO HA MI ST
+afd;31;Inhalt;afd-030-GE afd-030-VI;11;4;6;3;KU ST
+afd;32;Inhalt;afd-032-GE afd-032-DI;10;5;1;1;JU PF
+afd;33;Inhalt;afd-032-GE afd-032-DI;14;8;2;1;AU JU VI
+afd;34;Inhalt;afd-032-GE afd-032-DI afd-034-BE;13;4;5;2;FI IN ZI
+afd;35;X;afd-035-X;0;0;0;0;–
+afd;36;X;afd-035-X;1;0;0;0;DI EN IN MO
+afd;37;Inhalt;afd-037-WO afd-037-ST afd-037-EN;10;7;1;3;DI EU IN KL KU MO ZI
+afd;38;Inhalt;afd-038-WO;12;7;2;1;BI DI EN IN MO RE ST UN VE
+afd;39;Inhalt;afd-039-WO afd-039-IN;9;3;2;2;DI EN MO UN
+afd;40;Inhalt;afd-040-EN;10;4;1;2;AG BE DI IN MO NA UN VI WO
+afd;41;Inhalt;afd-040-EN;10;3;0;1;AU DI FO IN KL MO NA ST UN
+afd;42;Inhalt;afd-040-EN;14;8;4;3;BE DI EU FO IN JU MI MO ST UN
+afd;43;Inhalt;afd-043-MO;15;5;4;3;AU DI EN FO IN NA UN VI
+afd;44;Inhalt;afd-043-MO;10;3;1;1;DI EN EU FO HA IN KL NA UN
+afd;45;Inhalt;afd-043-MO;13;10;2;1;DI EN IN KL LO NA UN
+afd;46;Inhalt;afd-046-MO;12;8;3;1;DI EN EU FO GE IN KL ST UN
+afd;47;Inhalt;afd-046-MO;12;5;4;1;BE DE DI EN EU IN JU KL ST UN VE
+afd;48;Inhalt;afd-048-DI;9;1;3;2;AU BE EN GA IN JU LO MO SI UN VE VI
+afd;49;Inhalt;afd-048-DI;12;4;5;1;EN GE HA IN JU KU MO ST
+afd;50;Inhalt;afd-048-DI;10;6;0;1;AU BE BI DE EN EU HA IN MI MO ST UN VI
+afd;51;Inhalt;afd-048-DI;8;5;0;1;AU EN EU GE IN MO UN
+afd;52;X;afd-052-X;1;0;0;1;DI EN IN MO
+afd;53;X;afd-052-X;0;0;0;0;–
+afd;54;X;afd-052-X;1;0;0;0;ST
+afd;55;Inhalt;afd-055-HA;14;7;0;2;BE EU JU KL MI ST UN
+afd;56;Inhalt;afd-055-HA;9;4;1;3;IN JU MI RE ST UN ZI
+afd;57;Inhalt;afd-057-ST afd-057-UN afd-057-KL;12;3;1;2;JU KU LO
+afd;58;Inhalt;afd-057-ST afd-057-UN afd-057-KL;13;7;4;3;AG EN IN LO MO NA
+afd;59;Inhalt;afd-059-ST afd-059-EU;15;5;2;4;BE FA IN JU LO SO WO
+afd;60;Inhalt;afd-059-ST afd-059-EU;13;3;2;3;DE FA HA JU
+afd;61;Inhalt;afd-061-VE afd-061-ST;12;5;0;3;BE FI RE UN VI
+afd;62;Inhalt;afd-062-GA;15;4;6;8;EU HA JU ST UN
+afd;63;Inhalt;afd-062-GA;12;4;5;4;EU FI ST
+afd;64;Inhalt;afd-062-GA;15;5;4;8;EU FI JU ST UN VE
+afd;65;Inhalt;afd-065-EU afd-065-GA afd-065-FI;13;4;1;4;AU BE HA MI RE ST UN VE
+afd;66;Inhalt;afd-065-EU afd-065-GA afd-065-FI;10;4;3;2;FA HA IN MI ST
+afd;67;Inhalt;afd-065-EU afd-065-GA afd-065-FI;12;10;3;3;AU DI ST UN
+afd;68;Inhalt;afd-068-GA afd-068-FI;14;3;1;3;DI EU JU MI ST VE
+afd;69;Inhalt;afd-068-GA afd-068-FI;12;5;2;2;AU BE DI EU ST UN VE
+afd;70;X;afd-070-X;1;0;0;1;ST
+afd;71;X;afd-070-X;0;0;0;0;–
+afd;72;X;afd-070-X;1;0;0;0;AG KL NA
+afd;73;Inhalt;afd-073-AG;12;1;2;1;BE FA IN KL KU NA PF UN
+afd;74;Inhalt;afd-073-AG;14;7;1;2;BE BI DE EU FA IN JU KL KU NA PF ST UN VI
+afd;75;Inhalt;afd-073-AG;18;12;6;1;BE EU FA GE IN KL KU NA ST UN
+afd;76;Inhalt;afd-076-AG;12;8;2;1;AU BE EU FO KL KU NA UN
+afd;77;Inhalt;afd-076-AG;14;5;2;1;BI GE IN KL NA SP UN VE
+afd;78;Inhalt;afd-076-AG;16;4;3;5;AU EN FA FO KL MO NA SI UN
+afd;79;Inhalt;afd-079-NA afd-079-KL;13;3;4;2;AG AU DE IN JU KU MO SI ST VE
+afd;80;Inhalt;afd-079-NA afd-079-KL;12;4;3;1;AG DE EN EU MI MO ST UN
+afd;81;Inhalt;afd-079-NA afd-079-KL;12;4;0;1;AG EN GE UN VE
+afd;82;Inhalt;afd-082-NA afd-082-AG;17;7;5;1;AU EU GE IN KL KU MO SP UN
+afd;83;Inhalt;afd-082-NA afd-082-AG;16;7;3;2;BE EN KL PF UN
+afd;84;Inhalt;afd-082-NA afd-082-AG;10;5;2;1;DE EN EU IN KL KU ST UN
+afd;85;X;afd-085-X;0;0;0;0;–
+afd;86;X;afd-085-X;1;0;1;0;–
+afd;87;Inhalt;afd-087-AU;10;4;1;2;DI EU UN VI VW
+afd;88;Inhalt;afd-087-AU;11;6;3;1;EN EU HA VW
+afd;89;Inhalt;afd-089-VW;12;6;5;2;AU BI HA UN
+afd;90;Inhalt;afd-089-VW;12;7;1;1;DI IN PF SI
+afd;91;Inhalt;afd-091-AU;10;6;3;1;EU JU MI VW ZI
+afd;92;Inhalt;afd-091-AU;10;3;3;1;DI EN EU FO KL UN VW
+afd;93;Inhalt;afd-091-AU;11;4;2;1;EU KU SI VI VW ZI
+afd;94;Inhalt;afd-094-AU afd-094-UN;9;5;1;1;FO IN KU MI MO VI
+afd;95;Inhalt;afd-094-AU afd-094-UN;8;7;1;1;AG BE BI IN JU KU PF VI VW
+afd;96;Inhalt;afd-096-AU;13;6;5;1;EU IN KU MI VE VI
+afd;97;Inhalt;afd-096-AU;7;3;3;1;BI EU HA IN
+afd;98;X;afd-098-X;1;0;1;1;–
+afd;99;X;afd-098-X;0;0;0;0;–
+afd;100;X;afd-098-X;1;0;0;0;MI ZI
+afd;101;Inhalt;afd-101-MI;14;2;4;2;EU SI SO ST VI WO ZI
+afd;102;Inhalt;afd-101-MI;13;9;2;1;AU GE JU SI SO VI ZI
+afd;103;Inhalt;afd-103-MI;12;2;2;2;BE EU ZI
+afd;104;Inhalt;afd-103-MI;12;5;1;3;BE EU JU MO SI VI ZI
+afd;105;Inhalt;afd-103-MI;17;3;6;1;BE DE EU FA SP ZI
+afd;106;Inhalt;afd-106-MI;13;4;3;2;BE JU MO SO ST VI ZI
+afd;107;Inhalt;afd-107-MI;12;2;0;3;EU JU MO ST ZI
+afd;108;Inhalt;afd-107-MI;14;3;4;3;AU BI KU LO SI ZI
+afd;109;Inhalt;afd-107-MI;13;3;3;4;AU EU JU ZI
+afd;110;Inhalt;afd-110-ZI afd-110-WO;16;3;5;2;JU KU MI UN
+afd;111;Inhalt;afd-110-ZI afd-110-WO;8;4;2;2;BE FA MI
+afd;112;Inhalt;afd-110-ZI afd-110-WO;12;5;3;4;BI EU FO GE LO MI NA PF SI SO ST UN
+afd;113;Inhalt;afd-113-ZI afd-113-UN;12;3;3;5;BI FO LO MI PF SO
+afd;114;Inhalt;afd-113-ZI afd-113-UN;15;9;7;1;BE DI EU FO LO MI NA
+afd;115;X;afd-115-X;0;0;0;0;–
+afd;116;X;afd-115-X;1;0;0;0;SI
+afd;117;Inhalt;afd-117-SI afd-117-JU;11;2;2;1;GE MI ZI
+afd;118;Inhalt;afd-117-SI afd-117-JU;10;4;1;1;BE FA KU MI ST VE
+afd;119;Inhalt;afd-117-SI afd-117-JU;15;4;5;3;BE VW ZI
+afd;120;Inhalt;afd-117-SI afd-117-JU;14;4;4;2;BE LO MI VW ZI
+afd;121;Inhalt;afd-121-SI afd-121-VI;17;3;5;2;AU DE EN IN JU KU MO UN
+afd;122;Inhalt;afd-121-SI afd-121-VI;10;4;2;2;JU KL KU MI SP
+afd;123;Inhalt;afd-121-SI afd-121-VI;13;3;4;1;BI GA JU MI PF VE VW
+afd;124;Inhalt;afd-124-VI afd-124-SI;14;8;0;2;AU EU FO HA IN JU KU SP
+afd;125;Inhalt;afd-124-VI afd-124-SI;13;5;6;1;DI FA SO
+afd;126;Inhalt;afd-124-VI afd-124-SI;10;6;3;2;BE BI DI EU RE ZI
+afd;127;X;afd-127-X;0;0;0;0;–
+afd;128;X;afd-127-X;1;0;0;0;DE JU
+afd;129;Inhalt;afd-129-DE;12;3;3;2;BI EN EU FO GA GE JU KL KU ZI
+afd;130;Inhalt;afd-129-DE;9;2;4;4;AU DI GE JU ZI
+afd;131;Inhalt;afd-129-DE;10;5;2;3;BI EU JU
+afd;132;Inhalt;afd-129-DE;13;6;3;2;BI DI HA JU KU UN
+afd;133;Inhalt;afd-133-DE afd-133-VI;13;4;3;2;AU BI EU GE HA JU KU UN
+afd;134;Inhalt;afd-133-DE afd-133-VI;17;2;5;3;AU EU JU MO
+afd;135;Inhalt;afd-133-DE afd-133-VI afd-135-DE;10;3;3;2;AU BE JU NA SI
+afd;136;Inhalt;afd-136-DE afd-136-JU afd-136-SI;10;7;2;1;BI UN
+afd;137;Inhalt;afd-136-DE afd-136-JU afd-136-SI;14;4;5;4;AG BE HA UN
+afd;138;Inhalt;afd-136-DE afd-136-JU afd-136-SI;11;4;3;1;EU
+afd;139;Inhalt;afd-136-DE afd-136-JU afd-136-SI;10;2;1;2;AU BE DI EU GE KU ZI
+afd;140;Inhalt;afd-136-DE afd-136-JU afd-136-SI;13;4;3;6;AU BE EU GA HA KL UN VW ZI
+afd;141;Inhalt;afd-141-EU;9;6;2;2;AU DE DI GA JU KU VI ZI
+afd;142;X;afd-142-X;1;0;0;1;DE JU
+afd;143;X;afd-142-X;0;0;0;0;–
+afd;144;X;afd-142-X;1;0;0;0;FA
+afd;145;Inhalt;afd-145-FA afd-145-ST afd-145-LO;16;5;2;2;JU PF RE UN
+afd;146;Inhalt;afd-145-FA afd-145-ST afd-145-LO;13;4;2;1;KI KU
+afd;147;Inhalt;afd-145-FA afd-145-ST afd-145-LO;15;6;3;3;BI JU KU RE WO
+afd;148;Inhalt;afd-145-FA afd-145-ST afd-145-LO;17;7;6;4;IN KI RE
+afd;149;Inhalt;afd-145-FA afd-145-ST afd-145-LO;18;6;5;4;BI FI JU KU UN VI
+afd;150;Inhalt;afd-150-VI;14;3;4;5;BE FA GE JU
+afd;151;Inhalt;afd-150-VI;15;5;4;2;AU BI DI FA GE JU KI KU
+afd;152;Inhalt;afd-150-VI;17;5;7;2;FA FO GE JU
+afd;153;Inhalt;afd-150-VI;14;6;4;1;BI FA KI KL KU LO ZI
+afd;154;Inhalt;afd-154-FA;15;5;4;2;–
+afd;155;Inhalt;afd-154-FA;14;7;4;1;AU BI IN JU PF
+afd;156;Inhalt;afd-154-FA;10;6;3;1;BI JU PF ZI
+afd;157;X;afd-157-X;0;0;0;0;–
+afd;158;X;afd-157-X;1;0;0;0;BI FO
+afd;159;Inhalt;afd-159-BI;12;5;6;1;FO KU UN VE
+afd;160;Inhalt;afd-159-BI;12;7;4;1;FO VI
+afd;161;Inhalt;afd-159-BI;13;5;1;1;BE DI FO KU VI
+afd;162;Inhalt;afd-159-BI;9;5;0;1;FO KU LO UN ZI
+afd;163;Inhalt;afd-163-BI afd-163-SP;12;5;4;1;BE EU FI FO HA KU
+afd;164;Inhalt;afd-163-BI;14;7;2;1;BE EU FO HA VI
+afd;165;Inhalt;afd-165-FO;14;4;2;1;AU BI EN GE MO NA UN
+afd;166;Inhalt;afd-165-FO;12;3;2;1;BI DI EN EU HA IN LO MO NA ST UN ZI
+afd;167;Inhalt;afd-165-FO;14;5;4;2;AG BI DI EU GE UN
+afd;168;Inhalt;afd-165-FO;2;1;0;1;BI EN LO
+afd;169;X;afd-169-X;0;0;0;0;–
+afd;170;X;afd-169-X;1;0;0;0;KU
+afd;171;Inhalt;afd-171-KU;13;3;3;2;EU FO JU PF SP VI
+afd;172;Inhalt;afd-171-KU;14;6;8;1;MO
+afd;173;Inhalt;afd-171-KU;10;7;1;1;DE GE JU PF RE SI VI VW
+afd;174;Inhalt;afd-174-KU;11;4;2;1;BI LO SP ST
+afd;175;Inhalt;afd-175-KU;9;5;3;1;AU IN KL
+afd;176;X;afd-176-X;1;0;0;1;KU
+afd;177;X;afd-176-X;7;3;4;3;DE DI FI
+bsw;1;X;bsw-001-X;2;0;1;1;DE
+bsw;2;Inhalt;bsw-002-AU bsw-002-UN bsw-002-GE bsw-002-RE;18;7;7;5;BE BI DE EN EU FO HA IN LO PF SI VE VW WO ZI
+bsw;3;Inhalt;bsw-002-AU bsw-002-UN bsw-002-GE bsw-002-RE;19;11;5;6;BI DE EN FO JU KL LO MO NA PF ST VE VW ZI
+bsw;4;Inhalt;bsw-002-AU bsw-002-UN bsw-002-GE bsw-002-RE;27;11;6;4;BI DE EU FO KU NA PF SI VW
+bsw;5;Inhalt;bsw-005-VW bsw-005-AU;26;15;11;3;BI DE EU JU KU UN
+bsw;6;Inhalt;bsw-005-VW bsw-005-AU;31;14;7;7;DE EU FO HA JU RE ST UN VE
+bsw;7;Inhalt;bsw-005-VW bsw-005-AU;30;11;12;7;BI DE EU JU ST VE VI
+bsw;8;Inhalt;bsw-008-AU bsw-008-EU;27;11;4;3;BE DE DI KU RE SI ST UN VE VW ZI
+bsw;9;Inhalt;bsw-008-AU bsw-008-EU;25;5;6;3;BE BI EN IN KL LO MO NA RE ST UN ZI
+bsw;10;Inhalt;bsw-010-EN bsw-010-MO bsw-010-KL;30;18;7;7;AU EU FO IN VI WO
+bsw;11;Inhalt;bsw-011-EN bsw-011-UN;33;19;8;5;AG AU DI EU FI FO IN KL NA ST VE
+bsw;12;Inhalt;bsw-011-EN bsw-011-UN;27;18;11;9;AU FI FO IN KL NA ST
+bsw;13;Inhalt;bsw-013-FO bsw-013-UN bsw-013-AU;24;14;2;5;DI EN GE HA IN KL MO NA ST VI
+bsw;14;Inhalt;bsw-013-FO bsw-013-UN bsw-013-AU;27;10;4;3;BE EU LO SP ST VE
+bsw;15;Inhalt;bsw-015-UN bsw-015-HA bsw-015-IN;22;12;5;3;AG BE BI DE DI EN FO JU KI KU LO MO RE ST WO
+bsw;16;Inhalt;bsw-015-UN bsw-015-HA bsw-015-IN bsw-016-ST bsw-016-VE bsw-016-SO bsw-016-FI;31;16;9;4;BE DI EN GE JU LO MO RE
+bsw;17;Inhalt;bsw-016-ST bsw-016-VE bsw-016-SO bsw-016-FI;27;16;4;7;AU FA FO HA LO RE UN WO
+bsw;18;Inhalt;bsw-018-BE;28;10;5;4;AU DI EN EU FO JU UN VW
+bsw;19;Inhalt;bsw-018-BE bsw-019-NA;30;17;9;3;AG AU IN JU KL SP ST UN
+bsw;20;Inhalt;bsw-020-AG;36;16;8;6;AU BE BI DI EN FA GE IN KL LO NA RE SI SO SP ST UN
+bsw;21;Inhalt;bsw-021-LO bsw-021-SO bsw-021-VI;26;17;5;8;AU BE BI EU FA FO GE JU KU RE UN
+bsw;22;Inhalt;bsw-021-LO bsw-021-SO bsw-021-VI bsw-022-RE;30;17;8;9;BE DE EU FI FO KI PF ZI
+bsw;23;Inhalt;bsw-022-RE bsw-023-RE;35;10;7;8;BE BI DE FA FI FO GE IN KI LO UN WO ZI
+bsw;24;Inhalt;bsw-024-BI bsw-024-SP;29;18;6;6;DI FA KI LO SO ZI
+bsw;25;Inhalt;bsw-024-BI bsw-024-SP;30;20;1;2;DE FO HA IN KI LO UN VI VW ZI
+bsw;26;Inhalt;bsw-026-GE bsw-026-PF;30;9;4;4;BE DI HA LO SO ST UN VE
+bsw;27;Inhalt;bsw-026-GE bsw-026-PF;31;14;10;3;BI FA HA SO SP ST UN VE WO ZI
+bsw;28;Inhalt;bsw-028-WO;27;16;4;5;BE EU FI FO IN MO SP UN
+bsw;29;Inhalt;bsw-029-MO bsw-029-IN;30;18;6;5;AG EU FO HA KL LO NA ST UN
+bsw;30;Inhalt;bsw-029-MO bsw-029-IN;32;20;12;4;AG DI EN FI GE KL SP UN
+bsw;31;Inhalt;bsw-031-ST bsw-031-SO bsw-031-KI;30;11;4;5;AG AU BI EN FA IN KU LO UN VE
+bsw;32;Inhalt;bsw-032-FA bsw-032-KI bsw-032-SP bsw-032-PF bsw-032-VI;28;17;4;3;AU BI FO GE IN JU KU LO ST UN ZI
+bsw;33;Inhalt;bsw-032-FA bsw-032-KI bsw-032-SP bsw-032-PF bsw-032-VI;35;11;5;8;BI DE HA JU KU LO RE SI WO
+bsw;34;Inhalt;bsw-034-VI;29;11;7;4;AU BI DI FO GE JU MO SI SP UN
+bsw;35;Inhalt;bsw-035-SI bsw-035-JU;24;13;4;4;BE BI DE DI EU GE KU LO MO SP
+bsw;36;Inhalt;bsw-035-SI bsw-035-JU bsw-036-MI bsw-036-AU;31;8;9;5;BE DE EN EU FA GE KI KL KU MO SO VI VW WO ZI
+bsw;37;Inhalt;bsw-036-MI bsw-036-AU bsw-037-ZI;28;7;5;5;BE BI EU JU KU LO SI
+bsw;38;Inhalt;bsw-036-MI bsw-036-AU;28;14;7;2;BI DE EU JU KL SP ST VW ZI
+bsw;39;Inhalt;bsw-039-DE bsw-039-JU bsw-039-GE;30;8;15;2;AU BI DI EU HA KL KU ST
+bsw;40;Inhalt;bsw-039-DE bsw-039-JU bsw-039-GE;28;14;6;4;AU BE BI DI EU KL KU LO UN VW
+bsw;41;Inhalt;bsw-039-DE bsw-039-JU bsw-039-GE bsw-041-KU;28;11;6;3;BE BI DI FA HA RE SP ST
+bsw;42;Inhalt;bsw-041-KU;27;10;9;3;AU BE BI DI FO IN JU LO RE UN VI
+bsw;43;Inhalt;bsw-043-DI bsw-043-GA;23;12;7;6;BE BI EU FO GE IN KU MO UN VI
+bsw;44;Inhalt;bsw-043-DI bsw-043-GA bsw-044-DE;26;12;4;2;AU BE EN EU GE JU RE SI UN VI
+bsw;45;Inhalt;bsw-044-DE;4;2;2;2;SI
+union;1;X;union-001-X;1;0;1;0;–
+union;2;X;union-001-X;5;1;2;5;AG BI DE EN EU FA FO GE KL KU MO NA PF RE VE VW ZI
+union;3;K;union-003-K;29;17;19;2;AU DI IN LO MI MO ST UN VW ZI
+union;4;K;union-003-K;33;23;8;2;AU BE DI EN EU FO KL ST UN
+union;5;K;union-003-K;34;27;7;4;AG AU BE DI EU FO LO RE SO ST UN VE WO
+union;6;K;union-003-K;33;25;10;1;AG AU BE DI EN EU FA FO GE IN JU MI MO SI SO VI ZI
+union;7;K;union-003-K;26;21;4;3;AU BE EU FO IN JU KU LO MI SI UN VE VI VW ZI
+union;8;K;union-003-K;38;26;9;3;AU EU FA KU SP ST UN VW ZI
+union;9;K;union-003-K;35;24;10;1;AU BE BI FA GE IN KI MO PF SO ST VI
+union;10;K;union-003-K;28;23;8;2;AU BE DE DI EU FI HA IN JU MO SP ST UN VE WO
+union;11;Inhalt;union-011-UN;5;4;5;1;–
+union;12;Inhalt;union-011-UN;32;21;23;1;AU BE DE DI EU IN KL LO SI VE ZI
+union;13;Inhalt;union-011-UN;22;9;8;1;AG AU BE EN FA LO ST ZI
+union;14;Inhalt;union-014-ST union-014-LO union-014-LO2;34;23;20;2;BE DI EN EU IN MO UN
+union;15;Inhalt;union-015-LO union-015-ZI;30;12;9;1;BE DI EU HA MI RE ST UN VI
+union;16;Inhalt;union-016-UN union-016-ST;32;18;7;4;AU BE DE DI EU FA FI IN KU LO ZI
+union;17;Inhalt;union-017-BE union-017-UN;30;21;10;2;AU DI EU JU LO
+union;18;Inhalt;union-017-BE union-017-UN;29;14;5;1;AU DI EU FO KU MO NA RE ST
+union;19;Inhalt;union-019-UN union-019-AU;33;20;11;1;DI EN EU FO HA IN JU LO RE ST
+union;20;Inhalt;union-019-UN union-019-AU;32;20;8;2;AG BE EU FO IN KL NA
+union;21;Inhalt;union-021-EN;28;17;6;3;AU BI EU FO IN JU KL UN
+union;22;Inhalt;union-021-EN;36;17;9;2;AU BE DI EU FO KL ST UN WO
+union;23;Inhalt;union-021-EN union-023-KL;30;14;8;2;AU EU FO IN NA SP UN
+union;24;Inhalt;union-023-KL;30;13;3;7;AU EN EU FO GE HA IN NA SP ST UN
+union;25;Inhalt;union-025-NA;34;13;18;2;EN FO KL SP ST VW
+union;26;Inhalt;union-025-NA;29;18;14;1;AU BE DI FO GE IN JU KL SI UN
+union;27;Inhalt;union-027-FO;33;22;4;1;AU BE BI DI EN EU IN SP ST UN VI
+union;28;Inhalt;union-027-FO;31;19;7;2;BE BI FA LO UN VE VI
+union;29;Inhalt;union-029-DI;31;23;6;1;AU BE BI EU FO HA IN ST UN VI
+union;30;Inhalt;union-029-DI;34;16;12;2;AU BE EU FO IN JU MO ST UN
+union;31;Inhalt;union-029-DI union-031-SO;30;22;13;1;AU BE FO GE KU LO ZI
+union;32;Inhalt;union-031-SO;34;18;6;2;AU BE DI HA LO ST UN VE
+union;33;Inhalt;union-033-LO;26;16;2;2;AU BI DE DI EU JU RE UN VE WO
+union;34;Inhalt;union-034-WO union-034-VE union-034-RE;33;22;6;3;BE BI EU FA JU LO ST UN
+union;35;Inhalt;union-034-RE;34;17;10;5;AG AU BE BI LO SO ST VW
+union;36;Inhalt;union-036-AG union-036-NA;28;17;7;1;BE EN EU FO HA IN KL PF ST UN
+union;37;Inhalt;union-036-AG union-036-NA;34;22;10;1;BE BI DI FO HA IN JU KL MI ST UN
+union;38;Inhalt;union-038-JU union-038-SI union-038-GE;26;11;15;1;AU BE DI EU VW
+union;39;Inhalt;union-038-JU union-038-SI union-038-GE union-039-JU;37;20;16;4;AG AU BE FA FO MO VI
+union;40;Inhalt;union-038-JU union-038-SI union-038-GE;29;18;9;1;BE DI FI MO VI VW WO
+union;41;Inhalt;union-041-SI union-041-MI;30;18;11;1;AG AU BE DI IN JU KU VW
+union;42;Inhalt;union-041-SI union-041-MI;25;15;9;1;AU EN EU GE IN KU MO NA UN VW ZI
+union;43;Inhalt;union-043-MI;29;22;7;1;AU EN EU FA JU KU SI SO UN
+union;44;Inhalt;union-043-MI;28;16;7;1;AU BE DE EU LO SI VI ZI
+union;45;Inhalt;union-045-SI;30;15;3;3;AU BE BI DE FO IN JU KU MI MO SP VI ZI
+union;46;Inhalt;union-045-SI;30;19;7;1;AU FO JU KU MI SP VE VI ZI
+union;47;Inhalt;union-047-AU;26;12;6;1;BE DE DI EU GE JU SI VI VW
+union;48;Inhalt;union-047-AU;27;14;14;1;BI EU VW
+union;49;Inhalt;union-047-AU;29;18;7;1;DE EN EU IN JU KU MO SI SP VI VW ZI
+union;50;Inhalt;union-047-AU;29;16;10;1;DE EU FA IN JU SI UN VI VW ZI
+union;51;Inhalt;union-051-VW;31;15;13;2;AU BE DI EU FO IN UN
+union;52;Inhalt;union-051-VW;30;19;9;4;AU BI EU HA JU SP VI
+union;53;Inhalt;union-051-VW;26;14;4;2;AU EU FO HA JU UN
+union;54;Inhalt;union-054-EU;27;15;5;1;AU BE DI EN FI FO GA IN JU KL MO UN VW ZI
+union;55;Inhalt;union-054-EU;19;11;8;1;AU JU VW ZI
+union;56;Inhalt;union-056-ZI union-056-SP;28;11;17;1;AU BI DE FA FO JU KU VI
+union;57;Inhalt;union-056-ZI union-056-SP union-057-KU union-057-RE;37;18;6;2;BE BI DI JU LO ST UN VW
+union;58;Inhalt;union-057-KU union-057-RE;33;15;10;1;BE BI DI FO HA IN PF VI VW
+union;59;Inhalt;union-057-KU union-057-RE;34;13;8;3;BI DE HA IN JU MO SI SP ST UN VI ZI
+union;60;Inhalt;union-057-KU union-057-RE;30;15;9;4;BI EU GE MI PF SP VI ZI
+union;61;Inhalt;union-061-SP union-061-VI;36;22;12;2;BE BI DE DI EU GE IN LO SI UN VW
+union;62;Inhalt;union-061-SP union-061-VI;31;17;9;1;AU BE BI FA GE JU KU LO MO SO
+union;63;Inhalt;union-063-FA union-063-VI;38;25;10;1;BE BI DI EU IN KI MO SO SP ST ZI
+union;64;Inhalt;union-063-FA union-063-VI;26;14;11;2;AU BI GE JU SI
+union;65;Inhalt;union-065-KI union-065-BI;34;16;13;1;BE DI FA FO HA IN SO UN
+union;66;Inhalt;union-065-KI union-065-BI;27;14;5;2;AU DI FO GE IN KU LO NA UN
+union;67;Inhalt;union-067-BI union-067-FO;34;19;11;1;AU BE DI EU HA IN LO UN
+union;68;Inhalt;union-067-BI union-067-FO;35;21;15;1;AU BE DI EU HA UN VW WO
+union;69;Inhalt;union-067-BI union-067-FO union-069-GE;27;14;5;1;AU BE DI FI HA IN LO PF ZI
+union;70;Inhalt;union-069-GE;34;23;7;1;AU BE BI FA FO IN SI ST UN VI
+union;71;Inhalt;union-069-GE union-071-PF;27;16;5;2;AU BE DI FO HA LO SO ST UN
+union;72;Inhalt;union-071-PF;29;15;10;1;AU BE DI GE IN LO MO WO ZI
+union;73;Inhalt;union-073-WO;35;21;10;2;BE BI DI EN EU FA IN ST UN VE
+union;74;Inhalt;union-074-MO union-074-IN;36;20;4;2;BE BI EU HA JU KL SP ST UN
+union;75;Inhalt;union-074-MO union-074-IN;32;14;7;1;AU BE DI EN FO KL SP ST UN VI
+union;76;Inhalt;union-076-HA union-076-DE;36;20;14;1;AU BE DI EU FA IN KU LO NA UN
+union;77;Inhalt;union-076-HA union-076-DE;33;14;10;2;BE BI DI IN JU KL LO MO PF ST UN
+union;78;Inhalt;union-078-FI union-078-GA;31;18;9;6;AU EU HA MO UN
+union;79;Inhalt;union-078-FI union-078-GA union-079-BE;33;16;16;4;DE DI EU KU LO RE SP UN
+union;80;Inhalt;union-079-BE;9;6;3;1;DI EU IN JU MO
+union;81;X;union-081-X;12;1;11;2;AU
+union;82;X;union-081-X;1;0;0;1;AG MO
+fdp;1;X;fdp-001-X;1;0;0;1;DE
+fdp;2;X;fdp-001-X;1;0;0;1;DE
+fdp;3;X;fdp-001-X;35;4;10;34;AG BE BI DE DI EN FA FO GE HA IN KL KU LO MO NA PF SP ST UN VI VW ZI
+fdp;4;X;fdp-001-X;5;0;1;4;AU EU
+fdp;5;Inhalt;fdp-005-DE fdp-005-HA;36;15;24;7;BI EN EU FA FO GE LO UN VI ZI
+fdp;6;Inhalt;fdp-005-DE fdp-005-HA;7;5;5;3;UN VE
+fdp;7;Inhalt;fdp-007-KI;27;15;6;1;BE BI FA FO KU PF UN VI
+fdp;8;Inhalt;fdp-007-KI fdp-008-BI;25;18;6;2;BE DI FA FO HA IN JU LO ZI
+fdp;9;Inhalt;fdp-008-BI;26;20;3;2;AU DE DI FO IN JU KU LO MO ST VI ZI
+fdp;10;Inhalt;fdp-008-BI;29;25;2;1;EU FA FI FO GE HA KI KL KU RE ST UN VI
+fdp;11;Inhalt;fdp-011-FO;27;21;3;1;AU BI DE DI EU FA GE JU KU UN VW
+fdp;12;Inhalt;fdp-012-UN fdp-012-BE;27;14;10;3;EN FA FO JU LO MI ST VE
+fdp;13;Inhalt;fdp-012-UN fdp-012-BE;35;21;13;4;AU DI EU FA JU KL MO NA
+fdp;14;Inhalt;fdp-014-ST fdp-014-VE;28;19;6;4;BE DE EU FA FI FO JU LO MO RE SO UN
+fdp;15;Inhalt;fdp-015-VE fdp-015-ST fdp-015-UN;29;18;4;4;BE DI EU IN LO MO RE
+fdp;16;Inhalt;fdp-016-FI fdp-016-BE;23;22;4;1;AU BI DI EU FO KU RE SI ST UN VE
+fdp;17;Inhalt;fdp-016-FI fdp-016-BE fdp-017-GA;28;23;2;6;DI EN EU FO KL ST UN
+fdp;18;Inhalt;fdp-018-EN fdp-018-LO;27;20;5;2;AU BE DI FO GE KL UN
+fdp;19;Inhalt;fdp-019-LO fdp-019-SO;31;23;11;3;AU DI EN EU GE KI KU NA RE SI SP ST
+fdp;20;Inhalt;fdp-019-LO fdp-019-SO;25;19;6;4;BE IN MO PF SI ST VE WO ZI
+fdp;21;Inhalt;fdp-021-RE;35;20;9;2;BE DE FA FI GE LO PF SO ST UN VE VI VW
+fdp;22;Inhalt;fdp-022-JU fdp-022-SI fdp-022-DI;31;14;11;1;AU BE EU GE IN LO MI PF SP ST ZI
+fdp;23;Inhalt;fdp-022-JU fdp-022-SI fdp-022-DI;26;19;6;2;BE BI FI FO LO MO UN VE ZI
+fdp;24;Inhalt;fdp-022-JU fdp-022-SI fdp-022-DI;28;20;6;1;AG AU BE DE EU FO GE IN MO SP UN VI VW
+fdp;25;Inhalt;fdp-025-VI fdp-025-SI fdp-025-KU;24;20;4;2;BI DE DI JU KI LO MO
+fdp;26;Inhalt;fdp-025-VI fdp-025-SI fdp-025-KU;25;17;5;1;AU BE BI DI FO JU ST
+fdp;27;Inhalt;fdp-025-VI fdp-025-SI fdp-025-KU;28;20;6;1;AU BI DE DI EU JU LO MI ZI
+fdp;28;Inhalt;fdp-028-MI fdp-028-ZI;27;23;2;2;EU FA FO IN JU LO SI SO
+fdp;29;Inhalt;fdp-029-ZI;25;18;7;2;BE BI DE DI FA FO GE IN JU KU LO RE SI VI
+fdp;30;Inhalt;fdp-030-FA fdp-030-LO fdp-030-PF;26;14;5;5;BE BI DI FI MO RE SI ST UN VI VW
+fdp;31;Inhalt;fdp-030-FA fdp-030-LO fdp-030-PF;23;19;3;1;BE BI DI FI GE IN JU KI MO RE SP ST VI
+fdp;32;Inhalt;fdp-032-SP;26;17;8;1;BE BI DE DI GE KU PF SI ST UN VE VI VW ZI
+fdp;33;Inhalt;fdp-033-GE;27;21;6;1;BE DI EU FO IN PF SI UN
+fdp;34;Inhalt;fdp-033-GE;31;21;10;2;BE DE DI LO PF SI VE VI ZI
+fdp;35;Inhalt;fdp-035-PF fdp-035-HA fdp-035-EU;34;20;17;1;BE DI FA FI JU LO MO RE UN
+fdp;36;Inhalt;fdp-035-HA fdp-035-EU;23;15;5;2;BE BI DI GA IN ST UN ZI
+fdp;37;Inhalt;fdp-037-BE fdp-037-DI;27;19;12;1;FO HA LO MO NA ST ZI
+fdp;38;Inhalt;fdp-037-BE fdp-037-DI;27;18;6;1;AU FO GE IN KU MO ST UN
+fdp;39;Inhalt;fdp-037-BE fdp-037-DI;39;19;8;2;AG AU EU FO GE IN KL MO UN WO
+fdp;40;Inhalt;fdp-040-KL;23;17;3;6;AU BE EN EU FO MO NA UN VI
+fdp;41;Inhalt;fdp-041-NA fdp-041-IN;29;14;7;2;AU BE DI EN EU FO KL MO UN
+fdp;42;Inhalt;fdp-041-NA fdp-041-IN fdp-042-MO fdp-042-MO2;32;23;6;2;BE BI DI EN EU FO HA KL KU LO ST UN VI ZI
+fdp;43;Inhalt;fdp-042-MO fdp-043-WO fdp-043-EN;28;15;4;1;BE DI EU FO HA IN KL LO ST UN
+fdp;44;Inhalt;fdp-043-WO fdp-043-EN;34;23;10;1;BE DI EU FO GE IN LO MO NA RE SO ST UN VE
+fdp;45;Inhalt;fdp-043-WO fdp-043-EN fdp-045-AG;32;26;7;7;AU DI EU FA FO HA JU KL KU LO NA RE SP ST UN
+fdp;46;Inhalt;fdp-045-AG;26;15;9;1;AU BI EN EU FO GE HA IN KL NA UN
+fdp;47;Inhalt;fdp-047-VW;24;12;6;2;AU DE EU HA JU VE VI
+fdp;48;Inhalt;fdp-047-VW;26;21;4;2;AU DE EU FI HA VI
+fdp;49;Inhalt;fdp-049-AU;29;17;6;2;BE DI EN EU IN JU MI UN VI ZI
+fdp;50;Inhalt;fdp-049-AU;22;16;4;3;EU JU SI UN VI VW
+fdp;51;Inhalt;fdp-049-AU fdp-051-EU;25;16;7;1;BE DE IN SI UN VI VW
+fdp;52;Inhalt;fdp-051-EU;21;13;3;1;AU DI EN FO JU KL UN VI VW
+gruene;1;X;gruene-001-X;1;0;1;1;–
+gruene;2;X;gruene-001-X;0;0;0;0;–
+gruene;3;X;gruene-001-X;1;0;1;1;–
+gruene;4;X;gruene-001-X;5;2;1;5;AU BE DI EN EU FO HA KL MO NA UN VI
+gruene;5;X;gruene-001-X;7;1;1;4;AG BI FA FO GE KI KL NA PF RE ST VI
+gruene;6;X;gruene-001-X;4;1;1;4;DE DI EU IN JU KU MI SI SP ST VI VW ZI
+gruene;7;X;gruene-001-X;2;0;1;1;AU EU KL VI VW
+gruene;8;Inhalt;gruene-008-HA gruene-008-DE;18;2;11;2;FA FO SP UN ZI
+gruene;9;Inhalt;gruene-008-HA gruene-008-DE;23;6;15;2;AU EN EU KI KL LO NA SI VI WO ZI
+gruene;10;Inhalt;gruene-008-HA gruene-008-DE;30;19;14;2;AG BE EU FA FO IN KL LO NA UN VE ZI
+gruene;11;Inhalt;gruene-008-HA gruene-008-DE;24;14;15;2;BI EN FO GE KI KU LO MO SP ST VI WO
+gruene;12;Inhalt;gruene-008-HA gruene-008-DE;16;8;8;2;AU EU KL KU VI VW
+gruene;13;Inhalt;gruene-008-HA gruene-008-DE;8;4;7;1;–
+gruene;14;X;gruene-014-X;1;0;1;1;–
+gruene;15;Inhalt;gruene-015-UN gruene-015-IN;7;4;2;2;AU DE EU FO KL PF SP
+gruene;16;Inhalt;gruene-015-UN gruene-015-IN;18;13;3;2;BE EN EU FO KL LO NA ZI
+gruene;17;Inhalt;gruene-015-UN gruene-015-IN;17;11;2;2;AU BE DI EN EU FO HA KL LO MO SP ST WO ZI
+gruene;18;Inhalt;gruene-018-UN gruene-018-BE;21;16;6;3;AU DI EU HA IN ST
+gruene;19;Inhalt;gruene-019-LO gruene-019-ST gruene-019-ZI;21;15;2;3;BE BI EU FA RE UN VI
+gruene;20;Inhalt;gruene-019-LO gruene-019-ST gruene-019-ZI;22;16;5;3;AU BE DI EU FO HA MI PF RE UN VI
+gruene;21;Inhalt;gruene-021-UN gruene-021-FI gruene-021-FO;20;9;1;2;BE EN EU HA IN KL
+gruene;22;Inhalt;gruene-021-UN gruene-021-FI gruene-021-FO;20;16;3;3;EN EU HA JU KL NA
+gruene;23;Inhalt;gruene-023-FO gruene-023-KL;18;14;3;2;BE BI DI EU HA IN KU MO UN
+gruene;24;Inhalt;gruene-023-FO gruene-023-KL;16;14;1;4;AU BE BI EN EU HA LO NA UN
+gruene;25;Inhalt;gruene-023-FO gruene-023-KL;18;13;1;4;AU DI EN EU HA IN JU LO MO UN
+gruene;26;Inhalt;gruene-023-FO gruene-023-KL;22;15;5;2;BE BI DI EN EU IN UN VE VI
+gruene;27;Inhalt;gruene-027-UN gruene-027-LO;19;11;4;3;AU BE DI EN EU FI IN RE ST
+gruene;28;Inhalt;gruene-027-UN gruene-027-LO;20;13;6;2;AU EU FA FO IN KL NA RE VE
+gruene;29;Inhalt;gruene-029-AU;17;13;2;2;BE DI EU JU KL LO MO NA UN VI
+gruene;30;Inhalt;gruene-029-AU;17;9;3;3;BE DI EN EU FO JU KL MO NA UN VI
+gruene;31;Inhalt;gruene-031-NA gruene-031-EN;21;13;6;2;AG AU BE DI EU GE HA IN ST UN
+gruene;32;Inhalt;gruene-031-NA gruene-031-EN gruene-032-GA;18;10;4;2;AG BI DI FI LO MO RE UN VI
+gruene;33;Inhalt;gruene-033-BE gruene-033-DI;20;13;5;2;AU EU HA IN LO MO ZI
+gruene;34;Inhalt;gruene-033-BE gruene-033-DI;24;16;6;2;BI EU FO HA IN KU LO MO PF ST UN VI WO
+gruene;35;Inhalt;gruene-033-BE gruene-033-DI;20;14;4;3;DE EU FO IN KU RE ST UN
+gruene;36;Inhalt;gruene-036-HA;20;14;5;3;BI DI EN EU FI FO GA IN KI KL MO NA ST UN
+gruene;37;Inhalt;gruene-036-HA;21;15;3;3;AU BE BI DE DI EU IN KL NA ST UN
+gruene;38;Inhalt;gruene-038-KL gruene-038-MO gruene-038-KL2;23;13;5;5;AU BE EN EU FO LO
+gruene;39;Inhalt;gruene-038-KL gruene-038-MO;17;11;1;2;AG EN FI HA IN JU NA ST UN
+gruene;40;Inhalt;gruene-038-KL gruene-038-MO;23;17;5;5;EN EU IN NA SP ST UN WO
+gruene;41;Inhalt;gruene-041-EN gruene-041-EN2;18;12;2;4;AG AU BE IN KL MO NA UN WO
+gruene;42;Inhalt;gruene-041-EN;21;15;2;3;BE DI EU HA IN KL LO MO NA RE UN ZI
+gruene;43;Inhalt;gruene-041-EN;21;16;4;4;AU EU FO HA IN KL MI NA ST UN
+gruene;44;Inhalt;gruene-044-EN gruene-044-WO;19;14;4;3;BE EU HA IN KL UN
+gruene;45;Inhalt;gruene-044-EN gruene-044-WO;20;10;2;3;AG AU EU FO IN KL MO NA SI SP UN
+gruene;46;Inhalt;gruene-046-IN gruene-046-MO;23;17;5;2;BE FI HA KL MI NA SI UN
+gruene;47;Inhalt;gruene-046-IN gruene-046-MO;20;17;3;2;EN FO GE HA KL UN VI
+gruene;48;Inhalt;gruene-046-IN gruene-046-MO;23;13;4;6;BI DI EU KL MI NA VI
+gruene;49;Inhalt;gruene-049-MO;19;16;1;5;AG BI HA IN KL LO SP
+gruene;50;Inhalt;gruene-049-MO;23;9;2;3;DI EN EU FO IN KL KU LO NA SP UN VI
+gruene;51;Inhalt;gruene-051-NA gruene-051-IN;21;11;2;3;BE DE DI EU FA GE HA JU KL PF SP
+gruene;52;Inhalt;gruene-051-NA gruene-051-IN;17;13;4;3;AG BI DI EN EU FO JU KI KU ST UN
+gruene;53;Inhalt;gruene-051-NA gruene-051-IN;22;12;6;3;BE EU FO GE KL MO UN VE
+gruene;54;Inhalt;gruene-054-NA;22;15;9;3;AG AU EU FO IN KU
+gruene;55;Inhalt;gruene-054-NA;21;15;13;2;AG EU GE JU KL MO VI
+gruene;56;Inhalt;gruene-054-NA;19;11;9;3;AG EN EU FO IN KL UN
+gruene;57;Inhalt;gruene-057-AG;16;9;4;3;AU BE FI GE KL LO NA UN VI
+gruene;58;Inhalt;gruene-057-AG;21;13;7;1;AU BE EN FO IN JU KL NA UN VE
+gruene;59;Inhalt;gruene-057-AG;22;14;4;4;BE BI DI EU FO KL KU NA VE
+gruene;60;Inhalt;gruene-057-AG;24;19;7;2;BI EN FO KI KL PF ST UN
+gruene;61;Inhalt;gruene-061-AG;22;15;5;3;AU EU FO GE IN JU LO NA SI SP UN
+gruene;62;Inhalt;gruene-061-AG;7;5;5;1;AU GE
+gruene;63;X;gruene-063-X;1;0;1;1;–
+gruene;64;X;gruene-063-X;1;0;1;1;–
+gruene;65;Inhalt;gruene-065-LO;10;2;4;2;BE DI FA FO GE KI PF ST WO
+gruene;66;Inhalt;gruene-065-LO;22;10;6;2;BI DI FA FO GE HA IN KI KL PF UN VI WO ZI
+gruene;67;Inhalt;gruene-065-LO;21;9;4;5;AU BE BI DE EU FA MI SO UN ZI
+gruene;68;Inhalt;gruene-068-LO;25;20;6;2;BE BI DI EU FA GE JU KL KU NA RE UN VI
+gruene;69;Inhalt;gruene-068-LO gruene-069-WO;25;15;5;4;BI FA IN JU KI KU MI PF RE ST VI
+gruene;70;Inhalt;gruene-069-WO;25;15;3;3;FA FI HA IN JU KL MI MO RE VI
+gruene;71;Inhalt;gruene-071-WO;23;18;5;3;BE DI EU FI IN KL MI ST UN
+gruene;72;Inhalt;gruene-071-WO;23;17;4;2;DI EN FO HA IN KL KU NA SP UN VI
+gruene;73;Inhalt;gruene-071-WO gruene-073-VE;21;10;7;4;AG AU EU HA IN KL MO NA ST UN
+gruene;74;Inhalt;gruene-074-ST gruene-074-FI;23;15;6;5;BE FA IN LO MO RE SO UN
+gruene;75;Inhalt;gruene-074-ST gruene-074-FI gruene-075-KI;21;12;5;3;BI FA IN KU LO PF UN VE ZI
+gruene;76;Inhalt;gruene-075-KI;18;11;4;3;BI DE EU FA FO LO MI PF ST UN VI ZI
+gruene;77;Inhalt;gruene-077-BI;19;17;2;2;AG BE DE DI GE HA IN JU KI KU LO NA UN VI ZI
+gruene;78;Inhalt;gruene-077-BI;25;16;6;4;GE KI KU LO MO UN ZI
+gruene;79;Inhalt;gruene-077-BI gruene-079-BI gruene-079-FO;21;17;7;2;BE DI FA IN LO MI UN VI WO
+gruene;80;Inhalt;gruene-079-BI gruene-079-FO;20;12;3;2;BE DI FA HA IN KL KU LO VI
+gruene;81;Inhalt;gruene-079-BI gruene-079-FO;17;10;2;3;FA KI KL KU VI VW ZI
+gruene;82;Inhalt;gruene-082-FA gruene-082-FA2;24;15;6;6;BE EU GE HA LO PF SO UN VI ZI
+gruene;83;Inhalt;gruene-083-FA gruene-083-SP;21;16;3;4;BE BI DI KI LO MO RE SO ST VI
+gruene;84;Inhalt;gruene-083-FA gruene-083-SP;17;13;4;2;BE DE GE IN KU MI MO SO VI ZI
+gruene;85;Inhalt;gruene-085-DE gruene-085-FA gruene-085-DI;23;17;7;2;BI EU JU KU SP
+gruene;86;Inhalt;gruene-085-DE gruene-085-FA gruene-085-DI;18;10;5;2;BI FO GE IN JU KI PF RE SI SP VI
+gruene;87;Inhalt;gruene-085-DE gruene-085-FA gruene-085-DI;19;12;6;2;BE BI FO GE JU PF RE VE VI WO
+gruene;88;Inhalt;gruene-088-GE;18;16;4;2;BE DI FO HA PF ST UN VI
+gruene;89;Inhalt;gruene-088-GE;18;16;5;2;AU BE DI EU FO HA KL LO PF SI UN VI
+gruene;90;Inhalt;gruene-088-GE;22;18;3;2;BE BI DI IN LO PF SI VI ZI
+gruene;91;Inhalt;gruene-088-GE;19;16;1;2;AU DE DI FO HA IN LO PF SO VE VI ZI
+gruene;92;Inhalt;gruene-092-PF gruene-092-GE;21;15;2;2;BI FA HA KI LO MI RE SP VI ZI
+gruene;93;Inhalt;gruene-092-PF gruene-092-GE;17;10;3;3;BE DI EU HA LO RE SO SP ST VI ZI
+gruene;94;Inhalt;gruene-092-PF gruene-092-GE;16;14;3;2;BE BI HA LO SP VI WO
+gruene;95;Inhalt;gruene-095-GE;22;18;8;2;BI DI FA FO HA IN MI VI ZI
+gruene;96;Inhalt;gruene-095-GE;20;15;4;2;AU DI EU FO IN KL SI VW
+gruene;97;Inhalt;gruene-095-GE gruene-097-RE;19;12;2;4;AU BE FA FO KI LO MI UN VE VI ZI
+gruene;98;Inhalt;gruene-097-RE;20;19;2;4;BE DE FI HA KL LO VI
+gruene;99;Inhalt;gruene-097-RE gruene-099-SO;24;15;6;3;BI GE KU LO PF UN VI
+gruene;100;Inhalt;gruene-099-SO;15;11;5;1;BE BI GE LO RE SP VI
+gruene;101;X;gruene-101-X;1;0;1;1;–
+gruene;102;X;gruene-101-X;1;0;1;1;–
+gruene;103;Inhalt;gruene-103-DE gruene-103-KU;12;4;2;2;EU JU SI UN VI
+gruene;104;Inhalt;gruene-103-DE gruene-103-KU;24;9;7;3;AU BE DI EN EU JU KL MO SI VI VW ZI
+gruene;105;Inhalt;gruene-103-DE gruene-103-KU;21;9;8;2;AG AU BE BI DI EU IN MO SP VI VW
+gruene;106;Inhalt;gruene-106-KU;17;12;5;2;BI DE FO JU LO PF SP VI
+gruene;107;Inhalt;gruene-106-KU;17;15;7;4;AU DE EU FO GE JU MI SI SP VI ZI
+gruene;108;Inhalt;gruene-106-KU gruene-108-HA;18;9;2;2;BE DE FO GE IN LO MI MO SI SP UN ZI
+gruene;109;Inhalt;gruene-108-HA gruene-109-DE;18;13;3;2;BE EN FI IN JU KU UN
+gruene;110;Inhalt;gruene-109-DE;19;15;10;2;AG BI DI EU KU RE VI
+gruene;111;Inhalt;gruene-109-DE gruene-111-SP;23;18;9;2;BE BI DI IN KU MI MO NA SI ST VI ZI
+gruene;112;Inhalt;gruene-111-SP;22;17;3;2;BE BI DE DI EU GE IN MO PF ST VI ZI
+gruene;113;Inhalt;gruene-111-SP gruene-113-JU gruene-113-DI;19;12;3;2;BE BI DE KU NA RE SI UN
+gruene;114;Inhalt;gruene-113-JU gruene-113-DI;24;17;5;1;BE DE EU FO VI
+gruene;115;Inhalt;gruene-113-JU gruene-113-DI;22;19;2;2;BE DE EU KU LO MO RE SI VI
+gruene;116;Inhalt;gruene-116-VI;24;19;4;5;AU BE BI DI EU FO GE HA IN JU SI WO
+gruene;117;Inhalt;gruene-116-VI;22;18;8;3;AU BE BI EU FO IN KU ZI
+gruene;118;Inhalt;gruene-116-VI;21;12;2;2;BI FA GE JU LO MO SI WO
+gruene;119;Inhalt;gruene-119-VI;19;15;2;2;AU DI EU FA GE JU MI PF SI
+gruene;120;Inhalt;gruene-119-VI;15;13;5;5;AU BI DE EU FO GE IN JU LO SI UN
+gruene;121;Inhalt;gruene-119-VI;23;18;7;3;BE GE JU LO SI
+gruene;122;Inhalt;gruene-122-FA gruene-122-VI;18;14;2;2;AU BE BI DI GE LO PF ST
+gruene;123;Inhalt;gruene-122-FA gruene-122-VI;23;18;5;3;BE BI DI EU FI HA IN JU LO MI RE UN VE WO ZI
+gruene;124;Inhalt;gruene-122-FA gruene-122-VI;21;19;4;2;DE IN JU KU SI VE WO
+gruene;125;Inhalt;gruene-125-KU;19;16;0;2;AU BI EU HA MO ST UN
+gruene;126;Inhalt;gruene-125-KU;23;16;5;2;BE BI DE DI EU LO MI UN ZI
+gruene;127;Inhalt;gruene-127-ZI;23;12;8;2;BE BI FA FO HA JU KU MI PF VI
+gruene;128;Inhalt;gruene-127-ZI;27;18;8;2;BE BI DI FA GA GE IN JU KI KU LO MI WO
+gruene;129;Inhalt;gruene-127-ZI;22;15;6;2;AU BE EU FA IN KL KU LO MI UN VI VW
+gruene;130;Inhalt;gruene-130-MI;20;12;4;2;DE DI EU FA JU VI ZI
+gruene;131;Inhalt;gruene-130-MI;23;15;6;2;AU BI DE EU JU LO ST VI VW WO ZI
+gruene;132;Inhalt;gruene-130-MI;24;17;6;2;BE DE EU JU SI VE VI ZI
+gruene;133;Inhalt;gruene-133-SI gruene-133-BE;23;13;5;2;AU BI DI FI FO IN JU UN VW
+gruene;134;Inhalt;gruene-133-SI gruene-133-BE;25;15;4;2;AU BI EU FO JU KU LO MO RE
+gruene;135;Inhalt;gruene-133-SI gruene-133-BE;22;16;4;4;AU DE FO GE JU ST VE
+gruene;136;Inhalt;gruene-133-SI gruene-133-BE;22;13;4;3;BI DE DI EU FI JU KU ST UN
+gruene;137;Inhalt;gruene-137-SI;21;19;4;2;BE DE DI EU FO JU KU UN VW
+gruene;138;Inhalt;gruene-137-SI;22;13;12;3;BI DI IN KL KU MO NA SP VI VW
+gruene;139;Inhalt;gruene-137-SI;20;16;6;2;AU DE DI EN EU FO IN JU UN VW
+gruene;140;Inhalt;gruene-140-DI;17;12;2;2;BE BI DE EU FO HA JU KU SI ST
+gruene;141;Inhalt;gruene-140-DI;23;10;4;6;AG AU BE DE EU FI FO HA IN KL VW
+gruene;142;Inhalt;gruene-142-EU gruene-142-AU;19;12;6;2;BI DE EN GE IN SI VW
+gruene;143;Inhalt;gruene-142-EU gruene-142-AU;23;17;6;3;DE JU VI
+gruene;144;Inhalt;gruene-142-EU gruene-142-AU;19;13;3;2;BI DI FI FO HA IN JU KL MI NA ST UN
+gruene;145;Inhalt;gruene-142-EU gruene-142-AU;20;11;5;2;DE SI VE VW
+gruene;146;Inhalt;gruene-146-AU;21;13;5;2;EU FO KL KU MO UN VE VI VW
+gruene;147;Inhalt;gruene-146-AU;24;8;16;4;EU SI VI VW
+gruene;148;Inhalt;gruene-146-AU;21;14;7;2;BE EU MI SI VI
+gruene;149;Inhalt;gruene-149-AU;16;11;12;2;BE DI EU RE SP VW
+gruene;150;Inhalt;gruene-149-AU;17;10;5;2;BI DE DI FO JU KU MI SP VI VW ZI
+gruene;151;Inhalt;gruene-149-AU;18;11;8;2;BI EU FO KU MI SI VI
+gruene;152;Inhalt;gruene-152-VW;19;11;3;3;AU EU FI GE HA IN MI UN
+gruene;153;Inhalt;gruene-152-VW;20;8;6;2;AU DI EU
+gruene;154;Inhalt;gruene-152-VW;18;11;3;2;AU BE BI DE EU FA LO SP UN ZI
+gruene;155;Inhalt;gruene-152-VW gruene-155-AU;19;12;6;4;EN EU FI FO HA KL MI RE UN VI
+gruene;156;Inhalt;gruene-155-AU;18;12;7;4;BI EN FO GE KL NA UN VI
+gruene;157;Inhalt;gruene-155-AU;15;13;3;6;AG EU FI FO GE HA KL NA UN
+gruene;158;X;gruene-158-X;4;0;4;2;–
+gruene;159;X;gruene-158-X;1;0;1;1;–
+gruene;160;X;gruene-158-X;0;0;0;0;–
+linke;1;X;linke-001-X;6;3;6;0;–
+linke;2;X;linke-001-X;9;5;3;8;EN EU FA FI FO GA GE JU KL LO MO PF RE SI SO SP ST UN VE VI VW WO ZI
+linke;3;X;linke-001-X;16;1;7;13;AG BE BI DE DI HA IN JU KI KU MI NA SI SP UN VE VI VW ZI
+linke;4;Inhalt;linke-004-DE linke-004-AU;45;26;23;1;BI EN FA GE HA IN KI KL LO MO PF RE SI SO ST UN VI VW WO
+linke;5;Inhalt;linke-004-DE linke-004-AU;29;24;13;3;EN EU IN LO MI ST VE VW
+linke;6;Inhalt;linke-006-ST linke-006-KL linke-006-UN;57;25;21;9;AG BI EN FA HA IN LO MO NA SP VE WO
+linke;7;Inhalt;linke-006-ST linke-006-KL linke-006-UN;36;20;12;8;AG BE DI EN EU FI GE MO
+linke;8;Inhalt;linke-008-WO;51;26;12;8;BE EN EU IN JU KL KU LO NA SP ST UN
+linke;9;Inhalt;linke-009-WO linke-009-WO2;43;27;11;9;BE EN EU HA IN JU KL LO SP ST UN
+linke;10;Inhalt;linke-009-WO linke-010-VE linke-010-ST;40;24;6;13;DE EU HA JU KU MI MO UN
+linke;11;Inhalt;linke-011-VE linke-011-ST linke-011-VE2;43;24;12;18;AG BI FA GE LO MO RE UN WO
+linke;12;Inhalt;linke-012-UN linke-012-BE linke-012-HA linke-012-ST linke-012-FI linke-012-HA2;42;21;9;11;AU BI DE IN JU MI SP VE VI WO
+linke;13;Inhalt;linke-012-UN linke-012-BE linke-012-HA linke-013-JU;40;26;7;7;BI DE EU FI GA GE IN KI KL LO SI ST VE VW WO ZI
+linke;14;Inhalt;linke-014-FI linke-014-GA;30;20;9;6;DE DI EN EU FO GE HA IN KL MI MO NA PF SI UN
+linke;15;Inhalt;linke-015-SO linke-015-RE;41;18;12;12;AU BE FA FI GE JU LO PF ST VE VI WO ZI
+linke;16;Inhalt;linke-016-FA linke-016-SP linke-016-FA2;46;31;14;10;BI HA IN JU KI KU LO MI SI SO ST VI
+linke;17;Inhalt;linke-017-DE linke-017-VI;37;20;7;5;DI GE IN JU KL KU LO MI MO PF SI SP UN WO
+linke;18;Inhalt;linke-018-GE linke-018-PF;47;23;10;9;AU BI FA FO HA IN LO RE SP ST UN VE
+linke;19;Inhalt;linke-018-GE linke-018-PF;48;25;14;3;AU BE BI DI EU FO HA IN LO RE SO UN VI
+linke;20;Inhalt;linke-018-PF;39;25;7;4;AU BE BI EU FI FO GE HA JU LO MO RE SI SP UN VE ZI
+linke;21;Inhalt;linke-021-AU linke-021-VW;41;17;11;4;DE EU GE IN KL RE SI UN VI
+linke;22;Inhalt;linke-021-AU linke-021-VW;47;19;8;3;DE EU IN JU SI UN VI
+linke;23;Inhalt;linke-021-AU linke-021-VW;40;32;5;3;AG BI EU FO GE HA IN JU LO UN VE
+linke;24;Inhalt;linke-024-EU linke-024-AU;45;35;10;3;BI DE FA FI GE HA IN KL LO MI SI UN VW ZI
+linke;25;Inhalt;linke-024-EU linke-024-AU linke-025-AU;28;20;7;3;AG BI DE EN FO GE HA KL MI NA SO ST UN VE VI VW
+linke;26;Inhalt;linke-026-LO linke-026-LO2;42;26;10;9;AU BI EU GE KU MI RE UN VI ZI
+linke;27;Inhalt;linke-026-LO linke-027-BI linke-027-LO;40;28;2;9;BE DE FA GE JU KI KL MI NA PF UN VE VI VW ZI
+linke;28;Inhalt;linke-028-SO linke-028-LO linke-028-UN linke-028-BI;35;25;5;7;AU BE DI EN EU FO IN JU KU MO NA RE VI VW
+linke;29;Inhalt;linke-028-SO linke-028-LO linke-028-UN;39;13;11;5;AU BI EN EU FO IN JU KL MO NA SI VE VI VW ZI
+linke;30;Inhalt;linke-028-SO linke-028-LO linke-028-UN linke-030-UN linke-030-HA linke-030-UN2;38;25;6;4;AU DI EN EU FI FO IN KL MO NA SP ST VW
+linke;31;Inhalt;linke-030-UN linke-030-HA linke-031-LO;40;18;4;7;AU BI DE EN EU FA IN KL MO NA ST VE VI
+linke;32;Inhalt;linke-032-KL linke-032-EN;43;36;4;9;AU EU FA HA IN LO MO NA PF SI SP ST UN VE
+linke;33;Inhalt;linke-032-KL linke-032-EN linke-033-HA;44;28;4;8;AU BE EU FI FO IN JU KU LO MO NA RE SI ST UN
+linke;34;Inhalt;linke-034-EN linke-034-NA linke-034-EN2;46;27;8;15;AU BI EU IN KL LO SI UN WO ZI
+linke;35;Inhalt;linke-034-EN linke-034-NA;46;29;20;3;AU EU FO IN SP UN
+linke;36;Inhalt;linke-036-MO;45;19;10;13;AG AU BI DE DI EN EU HA IN KL LO NA SP ST UN VI
+linke;37;Inhalt;linke-036-MO;53;34;12;8;BI EN EU FI IN KL LO SP ST UN VI
+linke;38;Inhalt;linke-038-KI linke-038-BI;40;24;2;11;DI FA FO HA IN JU LO SI SP ST UN VE ZI
+linke;39;Inhalt;linke-039-BI linke-039-FO;43;29;7;7;AU BE DE DI FA GE IN KI KU LO MO UN VI VW WO ZI
+linke;40;Inhalt;linke-039-BI linke-039-FO;41;33;8;3;BE DI FA GE KU LO MI SO VI ZI
+linke;41;Inhalt;linke-039-BI linke-039-FO linke-041-AG linke-041-NA;34;26;2;3;AU DI HA IN KL KU LO ST UN VI VW
+linke;42;Inhalt;linke-041-AG linke-041-NA linke-042-AG;39;26;9;8;AU BE DI EU GE IN JU KL SI SP ST UN VE
+linke;43;Inhalt;linke-041-AG linke-041-NA linke-043-NA;50;33;22;6;AU DI EU FO GE IN JU KL SP UN VI
+linke;44;Inhalt;linke-044-IN linke-044-HA;49;27;17;5;BE BI EN FO GE KI KL LO MO SI SO SP ST UN WO
+linke;45;Inhalt;linke-044-IN linke-045-LO linke-045-ST;37;20;15;12;BI EN FA GE JU KI KU MO PF RE SI UN VI WO
+linke;46;Inhalt;linke-045-LO linke-045-ST linke-046-VI linke-046-GE;33;23;5;9;BI DE DI FA FI HA IN KI KU MO PF SP UN
+linke;47;Inhalt;linke-046-VI linke-046-GE;45;29;11;3;FA IN JU LO MI SI WO
+linke;48;Inhalt;linke-046-VI linke-046-GE linke-048-DE linke-048-SI;35;21;14;2;DI EU FA FO JU KL KU LO VW WO ZI
+linke;49;Inhalt;linke-048-DE linke-048-SI linke-049-JU;43;22;13;5;BE BI DI EU KU LO PF RE ST UN VI VW ZI
+linke;50;Inhalt;linke-048-DE linke-048-SI;32;28;3;3;BI FI FO HA JU KU LO ST UN VI VW
+linke;51;Inhalt;linke-048-DE linke-048-SI;25;11;10;5;BI IN JU KU MI UN
+linke;52;Inhalt;linke-052-MI linke-052-ZI;39;23;7;4;BE BI DI EU GE IN JU KI KU LO SI SO SP UN VE VI VW WO
+linke;53;Inhalt;linke-052-MI linke-052-ZI;36;28;3;3;AU BE BI DE EU FO GE JU KL KU LO MO NA PF SI VI WO
+linke;54;Inhalt;linke-052-MI linke-052-ZI linke-054-VI linke-054-KU;28;17;3;6;BI DE EU FA GE HA JU LO PF UN
+linke;55;Inhalt;linke-054-VI linke-054-KU;39;30;10;3;BE BI DE DI IN JU MO RE SI SP UN VE VW
+linke;56;Inhalt;linke-056-KU linke-056-SP;42;29;19;2;BE BI DI EN FI GE HA IN JU KL MO NA UN VI
+linke;57;Inhalt;linke-057-DI;35;26;5;3;AU BE BI DE EN EU FO GE IN JU KL KU NA SI SO SP ST UN
+linke;58;Inhalt;linke-057-DI;15;10;11;3;DE FO KL LO MO VI
+linke;59;X;linke-059-X;0;0;0;0;–
+linke;60;X;linke-059-X;1;0;1;0;–
+spd;1;X;spd-001-X;2;0;1;1;DE
+spd;2;X;spd-001-X;0;0;0;0;–
+spd;3;X;spd-001-X;24;21;8;22;AG BI DE EU FA GE IN KL KU LO MO PF RE SI SP VI ZI
+spd;4;Inhalt;spd-004-HA spd-004-LO;35;17;22;3;AG AU BI DE EN EU FO GE KI KL MO PF RE UN VI WO
+spd;5;Inhalt;spd-004-HA spd-004-LO;25;14;10;3;AG AU BE BI DE DI EN FA GE KI MO PF RE ST UN VE VI VW ZI
+spd;6;Inhalt;spd-004-HA spd-004-LO;36;19;15;5;AG AU BE BI DE DI EN FA FO IN KL MO ST UN ZI
+spd;7;Inhalt;spd-007-EN;32;18;9;6;AG DE EU FO JU KL LO MO ST UN
+spd;8;Inhalt;spd-008-MO spd-008-HA spd-008-UN;31;18;5;6;BE BI DE EN EU FO IN JU KL RE ST VE VW WO
+spd;9;Inhalt;spd-009-BE spd-009-FO spd-009-UN spd-009-FI;32;16;9;3;DE DI EU IN LO MO ST
+spd;10;Inhalt;spd-009-BE spd-009-FO spd-009-UN;35;24;8;7;AU BI DE DI EU GE IN KL LO MO ST VI ZI
+spd;11;Inhalt;spd-009-BE spd-009-FO spd-009-UN;28;19;4;4;AU DE DI EN EU IN JU KL LO MO NA
+spd;12;Inhalt;spd-012-EU spd-012-LO;34;22;9;3;BI DE IN SO UN ZI
+spd;13;Inhalt;spd-012-EU spd-012-LO;31;23;11;2;BI DE DI GE JU UN VE VI VW ZI
+spd;14;Inhalt;spd-014-SO spd-014-LO;31;18;5;2;BE BI DE DI GE HA MI RE ST UN ZI
+spd;15;Inhalt;spd-015-KI spd-015-BI;28;18;5;3;DE DI FA IN KU LO VI ZI
+spd;16;Inhalt;spd-015-KI spd-015-BI;33;22;8;3;BE DE DI EN FA FO GE HA IN KL LO MI MO PF ST UN VE VW WO ZI
+spd;17;Inhalt;spd-017-HA spd-017-EU;31;16;7;2;BI DE DI FI IN JU MO ST UN VE VW
+spd;18;Inhalt;spd-017-HA spd-017-EU spd-018-ST spd-018-IN;33;20;7;2;BE BI DE DI EN GA LO MO SI UN VE WO
+spd;19;Inhalt;spd-019-ST spd-019-VE;32;18;6;6;BI DE EU FA HA LO UN WO
+spd;20;Inhalt;spd-020-WO;37;16;15;7;BE BI DE FA GE JU KU LO PF RE SI ST UN VI
+spd;21;Inhalt;spd-020-WO spd-021-WO;29;22;6;5;BI DE DI HA MO RE SP ST UN
+spd;22;Inhalt;spd-022-WO;37;24;18;2;BE BI DE DI FA FI IN RE VE VI
+spd;23;Inhalt;spd-023-LO spd-023-ST spd-023-LO2;34;24;8;7;BE DE EU HA JU UN VE VI
+spd;24;Inhalt;spd-024-ST;31;19;9;4;AG BE DE FA GE LO MO RE SO UN
+spd;25;Inhalt;spd-025-RE;34;18;7;6;DE FA LO ST
+spd;26;Inhalt;spd-026-FA;32;20;7;3;BI DE DI GE HA IN KI LO PF WO
+spd;27;Inhalt;spd-026-FA spd-027-DE spd-027-FA;29;21;8;3;AG BE BI DI FO GE IN JU KI LO MO SO ST VI WO
+spd;28;Inhalt;spd-027-DE spd-027-FA spd-028-GE;28;18;6;3;AG BE BI DI HA IN SI SP
+spd;29;Inhalt;spd-028-GE;25;18;13;2;BE DE DI HA IN JU LO PF SI ST UN
+spd;30;Inhalt;spd-028-GE;29;21;10;3;BE BI DE DI EU FO LO PF VI ZI
+spd;31;Inhalt;spd-031-PF;32;25;6;3;BE DE FA HA IN LO SO ST UN VI
+spd;32;Inhalt;spd-031-PF;30;21;4;2;BE BI DE DI FA GE HA IN LO WO ZI
+spd;33;Inhalt;spd-033-EN spd-033-KL;38;18;9;5;DE EU FO HA IN MO UN VE
+spd;34;Inhalt;spd-033-EN spd-033-KL;38;19;12;6;DE EU IN KI MO PF SP UN
+spd;35;Inhalt;spd-035-MO;33;23;4;2;AG BE BI DE DI EU FA HA IN LO ST UN VI
+spd;36;Inhalt;spd-035-MO;36;25;7;7;BI DE EN EU IN JU KL LO NA SP ST UN VI
+spd;37;Inhalt;spd-035-MO spd-037-BE;28;16;8;3;BI DE DI EU FA FO IN JU KL SP ST VI
+spd;38;Inhalt;spd-037-BE;33;23;11;3;AU BI DE DI EU LO MI MO UN ZI
+spd;39;Inhalt;spd-039-VI;27;20;9;3;BE DE DI EU GE KU LO MO SI UN VW WO
+spd;40;Inhalt;spd-040-DE spd-040-SI;35;20;10;3;BI DI FO IN KL KU LO SP UN VI VW
+spd;41;Inhalt;spd-040-DE spd-040-SI;29;18;8;2;FO KU SP VI ZI
+spd;42;Inhalt;spd-040-DE spd-040-SI;32;22;6;4;BE BI DI IN JU KU LO RE VI VW
+spd;43;Inhalt;spd-043-SI spd-043-JU spd-043-GE;24;21;4;2;AU BE BI DE DI EU FO IN MO NA UN VW
+spd;44;Inhalt;spd-043-SI spd-043-JU spd-043-GE;34;25;11;2;AU DE DI EU MI VI
+spd;45;Inhalt;spd-043-SI spd-043-JU spd-043-GE;27;20;7;2;BE BI DE DI FO KU UN VI VW
+spd;46;Inhalt;spd-043-SI spd-043-JU spd-043-GE;25;19;8;2;BE DE DI EN EU FO IN KL NA SP UN VW
+spd;47;Inhalt;spd-047-VI spd-047-FA;25;17;7;3;BI DE DI HA IN KI LO PF SI ZI
+spd;48;Inhalt;spd-047-VI spd-047-FA;26;20;5;4;BI DE DI EU GE JU MI PF RE SI
+spd;49;Inhalt;spd-047-VI spd-047-FA;30;17;9;5;DE DI GE HA IN JU KU SP UN ZI
+spd;50;Inhalt;spd-050-KU spd-050-DI;26;20;6;2;BI DE EU HA IN MI VI
+spd;51;Inhalt;spd-050-KU spd-050-DI;35;28;9;3;DE EU FO IN LO RE SP ST UN VW WO
+spd;52;Inhalt;spd-052-SP spd-052-NA spd-052-AG;28;21;7;3;AU BI DE DI GE IN JU KL KU LO MO SI UN VI ZI
+spd;53;Inhalt;spd-052-NA spd-052-AG;26;14;6;3;BE DE DI EN EU IN KL KU LO UN ZI
+spd;54;Inhalt;spd-052-NA spd-052-AG spd-054-ZI spd-054-VI;29;21;13;3;BI DE HA JU KL LO MI VE
+spd;55;Inhalt;spd-054-ZI spd-054-VI;27;19;9;4;BE DE DI EU FA JU LO MI ST
+spd;56;Inhalt;spd-056-MI;24;19;3;3;AU BI DE EU JU LO SI VW ZI
+spd;57;Inhalt;spd-057-VW spd-057-AU;32;17;9;6;DE EU FA HA UN VE VI
+spd;58;Inhalt;spd-057-VW spd-057-AU;36;24;8;2;BI DE DI EN EU GE HA IN
+spd;59;Inhalt;spd-057-VW spd-057-AU;28;18;8;3;BI DE EU FO SI UN ZI
+spd;60;Inhalt;spd-060-EU;33;23;7;2;AU DE DI JU LO VI
+spd;61;Inhalt;spd-060-EU;38;14;14;3;AU BI DE FO KL UN VW
+spd;62;Inhalt;spd-062-AU;40;21;21;5;BE BI DE FO GE IN KU SI UN VI VW
+spd;63;Inhalt;spd-062-AU;30;12;16;4;AG BE DE EU GE SI UN VI
+spd;64;Inhalt;spd-064-AU;27;18;13;6;BI DE EN EU FI GA GE HA IN JU KL ST UN VE VI
+spd;65;Inhalt;spd-064-AU;20;10;7;2;DE EU HA KL LO NA UN VI
+spd;66;K;spd-066-K;26;8;20;5;AG DE FA HA LO RE ST
+spd;67;X;spd-067-X;0;0;0;0;–
+spd;68;X;spd-067-X;2;0;2;2;–
