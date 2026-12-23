@@ -1,0 +1,51 @@
+"""Den 2026-Ausschnitt der Startseite ohne erneute Simulation prüfen oder aktualisieren."""
+import argparse
+import csv
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+TABELLE = ROOT / "forschung/simulation/gesamt/lauf6/ergebnisse/jahre.csv"
+SEITE = ROOT / "index.html"
+PARTEIEN = {"afd": "AfD", "bsw": "BSW", "union": "CDU/CSU", "fdp": "FDP",
+            "gruene": "Grüne", "linke": "Die Linke", "spd": "SPD"}
+WEGE = ("netto", "schutz", "est")
+
+
+def daten():
+    ergebnis = {p: {} for p in PARTEIEN.values()}
+    with TABELLE.open(encoding="utf-8", newline="") as stream:
+        for z in csv.DictReader(stream, delimiter=";"):
+            weg = z["weg"]
+            if z["jahr"] != "2026" or weg not in WEGE:
+                continue
+            partei = PARTEIEN[z["partei"]]
+            werte = ergebnis[partei]
+            if weg in werte or float(z["ausfall"]) or abs(float(z["saldo"])) > 1e-6:
+                raise ValueError(f"{partei} · {weg} ist doppelt oder unvollständig finanziert")
+            werte[weg] = {k: float(z[k]) for k in ("gewinn", "median")}
+    if any(set(werte) != set(WEGE) for werte in ergebnis.values()):
+        raise ValueError("Unvollständiger Vergleich")
+    return json.dumps(ergebnis, indent=2, ensure_ascii=False, allow_nan=False)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--schreiben", action="store_true")
+    args = parser.parse_args()
+    alt = SEITE.read_text(encoding="utf-8")
+    marke = '<script type="application/json" id="jahresdaten">'
+    if alt.count(marke) != 1:
+        raise ValueError("Datenblock der Startseite fehlt oder ist mehrfach vorhanden")
+    start = alt.index(marke) + len(marke)
+    ende = alt.index("</script>", start)
+    neu = alt[:start] + "\n" + daten() + "\n  " + alt[ende:]
+    if args.schreiben:
+        SEITE.write_text(neu, encoding="utf-8")
+    elif alt != neu:
+        raise SystemExit("Abweichende Zahlen in index.html. Mit --schreiben aktualisieren.")
+    print("Startseite stimmt mit den 21 vollständigen Finanzierungen 2026 überein.")
+
+
+if __name__ == "__main__":
+    main()

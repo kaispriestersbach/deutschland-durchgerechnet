@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-labelledby="title desc">
   <title id="title">Deutschland durchgerechnet</title>
-  <desc id="desc">Forschungsprojekt. Eine stilisierte Ansicht des Reichstags mit seiner gläsernen Kuppel vor der Abendsonne.</desc>
+  <desc id="desc">KI-Experiment. Eine stilisierte Ansicht des Reichstags mit seiner gläsernen Kuppel vor der Abendsonne.</desc>
   <defs>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M40 0H0V40" fill="none" stroke="#90d5c1" stroke-opacity=".16"/>
@@ -67,7 +67,7 @@
   <g transform="translate(58 58)">
     <path fill="#8bd9bd" d="M0 14h8v14H0zM13 0h8v28h-8z"/>
     <path fill="#ffb16b" d="M26 7h8v21h-8z"/>
-    <text x="54" y="23" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="21" letter-spacing="4" fill="#b9e8d5">FORSCHUNGSPROJEKT</text>
+    <text x="54" y="23" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="21" letter-spacing="4" fill="#b9e8d5">KI-EXPERIMENT</text>
   </g>
   <g font-family="Georgia, 'Times New Roman', serif" font-size="86" letter-spacing="-3">
     <text x="52" y="200" fill="#fcf7e9">Deutschland</text>
