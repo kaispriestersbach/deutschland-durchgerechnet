@@ -1,0 +1,50 @@
+gruppe;merkmal;einheit;ziel;vorher;neu;art
+Alle;median;€ pro Jahr;28891;28877.9;28877.9;Ziel
+Alle;mittel;€ pro Jahr;33324;33712.928273;33560.309537;Kontrolle
+Alle;40;%;4.7;3.089768;4.7;Ziel
+Alle;50;%;9.8;7.453318;9.8;Ziel
+Alle;60;%;16.1;16.1;16.1;Ziel
+Alle;70;%;24.0;21.940857;23.819612;Kontrolle
+Alle;luecke;%;21.7;15.941859;23.188833;Kontrolle
+Kinder;40;%;4.6;0.349607;4.6;Ziel
+Kinder;50;%;8.9;1.693343;8.9;Ziel
+Kinder;60;%;16.0;16.0;16.0;Ziel
+Kinder;70;%;24.6;19.047024;26.58035;Kontrolle
+Kinder;luecke;%;19.2;7.566247;18.269929;Kontrolle
+Eineltern;median;€ pro Jahr;21745;25493.015385;21743.871429;Ziel
+Eineltern;mittel;€ pro Jahr;23779;27834.466365;23628.499919;Kontrolle
+Eineltern;40;%;8.6;0.924198;8.419748;Kontrolle
+Eineltern;50;%;16.3;3.319338;13.64962;Kontrolle
+Eineltern;60;%;28.9;24.671592;28.9;Ziel
+Eineltern;70;%;42.1;29.473297;46.633223;Kontrolle
+Paar1;median;€ pro Jahr;33525;32969.055;33471.877778;Ziel
+Paar1;mittel;€ pro Jahr;38405;39154.975826;39378.948665;Kontrolle
+Paar1;40;%;2.7;0.044158;1.506767;Kontrolle
+Paar1;50;%;5.2;2.251225;4.017523;Kontrolle
+Paar1;60;%;8.8;8.298553;8.8;Ziel
+Paar1;70;%;13.7;12.609603;15.182781;Kontrolle
+Paar2;median;€ pro Jahr;31328;30710.517391;31221.8;Ziel
+Paar2;mittel;€ pro Jahr;35839;37849.915047;38590.272265;Kontrolle
+Paar2;40;%;2.8;0.219166;2.344575;Kontrolle
+Paar2;50;%;5.2;1.014564;5.630223;Kontrolle
+Paar2;60;%;9.5;15.778295;9.5;Ziel
+Paar2;70;%;15.6;17.410853;14.87957;Kontrolle
+Paar3+;median;€ pro Jahr;23640;29473.165385;23635.475862;Ziel
+Paar3+;mittel;€ pro Jahr;27789;30866.625989;25851.605051;Kontrolle
+Paar3+;40;%;6.2;0.416728;8.010681;Kontrolle
+Paar3+;50;%;13.3;1.241726;15.265097;Kontrolle
+Paar3+;60;%;23.7;16.743763;23.7;Ziel
+Paar3+;70;%;37.3;19.589168;41.169456;Kontrolle
+Konten;Einelternfamilien im SGB II;Mio.;0.509101;0.347431;0.509101;Ziel
+Konten;Paare mit Kindern im SGB II;Mio.;0.397606;0.561793;0.400123;Restgröße
+Konten;Minderjährige im SGB II;Mio.;1.750005;1.535282;1.750005;Ziel
+Konten;Bürgergeld ohne Sofortzuschlag;€ pro Monat;1127.65;1037.58561;1108.026901;Kontrolle
+Konten;Wohngeldhaushalte;Mio.;1.332365;1.3;1.332365;Ziel
+Konten;Wohngeld je Haushalt;€ pro Monat;296;304.896544;296.0;Ziel
+Konten;Kinderzuschlag Empfänger;Mio.;0.563655;0.547077;0.563655;Ziel
+Konten;Kinderzuschlag Volumen;Mrd. €;3.27906;3.27906;3.27906;Ziel
+Konten;KiZ-Kinder im Modell;Mio.;1.384609;1.29684;1.225816;andere Abgrenzung
+Konten;Grundsicherung im Alter Personen;Mio.;0.764065;0.764;0.764065;Ziel
+Konten;Grundsicherung je Person;€ pro Monat;672;395.073481;407.664137;Kontrolle
+Konten;Gini-Index;Punkte;30.1;30.4458;31.494915;Kontrolle
+Konten;Einheiten ohne positives Netto;Mio.;;0.00305;0.007798;Diagnose

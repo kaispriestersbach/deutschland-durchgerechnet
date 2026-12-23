@@ -58,12 +58,12 @@ def folge(daten, einzel):
                            staat_gesamt=sum(e["staat"].values()), firmen=e["firma"], zins=zins,
                            saldo=f["saldo"], schuld=schuld[weg])
 
-def sozialwirkung(daten, gruppen):
+def sozialwirkung(daten, gruppen, bezugsmodell=None):
     """Feste und bewegliche Schwelle. Exakte gemeinsame Aufteilung beim Bezug."""
-    basis = list(referenzzeilen(daten))
+    basis = list(referenzzeilen(daten, bezugsmodell))
     for p in ("", *PARTEIEN):
         teile = []
-        list(lauf(basis, Paket(p, PROGRAMM), teile))
+        list(lauf(basis, Paket(p, PROGRAMM), teile, bezugsmodell))
         hh, betraege = zip(*teile)
         jahresmittel = summe(hh, betraege)*1000/sum(h["w"] for h in hh)
         ziel = next(r["saldo"] for r in gruppen if r["partei"] == p and r["gruppe"] == "Gesamt") if p else 0

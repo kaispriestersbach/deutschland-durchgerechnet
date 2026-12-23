@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="de">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wer erhält die Leistungen? · Deutschland durchgerechnet</title>
+<link rel="icon" href="data:,">
+<style>
+:root{--ink:#112f40;--blue:#126883;--green:#00675a;--red:#984322;--dim:#465f69;--line:#d9e3e3;--sand:#fec36f}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#f4f4ef;font:16px/1.49 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+header{background:#102e41;color:white;border-bottom:5px solid var(--sand);padding:24px 0 34px}
+main,header>div{width:min(1190px,94%);margin:auto}main{padding:24px 0 56px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1,h2,h3,p{margin:0}h1{font:500 clamp(36px,4.7vw,67px)/1.07 Georgia,serif;letter-spacing:-.03em;margin:28px 0 14px}
+h2{font:500 clamp(25px,3vw,34px)/1.14 Georgia,serif;letter-spacing:-.018em;margin:6px 0}h3{font-size:18px;margin:17px 0 9px}
+header p{max-width:825px;color:#deebf1}header b{color:#ffda98}
+.tag,.sub{font-size:12px;letter-spacing:.13em;font-weight:720;text-transform:uppercase}.sub{color:var(--blue)}
+section,details{background:#fff;border:1px solid var(--line);border-radius:8px;margin:0 0 18px;padding:clamp(16px,2.4vw,27px);min-width:0}
+section p,details p{color:var(--dim);font-size:15px;margin-top:12px;max-width:104ch}
+label{font-weight:600;font-size:13px}select,button{font:inherit;color:var(--ink);border:1px solid #aebfc6;border-radius:4px;padding:9px 11px;background:white;cursor:pointer;max-width:100%}select{display:block;font-size:16px;font-weight:500;margin-top:4px}
+button{border:none;background:none;padding:4px 0;text-align:left;font-weight:650;text-decoration:underline;text-underline-offset:4px;color:var(--blue)}
+button:hover,a:hover{color:var(--red)}:focus-visible{outline:3px solid #df8932;outline-offset:3px}
+.scroll{overflow-x:auto;margin-top:16px}table{width:100%;border-spacing:0;border-collapse:collapse;font-size:15px}
+th,td{text-align:right;border-bottom:1px solid #e4eaeb;white-space:nowrap;padding:9px 10px}
+th{font-size:13px;color:var(--dim);font-weight:650;background:#eff4f4}th:first-child,td:first-child{text-align:left;padding-left:9px;white-space:normal}
+tr:last-child td{border-bottom:none}tr.selected td{background:#e2f2ef}tr.selected td:first-child{box-shadow:inset 4px 0 var(--green)}
+.good{color:var(--green)}.far{color:var(--red)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.grid section{padding:22px}
+.note{padding:13px 15px;border-left:3px solid #dfa243;background:#fdf6e8;color:var(--ink)}
+.controls{margin:30px 0 15px}small{font-size:13px;color:var(--dim)}
+summary{font-size:18px;font-weight:650;cursor:pointer}a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+nav{display:flex;gap:10px 24px;flex-wrap:wrap;margin-top:15px}footer{margin-top:22px;font-size:14px}
+.gap{text-align:center;width:25%}.band{position:relative;display:block;min-width:145px;background:linear-gradient(to right,transparent 49.75%,#7d929b 49.75%,#7d929b 50.25%,transparent 50.25%);height:22px}
+.band i{position:absolute;height:7px;top:3px;background:#a5b8c2;border-radius:2px}.band i:last-child{top:12px;background:var(--blue)}
+.key{margin:16px 0 0;display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--dim)}
+.key i{display:inline-block;width:19px;height:7px;margin:0 6px 2px 0;background:#a5b8c2}.key span:nth-child(2) i{background:var(--blue)}
+.gaptext{font-size:14px}#summary{font-weight:650;color:var(--ink)}#summary strong{color:var(--green)}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);margin:18px 0;gap:13px}
+.metrics>div{padding:12px 16px;border-left:3px solid var(--blue);background:#f1f6f7}
+.metrics strong{display:block;font-size:25px} .metrics span{font-size:13px}
+@media(max-width:980px){td,th{font-size:14px;padding:8px 6px}.wide{display:none}.grid{display:block}.grid section{padding:16px}}
+@media(max-width:760px){header{padding-bottom:26px}td,th{font-size:13px;padding:8px 5px}h1{margin-top:18px}.row label{width:100%}label select{width:100%}.gap,.key,.hide{display:none}.metrics{grid-template-columns:1fr}.metrics>div{display:flex;align-items:center;gap:10px}.metrics strong{min-width:114px;font-size:21px}}
+@media(max-width:530px){.compact th,.compact td{font-size:12px;padding:8px 3px}.compact th{white-space:normal}.compact th:first-child,.compact td:first-child{padding-left:5px}.compact button{white-space:nowrap}.tag{font-size:10px}section{padding:15px 11px}.row{gap:7px}.metrics>div{padding:7px 10px}.metrics{gap:8px}}
+@media(max-width:365px){.compact th,.compact td{font-size:11px;padding:7px 2px}}
+@media print{body{font-size:12px}section,details{break-inside:avoid}header{color:var(--ink);background:white}header p,header b{color:var(--ink)}.grid{display:block}.scroll{overflow:visible}}
+</style>
+<header><div>
+<div class="row tag"><span>Deutschland durchgerechnet</span><b>Steuern und Transfers · 2025</b></div>
+<h1>Wer erhält die Leistungen?</h1>
+<p>Wie verändern die Einkommen armer Familien und die geschätzte Inanspruchnahme den Vergleich mit dem ifo? Sieben Programme, dieselben Familien im jeweiligen Lauf und unveränderte Steuerregeln.</p>
+</div></header>
+<main>
+<section>
+<div class="row"><div><div class="sub">01 / Vergleich mit dem ifo</div><h2>Jährliche Änderung des Nettoeinkommens</h2></div>
+<label>Gruppe vor der Reform<select id="gruppe"></select></label></div>
+<p>Euro je Kernfamilie einschließlich Alleinstehender. Statische Jahreswirkung bei unveränderter Arbeit, vor zusätzlicher Finanzierung. Der Abstand ergibt sich aus der eigenen Rechnung abzüglich des Studienwerts.</p>
+<div id="erste" class="scroll compact"></div>
+<div class="key"><span><i></i>Alter Abstand</span><span><i></i>Neuer Abstand</span><span>Die Mittellinie entspricht dem ifo-Wert. Links liegen wir darunter, rechts darüber.</span></div>
+<p id="summary" aria-live="polite"></p>
+<p><small>Die Zehntel zählen Personen nach bedarfsgewichtetem Einkommen vor der Reform. Die Zuordnung kann sich zwischen den Modellständen ändern. Alle Zahlen sind einzeln gerundet.</small></p>
+</section>
+<div class="row controls"><div><div class="sub">02 / Was ändert sich?</div><h2 id="titel"></h2></div>
+<label>Programm<select id="partei"></select></label></div>
+<div class="grid">
+<section><h3>Bevölkerung und Leistungsbezug</h3><div class="scroll" id="bruecke"></div>
+<p>Wir wechseln einmal zuerst die Bevölkerung und einmal zuerst die Bezugsregeln. Die Tabelle mittelt beide Reihenfolgen. Der Bevölkerungsbeitrag enthält auch die neue Gewichtung nach Bezugszahlen.</p>
+<p id="befund" class="note"></p></section>
+<section><h3>Welche Zahlungen erklären die Änderung?</h3><div class="scroll" id="posten"></div>
+<p>Die Zahlungen erklären dieselbe Differenz wie die erste Tabelle aus einer anderen Perspektive. Beide Summen sind deshalb gleich.</p>
+<p id="nachbau" class="note"></p></section>
+</div>
+<section><div class="sub">03 / Familien mit geringen Einkommen</div><h2>Was kommt bei den Familien an?</h2>
+<p>Nur Familien mit Minderjährigen unter der festen Grenze von 17.334 € je Äquivalenzperson vor der Reform. Das ifo weist für diesen Zuschnitt keinen eigenen Vergleichswert aus.</p>
+<div id="familien" class="scroll"></div>
+<p id="low"></p>
+<h3>Wie verändert sich die relative Armut in der Bevölkerung?</h3>
+<div id="sozial" class="scroll"></div>
+<p>Die feste Grenze bleibt bei 60 % des ursprünglichen Modellmedians. Die bewegliche Grenze folgt dem neuen Median. Die Kinderquote verwendet die feste Modellgrenze. Diese liegt wegen der diskreten Einkommen geringfügig unter der amtlichen Grenze.</p></section>
+<section><div class="row"><div><div class="sub">04 / Inanspruchnahme</div><h2>Vom Anspruch zur Zahlung</h2></div>
+<label>Bevölkerung<select id="typ"><option value="Alle">Alle Recheneinheiten</option><option value="Eineltern">Einelternfamilien</option><option value="Paare">Paare mit Minderjährigen</option></select></label></div>
+<div class="scroll" id="antrag"></div>
+<p id="kombination"></p>
+<p>Die Quote ist der Anteil der im Modell berechtigten Einheiten mit Bezug. Die Verwaltungsstatistik zählt Empfänger. Wer anspruchsberechtigt ist und keinen Antrag stellt, bleibt eine Schätzung. Beim Kinderzuschlag und Wohngeld kann ein gemeinsamer Bezug auftreten.</p></section>
+<section><div class="sub">05 / Gegenproben</div><h2 id="frage"></h2>
+<p>Jede Zeile verändert eine Annahme. Bei neuer Gewichtung passen wir die Bevölkerung erneut an die Vorgaben an. Die Punkte beziehen sich auf die Bezugswahrscheinlichkeit in Prozentpunkten. Die Spannweite ist kein Konfidenzintervall.</p>
+<div class="scroll" id="tests"></div><p class="note">„Überleitung“ stellt allen bisherigen Beziehern bei Wechsel zwischen Grundsicherung und Wohngeld oder Kinderzuschlag die neuen zustehenden Leistungen zu. „Vollbezug“ bezahlt in beiden Rechtsständen alle modellierten Ansprüche.</p>
+<h3>Wie stark wirkt eine einzelne Familie?</h3>
+<p>Wir nehmen jeweils ein Ausgangsprofil mit seinen Varianten aus der Gruppe und berechnen das Mittel der übrigen Fälle. Die Gewichte bleiben im Verhältnis unverändert. „Größter Anteil“ zeigt das Gewicht der stärksten Ausgangsfamilie in der Gruppe.</p>
+<div class="scroll" id="einfluss"></div></section>
+<details open><summary>Prüfung der Ausgangsbevölkerung</summary><div id="zahlen" class="metrics"></div>
+<p>Die Kalibrierung bindet die Anteile unter 40, 50 und 60 % des Medians bei allen Personen und bei Kindern. Die Armutslücke wurde im Hauptlauf freigehalten. Sie misst, wie weit der Median der Einkommen der Betroffenen unter der Armutsgrenze liegt.</p>
+<div class="row controls"><label>Bereich<select id="kontrolleur"></select></label></div><div class="scroll" id="kontrolle"></div>
+<p>„Ziel“ kennzeichnet eine Vorgabe für die Gewichte. Diskrete Mediane können leicht abweichen. „Kontrolle“ ist eine Vergleichsgröße außerhalb der Anpassung. Das Modell erfasst für den Kinderzuschlag nur Minderjährige. Die amtliche Statistik umfasst auch ältere Kinder.</p></details>
+<details><summary>Öffentlicher Haushalt und Finanzierung</summary><div class="scroll" id="staat"></div>
+<p>Der Staatssaldo enthält auch die Sozialkassen. Negative Beträge bedeuten einen Finanzierungsbedarf. Die folgende Zusatzrechnung verbindet die neuen Konten mit sechs weiteren Maßnahmen und einer beispielhaften Finanzierung.</p>
+<div class="row controls"><h3 id="jahrpartei"></h3><label>Finanzierung<select id="weg"><option value="kredit">Kredit</option><option value="mix">Hälftige Umlage nach Netto</option><option value="netto">Volle Umlage nach Netto</option><option value="kopf">Pro Kopf</option></select></label></div>
+<div class="scroll" id="jahre"></div></details>
+<footer><strong>Rechenweg und Daten</strong>
+<p>Interner Modellstand vom 23. Dezember 2026. Synthetische Fälle und öffentliche Gruppenwerte. Für keine Partei ist dies eine Bilanz des gesamten Programms. Die Schätzungen beruhen auf den im Rechenweg beschriebenen Annahmen.</p>
+<nav id="links"></nav></footer>
+</main>
+<script>
+"use strict";
+const D=/*DATEN*/, $=id=>document.getElementById(id);
+
+const namen={referenz:"Ausgangslage",...D.parteien};
+const gruppen={Gesamt:"Alle Recheneinheiten",Single:"Alleinstehende",Eineltern12:"Ein Elternteil, 1–2 Kinder",
+ Eineltern3:"Ein Elternteil, ab 3 Kindern",Paar:"Paar ohne Kinder",Familie12:"Paar, 1–2 Kinder",Familie3:"Paar, ab 3 Kindern"};
+for(let i=1;i<=10;i++) gruppen["D"+i]=i===1?"Unterstes Zehntel":i===10?"Oberstes Zehntel":i+". Zehntel";
+const varianten={weiterleitung:"Automatische Überleitung",voll:"Vollbezug",tiefe:"Armutslücken auf Zielwert gesetzt",
+ ohne_rand:"Ohne Vorgaben bei 40 und 50 %",ohne_streuung:"Ohne zusätzliche Familienprofile",
+ weniger_fest:"−10 Punkte, feste Gewichte",weniger:"−10 Punkte, neu gewichtet",
+ mehr_fest:"+10 Punkte, feste Gewichte",mehr:"+10 Punkte, neu gewichtet",
+ getrennt:"Anträge unabhängig, neu gewichtet",gemeinsam:"Anträge maximal gekoppelt, neu gewichtet"};
+const leistungen={bg:"Bürgergeld / Ersatz",gs:"Grundsicherung im Alter",wg:"Wohngeld",kiz:"Kinderzuschlag"};
+const bereiche={Alle:"Gesamtbevölkerung",Kinder:"Minderjährige",Eineltern:"Einelternfamilien",Paar1:"Paare mit einem Kind",
+ Paar2:"Paare mit zwei Kindern","Paar3+":"Paare mit mindestens drei Kindern",Konten:"Sozialleistungen und Ungleichheit"};
+const optionen=(id,liste,wert)=>{
+ for(const [k,v] of Object.entries(liste)) $(id).add(new Option(v,k));
+ $(id).value=wert;
+};
+optionen("gruppe",gruppen,"Gesamt");
+optionen("partei",D.parteien,"linke");
+optionen("kontrolleur",bereiche,"Kinder");
+const formate=new Map();
+function zahl(x,n=0,sign=false){
+ if(x===""||x==null) return "–";
+ if(!formate.has(n))formate.set(n,new Intl.NumberFormat("de-DE",{minimumFractionDigits:n,maximumFractionDigits:n}));
+ const wert=formate.get(n).format(Math.abs(+x));
+ return ((+wert.replaceAll(".","").replace(",",".")===0)?"":(+x<0?"−":sign?"+":""))+wert;
+}
+const vorzeichen=(x,n=0)=>zahl(x,n,true);
+const pct=x=>x===""?"–":zahl(x,1)+" %";
+const schreiben=(id,wert)=>$(id).textContent=wert;
+function tabelle(id,kopf,reihen,markierung=-1,klassen=[]){
+ const zeile=(tag,werte)=>werte.map((v,i)=>"<"+tag+' class="'+(klassen[i]||"")+'">'+v+"</"+tag+">").join("");
+ $(id).innerHTML="<table><thead><tr>"+zeile("th",kopf)+"</tr></thead><tbody>"+
+ reihen.map((werte,i)=>'<tr class="'+(i===markierung?"selected":"")+'">'+zeile("td",werte)+"</tr>").join("")+"</tbody></table>";
+}
+function vergleich(){
+ const g=$("gruppe").value,p=$("partei").value;
+ const block=D.aenderung.filter(r=>r.gruppe===g),z=block.find(r=>r.partei===p);
+ const max=Math.max(1,...block.flatMap(r=>[Math.abs(r.abstand_alt),Math.abs(r.abstand_neu)]));
+ const balken=x=>'<i style="left:'+(50+Math.min(0,x)*50/max)+'%;width:'+Math.abs(x)*50/max+'%"></i>';
+ const partei=r=>'<button type="button" aria-pressed="'+(p===r.partei)+'" data-p="'+r.partei+'">'+namen[r.partei]+'</button>';
+ tabelle("erste",["Partei","Bisher €","Neu €","ifo €","Abstand alt €","Abstand neu €","Abstand zum ifo"],
+ block.map(r=>[partei(r),vorzeichen(r.vorher),"<b>"+vorzeichen(r.neu)+"</b>",vorzeichen(r.ifo),vorzeichen(r.abstand_alt),
+ "<b>"+vorzeichen(r.abstand_neu)+"</b>",'<span class="band" aria-hidden="true">'+balken(r.abstand_alt)+balken(r.abstand_neu)+"</span>"]),
+ block.indexOf(z),["","hide","","","","","gap"]);
+ const mittel=k=>zahl(block.reduce((s,r)=>s+Math.abs(r[k]),0)/block.length,1);
+ $("summary").innerHTML="Bei <strong>"+block.filter(r=>+r.naeher>0).length+" von 7</strong> Programmen ist der Abstand kleiner. "+
+ "Der mittlere absolute Abstand ändert sich von "+mittel("abstand_alt")+" € auf "+mittel("abstand_neu")+" €.";
+ schreiben("titel",namen[p]+" · "+gruppen[g]);
+ const reihe=(text,k)=>[text,vorzeichen(z[k],1)];
+ tabelle("bruecke",["Modellstand und Beiträge","€/Jahr"],[reihe("Bisherige Wirkung","vorher"),reihe("Bevölkerung und Gewichte","bestand"),
+ reihe("Bezugsregeln","bezug"),reihe("Neue Wirkung","neu"),reihe("Änderung der Wirkung","aenderung")],4);
+ const einfluss=D.einfluss.filter(r=>r.partei===p);
+ tabelle("einfluss",["Familientyp","Ausgangsprofile","Größter Anteil","Alle Profile €","Minimum ohne eines €","Maximum ohne eines €"],
+ einfluss.map(r=>[gruppen[r.gruppe],r.ursprung,pct(r.max_prozent),vorzeichen(r.saldo),vorzeichen(r.minimum),vorzeichen(r.maximum)]),einfluss.findIndex(r=>r.gruppe===g));
+ const richtung=+z.naeher===0?"bleibt gleich":("wird um "+zahl(Math.abs(z.naeher),1)+" € "+(+z.naeher>0?"kleiner":"größer"));
+ schreiben("befund","Der absolute Abstand zum ifo "+richtung+". Das Ausgangseinkommen in dieser Gruppe lag bisher bei "+zahl(z.netto_alt)+" € und liegt jetzt bei "+zahl(z.netto_neu)+" € im Jahresmittel.");
+ tabelle("posten",["Veränderung gegenüber dem ersten Lauf","€/Jahr"],[...Object.entries(leistungen).map(([k,v])=>reihe(v,k)),
+ reihe("Übrige Konten einschließlich Steuern","uebrig"),reihe("Änderung der Wirkung","aenderung")],5);
+ schreiben("nachbau","Mit den rekonstruierbaren ifo-Annahmen ergibt unsere Rechnung "+vorzeichen(z.nachbau_neu)+" €. Davon weicht unsere Programmauslegung um "+vorzeichen(z.neu-z.nachbau_neu)+" € ab. Zwischen Nachbau und Studie bleiben "+vorzeichen(z.nachbau_neu-z.ifo)+" €.");
+ schreiben("frage","Wie empfindlich ist das Ergebnis für "+namen[p]+"? · "+gruppen[g]);
+ tabelle("tests",["Variante","Nettoänderung €","Abstand zum ifo €","Zum neuen Hauptlauf €"],
+ D.varianten.filter(r=>r.gruppe===g&&r.partei===p).map(r=>[varianten[r.variante],vorzeichen(r.saldo),vorzeichen(r.abstand),vorzeichen(r.aenderung,1)]));
+}
+function verteilung(){
+ const p=$("partei").value,alle=D.familien.filter(r=>r.gruppe==="Alle");
+ const werte=D.familien.filter(r=>r.partei===p),eineltern=werte.find(r=>r.gruppe==="Eineltern"),paare=werte.find(r=>r.gruppe==="Paare");
+ const zeilen=alle.map(r=>[namen[r.partei],vorzeichen(r.saldo),pct(r.plus),pct(r.minus),
+ ...["Eineltern","Paare"].map(g=>vorzeichen(D.familien.find(y=>y.gruppe===g&&y.partei===r.partei).saldo))]);
+ tabelle("familien",["Programm","Alle €","Mit Plus","Mit Minus","Ein Elternteil €","Paare €"],zeilen,alle.findIndex(r=>r.partei===p));
+ schreiben("low","Die Gruppe enthält "+zahl(alle[0].gewicht,3)+" Mio. Familien mit "+zahl(alle[0].kinder,3)+" Mio. Kindern. Bei "+namen[p]+
+ " gewinnen "+pct(eineltern.plus)+" der Einelternfamilien und "+pct(paare.plus)+" der Paare in dieser Gruppe. Anteile ohne Änderung ergänzen sich mit Gewinnen und Verlusten auf 100 %.");
+ tabelle("sozial",["Programm","Grenze €/Monat","Bewegliche Grenze","Feste Grenze","Minderjährige","Gini in Punkten"],
+ D.sozial.map(r=>[namen[r.partei],zahl(r.schwelle_monat),pct(r.arm),pct(r.arm_fix),pct(r.kinder),zahl(100*r.gini,2)]),D.sozial.findIndex(r=>r.partei===p));
+}
+function zahlungen(){
+ const p=$("partei").value;
+ const daten=(k,p="referenz",stand="neu")=>D.bezug.find(r=>r.gruppe===$("typ").value&&r.leistung===k&&r.partei===p&&r.stand===stand);
+ const a=namen[p];
+ tabelle("antrag",["Leistung","Quote bisher","Quote neu","Anspruch Mio.","Bezug Mio.","Zahlung Mrd. €",a+" Quote",a+" Mrd. €"],
+ Object.entries(leistungen).map(([k,v])=>{
+ const alt=daten(k,"referenz","alt"),neu=daten(k),partei=daten(k,p);
+ return [v,pct(alt.quote),pct(neu.quote),zahl(neu.anspruch,3),zahl(neu.bezug,3),zahl(neu.zahlung,2),pct(partei.quote),zahl(partei.zahlung,2)];
+ }));
+ schreiben("kombination","Die ersten fünf Zahlen beziehen sich auf das Ausgangsrecht. Wohngeld und Kinderzuschlag zusammen erhalten im neuen Modell "+
+ zahl(daten("wg").beide,3)+" Mio. Familien. Bei "+a+" sind es "+zahl(daten("wg",p).beide,3)+" Mio. Ein Strich bedeutet, dass es in dieser Gruppe keinen entsprechenden Anspruch gibt.");
+}
+
+function kontrollen(){
+ const k=$("kontrolleur").value,werte=D.kontrolle.filter(r=>r.gruppe===k);
+ const l=D.kontrolle.find(r=>r.gruppe==="Kinder"&&r.merkmal==="luecke");
+ $("zahlen").innerHTML=[["vorher","Armutslücke der Kinder bisher"],["neu","Armutslücke der Kinder neu"],["ziel","Vergleichswert EU-SILC"]].map(([key,v])=>"<div><strong>"+pct(l[key])+"</strong><span>"+v+"</span></div>").join("");
+ const begriffe={median:"Median",mittel:"Mittelwert",luecke:"Relative Armutslücke"};
+ tabelle("kontrolle",["Merkmal","Einheit","Bisher","Neu","Quelle","Rolle im Modell"],werte.map(r=>{
+ const n=r.einheit==="Mio."||r.einheit==="Mrd. €"?3:2;
+ return [begriffe[r.merkmal]||(/^[0-9]+$/.test(r.merkmal)?"Unter "+r.merkmal+" % des Medians":r.merkmal),r.einheit,
+ zahl(r.vorher,n),zahl(r.neu,n),zahl(r.ziel,n),r.art];
+ }));
+}
+function haushalt(){
+ const p=$("partei").value,zeilen=D.staat.filter(r=>r.lesart==="Programm");
+ tabelle("staat",["Programm","Bisher Mrd. €","Neu Mrd. €","ifo Mrd. €","Neuer Abstand Mrd. €"],zeilen.map(r=>{
+ const alt=D.aenderung.find(x=>x.partei===r.partei&&x.gruppe==="Gesamt");
+ return [namen[r.partei],...[alt.staat_alt,r.staat,r.ifo,r.differenz].map(x=>vorzeichen(x,1))];
+ }),zeilen.findIndex(r=>r.partei===p));
+ schreiben("jahrpartei",namen[p]+" · Weitere Maßnahmen und Finanzierung");
+ tabelle("jahre",["Jahr","Vor Umlage €","Umlage €","Danach €","Saldo Staat Mrd. €","Zusatzschuld Mrd. €"],
+ D.folge.filter(r=>r.partei===p&&r.weg===$("weg").value).map(r=>[r.jahr,vorzeichen(r.vor),zahl(r.umlage),vorzeichen(r.nach),vorzeichen(r.saldo,1),vorzeichen(r.schuld,1)]));
+}
+function aktualisieren(){vergleich();verteilung();zahlungen();kontrollen();haushalt()}
+for(const element of document.querySelectorAll("select")) element.addEventListener("change",aktualisieren);
+$("erste").addEventListener("click",event=>{
+ const ziel=event.target.closest("button");
+ if(!ziel)return;
+ $("partei").value=ziel.dataset.p;
+ aktualisieren();
+ $("erste").querySelector('button[aria-pressed="true"]').focus({preventScroll:true});
+});
+const dateien={aenderung:"Vorher und nachher",vergleich:"Alle Gruppen",zerlegung:"Zerlegung nach Typ",staat:"Öffentliche Haushalte",
+ sozial:"Armutsmaße",familien:"Familien unter der Grenze",bezug:"Anspruch und Bezug",kontrolle:"Kontrollwerte",kalibrierung:"52 Vorgaben",
+ varianten:"Gegenproben",einfluss:"Einfluss einzelner Familien",folge:"Folgerechnung",bevoelkerung:zahl(D.anzahl)+" Profile",faelle:"Einzelrechnungen"};
+$("links").innerHTML='<a href="Methode.md">Methode und Quellen</a><a href="Steuerregeln.md">Steuerregeln des Erstlaufs</a>'+
+ '<a href="https://www.ifo.de/DocDL/sd-2025-digital-02-bloemer-etal-bundestagswahl-2025-wahlprogramme-ZEIT.pdf">ifo-Studie (PDF)</a>'+
+ Object.entries(dateien).map(([k,v])=>'<a download href="'+k+'.csv">'+v+" (CSV)</a>").join("");
+aktualisieren();
+</script>
+</html>

@@ -2,7 +2,7 @@
 
 **Interner Simulationsstand 0.4 · 23. Dezember 2026** · [Projektziel](../../konzept/Entwicklungsplan-0.4.md) · [Daten, Gleichungen und Modellgrenzen](Methode.md) · [Jahresergebnisse](ergebnisse/jahre.csv) · [Kalibrierung](ergebnisse/abgleich.csv) · [Zweite Rechnung](ergebnisse/kontrolle.csv)
 
-**Aktueller Vergleich für Steuern und Transfers** · Die [eigene Rechnung für sieben Programme](steuer/README.md) berechnet die Beträge je Fall und weist Abweichungen zum ifo aus. Sie enthält eine neue Folgerechnung für 2026 bis 2029. Die folgenden Tabellen dokumentieren den ersten Lauf mit übernommenen Studienwerten.
+**Aktueller Vergleich für Steuern und Transfers** · Der [neue Lauf zu Familieneinkommen und Leistungsbezug](steuer/bezug/README.md) zeigt für alle sieben Programme, wie sich die Abweichungen zum ifo seit der [ersten eigenen Rechnung](steuer/README.md) verändert haben. Er enthält eine neue Folgerechnung für 2026 bis 2029. Die folgenden Tabellen dokumentieren den ersten Lauf mit übernommenen Studienwerten.
 
 Wir rechnen ausgewählte Entscheidungen der sieben Programme über vier Jahre gemeinsam durch. Eine Steueränderung kann das verfügbare Einkommen erhöhen. Wie viel davon übrig bleibt, hängt auch von den Maßnahmen für Betriebe und von der Finanzierung ab. Für jedes Paket lassen sich diese Zusammenhänge in der lokalen Ansicht einzeln prüfen.
 
@@ -41,7 +41,7 @@ Bei der FDP ändert sich für dieselben 96 Profile der Jahresbetrag vor Umlage v
 
 Die [25 eigenen Festlegungen](regeln.csv) verweisen auf 32 Kennungen des [Regelregisters](../programmauftrag/r0/konsens/register.csv). Die erzeugte Tabelle `felder.csv` prüft alle 245 Kombinationen aus Partei und Thema. 179 stehen ausdrücklich auf „offen“, bei weiteren 28 ist der Einzelbeitrag im übernommenen Steuer- und Transferpaket ungeklärt. Auch eine erfasste Teilregel bedeutet keine vollständige Abbildung des Feldes. Beispiele sind Aufenthaltsrecht und Migration, Währungsumstellung, Wohnungsangebot, Pflegezugang und Betreuungszeiten. Unbekannte Wirkungen bleiben offen. Die Schätzung zur inländischen Nachfrage trägt keine BIP- oder Beschäftigungsprognose.
 
-Zu Punkt 1 im [Arbeitsplan](../../konzept/Entwicklungsplan-0.4.md) liegt jetzt eine [eigene Steuer- und Transferrechnung](steuer/README.md) vor. Offene Fragen betreffen insbesondere den tatsächlichen Leistungsbezug, die Einkommensspitze und die Tiefe der Kinderarmut. Parallel brauchen wir für die großen ausgelassenen Entscheidungen die Wirkung auf dieselben Personen, ihre Rechte, ihre verfügbare Zeit und die öffentlichen Konten.
+Zu Punkt 1 im [Arbeitsplan](../../konzept/Entwicklungsplan-0.4.md) liegt jetzt eine [eigene Steuer- und Transferrechnung](steuer/README.md) vor. Der [zweite Lauf](steuer/bezug/Methode.md) berücksichtigt die Tiefe der Kinderarmut und neue Bezugsdaten. Offen bleiben insbesondere Anträge bei einem Wechsel der Leistungen sowie die gemeinsame Verteilung hoher Einkommen und Vermögen. Parallel brauchen wir für die großen ausgelassenen Entscheidungen die Wirkung auf dieselben Personen, ihre Rechte, ihre verfügbare Zeit und die öffentlichen Konten.
 
 ## Ansicht und Daten reproduzieren
 
