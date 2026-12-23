@@ -1,5 +1,7 @@
 # Geringe Familieneinkommen und Leistungsbezug im Vergleich zum ifo
 
+> **Fortsetzung** · Der [dritte Lauf](../spitze/README.md) übernimmt diese 52 Vorgaben und zeigt die Folgen der gemeinsamen Verteilung von Einkommen und Vermögen.
+
 **Interne Rechnung vom 23. Dezember 2026** · [Methode und Quellen](Methode.md) · [119 Vergleiche vor und nach der Änderung](ergebnisse/aenderung.csv) · [Erster eigener Lauf](../README.md) · [Arbeitsplan](../../../../konzept/Entwicklungsplan-0.4.md)
 
 **Die relative Armutslücke der Kinder liegt jetzt näher am amtlichen Wert. Der Abstand zum ifo wird bei sechs der sieben Gesamtwerte größer.** Wir ändern den Ausgangsbestand und das Bezugsmodell. Dieselben Programmregeln wie im ersten eigenen Lauf wirken auf 8.239 synthetische Profile mit 52 Vorgaben. Innerhalb jedes Laufs sind Fälle und Gewichte für alle Parteien gleich.

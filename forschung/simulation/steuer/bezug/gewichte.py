@@ -25,7 +25,7 @@ def loesen(matrix, seite):
     return x
 
 
-def kalibrieren(profile, merkmale, ziele):
+def kalibrieren(profile, merkmale, ziele, *, nur_freie=False, begrenzen=False):
     """Newton-Schritte im Dualproblem. Strukturgewichte in jedem Schritt normieren."""
     n = len(ziele)
     fordere(len(merkmale) == len(profile) and all(len(x) == n for x in merkmale), "Vorgaben")
@@ -70,12 +70,19 @@ def kalibrieren(profile, merkmale, ziele):
             return tuple(replace(h, w=v) for h, v in zip(profile, w))
         richtung = loesen(hesse, g)
         neigung = [fsum(richtung[j]*v for j, v in row) for row in x]
-        schrittweite = min(1., 5/max(map(abs, neigung)))
+        # Fixe Fälle werden nicht bewegt. Bei weit aufgefächerten Spitzen
+        # dürfen ihre hohen Einkommen die Schrittweite nicht verkleinern.
+        aktiv = (neigung[i] for ids in gruppen.values() for i in ids) if nur_freie else neigung
+        # Beim Lösen der Steuerklassen dürfen verschwindend kleine
+        # Milliardeneinkommen alle anderen Schritte nicht blockieren.
+        skala = max(1., max(aktiv)) if begrenzen else max(map(abs, aktiv))
+        schrittweite = min(1., 5/skala)
         for _ in range(25):
             neu = w.copy()
             for gruppe, ids in gruppen.items():
                 for i in ids:
-                    neu[i] *= exp(neigung[i]*schrittweite)
+                    exponent = neigung[i]*schrittweite
+                    neu[i] *= exp(max(-24., exponent) if begrenzen else exponent)
                 faktor = rest[gruppe]/fsum(neu[i] for i in ids)
                 for i in ids:
                     neu[i] *= faktor
