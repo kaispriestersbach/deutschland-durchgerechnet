@@ -1,0 +1,878 @@
+ID;Partei;Feld;Stand
+union-13.4;union;ST;Offen
+N36;union;KL;Variante
+afd-z102004.1;afd;MI;Ziel oder Prüfung
+linke-z015026.1;linke;RE;Schnittstelle
+linke-24.3;linke;RE;Einzelfall
+N74;bsw;ST;Einzelfall
+linke-24.6;linke;RE;Einzelfall
+linke-24.7;linke;RE;Schnittstelle
+linke-z015038.1;linke;RE;Schnittstelle
+linke-z015038.2;linke;RE;Schnittstelle
+afd-51.1;afd;VE;Bestand
+bsw-21.4;bsw;VE;Einzelfall
+N10;bsw;VE;Bestand
+fdp-9.1;fdp;VE;Bestand
+fdp-9.2;fdp;VE;Position
+fdp-10.1;fdp;VE;Einzelfall
+fdp-10.2;fdp;VE;Einzelfall
+gruene-43.4;gruene;VE;Variante
+gruene-43.1;gruene;VE;Einzelfall
+gruene-43.2;gruene;VE;Einzelfall
+gruene-43.3;gruene;VE;Offen
+gruene-z073021.1;gruene;VE;Position
+gruene-z073021.2;gruene;VE;Offen
+linke-z010027.1;linke;VE;Bestand
+linke-9.1;linke;VE;Bestand
+linke-9.2;linke;VE;Bestand
+linke-9.3;linke;VE;Bestand
+linke-9.4;linke;VE;Bestand
+linke-11.1;linke;VE;Einzelfall
+linke-11.2;linke;VE;Einzelfall
+linke-z011022.1;linke;VE;Verknüpft
+linke-z011022.2;linke;VE;Verknüpft
+linke-11.4;linke;VE;Einzelfall
+linke-11.5;linke;VE;Einzelfall
+linke-13.1;linke;VE;Einzelfall
+linke-13.2;linke;VE;Einzelfall
+linke-13.3;linke;VE;Einzelfall
+linke-13.4;linke;VE;Einzelfall
+linke-z011029.1;linke;VE;Offen
+linke-z011039.1;linke;VE;Einzelfall
+linke-z011039.2;linke;VE;Offen
+linke-z011039.3;linke;VE;Offen
+spd-22.2;spd;VE;Einzelfall
+spd-z019017.1;spd;VE;Offen
+spd-22.3;spd;VE;Einzelfall
+spd-z019019.1;spd;VE;Position
+spd-22.1;spd;VE;Variante
+spd-z019021.1;spd;VE;Offen
+union-z010008.1;union;VE;Offen
+union-z010008.2;union;VE;Offen
+union-z016024.1;union;VE;Position
+union-21.1;union;VE;Bestand
+union-21.2;union;VE;Einzelfall
+afd-z015016.1;afd;ST;Bestand
+afd-46.1;afd;ST;Verknüpft
+N04;afd;ST;Verknüpft
+afd-49.1;afd;ST;Bestand
+afd-z059004.1;afd;ST;Offen
+K-afd-060-004.1;afd;ST;Erweiterung
+bsw-20.1;bsw;ST;Offen
+bsw-20.4;bsw;ST;Variante
+bsw-20.5;bsw;ST;Variante
+fdp-z014011.1;fdp;ST;Variante
+fdp-8.2;fdp;ST;Bestand
+fdp-8.3;fdp;ST;Bestand
+fdp-z014020.1;fdp;ST;Offen
+gruene-8.1;gruene;ST;Bestand
+gruene-8.2;gruene;ST;Bestand
+N19;gruene;ST;Bestand
+gruene-8.3;gruene;ST;Variante
+gruene-44.2;gruene;ST;Bestand
+gruene-44.1;gruene;ST;Variante
+gruene-44.3;gruene;ST;Variante
+linke-12.1;linke;ST;Bestand
+linke-12.2;linke;ST;Bestand
+linke-12.3;linke;ST;Bestand
+linke-12.4;linke;ST;Bestand
+linke-12.5;linke;ST;Variante
+linke-67.2;linke;ST;Bestand
+spd-27.1;spd;ST;Variante
+union-2.1;union;ST;Variante
+union-z014005.1;union;ST;Variante
+union-2.2;union;ST;Variante
+union-z014013.1;union;ST;Offen
+union-8.1;union;ST;Bestand
+fdp-8.1;fdp;ST;Bestand
+afd-11.1;afd;SO;Verknüpft
+afd-24.1;afd;SO;Einzelfall
+fdp-19.7;fdp;WO;Offen
+fdp-19.6;fdp;SO;Variante
+gruene-z083005.1;gruene;FA;Variante
+union-18.1;union;SO;Verknüpft
+union-18.3;union;SO;Einzelfall
+union-18.4;union;SO;Variante
+N69;union;SO;Offen
+union-z031030.2;union;SO;Einzelfall
+union-18.6;union;SO;Bestand
+N70;afd;FA;Einzelfall
+fdp-30.2;fdp;FA;Einzelfall
+fdp-z030014.1;fdp;FA;Schnittstelle
+gruene-z082011.1;gruene;FA;Schnittstelle
+gruene-50.1;gruene;FA;Einzelfall
+gruene-50.2;gruene;FA;Einzelfall
+gruene-50.3;gruene;FA;Schnittstelle
+K-spd-026-015.1;spd;FA;Einzelfall
+K-spd-026-016.1;spd;FA;Einzelfall
+N34;spd;FA;Einzelfall
+fdp-40.2;fdp;KL;Variante
+afd-17.1;afd;ST;Einzelfall
+gruene-61.4;gruene;RE;Schnittstelle
+gruene-z098009.1;gruene;RE;Schnittstelle
+spd-30.4;spd;RE;Schnittstelle
+union-22.3;union;ST;Einzelfall
+afd-14.2;afd;RE;Schnittstelle
+fdp-20.2;fdp;RE;Schnittstelle
+linke-24.1;linke;RE;Schnittstelle
+afd-52.1;afd;ST;Bestand
+afd-52.2;afd;ST;Offen
+bsw-20.3;bsw;ST;Bestand
+fdp-z016009.1;fdp;ST;Variante
+fdp-z016009.2;fdp;ST;Offen
+fdp-z016011.1;fdp;ST;Offen
+gruene-z074001.2;gruene;ST;Variante
+gruene-z075002.1;gruene;ST;Variante
+linke-z011033.1;linke;ST;Bestand
+spd-21.2;spd;ST;Bestand
+afd-20.1;afd;LO;Einzelfall
+afd-20.2;afd;LO;Einzelfall
+afd-20.3;afd;LO;Einzelfall
+afd-24.2;afd;SO;Einzelfall
+afd-24.3;afd;SO;Einzelfall
+bsw-28.1;bsw;SO;Einzelfall
+bsw-z022010.1;bsw;SO;Offen
+bsw-z022010.2;bsw;SO;Offen
+bsw-z022010.3;bsw;SO;Offen
+linke-z028027.1;linke;SO;Offen
+linke-z028027.2;linke;SO;Offen
+linke-41.1;linke;SO;Einzelfall
+linke-41.2;linke;SO;Offen
+linke-41.3;linke;SO;Offen
+N09;bsw;ST;Einzelfall
+fdp-45.5;fdp;VE;Einzelfall
+fdp-45.6;fdp;VE;Einzelfall
+K-union-034-006.1;union;VE;Einzelfall
+N26;linke;HA;Schnittstelle
+linke-19.1;linke;HA;Schnittstelle
+linke-19.2;linke;HA;Schnittstelle
+linke-19.3;linke;ST;Schnittstelle
+spd-6.1;spd;UN;Schnittstelle
+N37;union;ST;Offen
+bsw-33.1;bsw;SP;Einzelfall
+linke-26.1;linke;FA;Einzelfall
+afd-z011007.1;afd;SO;Position
+afd-4.4;afd;EN;Schnittstelle
+afd-4.5;afd;EN;Schnittstelle
+afd-z015015.1;afd;UN;Schnittstelle
+afd-z017011.1;afd;RE;Schnittstelle
+afd-z020002.1;afd;ST;Offen
+afd-z020002.2;afd;UN;Schnittstelle
+afd-z020006.1;afd;RE;Schnittstelle
+afd-z020006.2;afd;RE;Schnittstelle
+afd-15.3;afd;RE;Einzelfall
+afd-z021003.1;afd;ST;Verknüpft
+afd-16.4;afd;FA;Einzelfall
+afd-z022001.1;afd;LO;Einzelfall
+afd-z022005.1;afd;LO;Schnittstelle
+afd-z022005.2;afd;LO;Schnittstelle
+afd-z022005.3;afd;LO;Schnittstelle
+afd-21.1;afd;GE;Schnittstelle
+afd-22.2;afd;SO;Offen
+afd-z023007.1;afd;SO;Position
+afd-z026007.1;afd;SO;Offen
+afd-z026007.2;afd;BE;Schnittstelle
+K-afd-026-010.1;afd;SO;Einzelfall
+afd-z026011.1;afd;BE;Schnittstelle
+afd-z026011.2;afd;SO;Position
+afd-26.1;afd;BE;Schnittstelle
+afd-26.2;afd;SO;Offen
+afd-35.1;afd;WO;Einzelfall
+afd-35.2;afd;WO;Einzelfall
+afd-36.1;afd;WO;Schnittstelle
+afd-35.5;afd;KL;Schnittstelle
+afd-z038011.1;afd;WO;Schnittstelle
+afd-38.3;afd;WO;Schnittstelle
+afd-z042014.1;afd;EN;Schnittstelle
+afd-43.3;afd;ST;Offen
+afd-z057010.1;afd;ST;Verknüpft
+afd-z057010.2;afd;ST;Schnittstelle
+afd-47.1;afd;UN;Schnittstelle
+afd-46.2;afd;ST;Variante
+afd-49.2;afd;ST;Verknüpft
+afd-z059011.1;afd;ST;Offen
+afd-z059011.2;afd;UN;Schnittstelle
+afd-z060005.1;afd;ST;Erweiterung
+K-afd-060-013.1;afd;EU;Position
+afd-51.2;afd;VE;Einzelfall
+afd-z066002.2;afd;EU;Schnittstelle
+afd-z069004.2;afd;VE;Position
+afd-z069011.1;afd;ST;Position
+afd-z069011.2;afd;ST;Position
+afd-z075007.1;afd;UN;Schnittstelle
+afd-z075014.1;afd;ST;Position
+afd-z080008.2;afd;KL;Position
+afd-z096013.2;afd;AU;Schnittstelle
+afd-73.4;afd;SO;Offen
+afd-73.5;afd;SO;Offen
+afd-73.6;afd;SO;Offen
+afd-73.7;afd;SO;Offen
+afd-73.8;afd;SO;Offen
+afd-z118010.1;afd;HA;Schnittstelle
+afd-z148016.1;afd;FA;Schnittstelle
+K-afd-149-006.1;afd;FA;Schnittstelle
+afd-z149007.1;afd;FA;Schnittstelle
+afd-z149008.1;afd;FA;Schnittstelle
+afd-94.1;afd;ST;Variante
+afd-94.2;afd;ST;Variante
+afd-93.4;afd;FA;Schnittstelle
+afd-93.5;afd;FA;Schnittstelle
+afd-z149013.1;afd;BI;Schnittstelle
+afd-z151005.1;afd;FA;Schnittstelle
+afd-z154012.1;afd;FA;Schnittstelle
+afd-97.2;afd;FA;Schnittstelle
+afd-z156004.1;afd;FA;Schnittstelle
+afd-97.3;afd;FA;Schnittstelle
+K-afd-156-008.1;afd;FA;Schnittstelle
+afd-z156009.1;afd;FA;Schnittstelle
+afd-z173005.1;afd;SO;Offen
+afd-103.2;afd;ST;Offen
+bsw-z007018.1;bsw;HA;Position
+bsw-z012027.1;bsw;ST;Offen
+K-bsw-017-006.1;bsw;ST;Offen
+bsw-22.1;bsw;SO;Variante
+bsw-22.2;bsw;SO;Variante
+bsw-22.3;bsw;SO;Variante
+bsw-23.1;bsw;FI;Schnittstelle
+K-bsw-017-015.1;bsw;UN;Schnittstelle
+K-bsw-017-016.1;bsw;ST;Schnittstelle
+bsw-z017018.1;bsw;WO;Einzelfall
+bsw-z017020.1;bsw;WO;Schnittstelle
+K-bsw-017-027.1;bsw;FI;Schnittstelle
+bsw-z020020.1;bsw;AG;Schnittstelle
+K-bsw-022-006.2;bsw;SO;Verknüpft
+bsw-28.2;bsw;SO;Verknüpft
+bsw-z022011.1;bsw;SO;Offen
+bsw-z022011.2;bsw;SO;Offen
+bsw-z022011.3;bsw;SO;Offen
+bsw-z022014.1;bsw;SO;Offen
+bsw-z022015.1;bsw;SO;Einzelfall
+bsw-z025025.1;bsw;BI;Schnittstelle
+bsw-z026023.1;bsw;GE;Schnittstelle
+bsw-35.2;bsw;PF;Schnittstelle
+bsw-36.2;bsw;WO;Position
+bsw-39.2;bsw;ST;Variante
+bsw-z031013.1;bsw;ST;Position
+bsw-39.1;bsw;ST;Bestand
+bsw-z032005.1;bsw;FA;Variante
+K-bsw-032-011.1;bsw;UN;Schnittstelle
+K-bsw-037-001.2;bsw;SO;Einzelfall
+bsw-z039019.2;bsw;HA;Schnittstelle
+bsw-z042011.1;bsw;SO;Offen
+bsw-z042018.1;bsw;SO;Position
+fdp-z009024.1;fdp;BI;Schnittstelle
+fdp-4.4;fdp;BI;Schnittstelle
+fdp-z010005.1;fdp;ST;Offen
+fdp-z010005.2;fdp;ST;Offen
+fdp-4.5;fdp;BI;Schnittstelle
+fdp-z010013.1;fdp;ST;Offen
+fdp-z010023.2;fdp;FO;Schnittstelle
+fdp-8.4;fdp;ST;Einzelfall
+fdp-z014016.1;fdp;ST;Variante
+fdp-z014020.2;fdp;ST;Offen
+fdp-z014026.1;fdp;ST;Schnittstelle
+fdp-11.1;fdp;ST;Variante
+fdp-z015007.1;fdp;ST;Offen
+fdp-z015013.1;fdp;UN;Schnittstelle
+fdp-12.1;fdp;UN;Schnittstelle
+fdp-12.2;fdp;UN;Schnittstelle
+fdp-z015020.1;fdp;UN;Schnittstelle
+fdp-z015023.1;fdp;BE;Schnittstelle
+fdp-z015026.1;fdp;BE;Schnittstelle
+fdp-z015026.2;fdp;BE;Schnittstelle
+fdp-z015028.1;fdp;ST;Position
+fdp-z015029.1;fdp;ST;Offen
+fdp-z016002.2;fdp;ST;Schnittstelle
+fdp-13.1;fdp;ST;Offen
+fdp-z016010.1;fdp;ST;Offen
+fdp-z016012.1;fdp;ST;Offen
+fdp-z016013.1;fdp;FI;Position
+fdp-z017015.1;fdp;ST;Offen
+fdp-z017015.2;fdp;EU;Schnittstelle
+fdp-z017016.1;fdp;EU;Schnittstelle
+fdp-z017017.1;fdp;KL;Schnittstelle
+fdp-z017018.1;fdp;ST;Offen
+fdp-z019022.1;fdp;SO;Verknüpft
+fdp-z019026.1;fdp;SO;Offen
+fdp-z019028.1;fdp;SO;Offen
+fdp-z019028.2;fdp;SO;Offen
+fdp-z019029.1;fdp;SO;Einzelfall
+fdp-19.1;fdp;SO;Einzelfall
+fdp-19.2;fdp;SO;Offen
+fdp-19.3;fdp;SO;Offen
+fdp-19.4;fdp;SO;Offen
+fdp-19.5;fdp;SO;Offen
+fdp-z020011.1;fdp;ST;Verknüpft
+fdp-19.8;fdp;SO;Offen
+fdp-z020015.1;fdp;SO;Offen
+fdp-z020018.1;fdp;SO;Offen
+fdp-z020018.2;fdp;SO;Offen
+fdp-z020018.3;fdp;SO;Offen
+fdp-z020023.1;fdp;LO;Schnittstelle
+fdp-z021010.1;fdp;RE;Schnittstelle
+fdp-z021011.1;fdp;ST;Offen
+fdp-z021022.1;fdp;LO;Ziel oder Prüfung
+fdp-27.3;fdp;SO;Einzelfall
+fdp-27.5;fdp;SO;Offen
+fdp-27.1;fdp;SO;Offen
+fdp-27.8;fdp;SO;Einzelfall
+fdp-27.9;fdp;SO;Einzelfall
+fdp-30.1;fdp;ST;Position
+fdp-30.3;fdp;ST;Offen
+fdp-30.4;fdp;ST;Offen
+K-fdp-030-015.2;fdp;BE;Schnittstelle
+K-fdp-030-015.3;fdp;BE;Schnittstelle
+fdp-z030015.1;fdp;BE;Schnittstelle
+fdp-z031013.1;fdp;FA;Schnittstelle
+fdp-z031014.1;fdp;FA;Schnittstelle
+fdp-z031014.2;fdp;FA;Schnittstelle
+fdp-z032006.1;fdp;SP;Schnittstelle
+fdp-33.1;fdp;ST;Offen
+fdp-33.2;fdp;ST;Offen
+fdp-z036021.1;fdp;HA;Schnittstelle
+fdp-z042018.2;fdp;MO;Schnittstelle
+fdp-z043019.1;fdp;ST;Offen
+K-fdp-044-029.1;fdp;WO;Position
+fdp-z044031.1;fdp;SO;Verknüpft
+fdp-46.2;fdp;ST;Offen
+fdp-z046013.2;fdp;ST;Position
+gruene-z017010.2;gruene;ST;Offen
+K-gruene-018-017.1;gruene;UN;Schnittstelle
+gruene-z020004.1;gruene;ST;Offen
+gruene-z020004.2;gruene;ST;Offen
+gruene-z031010.1;gruene;ST;Offen
+gruene-z037007.1;gruene;ST;Offen
+gruene-z040006.1;gruene;ST;Offen
+gruene-24.2;gruene;KL;Variante
+gruene-z040013.1;gruene;KL;Variante
+gruene-z040020.1;gruene;ST;Offen
+gruene-30.1;gruene;WO;Schnittstelle
+gruene-z069015.1;gruene;WO;Schnittstelle
+gruene-z074001.1;gruene;VE;Offen
+gruene-z074003.1;gruene;ST;Schnittstelle
+gruene-z074007.1;gruene;ST;Position
+gruene-z074009.1;gruene;BE;Schnittstelle
+gruene-z074010.1;gruene;ST;Position
+gruene-z074010.2;gruene;ST;Position
+gruene-44.4;gruene;ST;Variante
+gruene-z074016.1;gruene;ST;Schnittstelle
+gruene-z074018.1;gruene;AU;Schnittstelle
+gruene-z074021.1;gruene;ST;Offen
+gruene-z074022.1;gruene;ST;Offen
+gruene-z076007.1;gruene;UN;Schnittstelle
+gruene-z079011.2;gruene;BI;Schnittstelle
+gruene-48.1;gruene;BI;Schnittstelle
+gruene-z079016.4;gruene;BE;Schnittstelle
+gruene-z081016.1;gruene;FA;Schnittstelle
+gruene-z081017.1;gruene;FA;Schnittstelle
+gruene-50.7;gruene;FA;Schnittstelle
+gruene-z082020.1;gruene;FA;Schnittstelle
+gruene-50.5;gruene;FA;Einzelfall
+gruene-50.6;gruene;FA;Einzelfall
+gruene-51.1;gruene;FA;Einzelfall
+gruene-z083004.1;gruene;ST;Variante
+gruene-z083008.1;gruene;ST;Offen
+gruene-z083008.2;gruene;FA;Schnittstelle
+gruene-52.4;gruene;FA;Position
+gruene-52.1;gruene;FA;Schnittstelle
+gruene-z084001.1;gruene;FA;Schnittstelle
+gruene-z084002.1;gruene;FA;Schnittstelle
+gruene-z084002.2;gruene;FA;Schnittstelle
+gruene-z084004.1;gruene;FA;Schnittstelle
+gruene-z084006.1;gruene;FA;Schnittstelle
+gruene-z084012.1;gruene;FA;Schnittstelle
+gruene-z084013.1;gruene;FA;Schnittstelle
+gruene-z084013.2;gruene;FA;Schnittstelle
+gruene-z084015.1;gruene;FA;Schnittstelle
+gruene-z085005.1;gruene;FA;Schnittstelle
+gruene-z086001.1;gruene;FA;Schnittstelle
+gruene-z086006.1;gruene;FA;Schnittstelle
+gruene-z087004.1;gruene;SO;Offen
+gruene-z092004.1;gruene;RE;Schnittstelle
+gruene-z093008.1;gruene;HA;Schnittstelle
+gruene-z093008.2;gruene;HA;Schnittstelle
+gruene-z098010.3;gruene;RE;Position
+gruene-z098020.1;gruene;ST;Variante
+gruene-z098020.2;gruene;ST;Offen
+gruene-z099014.1;gruene;SO;Offen
+gruene-z099015.1;gruene;SO;Offen
+K-gruene-100-004.1;gruene;SO;Offen
+gruene-z100009.1;gruene;SO;Offen
+gruene-z100014.1;gruene;SO;Offen
+gruene-z105020.2;gruene;ST;Schnittstelle
+gruene-z111014.1;gruene;ST;Offen
+gruene-z112015.1;gruene;ST;Schnittstelle
+K-gruene-125-010.2;gruene;UN;Schnittstelle
+gruene-z125012.1;gruene;UN;Schnittstelle
+gruene-z126003.1;gruene;SO;Schnittstelle
+gruene-z128020.1;gruene;SO;Position
+gruene-z136010.1;gruene;SI;Schnittstelle
+gruene-z144016.1;gruene;EU;Schnittstelle
+linke-z004031.1;linke;FA;Schnittstelle
+linke-z005023.1;linke;ST;Verknüpft
+linke-z005023.2;linke;ST;Verknüpft
+linke-3.1;linke;ST;Bestand
+linke-3.2;linke;ST;Offen
+linke-3.3;linke;ST;Offen
+linke-3.4;linke;ST;Offen
+linke-z006010.1;linke;ST;Bestand
+linke-z006055.1;linke;ST;Offen
+linke-z006055.2;linke;ST;Offen
+linke-4.1;linke;KL;Erweiterung
+linke-z007008.1;linke;ST;Erweiterung
+linke-z007009.1;linke;KL;Offen
+linke-5.1;linke;UN;Schnittstelle
+linke-z007019.1;linke;HA;Schnittstelle
+K-linke-008-029.1;linke;WO;Schnittstelle
+linke-6.8;linke;WO;Einzelfall
+linke-z009017.1;linke;WO;Schnittstelle
+linke-z009030.1;linke;ST;Offen
+linke-z009030.2;linke;VE;Offen
+linke-z009032.2;linke;VE;Offen
+linke-z010034.1;linke;VE;Offen
+linke-10.1;linke;VE;Offen
+linke-10.2;linke;WO;Schnittstelle
+linke-z010036.1;linke;VE;Offen
+linke-9.5;linke;VE;Offen
+linke-z011001.1;linke;VE;Offen
+linke-z011010.1;linke;ST;Bestand
+linke-12.6;linke;ST;Offen
+linke-z011011.1;linke;ST;Offen
+linke-z011011.2;linke;ST;Variante
+linke-z011012.1;linke;ST;Offen
+linke-z011012.2;linke;ST;Offen
+K-linke-011-013.1;linke;SO;Offen
+linke-z011041.1;linke;VE;Offen
+linke-z011042.1;linke;VE;Einzelfall
+linke-z011043.1;linke;VE;Offen
+linke-z012008.1;linke;UN;Schnittstelle
+linke-14.1;linke;UN;Schnittstelle
+linke-14.2;linke;UN;Schnittstelle
+linke-17.1;linke;ST;Einzelfall
+linke-17.2;linke;ST;Einzelfall
+linke-17.3;linke;ST;Einzelfall
+linke-z012021.1;linke;UN;Schnittstelle
+linke-z012023.1;linke;UN;Schnittstelle
+linke-z012024.1;linke;UN;Schnittstelle
+linke-z012031.1;linke;UN;Schnittstelle
+linke-19.4;linke;HA;Schnittstelle
+linke-18.1;linke;FI;Einzelfall
+linke-z013004.1;linke;HA;Schnittstelle
+linke-z013004.3;linke;HA;Schnittstelle
+linke-15.1;linke;BE;Schnittstelle
+linke-15.2;linke;BE;Schnittstelle
+linke-z013015.1;linke;ST;Offen
+linke-z013016.1;linke;ST;Offen
+linke-23.2;linke;SO;Bestand
+linke-z015014.1;linke;SO;Bestand
+linke-23.1;linke;SO;Bestand
+linke-23.3;linke;SO;Offen
+linke-25.2;linke;FA;Einzelfall
+K-linke-016-010.1;linke;FA;Schnittstelle
+linke-z016011.1;linke;FA;Schnittstelle
+linke-z016011.2;linke;FA;Schnittstelle
+linke-z016015.1;linke;ST;Erweiterung
+linke-z016015.2;linke;ST;Offen
+linke-25.6;linke;FA;Variante
+linke-25.7;linke;FA;Einzelfall
+linke-z016019.1;linke;FA;Schnittstelle
+linke-z016029.1;linke;FA;Verknüpft
+linke-25.4;linke;FA;Erweiterung
+linke-25.5;linke;FA;Erweiterung
+linke-27.1;linke;FA;Variante
+linke-27.2;linke;FA;Verknüpft
+linke-27.3;linke;FA;Verknüpft
+linke-z016040.1;linke;FA;Schnittstelle
+linke-z016041.1;linke;FA;Schnittstelle
+linke-z016042.1;linke;FA;Schnittstelle
+linke-26.2;linke;FA;Schnittstelle
+linke-z016045.1;linke;FA;Schnittstelle
+linke-z017011.1;linke;SO;Offen
+K-linke-018-005.2;linke;PF;Einzelfall
+linke-30.2;linke;GE;Einzelfall
+linke-30.1;linke;GE;Einzelfall
+linke-z020009.1;linke;SO;Offen
+linke-z020018.1;linke;PF;Schnittstelle
+linke-z025015.2;linke;FI;Schnittstelle
+linke-z025018.1;linke;FO;Schnittstelle
+linke-z028022.1;linke;LO;Schnittstelle
+K-linke-028-023.2;linke;SO;Position
+linke-44.3;linke;BI;Einzelfall
+linke-z030032.1;linke;UN;Schnittstelle
+linke-z031017.1;linke;LO;Schnittstelle
+linke-z032001.1;linke;ST;Offen
+linke-z032036.1;linke;ST;Offen
+linke-z036025.1;linke;ST;Offen
+linke-z036026.1;linke;ST;Offen
+linke-z037026.2;linke;ST;Offen
+linke-z037030.1;linke;ST;Offen
+linke-z037030.2;linke;ST;Offen
+linke-55.5;linke;ST;Offen
+linke-z038017.1;linke;VE;Schnittstelle
+linke-z039042.1;linke;BI;Schnittstelle
+linke-z039043.1;linke;BI;Schnittstelle
+linke-z040008.1;linke;BI;Schnittstelle
+linke-58.4;linke;BI;Schnittstelle
+linke-z040016.1;linke;BI;Schnittstelle
+linke-z042031.1;linke;ST;Offen
+linke-67.1;linke;ST;Bestand
+K-linke-047-007.2;linke;FA;Schnittstelle
+linke-z050025.1;linke;KU;Schnittstelle
+linke-z052018.1;linke;SO;Offen
+linke-z057010.1;linke;SO;Offen
+spd-z005011.3;spd;ST;Variante
+spd-z007013.1;spd;EN;Schnittstelle
+spd-z007030.1;spd;ST;Offen
+spd-4.1;spd;ST;Offen
+spd-4.2;spd;ST;Offen
+spd-z008008.1;spd;MO;Schnittstelle
+K-spd-008-022.2;spd;UN;Position
+spd-z008022.1;spd;UN;Schnittstelle
+spd-z010012.1;spd;FO;Schnittstelle
+spd-11.1;spd;EU;Schnittstelle
+spd-z012034.1;spd;SO;Offen
+spd-13.3;spd;SO;Position
+spd-16.3;spd;BI;Schnittstelle
+spd-z016005.1;spd;BI;Schnittstelle
+spd-16.4;spd;BI;Schnittstelle
+spd-z016008.1;spd;BE;Schnittstelle
+spd-z016008.2;spd;BE;Schnittstelle
+spd-z016019.1;spd;VE;Offen
+spd-18.1;spd;EU;Schnittstelle
+K-spd-018-029.1;spd;BE;Schnittstelle
+spd-z018032.1;spd;BE;Schnittstelle
+spd-z019003.1;spd;UN;Schnittstelle
+spd-z019003.2;spd;UN;Schnittstelle
+spd-21.1;spd;ST;Bestand
+spd-z019009.1;spd;ST;Variante
+spd-z019027.1;spd;FI;Schnittstelle
+K-spd-019-030.1;spd;ST;Einzelfall
+spd-z021009.1;spd;WO;Schnittstelle
+spd-z021014.1;spd;BI;Schnittstelle
+spd-z023034.1;spd;BE;Schnittstelle
+spd-z024003.1;spd;BE;Schnittstelle
+spd-29.1;spd;BE;Schnittstelle
+spd-29.2;spd;ST;Einzelfall
+spd-29.3;spd;ST;Offen
+spd-29.4;spd;ST;Bestand
+K-spd-024-028.1;spd;RE;Position
+spd-30.3;spd;LO;Schnittstelle
+spd-z025024.1;spd;RE;Schnittstelle
+K-spd-026-006.1;spd;WO;Position
+K-spd-026-006.3;spd;FA;Position
+spd-z026006.1;spd;FA;Position
+spd-z026028.1;spd;FA;Schnittstelle
+spd-z026030.1;spd;FA;Schnittstelle
+spd-z026031.1;spd;FA;Schnittstelle
+spd-31.3;spd;ST;Position
+spd-z027008.1;spd;ST;Variante
+spd-31.4;spd;BE;Schnittstelle
+spd-z028008.1;spd;FA;Position
+spd-33.2;spd;FA;Schnittstelle
+spd-z028012.1;spd;ST;Schnittstelle
+spd-34.3;spd;GE;Schnittstelle
+spd-z031009.1;spd;PF;Schnittstelle
+spd-z031030.2;spd;PF;Schnittstelle
+spd-38.4;spd;ST;Einzelfall
+spd-z037004.1;spd;KL;Schnittstelle
+spd-z037013.2;spd;SO;Verknüpft
+spd-z037016.1;spd;SO;Offen
+spd-47.3;spd;FA;Schnittstelle
+spd-z049006.1;spd;FA;Schnittstelle
+spd-z051011.1;spd;SO;Schnittstelle
+spd-z051020.1;spd;UN;Schnittstelle
+spd-z051024.1;spd;KU;Schnittstelle
+spd-z064013.1;spd;VE;Offen
+union-z005014.1;union;SO;Position
+union-z009004.1;union;FA;Position
+union-z009017.2;union;BI;Schnittstelle
+union-z014014.1;union;ST;Offen
+union-2.3;union;ST;Offen
+union-2.4;union;ST;Einzelfall
+union-z014022.1;union;ST;Offen
+union-z014022.2;union;ST;Offen
+union-z015014.1;union;ST;Offen
+union-z016012.1;union;UN;Schnittstelle
+union-8.2;union;ST;Variante
+union-z018007.2;union;BE;Schnittstelle
+union-z018011.1;union;ST;Position
+union-z018017.1;union;ST;Offen
+union-z018019.1;union;ST;Schnittstelle
+union-z018022.2;union;BE;Schnittstelle
+union-z018024.1;union;BE;Schnittstelle
+union-z018024.3;union;BE;Schnittstelle
+union-z019018.1;union;UN;Schnittstelle
+union-14.3;union;KL;Variante
+union-14.4;union;KL;Variante
+union-z024028.1;union;KL;Variante
+union-z027024.1;union;FO;Schnittstelle
+union-z029002.2;union;FI;Schnittstelle
+union-z031014.1;union;SO;Offen
+union-18.2;union;SO;Offen
+union-z031021.1;union;SO;Variante
+union-z031024.1;union;SO;Offen
+union-18.5;union;SO;Bestand
+union-18.7;union;SO;Offen
+union-z032015.1;union;HA;Position
+union-z033020.1;union;EU;Position
+union-z034017.2;union;ST;Offen
+union-z034023.1;union;ST;Offen
+union-z034025.1;union;ST;Offen
+union-z034033.1;union;RE;Ziel oder Prüfung
+union-z035024.1;union;ST;Offen
+union-z036006.1;union;ST;Offen
+union-z037031.4;union;ST;Position
+union-37.1;union;ST;Offen
+union-37.2;union;ST;Offen
+union-z062021.1;union;FA;Position
+union-z062028.2;union;FA;Position
+union-z062031.1;union;FA;Schnittstelle
+union-z063002.1;union;FA;Schnittstelle
+union-z063002.2;union;FA;Schnittstelle
+union-z063003.1;union;FA;Schnittstelle
+union-z063006.1;union;FA;Schnittstelle
+union-42.2;union;FA;Variante
+union-z063010.1;union;FA;Schnittstelle
+union-z063011.1;union;FA;Schnittstelle
+union-z063012.1;union;FA;Schnittstelle
+union-42.3;union;ST;Bestand
+union-42.5;union;ST;Offen
+union-z063022.1;union;ST;Variante
+union-z063029.1;union;FA;Schnittstelle
+union-46.3;union;BI;Schnittstelle
+union-z069006.1;union;BI;Schnittstelle
+union-z069009.1;union;BE;Schnittstelle
+union-z069009.2;union;BE;Schnittstelle
+union-z071017.1;union;PF;Schnittstelle
+union-50.3;union;ST;Offen
+union-50.5;union;WO;Schnittstelle
+afd-z011004.1;afd;SO;Ziel oder Prüfung
+afd-z011006.1;afd;SO;Ziel oder Prüfung
+K-afd-016-006.1;afd;FA;Ziel oder Prüfung
+afd-z017008.1;afd;ST;Ziel oder Prüfung
+afd-z017008.2;afd;SO;Ziel oder Prüfung
+afd-z017009.1;afd;ST;Ziel oder Prüfung
+afd-z017009.2;afd;ST;Ziel oder Prüfung
+afd-z021003.2;afd;SO;Ziel oder Prüfung
+afd-z023002.1;afd;SO;Ziel oder Prüfung
+afd-z024002.1;afd;SO;Ziel oder Prüfung
+afd-z026004.1;afd;SO;Ziel oder Prüfung
+afd-z055005.1;afd;ST;Ziel oder Prüfung
+afd-z055006.1;afd;ST;Ziel oder Prüfung
+afd-z058012.1;afd;ST;Ziel oder Prüfung
+afd-z060003.1;afd;ST;Ziel oder Prüfung
+afd-z069012.1;afd;GA;Ziel oder Prüfung
+afd-z110004.1;afd;SO;Ziel oder Prüfung
+afd-z145001.1;afd;FA;Ziel oder Prüfung
+afd-z145012.1;afd;FA;Ziel oder Prüfung
+afd-z145015.1;afd;FA;Ziel oder Prüfung
+afd-z146007.1;afd;FA;Ziel oder Prüfung
+K-afd-146-012.1;afd;FA;Ziel oder Prüfung
+afd-z147001.1;afd;FA;Ziel oder Prüfung
+afd-z147007.1;afd;FA;Ziel oder Prüfung
+afd-z148004.1;afd;FA;Ziel oder Prüfung
+afd-z148007.1;afd;FA;Ziel oder Prüfung
+K-afd-148-009.1;afd;FA;Ziel oder Prüfung
+afd-93.2;afd;FA;Ziel oder Prüfung
+afd-z148012.1;afd;FA;Ziel oder Prüfung
+afd-z150005.1;afd;FA;Ziel oder Prüfung
+afd-z150014.1;afd;FA;Ziel oder Prüfung
+afd-z151005.2;afd;FA;Ziel oder Prüfung
+afd-z151005.3;afd;FA;Ziel oder Prüfung
+afd-z154010.1;afd;FA;Ziel oder Prüfung
+afd-z154011.1;afd;FA;Ziel oder Prüfung
+afd-z154013.1;afd;FA;Ziel oder Prüfung
+afd-z154014.1;afd;FA;Ziel oder Prüfung
+afd-z154015.1;afd;FA;Ziel oder Prüfung
+afd-z155004.1;afd;SO;Ziel oder Prüfung
+afd-z156005.1;afd;FA;Ziel oder Prüfung
+afd-z156010.1;afd;FA;Ziel oder Prüfung
+afd-z156010.2;afd;FA;Ziel oder Prüfung
+K-afd-174-010.1;afd;SO;Ziel oder Prüfung
+bsw-4.1;bsw;RE;Ziel oder Prüfung
+bsw-z008025.1;bsw;EU;Ziel oder Prüfung
+bsw-z008025.2;bsw;EU;Ziel oder Prüfung
+bsw-z014024.1;bsw;UN;Ziel oder Prüfung
+bsw-z014025.1;bsw;UN;Ziel oder Prüfung
+bsw-z015018.3;bsw;FA;Ziel oder Prüfung
+K-bsw-016-025.1;bsw;ST;Ziel oder Prüfung
+bsw-z016025.1;bsw;ST;Ziel oder Prüfung
+bsw-z016027.1;bsw;ST;Ziel oder Prüfung
+K-bsw-016-029.1;bsw;ST;Ziel oder Prüfung
+bsw-z016029.1;bsw;ST;Ziel oder Prüfung
+bsw-z016029.2;bsw;VE;Ziel oder Prüfung
+bsw-z022003.1;bsw;SO;Ziel oder Prüfung
+bsw-z022007.1;bsw;SO;Ziel oder Prüfung
+bsw-40.1;bsw;SO;Ziel oder Prüfung
+bsw-z031015.1;bsw;ST;Ziel oder Prüfung
+bsw-z031022.1;bsw;FA;Ziel oder Prüfung
+bsw-z031023.1;bsw;FA;Ziel oder Prüfung
+bsw-z031024.1;bsw;FA;Ziel oder Prüfung
+K-bsw-032-001.1;bsw;FA;Ziel oder Prüfung
+bsw-z032003.1;bsw;FA;Ziel oder Prüfung
+bsw-z032004.2;bsw;SO;Ziel oder Prüfung
+bsw-z042014.1;bsw;SO;Ziel oder Prüfung
+bsw-z042018.2;bsw;SO;Ziel oder Prüfung
+fdp-z012014.1;fdp;ST;Ziel oder Prüfung
+fdp-z014004.1;fdp;ST;Ziel oder Prüfung
+fdp-z014013.1;fdp;ST;Ziel oder Prüfung
+fdp-z014015.1;fdp;ST;Ziel oder Prüfung
+K-fdp-014-023.1;fdp;FA;Ziel oder Prüfung
+fdp-z014025.1;fdp;UN;Ziel oder Prüfung
+fdp-z015001.1;fdp;VE;Ziel oder Prüfung
+K-fdp-015-013.1;fdp;BE;Ziel oder Prüfung
+fdp-z015013.2;fdp;ST;Ziel oder Prüfung
+fdp-z015013.3;fdp;ST;Ziel oder Prüfung
+fdp-z016008.1;fdp;ST;Ziel oder Prüfung
+fdp-z016016.1;fdp;ST;Ziel oder Prüfung
+fdp-z019020.1;fdp;SO;Ziel oder Prüfung
+fdp-z019024.1;fdp;SO;Ziel oder Prüfung
+fdp-z019030.1;fdp;SO;Ziel oder Prüfung
+fdp-z020017.1;fdp;SO;Ziel oder Prüfung
+fdp-z020020.1;fdp;LO;Ziel oder Prüfung
+fdp-z021015.1;fdp;ST;Ziel oder Prüfung
+fdp-z022004.1;fdp;SO;Ziel oder Prüfung
+fdp-z028006.1;fdp;SO;Ziel oder Prüfung
+fdp-27.6;fdp;SO;Ziel oder Prüfung
+fdp-z030008.1;fdp;FA;Ziel oder Prüfung
+fdp-z030018.1;fdp;FA;Ziel oder Prüfung
+K-fdp-030-019.1;fdp;FA;Ziel oder Prüfung
+fdp-z031015.1;fdp;FA;Ziel oder Prüfung
+K-gruene-008-006.1;gruene;SO;Ziel oder Prüfung
+gruene-z011011.4;gruene;ST;Ziel oder Prüfung
+gruene-z026021.1;gruene;FA;Ziel oder Prüfung
+gruene-z027003.1;gruene;SO;Ziel oder Prüfung
+gruene-z027003.2;gruene;ST;Ziel oder Prüfung
+gruene-z036019.1;gruene;ST;Ziel oder Prüfung
+gruene-z037012.1;gruene;HA;Ziel oder Prüfung
+gruene-z060016.1;gruene;ST;Ziel oder Prüfung
+gruene-z066019.1;gruene;SO;Ziel oder Prüfung
+gruene-z066022.1;gruene;FA;Ziel oder Prüfung
+gruene-z067002.1;gruene;SO;Ziel oder Prüfung
+K-gruene-071-011.1;gruene;ST;Ziel oder Prüfung
+gruene-z073016.1;gruene;VE;Ziel oder Prüfung
+K-gruene-073-018.1;gruene;VE;Ziel oder Prüfung
+K-gruene-073-018.2;gruene;VE;Ziel oder Prüfung
+K-gruene-073-018.3;gruene;VE;Ziel oder Prüfung
+K-gruene-073-019.2;gruene;UN;Ziel oder Prüfung
+gruene-z073019.1;gruene;VE;Ziel oder Prüfung
+gruene-z074008.1;gruene;ST;Ziel oder Prüfung
+gruene-z074012.1;gruene;ST;Ziel oder Prüfung
+gruene-z074014.1;gruene;ST;Ziel oder Prüfung
+gruene-z079010.1;gruene;BI;Ziel oder Prüfung
+gruene-z079012.1;gruene;BI;Ziel oder Prüfung
+K-gruene-079-013.1;gruene;BI;Ziel oder Prüfung
+gruene-z081012.1;gruene;FA;Ziel oder Prüfung
+gruene-z083003.1;gruene;FA;Ziel oder Prüfung
+gruene-z083010.1;gruene;FA;Ziel oder Prüfung
+gruene-z084003.1;gruene;FA;Ziel oder Prüfung
+gruene-52.3;gruene;FA;Ziel oder Prüfung
+K-gruene-084-009.2;gruene;FA;Ziel oder Prüfung
+gruene-z086002.1;gruene;FA;Ziel oder Prüfung
+K-gruene-086-005.1;gruene;FA;Ziel oder Prüfung
+gruene-z091016.1;gruene;PF;Ziel oder Prüfung
+gruene-z093007.1;gruene;HA;Ziel oder Prüfung
+K-gruene-099-009.1;gruene;SO;Ziel oder Prüfung
+gruene-z099012.1;gruene;SO;Ziel oder Prüfung
+K-gruene-099-016.1;gruene;SO;Ziel oder Prüfung
+gruene-z099017.1;gruene;SO;Ziel oder Prüfung
+gruene-z100008.1;gruene;SO;Ziel oder Prüfung
+gruene-z100012.1;gruene;SO;Ziel oder Prüfung
+gruene-z100013.1;gruene;SO;Ziel oder Prüfung
+gruene-z111015.1;gruene;SO;Ziel oder Prüfung
+gruene-z117003.1;gruene;SO;Ziel oder Prüfung
+gruene-z125019.1;gruene;SO;Ziel oder Prüfung
+gruene-z125019.2;gruene;SO;Ziel oder Prüfung
+gruene-z136007.1;gruene;SI;Ziel oder Prüfung
+gruene-z136012.1;gruene;JU;Ziel oder Prüfung
+gruene-z142017.1;gruene;SO;Ziel oder Prüfung
+gruene-z144011.2;gruene;SO;Ziel oder Prüfung
+linke-z004030.1;linke;FA;Ziel oder Prüfung
+linke-z005024.1;linke;VE;Ziel oder Prüfung
+linke-z007019.2;linke;HA;Ziel oder Prüfung
+linke-z010018.1;linke;VE;Ziel oder Prüfung
+linke-z010020.1;linke;ST;Ziel oder Prüfung
+linke-z011007.1;linke;ST;Ziel oder Prüfung
+K-linke-011-024.2;linke;ST;Ziel oder Prüfung
+linke-11.3;linke;VE;Ziel oder Prüfung
+linke-z012027.1;linke;HA;Ziel oder Prüfung
+linke-z013014.1;linke;HA;Ziel oder Prüfung
+linke-z013024.2;linke;SO;Ziel oder Prüfung
+linke-z015007.1;linke;SO;Ziel oder Prüfung
+K-linke-015-009.1;linke;SO;Ziel oder Prüfung
+linke-z016003.1;linke;FA;Ziel oder Prüfung
+linke-z017006.1;linke;FA;Ziel oder Prüfung
+K-linke-023-033.3;linke;SO;Ziel oder Prüfung
+linke-z024008.1;linke;SO;Ziel oder Prüfung
+linke-z041025.2;linke;SO;Ziel oder Prüfung
+K-linke-047-031.1;linke;SO;Ziel oder Prüfung
+K-linke-048-035.2;linke;SO;Ziel oder Prüfung
+linke-z048035.1;linke;SO;Ziel oder Prüfung
+K-linke-051-005.1;linke;SO;Ziel oder Prüfung
+K-spd-006-035.2;spd;EN;Ziel oder Prüfung
+spd-z012032.1;spd;SO;Ziel oder Prüfung
+spd-13.1;spd;SO;Ziel oder Prüfung
+spd-z014022.1;spd;SO;Ziel oder Prüfung
+spd-z014025.1;spd;LO;Ziel oder Prüfung
+spd-z016006.1;spd;BI;Ziel oder Prüfung
+spd-z018027.1;spd;BE;Ziel oder Prüfung
+spd-19.1;spd;BE;Ziel oder Prüfung
+spd-z018031.1;spd;HA;Ziel oder Prüfung
+spd-z019012.1;spd;VE;Ziel oder Prüfung
+spd-z019014.1;spd;VE;Ziel oder Prüfung
+K-spd-020-009.2;spd;ST;Ziel oder Prüfung
+K-spd-020-010.1;spd;ST;Ziel oder Prüfung
+spd-z020020.2;spd;WO;Ziel oder Prüfung
+K-spd-023-007.2;spd;ST;Ziel oder Prüfung
+spd-27.2;spd;ST;Variante
+spd-z023032.1;spd;VE;Ziel oder Prüfung
+spd-z024012.3;spd;SO;Ziel oder Prüfung
+K-spd-026-025.1;spd;FA;Ziel oder Prüfung
+spd-z027005.1;spd;ST;Ziel oder Prüfung
+spd-z027007.1;spd;ST;Ziel oder Prüfung
+spd-z027009.1;spd;FA;Ziel oder Prüfung
+spd-z027012.1;spd;FA;Ziel oder Prüfung
+spd-z027021.1;spd;FA;Ziel oder Prüfung
+spd-z037008.1;spd;SO;Ziel oder Prüfung
+K-spd-037-012.1;spd;SO;Ziel oder Prüfung
+K-spd-050-009.2;spd;SO;Ziel oder Prüfung
+spd-z051010.1;spd;SO;Ziel oder Prüfung
+spd-z051011.2;spd;SO;Ziel oder Prüfung
+spd-z064014.1;spd;VE;Ziel oder Prüfung
+K-spd-066-013.2;spd;FA;Ziel oder Prüfung
+union-z003015.1;union;ST;Ziel oder Prüfung
+union-z003020.1;union;ST;Ziel oder Prüfung
+union-z008031.1;union;FA;Ziel oder Prüfung
+union-z008034.2;union;FA;Ziel oder Prüfung
+union-z008038.2;union;ST;Ziel oder Prüfung
+union-z009017.1;union;BI;Ziel oder Prüfung
+union-z009018.1;union;BE;Ziel oder Prüfung
+union-z009018.2;union;BE;Ziel oder Prüfung
+K-union-013-012.2;union;SO;Ziel oder Prüfung
+union-z014011.1;union;ST;Ziel oder Prüfung
+union-z016005.1;union;UN;Ziel oder Prüfung
+union-z018005.1;union;BE;Ziel oder Prüfung
+union-z018012.1;union;ST;Ziel oder Prüfung
+union-z018015.1;union;BE;Ziel oder Prüfung
+union-z018021.1;union;BE;Ziel oder Prüfung
+union-z028028.1;union;FA;Ziel oder Prüfung
+K-union-031-028.1;union;SO;Ziel oder Prüfung
+union-18.8;union;SO;Ziel oder Prüfung
+union-z032006.1;union;SO;Ziel oder Prüfung
+union-z032008.1;union;SO;Ziel oder Prüfung
+union-z032012.1;union;LO;Ziel oder Prüfung
+K-union-056-004.1;union;FA;Ziel oder Prüfung
+union-z062003.1;union;SO;Ziel oder Prüfung
+K-union-063-001.1;union;FA;Ziel oder Prüfung
+union-z063003.2;union;FA;Ziel oder Prüfung
+union-42.1;union;ST;Variante
+K-union-063-014.1;union;FA;Ziel oder Prüfung
+union-z063027.1;union;FA;Ziel oder Prüfung
+K-union-063-028.1;union;FA;Ziel oder Prüfung
+K-union-064-001.1;union;SO;Ziel oder Prüfung
+K-union-064-003.1;union;FA;Ziel oder Prüfung
+union-z064005.1;union;FA;Ziel oder Prüfung
+union-z069007.1;union;BI;Ziel oder Prüfung
+union-z071019.1;union;ST;Ziel oder Prüfung
+union-z071020.1;union;PF;Ziel oder Prüfung
+K-union-077-023.1;union;HA;Ziel oder Prüfung
