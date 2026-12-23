@@ -63,7 +63,7 @@ def zugaenge(name, j, z):
     return rv, lohn
 
 
-def rentenrechte(name):
+def rentenrechte(name, *, bis=None, folgepfad=None, probe=HAUPT.pfad):
     """Anwartschaften nach Geburtsjahr statt nur nach Zahlungsjahr fortschreiben."""
     t = HAUPT.pfad
     szenario = jahrespfad(name, t)
@@ -72,7 +72,10 @@ def rentenrechte(name):
     punkte = defaultdict(float)
     for j in JAHRE:
         y = min(j, ENDE)
-        for art, a, ab, ep in eingang(y, name, szenario[y-2026], ref[y-2026], t):
+        aktiv = bis is None or j <= bis
+        z = szenario[y-2026] if aktiv else folgepfad[y-2026]
+        zufluss = eingang(y, name, z, ref[y-2026], probe) if aktiv or j <= ENDE else ()
+        for art, a, ab, ep in zufluss:
             # Die Wanderungsdifferenz wird ab 2046 bereits jahrgangsweise abgebaut.
             if ep and (j <= ENDE or art != 'wanderung'):
                 punkte[j-a, ab, art] += ep/LEBEN[a]
@@ -88,7 +91,7 @@ def rentenrechte(name):
             elif a >= ab:
                 menge = ep*LEBEN[a]
                 bestand = {art: menge, 'ersetzbar': menge if art == 'beamte' and a >= 67 else 0.}
-                rv, minder = zahlungen({j: bestand}, j, name, t)
+                rv, minder = zahlungen({j: bestand}, j, name if aktiv else 'referenz', t)
                 wert = rv['rente_'+art]
                 brutto += wert
                 ersatz += minder

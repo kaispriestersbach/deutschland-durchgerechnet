@@ -5,12 +5,12 @@ from .rente import rente
 from ..steuer.regeln import fordere
 
 
-def lauf(name, t=Probe(), bis=JAHRE[-1]):
+def lauf(name, t=Probe(), bis=JAHRE[-1], *, wanderungsquelle=None):
     regel = REGELN[name]
     kapital = monate = 0.
     for j in range(JAHRE[0], bis+1):
         r = referenz(j)
-        pop, mig_jobs, mig_lohn = kohorten(name, j, t)
+        pop, mig_jobs, mig_lohn = kohorten(wanderungsquelle or name, j, t)
         mittel = ALTER[2, j]
         wachstum = r['lohn']/50500
         auslastung = 1+(t.arbeit-1)*(j-2025)/20

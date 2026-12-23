@@ -8,6 +8,8 @@ Was diesen Unterschied erklärt, ist je nach Programm verschieden. Die Steuerent
 
 Das sind synthetische Szenarien mit den zwölf direkten Steuer- und Transferposten aus #81, dem bisherigen Renten- und Pflegekonto, zusätzlichen Ersparnissen und einmaligen Geldübertragungen. Die Rechnung umfasst weder sämtliche Wahlversprechen noch alle volkswirtschaftlichen Rückwirkungen. Sie setzt eine **dauerhafte Fortführung** und die sofortige Deckung der zusätzlichen Steuerlücke über das verfügbare Einkommen voraus. Diese Umlage ist eine gemeinsame Modellannahme. Die Parteien haben keine solche gemeinsame Regel beschlossen.
 
+Der [Laufzeitvergleich](Laufzeiten.md) prüft, welche dieser Befunde bei einem Programmende 2029, 2033 oder 2045 bestehen bleiben.
+
 ## Jahrgang 1990 nach dem Nettovermögen der Haushaltseinheit
 
 Verbleibender erwarteter Geldsaldo je Person gegenüber der Referenz ab 2026, in Euro von 2025, real mit 2 Prozent abgezinst. Vermögensgruppen nach relativer Position im jeweiligen Geburtsjahr. Ein Plus bezeichnet einen Vorteil. Alle Beträge sind einzeln gerundet. Das Mittel gewichtet die ersten vier Gruppen mit je 20 Prozent, die letzten beiden mit je 10 Prozent.

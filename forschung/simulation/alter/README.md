@@ -1,5 +1,7 @@
 # Wer trägt Rente und Pflege bis 2045?
 
+**#82 · [Welche Verteilungswirkungen überdauern einen Regierungswechsel?](Laufzeiten.md)** Vier, acht und zwanzig Jahre im Vergleich zur dauerhaften Umsetzung, einschließlich späterer Zahlungen.
+
 **#82 und #81 · [Lebenssalden mit Steuern, Transfers und Vermögensaufbau](Lebenskonten.md)** Sechs Vermögensgruppen, drei Erbfälle und die jährliche Gegenfinanzierung für sieben Programme.
 
 **#82 und #81 · [Wer gewinnt innerhalb desselben Jahrgangs?](Vermoegen.md)** Sechs Vermögensgruppen, relative Einkommensbelastung und zehn Gegenproben für alle Geburtsjahrgänge.

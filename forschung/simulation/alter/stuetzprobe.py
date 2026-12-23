@@ -8,15 +8,19 @@ from .pruefen import ERG, tabelle
 from .steuerbruecke import BAENDER, PARTEIEN, fordere, reaktion
 
 
+def verfeinern(daten, p):
+    for phase in (0, 1):
+        for i in range(len(BAENDER)):
+            for art in ((2, 'rente') if phase else (2,)):
+                daten[1][(p, phase, i), str(art)] = [
+                    round(x, 6) for x in reaktion(p, phase, i, art, n=96)]
+
+
 def probe():
     basis = lesen('ergebnisse/lebenskonten')
     daten = tabellen()
     for p in ('referenz', *PARTEIEN):
-        for phase in (0, 1):
-            for i in range(len(BAENDER)):
-                for art in ((2, 'rente') if phase else (2,)):
-                    daten[1][(p, phase, i), str(art)] = [
-                        round(x, 6) for x in reaktion(p, phase, i, art, n=96)]
+        verfeinern(daten, p)
         if p == 'referenz':
             continue
         bestand, konto = {}, defaultdict(lambda: defaultdict(float))

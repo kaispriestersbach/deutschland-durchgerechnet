@@ -104,6 +104,8 @@ def main():
                    cwd=HERE.parent, check=True)
     subprocess.run([sys.executable, "-B", "-m", "forschung.simulation.alter.stuetzprobe"],
                    cwd=HERE.parent, check=True)
+    subprocess.run([sys.executable, "-B", "-m", "forschung.simulation.alter.laufzeiten"],
+                   cwd=HERE.parent, check=True)
     subprocess.run([sys.executable, "-B", "-m", "forschung.simulation.steuer.bezug.pruefen"],
                    cwd=HERE.parent, check=True)
     subprocess.run([sys.executable, "-B", "-m", "forschung.simulation.steuer.spitze.pruefen"],

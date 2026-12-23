@@ -95,12 +95,14 @@ def profile(p, direkt, kurven):
                            kurven[(p, 1, i), 'rente'])
 
 
-def jahresdaten(p, daten):
+def jahresdaten(p, daten, *, pfad=None, wechsel=None):
     """Die Jahresflüsse aus #82 und die festen Steuerblöcke nur einmal je Szenario bilden."""
     fakt = faktoren('basis')
     plan = {}
-    for d in querschnitte(p):
+    for d in (querschnitte(p) if pfad is None else pfad):
         j = d['jahr']
+        if wechsel is not None and j > wechsel[0]:
+            daten = wechsel[1]
         if j == ENDE:
             plan = {r['jahr']: r['dienst'] for r in schuldendienst(p, 'basis', d['m']['schuld'])}
         skala = referenz(min(j, ENDE))['lohn']/50500*d['f']
@@ -127,7 +129,7 @@ def zweige(g, a, i, probe):
     return ((0, 1-KLEIN[i]-GROSS[i]), (50000, KLEIN[i]), (600000, GROSS[i]))
 
 
-def jahr(p, probe, j, skala, zellen, bestand, konten, bedingt):
+def jahr(p, probe, j, skala, zellen, bestand, konten, bedingt, *, bis=None):
     zins = 0 if probe == 'zins0' else 4 if probe == 'zins4' else 2
     zeilen = []
     haushalt = arbeitgeber = basis = 0.
@@ -140,7 +142,9 @@ def jahr(p, probe, j, skala, zellen, bestand, konten, bedingt):
             vorher = 0 if a == ERBALTER else betrag
             v0, v1 = bestand.get((g, i, vorher), (0., 0.))
             rate0, rest0, tod0 = raten('referenz', betrag, a)
-            rate1, rest1, tod1 = raten(p, betrag, a)
+            # Maßgeblich bleibt das Recht bei der Übertragung, auch für spätere Raten.
+            recht = p if bis is None or g+ERBALTER <= bis else 'referenz'
+            rate1, rest1, tod1 = raten(recht, betrag, a)
             erbschaft = rate0-rate1+tod0-tod1
             r0, r1 = v0*zins/100, v1*zins/100
             k0 = interpolieren(v0/skala, steuer0)*skala
