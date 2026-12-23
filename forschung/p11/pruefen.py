@@ -106,7 +106,7 @@ UNTERLAGEN = {
     "p01": ("L", "protokoll.md pruefung.py register.json streitfaelle.md"),
     "p02": ("T", "modelle.json probe.py requirements.txt"),
     "p03": ("Z", "katalog.json pruefen.py"),
-    "p04": ("A", "betreuung.md lohn.md messung.py pruefen.py versionen.json"),
+    "p04": ("A", "betreuung.md lohn.md messung.py pruefen.py technik.json versionen.json"),
     "p05": ("A/B", "betreuung.json datenbanken.json lohn.json pruefen.py suche.py "
                     "volltext.md volltext.py websuche.json weitere.json zuordnung.json"),
     "p06": ("A", "diagramme.md pruefen.py register.json"),
@@ -120,7 +120,17 @@ TESTS = "04 05 05_volltext 06 07 07_planung 08 09 09_ausgabe 10 11 11_export"
 
 
 def auswahl():
-    for name in ("Entwicklungsplan.md", "Konzept.md", "Phase-0.md", "quellen.json"):
+    # Versionierter Auszug. Niemals ganze Arbeitsordner oder lokale Läufe exportieren.
+    yield "forschung/p11/zusatz.txt", "T"
+    for zeile in (HERE / "zusatz.txt").read_text(encoding="utf-8").splitlines():
+        rolle, pfad = zeile.split()
+        fordere(rolle in ("A", "Z", "T", "L") and ".." not in Path(pfad).parts and
+                (pfad in ("demo.html", "assets/demo.css", "assets/projekt.css", "pilot/a2/register.json")
+                 or pfad.startswith(("forschung/machbarkeit/", "forschung/programmauftrag/",
+                                     "forschung/test_", "forschung/p11/"))), "Paketpfad")
+        yield pfad, rolle
+    for name in ("Entwicklungsplan.md", "Konzept.md", "Entwicklungsplan-0.3.md",
+                 "Entwicklungsplan-0.3.1.md", "Konzept-0.3.md", "Phase-0.md", "quellen.json"):
         yield "konzept/" + name, "L"
     yield "forschung/register.json", "L"
     yield "forschung/testdaten.py", "T"
@@ -143,7 +153,7 @@ def manifest(root=ROOT):
         fordere(datei.resolve() == datei and datei.is_file() and datei.stat().st_size,
                 f"Unterlage fehlt, ist leer oder verlinkt · {pfad}")
         dateien[pfad] = {"rolle": rollen, "sha256": sha256(datei.read_bytes()).hexdigest()}
-    daten = {"fassung": 1, "stand": "2026-12-20", "status": "ungeprüft",
+    daten = {"fassung": 4, "stand": "2026-12-23", "status": "ungeprüft",
              "externes_votum": None, "freigabe": False, "dateien": dateien}
     return {**daten, "paket_sha256": sha256(kanonisch(daten)).hexdigest()}
 

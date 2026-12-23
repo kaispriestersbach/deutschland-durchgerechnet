@@ -82,7 +82,7 @@
       "befund": "C3.2 und vier Exporte sind technisch geprüft. Für die sieben D1-Fragen fehlen Beobachtungen. D2 ist eine technische Vorfassung. D-P hat keine Übergabe und kein Votum.",
       "sperre": "Keine Aussage zur Verständlichkeit, keine unabhängige Bestätigung oder öffentliche Ergebnisfreigabe. Kritische Befunde sperren jede Freigabe.",
       "nacharbeit": "Produkt führt D1 durch und testet Korrekturen erneut. Entwicklung prüft danach Wiederholbarkeit, Barrieren und Datenschutz, friert D2 neu ein und übergibt den identischen Bestand an U. Alle kritischen Befunde beheben und unabhängig nachprüfen. Leitung entscheidet anschließend gesondert.",
-      "belege": ["pilot/d1/erhebung.json", "pilot/d2/bestand.json", "pilot/dp/auftrag.json", "pilot/reproduktionsbericht.md"],
+      "belege": ["pilot/d1/erhebung.json", "pilot/d2/bestand.json", "pilot/dp/auftrag-0.3.1.json", "pilot/reproduktionsbericht.md"],
       "beschluss": null,
       "freigabe": false
     }

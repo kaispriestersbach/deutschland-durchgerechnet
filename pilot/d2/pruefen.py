@@ -13,10 +13,10 @@ from zipfile import ZIP_STORED, ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parents[2]
 MANIFEST = "pilot/d2/bestand.json"
-MANIFEST_SHA = "dd82e51fc94a4e816388f20adb54cfdd0ccdc346fcc2135523566b255d61f448"
+MANIFEST_SHA = "29e3995292a829d1a7042102cd2580815a284af07e6165d5d8e280d888492ad2"
 WERKZEUGE = (MANIFEST, "pilot/d2/pruefen.py", "pilot/d2/README.md", "pilot/test_d2.py")
 BERICHT = "ergebnisse/pruefbericht.json"
-STAND = "7ff7ac7e5c1d18ec93013d765853d545861a33e9"
+STAND = "10fa69ad86354eedc069ea5fcc1d4b1e7b173637"
 
 
 def kontrolliere(ok, hinweis):
@@ -49,7 +49,7 @@ def bestand(root=ROOT):
     inhalt = lesen(root, MANIFEST)
     kontrolliere(summe(inhalt) == MANIFEST_SHA, "Unbekannte Fassung der Prüfliste")
     d = json.loads(inhalt)
-    kontrolliere(d["quellstand"] == STAND and d["fassung"] == "D2.1"
+    kontrolliere(d["quellstand"] == STAND and d["fassung"] == "D2.2"
                  and d["status"] == "technische Vorfassung"
                  and d["d1_abgeschlossen"] is False and d["dp_freigabe"] is False,
                  "Keine D-P-Freigabe in dieser Fassung")
@@ -158,7 +158,7 @@ def main():
                 speichern(args.paket, daten)
             elif args.vergleich:
                 vergleichen(args.vergleich, daten)
-            print("D2.1 · 24 Fälle und vier Exporte geprüft. Technische Vorfassung ohne D-P-Freigabe.")
+            print("D2.2 · 24 Fälle und vier Exporte geprüft. Technische Vorfassung ohne D-P-Freigabe.")
             print("SHA-256", summe(daten))
     except (OSError, ValueError, subprocess.TimeoutExpired) as exc:
         parser.error(str(exc))

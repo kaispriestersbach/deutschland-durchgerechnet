@@ -226,7 +226,7 @@
     "titel": "Eigenen Prüfauftrag für die Software vergeben",
     "rolle": "Forschungsleitung",
     "auftrag": "Unabhängigkeit und mögliche Interessenkonflikte dokumentieren. Geprüfte Version und Umfang im Auftrag festhalten.",
-    "beleg": "pilot/dp/auftrag.json",
+    "beleg": "pilot/dp/auftrag-0.3.1.json",
     "nachweise": [
       "Mandat ohne Rollenkonflikt",
       "Version und Prüfumfang"

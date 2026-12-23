@@ -17,7 +17,7 @@ QUELLEN = {
     "forschung/p01/register.json": "a63336313bb45d33d57c6aeac309f32c0a96083d24e2c81a02ba2ada7d371620",
     "forschung/p02/modelle.json": "8e96e92b43d8ae861f54b2074fe41366e4282ad2d1f0c521d388441b4439234e",
     "forschung/p12/entscheidung.json": "6773e50ee45ad71197c3a4f2f0b50d7fd7bb39f32416266f9b169e3c8fad61b0",
-    "pilot/d3/entscheidung.json": "39092a6a96f0e5679819ebef607b9ec6c98442fa3b93af2958eb588344b074fd",
+    "pilot/d3/entscheidung.json": "8e74b048b5dcee6ce493d05faede2ca4c9cb12e0d04bc0d8983cd3c5aff9d509",
     "pilot/b1/kern.py": "7242629a4d2107f5cc762ef6ac031f523813e0b97564970b02370da8c3e8e2f3",
     "pilot/f5/bestand.json": "5e51c1c14c69aa1836979dd2de24032fff00622efd893b9f9318ae04581107ff",
 }

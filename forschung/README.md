@@ -1,5 +1,7 @@
 # Arbeitsunterlagen zu Phase 0
 
+**Aktuell · 0.3.1** · Die [Fallstudie zur Lebensmittelsteuer](machbarkeit/README.md) verbindet Programmauslegung, Haushaltsdaten, Preisweitergabe und Finanzierung. Die [Auswertung der EVS 2023](machbarkeit/evs2023/README.md) dokumentiert zwei Widersprüche im Original und die Grenzen der Rechnung. Der [Zwölfwochenplan](../konzept/Entwicklungsplan-0.3.1.md) regelt die Reihenfolge. Das [Prüfpaket P11, Fassung 4](p11/Auftrag-0.3.1.md) steht zur internen Vorbereitung bereit.
+
 **Vorgelagerte Phase −1** · Der [Programmvergleich](programmauftrag/README.md) bestimmt den Bedarf für die gesamte Simulation. Der hier dokumentierte Methodenpilot hat einen engeren Umfang.
 
 **[AI Peer Review · Arbeitsfassung 0.3](ai-peer-review/0.3/README.md)** · Das KI-Gutachten vom 22. Dezember 2026 dokumentiert Gegenproben zu Finanzierung, Löhnen und Betreuungszeiten sowie zwei Fehlerquellen im Code. Die [unabhängige Fachprüfung P11](p11/README.md) und die [Pilotentscheidung P12](p12/README.md) stehen weiterhin aus.
@@ -12,7 +14,7 @@ Stand 0.2 ist ein Ausgangsentwurf. Die Pfeile sind zu prüfende Hypothesen. Die 
 
 ## Arbeitsstand in Phase 0
 
-**Der Pilot ist noch nicht fachlich freigegeben.** Die [Entscheidungsvorlage](p12/README.md) nennt die fünf getrennt zu beurteilenden Aussagen und die noch fehlenden Nachweise. Das [Prüfpaket](p11/README.md) hält fest, welche Fassung eine externe Fachperson prüfen soll. Ein Merge bestätigt keine wissenschaftliche Wirkung.
+**Der Pilot ist noch nicht fachlich freigegeben.** Die [Entscheidungsvorlage](p12/README.md) nennt die fünf getrennt zu beurteilenden Aussagen und die noch fehlenden Nachweise. Das [Prüfpaket](p11/Auftrag-0.3.1.md) hält fest, welche Fassung eine externe Fachperson prüfen soll. Ein Merge bestätigt keine wissenschaftliche Wirkung.
 
 | Unterlagen | Befund | Nächster Schritt |
 |---|---|---|

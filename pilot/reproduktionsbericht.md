@@ -1,5 +1,7 @@
 # Wiederholung der technischen Fassung C3.2
 
+**Nachtrag 23.12.2026** · [D2.2](d2/bestand.json) mit korrigiertem Lohnimport. Die 114 Pakettests und vier Exporte stimmen. Internes ZIP `f447c9d847abc2d64d65791760e3d12362c26d4853905a9fcb297b6e05523dc5`. Keine externe Prüfung.
+
 20.12.2026 · [Quellstand 7ff7ac7](https://github.com/kaispriestersbach/deutschland-durchgerechnet/commit/7ff7ac7e5c1d18ec93013d765853d545861a33e9) · [D2-Anleitung](d2/README.md) · [Stand des Verständlichkeitstests](d1/README.md) · [externer Auftrag](dp/README.md)
 
 **Ergebnis.** Die öffentlichen Beispiele sind auf dem Testrechner wiederholbar. Der Lauf erfolgte aus einem neuen lokalen Git-Klon ohne übernommene Arbeitsdateien. Er ist keine unabhängige Replikation. Die Übergabe an D-P bleibt bis nach D1 und erneuter Prüfung gesperrt.
@@ -10,7 +12,7 @@
 - B4 lieferte dieselben 24 konstruierten Haushalte. Alle 875 Einträge der CSV wurden einzeln mit dem JSON abgeglichen. Die 86 fehlenden Werte enthielten Grund und Prüfschritt. Die sechs Dateien für A4, den gemeinsamen Abgleich, B4, C1 und Q27 stimmten bytegenau mit den Ausgaben für PR #56 überein. Das C4-Paket stimmte mit PR #57 überein und bestand die Prüfung in einem separaten Verzeichnis.
 - [C3](c3/README.md) mit Node 26.3.0, npm 11.16.0, lokalem Chrome und Abhängigkeiten aus dem Lockfile. Der neue Build ergab genau die gespeicherte HTML-Datei. Geprüft wurden alle 20 Einstellungen, Tastatur, Rücksetzen, Überbreite und ausgewählte axe-Regeln bei 320, 390, 768 und 1.280 Pixeln, zwei Druckproben zu je drei Seiten und alle 43 Zeilen mit je 24 Feldern des Musterexports. Bei der PDF-Prüfung zählt der Inhalt, keine Bytegleichheit wechselnder Druckmetadaten.
 - Die 17 Belege führen zu acht verschiedenen Zeilenbereichen und vier Studien. Die Zielseiten waren erreichbar, die Dokumenttitel passend. Nach Umstellung auf die Quelltextansicht lag die jeweilige erste Zeile aller acht Bereiche in Chrome im sichtbaren Fenster. Spätere Änderungen externer Angebote sind möglich.
-- [D2.1](d2/bestand.json) ergänzt die Werkzeuge zum Prüfen der fixierten Datei-Auswahl. Das separat erzeugte interne ZIP enthält 142 Einträge. SHA-256 `20b524a57f2cdb9be1bcdfdf3855445c7510d06ffd9e91b96f8a12da67fcec66`. Die 114 Tests im isolierten Paket sind eine Teilmenge. Sie werden bei jedem Neuaufbau wiederholt.
+- D2.1 (historisch, vor Korrektur der Jobdaten) ergänzt die Werkzeuge zum Prüfen der fixierten Datei-Auswahl. Das separat erzeugte interne ZIP enthält 142 Einträge. SHA-256 `20b524a57f2cdb9be1bcdfdf3855445c7510d06ffd9e91b96f8a12da67fcec66`. Die 114 Tests im isolierten Paket sind eine Teilmenge. Sie werden bei jedem Neuaufbau wiederholt.
 
 ## Befunde und Nachprüfung
 

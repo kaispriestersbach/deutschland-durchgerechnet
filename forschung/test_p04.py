@@ -9,6 +9,15 @@ from p04.messung import differenz, monatsbrutto, praezisionsfaktor, wochenluecke
 
 
 class TestVerdienst(unittest.TestCase):
+    def test_einmal_lesbare_jobdaten(self):
+        for daten, erwartet in (([150000, 20000], 170000), ([150000, None], None),
+                                ([], None), ([0], 0)):
+            with self.subTest(daten=daten):
+                self.assertEqual(monatsbrutto(iter(daten), vollstaendig=True), erwartet)
+        self.assertEqual(monatsbrutto(iter([]), vollstaendig=True, ohne_verdienst=True), 0)
+        with self.assertRaises(ValueError):
+            monatsbrutto(iter([1]), vollstaendig=True, ohne_verdienst=True)
+
     def test_alle_jobs(self):
         self.assertEqual(monatsbrutto([134999, 15001], vollstaendig=True), 150000)
         self.assertEqual(monatsbrutto([0], vollstaendig=True), 0)
@@ -68,6 +77,11 @@ class TestVersionierung(unittest.TestCase):
     def setUp(self):
         self.versionen = lade("p04/versionen.json")
         self.register = lade("register.json")
+
+    def test_urspruenglicher_hash_bleibt_erhalten(self):
+        self.versionen["fassungen"][0]["sha256"]["messung.py"] = lade("p04/technik.json")["nachher"]
+        with self.assertRaisesRegex(ValueError, "Versionsnachweis"):
+            pruefe(self.versionen, self.register)
 
     def test_geaenderter_nachweis(self):
         self.versionen["fassungen"][0]["sha256"]["betreuung.md"] = ""

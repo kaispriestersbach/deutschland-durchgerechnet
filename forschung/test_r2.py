@@ -8,6 +8,22 @@ from programmauftrag.r2.tarife import grund, konsum, steuer, tarif, vermoegen
 
 
 class R2(unittest.TestCase):
+    def test_referenz_vor_erster_buchung(self):
+        from unittest.mock import patch
+        v = "Kein Antrag H1"
+        ref = rechnen(self.m, v=v)
+        reform = rechnen(self.m, "gruene", v, ref)
+        self.assertEqual(reform[2026].hh["H1"]["Rest"]-ref[2026].hh["H1"]["Rest"], 154700)
+        fremd = Modell()
+        fremd.f["H11"]["Zins"] = 3000
+        falsch = [self.ref, reform, rechnen(fremd, v=v), {2026: ref[2026]},
+                  {**ref, 2029: ref[2028]}, {**ref, 2029: reform[2029]}]
+        with patch("programmauftrag.r2.modell.Journal") as journal:
+            for nr, basis in enumerate(falsch):
+                with self.subTest(nr=nr), self.assertRaisesRegex(ValueError, "Referenz"):
+                    rechnen(self.m, "gruene", v, basis)
+            journal.assert_not_called()
+
     @classmethod
     def setUpClass(cls):
         cls.m = Modell()

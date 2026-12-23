@@ -78,7 +78,7 @@
 <thead><tr><th>Paket</th><th>Staat¹<br>Mrd. €</th><th>Haushalt<br>ZEW · €</th><th>Ausgleich<br>€</th><th class="bar" aria-hidden="true"></th><th>Haushalt<br>gesamt · €</th></tr></thead>
 <tbody id="results"></tbody></table>
 <p id="insight" aria-live="polite"></p>
-<p class="note">¹ Änderung für den Gesamtstaat einschließlich Sozialversicherungen vor dem Pro-Kopf-Ausgleich. Ein Minus bedeutet eine Belastung des Staatshaushalts. Alle Angaben sind gerundet. „–“ steht für einen fehlenden Zahlenwert in der Grafik.</p>
+<p class="note">¹ Änderung für den Gesamtstaat einschließlich Sozialversicherungen vor dem Pro-Kopf-Ausgleich. Ein Minus bedeutet eine Belastung des Staatshaushalts. Alle Angaben sind gerundet. Ein Stern markiert Ergebnisse nahe null. Wir prüfen, ob eine Rundung um bis zu 0,5 Milliarden Euro beim Staat und 0,50 Euro beim Haushalt die Richtung ändern kann. Bei geänderten Steuerschätzungen berücksichtigen wir zusätzlich die Rundung des ersetzten Betrags. „–“ steht für einen fehlenden Zahlenwert in der Grafik.</p>
 <p class="note">Der Vergleich erfasst nur einen Teil der Programme. Preisänderungen, Beschäftigungseffekte und der Wert öffentlicher Leistungen fehlen. Die Beispiele zeigen keine Durchschnittswerte für Deutschland.</p>
 </section>
 </main>
@@ -130,6 +130,11 @@ function render(){
  const budget=[46-108+Number(wealth.value),4,1,4-6+Number(billion.value),-116,-47,-97];
  const adjustment=budget.map(v=>v*1e9*n*fraction/population);
  const total=base.map((v,i)=>v===null?null:v+adjustment[i]);
+ const unsicher=total.map((wert,i)=>{
+   const ersetzt=(i===0 && +wealth.value!==108)||(i===3 && +billion.value!==6);
+   const grenze=0.5+(ersetzt?1:0.5)*1e9*n*fraction/population;
+   return wert!==null && Math.abs(wert)<=grenze;
+ });
  el('pct').value=share.value+' %';
  el('wOut').value=wealth.value+' Mrd. €';
  el('bOut').value=billion.value+' Mrd. €';
@@ -140,13 +145,21 @@ function render(){
  const scale=100/(high-low),zero=-low*scale;
  el('results').style.setProperty('--zero',zero+'%');
  el('results').innerHTML=[6,1,5,0,4,3,2].map(i=>{
- const v=total[i],cls=v===null?'':v<0?'neg':'pos';
+ const v=total[i],cls=v===null||unsicher[i]?'':v<0?'neg':'pos';
  const bar=v===null?'':'<i style="left:'+(zero+Math.min(0,v)*scale)+'%;width:'+Math.abs(v)*scale+'%"></i>';
- return '<tr><th scope="row">'+names[i]+'</th><td>'+fmt(budget[i])+'</td><td>'+fmt(base[i])+'</td><td>'+fmt(adjustment[i])+'</td><td aria-hidden="true" class="bar '+cls+'"><div class="track">'+bar+'</div></td><td class="'+cls+'">'+fmt(v)+'</td></tr>';
+ return '<tr><th scope="row">'+names[i]+'</th><td>'+fmt(budget[i])+'</td><td>'+fmt(base[i])+'</td><td>'+fmt(adjustment[i])+'</td><td aria-hidden="true" class="bar '+cls+'"><div class="track">'+bar+'</div></td><td class="'+cls+'">'+fmt(v)+(unsicher[i]?' *':'')+'</td></tr>';
  }).join('');
- const changed=names.filter((_,i)=>base[i]!==null && Math.round(total[i])*base[i]<0);
+ const changed=names.filter((_,i)=>base[i]!==null && !unsicher[i] && total[i]*base[i]<0);
  const moved=+wealth.value!==108||+billion.value!==6;
- el('insight').textContent=(moved?'Geänderte Steuerschätzung aktiv. ':'')+(fraction===0?'Zieh den Regler für den Ausgleich nach rechts. Bei diesem Haushalt verändert jede Milliarde Euro im Staatshaushalt das Jahresergebnis bei vollem Ausgleich um rund '+Math.round(n*1e9/population)+' €.':changed.length?'Der Ausgleich kehrt den Effekt für diesen Haushalt um. Das betrifft '+new Intl.ListFormat('de').format(changed)+'.':'Bei den ausgewiesenen Beträgen wechselt der Haushaltseffekt durch diesen Ausgleich bisher kein Vorzeichen.');
+ const liste=new Intl.ListFormat('de');
+ const nahe=names.filter((_,i)=>unsicher[i]);
+ const hinweise=[];
+ if(moved)hinweise.push('Geänderte Steuerschätzung aktiv.');
+ if(!fraction)hinweise.push('Zieh den Regler für den Ausgleich nach rechts. Bei diesem Haushalt verändert jede Milliarde Euro im Staatshaushalt das Jahresergebnis bei vollem Ausgleich um rund '+Math.round(n*1e9/population)+' €.');
+ else if(changed.length)hinweise.push('Der Ausgleich kehrt den Effekt für diesen Haushalt um. Das betrifft '+liste.format(changed)+'.');
+ else if(!nahe.length)hinweise.push('Bei den ausgewiesenen Beträgen bleibt das Vorzeichen gleich.');
+ if(nahe.length)hinweise.push('Nahe null bei '+liste.format(nahe)+'. Die Rundung der Ausgangsdaten kann das Vorzeichen ändern.');
+ el('insight').textContent=hinweise.join(' ');
 }
 function reset(){family.selectedIndex=0;share.value=0;wealth.value=108;billion.value=6;populate(40)}
 family.onchange=()=>populate(income.value);

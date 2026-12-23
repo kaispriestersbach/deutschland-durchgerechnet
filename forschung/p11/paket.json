@@ -1,10 +1,114 @@
 {
-  "fassung": 1,
-  "stand": "2026-12-20",
+  "fassung": 4,
+  "stand": "2026-12-23",
   "status": "ungeprüft",
   "externes_votum": null,
   "freigabe": false,
   "dateien": {
+    "assets/demo.css": {
+      "rolle": "T",
+      "sha256": "85ae61ed922bc54e4af494dc9800b3788bd3c266a0e69ddd076206e2ca2443fa"
+    },
+    "assets/projekt.css": {
+      "rolle": "T",
+      "sha256": "fb44bb8599b63fc6eb221ef37495f643703c9bb5c538da311b2af36f59b1065a"
+    },
+    "demo.html": {
+      "rolle": "T",
+      "sha256": "6dc3f44a77c194d1676b88c3d53e4fdb3e9d19f80c01e55e134e6bd02d9407ab"
+    },
+    "forschung/machbarkeit/Bevoelkerung.md": {
+      "rolle": "A",
+      "sha256": "54240373b4c2d75ccedbdf689f45b17cf28dc14732b6bb61b82d2f234d24a55e"
+    },
+    "forschung/machbarkeit/M1.sha256": {
+      "rolle": "T",
+      "sha256": "ddb65ec36ddbe141b466d522aaa2cc27199300744d821b5e67d004135a98490b"
+    },
+    "forschung/machbarkeit/README.md": {
+      "rolle": "A",
+      "sha256": "9d8206319b949ab0eac56cfb4236baa73798d65a8ba0d63b82e0cdd93f481f7e"
+    },
+    "forschung/machbarkeit/Studie.md": {
+      "rolle": "A",
+      "sha256": "45262c612c452c39990963f714bacb412b6952043761e16ea4c9301975b3cef2"
+    },
+    "forschung/machbarkeit/evs.json": {
+      "rolle": "Z",
+      "sha256": "33e9c47a9b8ba011ea44aefb001221a5224fa7f2586c084b55301baa7c210e9d"
+    },
+    "forschung/machbarkeit/evs2023/EVS-2023.xlsx": {
+      "rolle": "Z",
+      "sha256": "7511a6c997cadbd66b03119d4fc096f05c3b92e32720c17f9cbff804f83910f4"
+    },
+    "forschung/machbarkeit/evs2023/Preisstudien.md": {
+      "rolle": "A",
+      "sha256": "c058b5d6ccb0f484c53a7447e12c99f3074713762c8fd56dde698cc9b7bba03b"
+    },
+    "forschung/machbarkeit/evs2023/Profile.md": {
+      "rolle": "A",
+      "sha256": "07f5be5a072e6742b79623e5bb01a677b64c42ddf9900a839c79b9547b9fe9c8"
+    },
+    "forschung/machbarkeit/evs2023/README.md": {
+      "rolle": "A",
+      "sha256": "041788f2a5b77abdf04f13b14e028e573064229209df7c1c0438e56a9546cb1b"
+    },
+    "forschung/machbarkeit/evs2023/basis.csv": {
+      "rolle": "T",
+      "sha256": "f44f863fdf0170555ed30f0bb056c788a8e164875d51d8a98a1c463ac7ef150d"
+    },
+    "forschung/machbarkeit/evs2023/gruppen.csv": {
+      "rolle": "T",
+      "sha256": "192d2ddec6e3cdfb721b67dcea9dcc7122b8c210dcf9f1e2d6e9052fa0ee4830"
+    },
+    "forschung/machbarkeit/evs2023/modell.py": {
+      "rolle": "T",
+      "sha256": "555003a2d9c2fa53f48835a420421b69a244090af1bcf4dc5bdb960d28d2216c"
+    },
+    "forschung/machbarkeit/evs2023/profile.csv": {
+      "rolle": "T",
+      "sha256": "8e8ae0b661f05baeae629c10941f9f5e18a9ed18b1526b5dc602fa7408f4fee1"
+    },
+    "forschung/machbarkeit/evs2023/pruefen.py": {
+      "rolle": "T",
+      "sha256": "6dae814b1383a19c715b604a14f58f86274a4e8a502c27dea40fb786206deae3"
+    },
+    "forschung/machbarkeit/evs2023/quelle.py": {
+      "rolle": "T",
+      "sha256": "16ead2e81bf7a7d07835981b80a55e1fa1ac3ea23ed7a7e70a34e483169480ff"
+    },
+    "forschung/machbarkeit/evs2023/steuer.py": {
+      "rolle": "T",
+      "sha256": "9cf8011da8aa0c9175e5c28c26f2e51735672b09f8d1f1238770e84785cc5813"
+    },
+    "forschung/machbarkeit/evs2023/studien.json": {
+      "rolle": "A",
+      "sha256": "d7af6f3a3ad2ce5375b4449a0a7873248adc4cdd1215ba0b32de7b512e3c5e74"
+    },
+    "forschung/machbarkeit/evs2023/suche.txt": {
+      "rolle": "A",
+      "sha256": "64913747ddff634f551d40336f9fd4ff62dae7c7bc1caafd9f50d736e0766114"
+    },
+    "forschung/machbarkeit/evs2023/szenarien.csv": {
+      "rolle": "T",
+      "sha256": "3734a7615576e3683f4ea2df7a7c12dd27fd7ebfedb9a25140f900cd78ca26b3"
+    },
+    "forschung/machbarkeit/evs2023/waren.csv": {
+      "rolle": "T",
+      "sha256": "438de67960357c25d4f238ef871541a60f764c8fe88de586785682c6d5bf1b92"
+    },
+    "forschung/machbarkeit/kunstfaelle.csv": {
+      "rolle": "T",
+      "sha256": "14de30898a5f9330730a1aba1f7082d25ed3f97bbd2c2e881dad1bd6728da53e"
+    },
+    "forschung/machbarkeit/pruefen.py": {
+      "rolle": "T",
+      "sha256": "47db11d8759f6f00bcbc02a226c6df3cf8b5aa1d6a6c04063938feeef5b360cb"
+    },
+    "forschung/machbarkeit/studie.py": {
+      "rolle": "T",
+      "sha256": "e78ae93793579178ccaeb3376222fffcf5f83e7da385b513678fe26d3e6e4898"
+    },
     "forschung/p01/README.md": {
       "rolle": "L",
       "sha256": "fe3908212744fb83655b79c087cc4cb05f9bb30076eaeb0970f51773007ae863"
@@ -67,11 +171,15 @@
     },
     "forschung/p04/messung.py": {
       "rolle": "A",
-      "sha256": "cb76b14e1b72ada0b8b4d1d1b11a1602fd41e648a3890a2cf0c89b69977d8572"
+      "sha256": "cf27b09d5f4b0a18b0e9854f304c56b95b64dbf6fc390b649a24666394d436d1"
     },
     "forschung/p04/pruefen.py": {
       "rolle": "A",
-      "sha256": "26b7f118409fed6dc22e4eeb67509aaecfc84c63d9c36e28d54ac07ba391dfc0"
+      "sha256": "c523f19881176f93641d400f8c4163f718c301e8afadde72a16c9cd975d47aa4"
+    },
+    "forschung/p04/technik.json": {
+      "rolle": "A",
+      "sha256": "ee8fa6ef900f06dd0853c5ebaf3e6a2e4fe263c692ff910b4684a8f516ac5d14"
     },
     "forschung/p04/versionen.json": {
       "rolle": "A",
@@ -217,6 +325,10 @@
       "rolle": "A/T",
       "sha256": "71b72e5370fc72088854a2d64d186ed33d0599a27805204cf3edcaa30b6de8e6"
     },
+    "forschung/p11/Auftrag-0.3.1.md": {
+      "rolle": "A",
+      "sha256": "4df36a64e46a87b65ff6223eec028563d6a27348e40abfb24a82af9dce7a5b44"
+    },
     "forschung/p11/README.md": {
       "rolle": "T",
       "sha256": "c64f70aed09c2a164814411caa36bf43a953094bd8129a977f6f24e1da61d9b9"
@@ -227,19 +339,223 @@
     },
     "forschung/p11/pruefen.py": {
       "rolle": "T",
-      "sha256": "9d56a37577b354583359c4cbf42ffb78737ba24c75af28aeba66102a94fb00ee"
+      "sha256": "5b937cafa076057ca2acd2008ea78171bde603826896044a6991b61e63eddb88"
     },
     "forschung/p11/votum.md": {
       "rolle": "T",
-      "sha256": "9e4fe8405215da06b797aec1a4190569d78b3170f55e90111887c5acee7512ff"
+      "sha256": "e7ad9e4111089e0205f571200cedccc6d3fb84a04240728948561ba605180803"
+    },
+    "forschung/p11/zusatz.txt": {
+      "rolle": "T",
+      "sha256": "72bbd322cc68eecd8502638eca87f63127736861b9b7881ccf6071947b02bbc7"
+    },
+    "forschung/programmauftrag/r0/fallproben.py": {
+      "rolle": "T",
+      "sha256": "7a1adaf36a644002d365194eec8e0738c61f060a903d17c23150579ec4580053"
+    },
+    "forschung/programmauftrag/r0/konsens/fragen.csv": {
+      "rolle": "T",
+      "sha256": "3eb596dbfb3155a9244feaad4c5915af1f2da5f31cb62dad29cadfd0419a3fb5"
+    },
+    "forschung/programmauftrag/r0/konsens/register.csv": {
+      "rolle": "T",
+      "sha256": "9c140281be7931751136f82d16ddad3784d489749e1451a32497f100960bdccc"
+    },
+    "forschung/programmauftrag/r0/p1/Rahmen.md": {
+      "rolle": "A",
+      "sha256": "6315fb08ad12e16c4535e618e473c19dc79d0fa5c23aca5f250d3d45a8f84c3c"
+    },
+    "forschung/programmauftrag/r0/p1/entscheidungen.csv": {
+      "rolle": "T",
+      "sha256": "d5deb59631752acbe7aa915c198dbab5dfab7c2d0c16bba0c9ac75c32bc85ac0"
+    },
+    "forschung/programmauftrag/r0/p1/fassungen.csv": {
+      "rolle": "T",
+      "sha256": "8fc72fdf95f827e6444cd51c7e6c15d38b2b57e71223edcfc517b272082aa2eb"
+    },
+    "forschung/programmauftrag/r0/p1/pfad.csv": {
+      "rolle": "T",
+      "sha256": "b76b6f045cd051a5bce7071a0db7ddcf8d067d36ba9a51eec7265ec30060086e"
+    },
+    "forschung/programmauftrag/r0/p1/positionen.csv": {
+      "rolle": "T",
+      "sha256": "0aca89c72cf27824bec88fafc020d6dc62e0cd6ba5247ec55e9445ad65b9df54"
+    },
+    "forschung/programmauftrag/r0/p1/proben.py": {
+      "rolle": "T",
+      "sha256": "a9149cd3c2d821757a1563aa1b6cb4b146c94941d994b3d7ab46cd93d021611a"
+    },
+    "forschung/programmauftrag/r0/p1/pruefen.py": {
+      "rolle": "T",
+      "sha256": "d5ba92da7547b5959453821bb6a15eb2821cb2692d0daf80f043d0ff07f8a89a"
+    },
+    "forschung/programmauftrag/r0/zweit/abgleich.py": {
+      "rolle": "T",
+      "sha256": "9617728dd696b7426873a441d53aac1cfe1b5345a1bc20def7362e520ac998b9"
+    },
+    "forschung/programmauftrag/r0/zweit/messung.py": {
+      "rolle": "T",
+      "sha256": "6c0b93c168d1ad648309122cde19fc1572a039f29c29b55ce71cf3a66e7bd3b7"
+    },
+    "forschung/programmauftrag/r0/zweit/verfahren/blind.py": {
+      "rolle": "T",
+      "sha256": "631ff7ed0992d3e021bf3ecab1ca5bb0abb146c0b884a5b0b77330da5c635375"
+    },
+    "forschung/programmauftrag/r0/zweit/verfahren/export.py": {
+      "rolle": "T",
+      "sha256": "b83ec80e53ee6af6f8542f177cc32783342d13a11b5e0707584d527c0737558e"
+    },
+    "forschung/programmauftrag/r0/zweit/verfahren/felder": {
+      "rolle": "T",
+      "sha256": "643e20a717654fcf4470a8f4778c9bc2c3e37f233095ead939607dd0ee98c904"
+    },
+    "forschung/programmauftrag/r1/Methode.md": {
+      "rolle": "A",
+      "sha256": "ee5fb9489d2b0221af78e73caed2d9547a74e4faa9cd919bf9fcb19c790df274"
+    },
+    "forschung/programmauftrag/r1/README.md": {
+      "rolle": "A",
+      "sha256": "87025e3a99fc76f020bea433cabfaba9f475a226dc977c274e7c47eeb01bee8c"
+    },
+    "forschung/programmauftrag/r1/annahmen.csv": {
+      "rolle": "T",
+      "sha256": "8c28b2894894f171480b7a8808fe175ae35ef8f07f18add81d6c0394c7bd0ce7"
+    },
+    "forschung/programmauftrag/r1/ansicht.html": {
+      "rolle": "T",
+      "sha256": "511a3998e98b21b316a776c786282f46592a642d95275acb17df66e7f460b46b"
+    },
+    "forschung/programmauftrag/r1/eingaben.json": {
+      "rolle": "T",
+      "sha256": "949f1769eb0d974191e6156879f73b3574b758634eb43f8ead8dca87e6a76640"
+    },
+    "forschung/programmauftrag/r1/ergebnisse/betriebe.csv": {
+      "rolle": "T",
+      "sha256": "d73686b1c775a3f8a0de9927d694563951cc5029a4d69396424c5a8644b47a7e"
+    },
+    "forschung/programmauftrag/r1/ergebnisse/fallvergleich.csv": {
+      "rolle": "T",
+      "sha256": "79e315e45eeed67c8d9b27f27832cedaa18f95a823d2ce34d88e02fad9c65db1"
+    },
+    "forschung/programmauftrag/r1/ergebnisse/haushalte.csv": {
+      "rolle": "T",
+      "sha256": "1c9119f11eb6248acbfb3b9f6f2e28b5b90994d2c961d1b58d62c8740bd6e422"
+    },
+    "forschung/programmauftrag/r1/ergebnisse/schuldendienst.csv": {
+      "rolle": "T",
+      "sha256": "a83dbba3910486661246665fa09ae2c1c276436674f30ff9eae2fe346cba3a93"
+    },
+    "forschung/programmauftrag/r1/ergebnisse/staat.csv": {
+      "rolle": "T",
+      "sha256": "da3ccc46cc33854f0c22eab6c854285f644fba51c0e02afe65311d71a4346929"
+    },
+    "forschung/programmauftrag/r1/ergebnisse/staende.csv": {
+      "rolle": "T",
+      "sha256": "a6081ab7d0d7b4a1341320ea8e8bc67ead9e446a180eeeef4b328d349fab6fe6"
+    },
+    "forschung/programmauftrag/r1/ergebnisse/varianten.csv": {
+      "rolle": "T",
+      "sha256": "58e02a31d3d174d29e3dd320c8ef9cad07f176b670b1d440c834da021f8a1ef5"
+    },
+    "forschung/programmauftrag/r1/ergebnisse/wechselwirkungen.csv": {
+      "rolle": "T",
+      "sha256": "498b49f39c321e4a34c776fcb55e386d81b520faf954d8c249f3415c4573f2d1"
+    },
+    "forschung/programmauftrag/r1/konten.py": {
+      "rolle": "T",
+      "sha256": "190270ef436914edd84decb721217e533f65b1c60f8c5fc7e7c1ebf053b682a1"
+    },
+    "forschung/programmauftrag/r1/modell.py": {
+      "rolle": "T",
+      "sha256": "4bbe4bf8bb249b130446945a5ff576e4a28bd7d3e5ee42cee0eb494ccc18cf9a"
+    },
+    "forschung/programmauftrag/r1/pruefen.py": {
+      "rolle": "T",
+      "sha256": "5fd45c879e68c68bab64653869e5ae33b10ca1eddc01ad609596b25f4da7e84f"
+    },
+    "forschung/programmauftrag/r2/Methode.md": {
+      "rolle": "A",
+      "sha256": "1e4f3a3f854104c9b791ccc8399e4227657a035f8b57409283542670ca84dc0c"
+    },
+    "forschung/programmauftrag/r2/README.md": {
+      "rolle": "A",
+      "sha256": "6473daf7bf13267728c61c95d11030ff24bf5a416d18387634450d4a34b4876e"
+    },
+    "forschung/programmauftrag/r2/ansicht.html": {
+      "rolle": "T",
+      "sha256": "73179207fbbb0ab1ecf6e375e79979ec6bc8c8a84ce8f03c993cae9ba8c664a7"
+    },
+    "forschung/programmauftrag/r2/erbe.py": {
+      "rolle": "T",
+      "sha256": "18770295980ce7353f1f8499d5012d4b68c24a7e9f6f82169d00d8dfdc219b6a"
+    },
+    "forschung/programmauftrag/r2/ergebnisse/erbe.csv": {
+      "rolle": "T",
+      "sha256": "326193a2b2aea8cd6293ad3538e83d6faf4e9ed1fe2d6e89498d26f3192e4400"
+    },
+    "forschung/programmauftrag/r2/ergebnisse/gruppen.csv": {
+      "rolle": "T",
+      "sha256": "20decda9a403639d966e0e0325a31d0b0d4b83f19bb35d1933e33480b282b075"
+    },
+    "forschung/programmauftrag/r2/ergebnisse/haushalte.csv": {
+      "rolle": "T",
+      "sha256": "7cdf370ad31021c47de00438494381fa3d98b213bc078ebce4defcaead15094d"
+    },
+    "forschung/programmauftrag/r2/ergebnisse/quellen.csv": {
+      "rolle": "T",
+      "sha256": "026237cfb618b8343041d7593fb0f3bd2bacce32fee3c87d8ced4d93924df8ec"
+    },
+    "forschung/programmauftrag/r2/ergebnisse/rang.csv": {
+      "rolle": "T",
+      "sha256": "73818ff59a16f18ad6adfa12d18e478ddbe2a5f2cbf51850150969958b1c4c54"
+    },
+    "forschung/programmauftrag/r2/ergebnisse/staat.csv": {
+      "rolle": "T",
+      "sha256": "3b83902d5e7e16e0df05ed4c3dfcbc2b4f05120353fe3e970823b1fd17414299"
+    },
+    "forschung/programmauftrag/r2/ergebnisse/varianten.csv": {
+      "rolle": "T",
+      "sha256": "e61e59bca851a60619c26df842dc5238f343e168803e9b94eafa83d9fc18d8c8"
+    },
+    "forschung/programmauftrag/r2/faelle.csv": {
+      "rolle": "T",
+      "sha256": "750f4a789cc05708bb172165a5a7fc031c85d7ac7cac51c9ec572d5549525462"
+    },
+    "forschung/programmauftrag/r2/modell.py": {
+      "rolle": "T",
+      "sha256": "22b1009b2bff6ddd9000a5eb379e4c47d34e8727c6b0e68f2ff1d6a077dd4cd6"
+    },
+    "forschung/programmauftrag/r2/pruefen.py": {
+      "rolle": "T",
+      "sha256": "35064f63925c36d4a559622872d9349d83242fd6358fb8b62f525d0955869be3"
+    },
+    "forschung/programmauftrag/r2/regeln.csv": {
+      "rolle": "T",
+      "sha256": "325fbf95418a38a9ac72ac346e1fed343863d2dee558db1c76974f58b3a2be49"
+    },
+    "forschung/programmauftrag/r2/tarife.py": {
+      "rolle": "T",
+      "sha256": "8c8d792f4c8a63e6ce8a75312773fbd82ab53a1ff57c002b92f9cb05fab908d3"
     },
     "forschung/register.json": {
       "rolle": "L",
       "sha256": "02e1fc03a955325fdb09881f655de9b8ae4356d425df1901df396bc0b10ef1a8"
     },
+    "forschung/test_demo.cjs": {
+      "rolle": "T",
+      "sha256": "cd2e92930c05b04543f51b90cfc53cda2a58e6d224f3d5716228fa1daf39e4ac"
+    },
+    "forschung/test_evs2023.py": {
+      "rolle": "T",
+      "sha256": "a22d930038b0cfc2e788fb74c1c19948876a6c711a0655c813d35a0b309383fb"
+    },
+    "forschung/test_machbarkeit.py": {
+      "rolle": "T",
+      "sha256": "afd5ff8ca05765867c32484b41ed898e9a7d0c100d272158cac03abddffb2f89"
+    },
     "forschung/test_p04.py": {
       "rolle": "T",
-      "sha256": "7a2d6658b3ba3f55328c1dfb2e2022e39b6b31e4219c58d7fc539a3b29f92ca7"
+      "sha256": "f7c814f474191c4a3233320d353078059955fe8b6dbf2fbacc2be841472f89a0"
     },
     "forschung/test_p05.py": {
       "rolle": "T",
@@ -285,13 +601,33 @@
       "rolle": "T",
       "sha256": "7af1a0d6acaa0b15ff90e4833a5604b748f1e684de8d6985153424defd09d73a"
     },
+    "forschung/test_r1.py": {
+      "rolle": "T",
+      "sha256": "20c821a024ff39b289d4dcc2082388dd5c652107574b3ff73dd77119c66688fb"
+    },
+    "forschung/test_r2.py": {
+      "rolle": "T",
+      "sha256": "7da8a17f3acf9c2484752b0a95028d1f8f9f7ec98ac77be048c0f8e53886a100"
+    },
     "forschung/testdaten.py": {
       "rolle": "T",
       "sha256": "f9044f143f24f44e8aae4630fd8efcc75c4189df7a2b59c85fc7e03d49243a34"
     },
+    "konzept/Entwicklungsplan-0.3.1.md": {
+      "rolle": "L",
+      "sha256": "a3d0e564c0cc4a4daae722b33f54f3dc8ef704a1739e6dee025806f276af7347"
+    },
+    "konzept/Entwicklungsplan-0.3.md": {
+      "rolle": "L",
+      "sha256": "e9332edc693ab23b50384da977dbe6c8e5a602ff090dcda42d05038f0b69ef05"
+    },
     "konzept/Entwicklungsplan.md": {
       "rolle": "L",
       "sha256": "d1ffd39b9a239f31f67fd9e0ba379e3221677e2acdd322bbb0698b2472185b02"
+    },
+    "konzept/Konzept-0.3.md": {
+      "rolle": "L",
+      "sha256": "bf46df4fc753f03ed231d2d4902236b57858d0cc55256ea95b7e4b7a7ec36d50"
     },
     "konzept/Konzept.md": {
       "rolle": "L",
@@ -304,7 +640,11 @@
     "konzept/quellen.json": {
       "rolle": "L",
       "sha256": "ea57926e707ab652d3c6badcc0d6cbeb032dd2a868b71c387fb19f62ea629298"
+    },
+    "pilot/a2/register.json": {
+      "rolle": "T",
+      "sha256": "d6c71880f62ac3097ba8d7c0c4c7fb4060e9c98b305db62b9e36cc93d49c2a32"
     }
   },
-  "paket_sha256": "b4e8ec780b42e06ddcea424b6405da8fc4b3607e576fb4420ac93919f04febcb"
+  "paket_sha256": "2e4cb1d10f0b9173a6988f19a6cf69b07755ec0e3d3893d0869bae036b86894e"
 }

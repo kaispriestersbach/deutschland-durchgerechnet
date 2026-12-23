@@ -1,6 +1,6 @@
 # P11 · Prüfbogen für die externe Fachperson
 
-Leere Vorlage, Fassung 1 vom 20.12.2026. **Kein Votum.** Eine Kopie außerhalb des öffentlichen Repos ausfüllen. Persönliche Nachweise getrennt verwahren. Für das Projekt nur den vereinbarten Bericht ohne private Kontaktdaten oder Einzelfalldaten vorlegen. Jede Lücke ausdrücklich als ungeklärt markieren.
+Leere Vorlage, Fassung 4 vom 23.12.2026. Zuerst den [aktuellen Prüfauftrag](Auftrag-0.3.1.md) lesen. **Kein Votum.** Eine Kopie außerhalb des öffentlichen Repos ausfüllen. Persönliche Nachweise getrennt verwahren. Für das Projekt nur den vereinbarten Bericht ohne private Kontaktdaten oder Einzelfalldaten vorlegen. Jede Lücke ausdrücklich als ungeklärt markieren.
 
 ## Mandat und Unabhängigkeit vor der Einsicht
 

@@ -1,0 +1,1476 @@
+tabelle;zelle;achse;gruppe;ware;cent;status;prozent_zehntel;status_anteil;detailzeile;reform
+63231-02;B5;Größe;Haushalte insgesamt;Nahrungsmittel, Getränke und Tabakwaren;42984;;1000;;4;offen
+63231-02;B6;Größe;Haushalte insgesamt;Nahrungsmittel und alkoholfreie Getränke;37583;;874;;5;offen
+63231-02;B7;Größe;Haushalte insgesamt;Nahrungsmittel;33377;;776;;6;offen
+63231-02;B8;Größe;Haushalte insgesamt;Getreide und Getreideerzeugnisse;5704;;133;;8;Kandidat
+63231-02;B9;Größe;Haushalte insgesamt;Lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;6220;;145;;31;offen
+63231-02;B10;Größe;Haushalte insgesamt;Fisch, Fischwaren und andere Meeresfrüchte;1143;;27;;45;offen
+63231-02;B11;Größe;Haushalte insgesamt;Milch, andere Molkereiprodukte und Eier;5583;;130;;53;offen
+63231-02;B12;Größe;Haushalte insgesamt;Speisefette und Speiseöle;873;;20;;71;offen
+63231-02;B13;Größe;Haushalte insgesamt;Obst und Nüsse;3164;;74;;79;offen
+63231-02;B14;Größe;Haushalte insgesamt;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;4642;;108;;108;offen
+63231-02;B15;Größe;Haushalte insgesamt;Zucker, Süßwaren und Desserts;2628;;61;;137;offen
+63231-02;B16;Größe;Haushalte insgesamt;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;3122;;73;;151;offen
+63231-02;B17;Größe;Haushalte insgesamt;Nahrungsmittel ohne nähere Bezeichnung;297;;7;;163;offen
+63231-02;B18;Größe;Haushalte insgesamt;alkoholfreie Getränke;4207;;98;;164;offen
+63231-02;B19;Größe;Haushalte insgesamt;Frucht- und Gemüsesäfte;583;;14;;165;ausgeschlossen
+63231-02;B20;Größe;Haushalte insgesamt;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1107;;26;;166;offen
+63231-02;B21;Größe;Haushalte insgesamt;Tee, Mate und andere Pflanzenprodukte für Tees;352;;8;;170;offen
+63231-02;B22;Größe;Haushalte insgesamt;Kakaogetränke;;-;;-;173;offen
+63231-02;B23;Größe;Haushalte insgesamt;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;878;;20;;174;ausgeschlossen
+63231-02;B24;Größe;Haushalte insgesamt;Erfrischungsgetränke (ohne Mineralwasser);987;;23;;175;offen
+63231-02;B25;Größe;Haushalte insgesamt;andere alkoholfreie Getränke;299;;7;;180;offen
+63231-02;B26;Größe;Haushalte insgesamt;Alkoholische Getränke, Tabakwaren;5400;;126;;183;ausgeschlossen
+63231-02;B27;Größe;Haushalte insgesamt;alkoholische Getränke;3464;;81;;184;ausgeschlossen
+63231-02;B28;Größe;Haushalte insgesamt;Tabakwaren;1936;;45;;193;ausgeschlossen
+63231-02;B29;Größe;Haushalte insgesamt;Nachrichtlich: Käufe im Ausland;601;;14;;197;ausgeschlossen
+63231-02;C5;Größe;Einpersonenhaushalte;Nahrungsmittel, Getränke und Tabakwaren;26935;;1000;;4;offen
+63231-02;C6;Größe;Einpersonenhaushalte;Nahrungsmittel und alkoholfreie Getränke;22898;;850;;5;offen
+63231-02;C7;Größe;Einpersonenhaushalte;Nahrungsmittel;20257;;752;;6;offen
+63231-02;C8;Größe;Einpersonenhaushalte;Getreide und Getreideerzeugnisse;3285;;122;;8;Kandidat
+63231-02;C9;Größe;Einpersonenhaushalte;Lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;3259;;121;;31;offen
+63231-02;C10;Größe;Einpersonenhaushalte;Fisch, Fischwaren und andere Meeresfrüchte;703;;26;;45;offen
+63231-02;C11;Größe;Einpersonenhaushalte;Milch, andere Molkereiprodukte und Eier;3377;;125;;53;offen
+63231-02;C12;Größe;Einpersonenhaushalte;Speisefette und Speiseöle;557;;21;;71;offen
+63231-02;C13;Größe;Einpersonenhaushalte;Obst und Nüsse;2084;;77;;79;offen
+63231-02;C14;Größe;Einpersonenhaushalte;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;2950;;110;;108;offen
+63231-02;C15;Größe;Einpersonenhaushalte;Zucker, Süßwaren und Desserts;1645;;61;;137;offen
+63231-02;C16;Größe;Einpersonenhaushalte;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;2176;;81;;151;offen
+63231-02;C17;Größe;Einpersonenhaushalte;Nahrungsmittel ohne nähere Bezeichnung;220;;8;;163;offen
+63231-02;C18;Größe;Einpersonenhaushalte;alkoholfreie Getränke;2642;;98;;164;offen
+63231-02;C19;Größe;Einpersonenhaushalte;Frucht- und Gemüsesäfte;361;;13;;165;ausgeschlossen
+63231-02;C20;Größe;Einpersonenhaushalte;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;750;;28;;166;offen
+63231-02;C21;Größe;Einpersonenhaushalte;Tee, Mate und andere Pflanzenprodukte für Tees;255;;9;;170;offen
+63231-02;C22;Größe;Einpersonenhaushalte;Kakaogetränke;;-;;-;173;offen
+63231-02;C23;Größe;Einpersonenhaushalte;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;508;;19;;174;ausgeschlossen
+63231-02;C24;Größe;Einpersonenhaushalte;Erfrischungsgetränke (ohne Mineralwasser);579;;22;;175;offen
+63231-02;C25;Größe;Einpersonenhaushalte;andere alkoholfreie Getränke;188;;7;;180;offen
+63231-02;C26;Größe;Einpersonenhaushalte;Alkoholische Getränke, Tabakwaren;4037;;150;;183;ausgeschlossen
+63231-02;C27;Größe;Einpersonenhaushalte;alkoholische Getränke;2299;;85;;184;ausgeschlossen
+63231-02;C28;Größe;Einpersonenhaushalte;Tabakwaren;1737;;64;;193;ausgeschlossen
+63231-02;C29;Größe;Einpersonenhaushalte;Nachrichtlich: Käufe im Ausland;371;;14;;197;ausgeschlossen
+63231-02;D5;Größe;Zweipersonenhaushalte;Nahrungsmittel, Getränke und Tabakwaren;47687;;1000;;4;offen
+63231-02;D6;Größe;Zweipersonenhaushalte;Nahrungsmittel und alkoholfreie Getränke;41567;;872;;5;offen
+63231-02;D7;Größe;Zweipersonenhaushalte;Nahrungsmittel;37208;;780;;6;offen
+63231-02;D8;Größe;Zweipersonenhaushalte;Getreide und Getreideerzeugnisse;6154;;129;;8;Kandidat
+63231-02;D9;Größe;Zweipersonenhaushalte;Lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;7230;;152;;31;offen
+63231-02;D10;Größe;Zweipersonenhaushalte;Fisch, Fischwaren und andere Meeresfrüchte;1452;;30;;45;offen
+63231-02;D11;Größe;Zweipersonenhaushalte;Milch, andere Molkereiprodukte und Eier;6170;;129;;53;offen
+63231-02;D12;Größe;Zweipersonenhaushalte;Speisefette und Speiseöle;1028;;22;;71;offen
+63231-02;D13;Größe;Zweipersonenhaushalte;Obst und Nüsse;3585;;75;;79;offen
+63231-02;D14;Größe;Zweipersonenhaushalte;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;5213;;109;;108;offen
+63231-02;D15;Größe;Zweipersonenhaushalte;Zucker, Süßwaren und Desserts;2887;;61;;137;offen
+63231-02;D16;Größe;Zweipersonenhaushalte;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;3193;;67;;151;offen
+63231-02;D17;Größe;Zweipersonenhaushalte;Nahrungsmittel ohne nähere Bezeichnung;295;;6;;163;offen
+63231-02;D18;Größe;Zweipersonenhaushalte;alkoholfreie Getränke;4358;;91;;164;offen
+63231-02;D19;Größe;Zweipersonenhaushalte;Frucht- und Gemüsesäfte;572;;12;;165;ausgeschlossen
+63231-02;D20;Größe;Zweipersonenhaushalte;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1315;;28;;166;offen
+63231-02;D21;Größe;Zweipersonenhaushalte;Tee, Mate und andere Pflanzenprodukte für Tees;359;;8;;170;offen
+63231-02;D22;Größe;Zweipersonenhaushalte;Kakaogetränke;;-;;-;173;offen
+63231-02;D23;Größe;Zweipersonenhaushalte;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;961;;20;;174;ausgeschlossen
+63231-02;D24;Größe;Zweipersonenhaushalte;Erfrischungsgetränke (ohne Mineralwasser);914;;19;;175;offen
+63231-02;D25;Größe;Zweipersonenhaushalte;andere alkoholfreie Getränke;239;;5;;180;offen
+63231-02;D26;Größe;Zweipersonenhaushalte;Alkoholische Getränke, Tabakwaren;6121;;128;;183;ausgeschlossen
+63231-02;D27;Größe;Zweipersonenhaushalte;alkoholische Getränke;4482;;94;;184;ausgeschlossen
+63231-02;D28;Größe;Zweipersonenhaushalte;Tabakwaren;1639;;34;;193;ausgeschlossen
+63231-02;D29;Größe;Zweipersonenhaushalte;Nachrichtlich: Käufe im Ausland;664;;14;;197;ausgeschlossen
+63231-02;E5;Größe;Dreipersonenhaushalte;Nahrungsmittel, Getränke und Tabakwaren;57936;;1000;;4;offen
+63231-02;E6;Größe;Dreipersonenhaushalte;Nahrungsmittel und alkoholfreie Getränke;51525;;889;;5;offen
+63231-02;E7;Größe;Dreipersonenhaushalte;Nahrungsmittel;45117;;779;;6;offen
+63231-02;E8;Größe;Dreipersonenhaushalte;Getreide und Getreideerzeugnisse;8020;;138;;8;Kandidat
+63231-02;E9;Größe;Dreipersonenhaushalte;Lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;8505;;147;;31;offen
+63231-02;E10;Größe;Dreipersonenhaushalte;Fisch, Fischwaren und andere Meeresfrüchte;1425;;25;;45;offen
+63231-02;E11;Größe;Dreipersonenhaushalte;Milch, andere Molkereiprodukte und Eier;7696;;133;;53;offen
+63231-02;E12;Größe;Dreipersonenhaushalte;Speisefette und Speiseöle;1128;;19;;71;offen
+63231-02;E13;Größe;Dreipersonenhaushalte;Obst und Nüsse;4026;;69;;79;offen
+63231-02;E14;Größe;Dreipersonenhaushalte;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;6250;;108;;108;offen
+63231-02;E15;Größe;Dreipersonenhaushalte;Zucker, Süßwaren und Desserts;3384;;58;;137;offen
+63231-02;E16;Größe;Dreipersonenhaushalte;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;4321;;75;;151;offen
+63231-02;E17;Größe;Dreipersonenhaushalte;Nahrungsmittel ohne nähere Bezeichnung;363;();6;();163;offen
+63231-02;E18;Größe;Dreipersonenhaushalte;alkoholfreie Getränke;6408;;111;;164;offen
+63231-02;E19;Größe;Dreipersonenhaushalte;Frucht- und Gemüsesäfte;870;;15;;165;ausgeschlossen
+63231-02;E20;Größe;Dreipersonenhaushalte;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1402;;24;;166;offen
+63231-02;E21;Größe;Dreipersonenhaushalte;Tee, Mate und andere Pflanzenprodukte für Tees;510;;9;;170;offen
+63231-02;E22;Größe;Dreipersonenhaushalte;Kakaogetränke;;-;;-;173;offen
+63231-02;E23;Größe;Dreipersonenhaushalte;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;1327;;23;;174;ausgeschlossen
+63231-02;E24;Größe;Dreipersonenhaushalte;Erfrischungsgetränke (ohne Mineralwasser);1846;;32;;175;offen
+63231-02;E25;Größe;Dreipersonenhaushalte;andere alkoholfreie Getränke;453;;8;;180;offen
+63231-02;E26;Größe;Dreipersonenhaushalte;Alkoholische Getränke, Tabakwaren;6411;;111;;183;ausgeschlossen
+63231-02;E27;Größe;Dreipersonenhaushalte;alkoholische Getränke;3975;;69;;184;ausgeschlossen
+63231-02;E28;Größe;Dreipersonenhaushalte;Tabakwaren;2436;;42;;193;ausgeschlossen
+63231-02;E29;Größe;Dreipersonenhaushalte;Nachrichtlich: Käufe im Ausland;770;();13;();197;ausgeschlossen
+63231-02;F5;Größe;Vierpersonenhaushalte;Nahrungsmittel, Getränke und Tabakwaren;63619;;1000;;4;offen
+63231-02;F6;Größe;Vierpersonenhaushalte;Nahrungsmittel und alkoholfreie Getränke;56949;;895;;5;offen
+63231-02;F7;Größe;Vierpersonenhaushalte;Nahrungsmittel;50593;;795;;6;offen
+63231-02;F8;Größe;Vierpersonenhaushalte;Getreide und Getreideerzeugnisse;9389;;148;;8;Kandidat
+63231-02;F9;Größe;Vierpersonenhaushalte;Lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;10068;;158;;31;offen
+63231-02;F10;Größe;Vierpersonenhaushalte;Fisch, Fischwaren und andere Meeresfrüchte;1489;;23;;45;offen
+63231-02;F11;Größe;Vierpersonenhaushalte;Milch, andere Molkereiprodukte und Eier;8376;;132;;53;offen
+63231-02;F12;Größe;Vierpersonenhaushalte;Speisefette und Speiseöle;1192;;19;;71;offen
+63231-02;F13;Größe;Vierpersonenhaushalte;Obst und Nüsse;4400;;69;;79;offen
+63231-02;F14;Größe;Vierpersonenhaushalte;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;6492;;102;;108;offen
+63231-02;F15;Größe;Vierpersonenhaushalte;Zucker, Süßwaren und Desserts;4071;;64;;137;offen
+63231-02;F16;Größe;Vierpersonenhaushalte;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;4744;;75;;151;offen
+63231-02;F17;Größe;Vierpersonenhaushalte;Nahrungsmittel ohne nähere Bezeichnung;373;();6;();163;offen
+63231-02;F18;Größe;Vierpersonenhaushalte;alkoholfreie Getränke;6356;;100;;164;offen
+63231-02;F19;Größe;Vierpersonenhaushalte;Frucht- und Gemüsesäfte;954;;15;;165;ausgeschlossen
+63231-02;F20;Größe;Vierpersonenhaushalte;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1459;;23;;166;offen
+63231-02;F21;Größe;Vierpersonenhaushalte;Tee, Mate und andere Pflanzenprodukte für Tees;445;;7;;170;offen
+63231-02;F22;Größe;Vierpersonenhaushalte;Kakaogetränke;;-;;-;173;offen
+63231-02;F23;Größe;Vierpersonenhaushalte;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;1258;;20;;174;ausgeschlossen
+63231-02;F24;Größe;Vierpersonenhaushalte;Erfrischungsgetränke (ohne Mineralwasser);1567;;25;;175;offen
+63231-02;F25;Größe;Vierpersonenhaushalte;andere alkoholfreie Getränke;672;;11;;180;offen
+63231-02;F26;Größe;Vierpersonenhaushalte;Alkoholische Getränke, Tabakwaren;6669;;105;;183;ausgeschlossen
+63231-02;F27;Größe;Vierpersonenhaushalte;alkoholische Getränke;4113;;65;;184;ausgeschlossen
+63231-02;F28;Größe;Vierpersonenhaushalte;Tabakwaren;2556;;40;;193;ausgeschlossen
+63231-02;F29;Größe;Vierpersonenhaushalte;Nachrichtlich: Käufe im Ausland;884;();14;();197;ausgeschlossen
+63231-02;G5;Größe;Haushalte mit fünf und mehr Personen;Nahrungsmittel, Getränke und Tabakwaren;79301;;1000;;4;offen
+63231-02;G6;Größe;Haushalte mit fünf und mehr Personen;Nahrungsmittel und alkoholfreie Getränke;71594;;903;;5;offen
+63231-02;G7;Größe;Haushalte mit fünf und mehr Personen;Nahrungsmittel;63812;;805;;6;offen
+63231-02;G8;Größe;Haushalte mit fünf und mehr Personen;Getreide und Getreideerzeugnisse;11812;;149;;8;Kandidat
+63231-02;G9;Größe;Haushalte mit fünf und mehr Personen;Lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;13045;;164;;31;offen
+63231-02;G10;Größe;Haushalte mit fünf und mehr Personen;Fisch, Fischwaren und andere Meeresfrüchte;1527;;19;;45;offen
+63231-02;G11;Größe;Haushalte mit fünf und mehr Personen;Milch, andere Molkereiprodukte und Eier;11023;;139;;53;offen
+63231-02;G12;Größe;Haushalte mit fünf und mehr Personen;Speisefette und Speiseöle;1373;;17;;71;offen
+63231-02;G13;Größe;Haushalte mit fünf und mehr Personen;Obst und Nüsse;5523;;70;;79;offen
+63231-02;G14;Größe;Haushalte mit fünf und mehr Personen;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;8530;;108;;108;offen
+63231-02;G15;Größe;Haushalte mit fünf und mehr Personen;Zucker, Süßwaren und Desserts;5160;;65;;137;offen
+63231-02;G16;Größe;Haushalte mit fünf und mehr Personen;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;5062;;64;;151;offen
+63231-02;G17;Größe;Haushalte mit fünf und mehr Personen;Nahrungsmittel ohne nähere Bezeichnung;757;();10;();163;offen
+63231-02;G18;Größe;Haushalte mit fünf und mehr Personen;alkoholfreie Getränke;7782;;98;;164;offen
+63231-02;G19;Größe;Haushalte mit fünf und mehr Personen;Frucht- und Gemüsesäfte;1289;;16;;165;ausgeschlossen
+63231-02;G20;Größe;Haushalte mit fünf und mehr Personen;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1399;;18;;166;offen
+63231-02;G21;Größe;Haushalte mit fünf und mehr Personen;Tee, Mate und andere Pflanzenprodukte für Tees;638;;8;;170;offen
+63231-02;G22;Größe;Haushalte mit fünf und mehr Personen;Kakaogetränke;;-;;-;173;offen
+63231-02;G23;Größe;Haushalte mit fünf und mehr Personen;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;1854;;23;;174;ausgeschlossen
+63231-02;G24;Größe;Haushalte mit fünf und mehr Personen;Erfrischungsgetränke (ohne Mineralwasser);1966;;25;;175;offen
+63231-02;G25;Größe;Haushalte mit fünf und mehr Personen;andere alkoholfreie Getränke;637;();8;();180;offen
+63231-02;G26;Größe;Haushalte mit fünf und mehr Personen;Alkoholische Getränke, Tabakwaren;7707;;97;;183;ausgeschlossen
+63231-02;G27;Größe;Haushalte mit fünf und mehr Personen;alkoholische Getränke;4113;;52;;184;ausgeschlossen
+63231-02;G28;Größe;Haushalte mit fünf und mehr Personen;Tabakwaren;3594;();45;();193;ausgeschlossen
+63231-02;G29;Größe;Haushalte mit fünf und mehr Personen;Nachrichtlich: Käufe im Ausland;;/;;/;197;ausgeschlossen
+63231-03;B5;Erwerbsstatus;Haushalte insgesamt;Nahrungsmittel, Getränke und Tabakwaren;42984;;1000;;4;offen
+63231-03;B6;Erwerbsstatus;Haushalte insgesamt;Nahrungsmittel und alkoholfreie Getränke;37583;;874;;5;offen
+63231-03;B7;Erwerbsstatus;Haushalte insgesamt;Nahrungsmittel;33377;;776;;6;offen
+63231-03;B8;Erwerbsstatus;Haushalte insgesamt;Getreide und Getreideerzeugnisse;5704;;133;;8;Kandidat
+63231-03;B9;Erwerbsstatus;Haushalte insgesamt;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;6220;;145;;31;offen
+63231-03;B10;Erwerbsstatus;Haushalte insgesamt;Fisch, Fischwaren und andere Meeresfrüchte;1143;;27;;45;offen
+63231-03;B11;Erwerbsstatus;Haushalte insgesamt;Milch, andere Molkereiprodukte und Eier;5583;;130;;53;offen
+63231-03;B12;Erwerbsstatus;Haushalte insgesamt;Speisefette und Speiseöle;873;;20;;71;offen
+63231-03;B13;Erwerbsstatus;Haushalte insgesamt;Obst und Nüsse;3164;;74;;79;offen
+63231-03;B14;Erwerbsstatus;Haushalte insgesamt;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;4642;;108;;108;offen
+63231-03;B15;Erwerbsstatus;Haushalte insgesamt;Zucker, Süßwaren und Desserts;2628;;61;;137;offen
+63231-03;B16;Erwerbsstatus;Haushalte insgesamt;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;3122;;73;;151;offen
+63231-03;B17;Erwerbsstatus;Haushalte insgesamt;Nahrungsmittel ohne nähere Bezeichnung;297;;7;;163;offen
+63231-03;B18;Erwerbsstatus;Haushalte insgesamt;alkoholfreie Getränke;4207;;98;;164;offen
+63231-03;B19;Erwerbsstatus;Haushalte insgesamt;Frucht- und Gemüsesäfte;583;;14;;165;ausgeschlossen
+63231-03;B20;Erwerbsstatus;Haushalte insgesamt;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1107;;26;;166;offen
+63231-03;B21;Erwerbsstatus;Haushalte insgesamt;Tee, Mate und andere Pflanzenprodukte für Tees;352;;8;;170;offen
+63231-03;B22;Erwerbsstatus;Haushalte insgesamt;Kakaogetränke;;-;;-;173;offen
+63231-03;B23;Erwerbsstatus;Haushalte insgesamt;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;878;;20;;174;ausgeschlossen
+63231-03;B24;Erwerbsstatus;Haushalte insgesamt;Erfrischungsgetränke (ohne Mineralwasser);987;;23;;175;offen
+63231-03;B25;Erwerbsstatus;Haushalte insgesamt;andere alkoholfreie Getränke;299;;7;;180;offen
+63231-03;B26;Erwerbsstatus;Haushalte insgesamt;Alkoholische Getränke, Tabakwaren;5400;;126;;183;ausgeschlossen
+63231-03;B27;Erwerbsstatus;Haushalte insgesamt;alkoholische Getränke;3464;;81;;184;ausgeschlossen
+63231-03;B28;Erwerbsstatus;Haushalte insgesamt;Tabakwaren;1936;;45;;193;ausgeschlossen
+63231-03;B29;Erwerbsstatus;Haushalte insgesamt;Nachrichtlich: Käufe im Ausland;601;;14;;197;ausgeschlossen
+63231-03;C5;Erwerbsstatus;Selbstständige;Nahrungsmittel, Getränke und Tabakwaren;50465;;1000;;4;offen
+63231-03;C6;Erwerbsstatus;Selbstständige;Nahrungsmittel und alkoholfreie Getränke;44300;;878;;5;offen
+63231-03;C7;Erwerbsstatus;Selbstständige;Nahrungsmittel;39443;;782;;6;offen
+63231-03;C8;Erwerbsstatus;Selbstständige;Getreide und Getreideerzeugnisse;7127;;141;;8;Kandidat
+63231-03;C9;Erwerbsstatus;Selbstständige;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;6615;;131;;31;offen
+63231-03;C10;Erwerbsstatus;Selbstständige;Fisch, Fischwaren und andere Meeresfrüchte;1356;;27;;45;offen
+63231-03;C11;Erwerbsstatus;Selbstständige;Milch, andere Molkereiprodukte und Eier;6707;;133;;53;offen
+63231-03;C12;Erwerbsstatus;Selbstständige;Speisefette und Speiseöle;1131;;22;;71;offen
+63231-03;C13;Erwerbsstatus;Selbstständige;Obst und Nüsse;3821;;76;;79;offen
+63231-03;C14;Erwerbsstatus;Selbstständige;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;5550;;110;;108;offen
+63231-03;C15;Erwerbsstatus;Selbstständige;Zucker, Süßwaren und Desserts;3048;;60;;137;offen
+63231-03;C16;Erwerbsstatus;Selbstständige;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;3454;;68;;151;offen
+63231-03;C17;Erwerbsstatus;Selbstständige;Nahrungsmittel ohne nähere Bezeichnung;634;();13;();163;offen
+63231-03;C18;Erwerbsstatus;Selbstständige;alkoholfreie Getränke;4857;;96;;164;offen
+63231-03;C19;Erwerbsstatus;Selbstständige;Frucht- und Gemüsesäfte;745;;15;;165;ausgeschlossen
+63231-03;C20;Erwerbsstatus;Selbstständige;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1362;;27;;166;offen
+63231-03;C21;Erwerbsstatus;Selbstständige;Tee, Mate und andere Pflanzenprodukte für Tees;419;;8;;170;offen
+63231-03;C22;Erwerbsstatus;Selbstständige;Kakaogetränke;;-;;-;173;offen
+63231-03;C23;Erwerbsstatus;Selbstständige;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;1017;;20;;174;ausgeschlossen
+63231-03;C24;Erwerbsstatus;Selbstständige;Erfrischungsgetränke (ohne Mineralwasser);878;;17;;175;offen
+63231-03;C25;Erwerbsstatus;Selbstständige;andere alkoholfreie Getränke;435;();9;();180;offen
+63231-03;C26;Erwerbsstatus;Selbstständige;Alkoholische Getränke, Tabakwaren;6165;;122;;183;ausgeschlossen
+63231-03;C27;Erwerbsstatus;Selbstständige;alkoholische Getränke;4505;;89;;184;ausgeschlossen
+63231-03;C28;Erwerbsstatus;Selbstständige;Tabakwaren;1661;();33;();193;ausgeschlossen
+63231-03;C29;Erwerbsstatus;Selbstständige;Nachrichtlich: Käufe im Ausland;717;();14;();197;ausgeschlossen
+63231-03;D5;Erwerbsstatus;Arbeitnehmer/-innen;Nahrungsmittel, Getränke und Tabakwaren;45826;;1000;;4;offen
+63231-03;D6;Erwerbsstatus;Arbeitnehmer/-innen;Nahrungsmittel und alkoholfreie Getränke;40131;;876;;5;offen
+63231-03;D7;Erwerbsstatus;Arbeitnehmer/-innen;Nahrungsmittel;35434;;773;;6;offen
+63231-03;D8;Erwerbsstatus;Arbeitnehmer/-innen;Getreide und Getreideerzeugnisse;6221;;136;;8;Kandidat
+63231-03;D9;Erwerbsstatus;Arbeitnehmer/-innen;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;6494;;142;;31;offen
+63231-03;D10;Erwerbsstatus;Arbeitnehmer/-innen;Fisch, Fischwaren und andere Meeresfrüchte;1050;;23;;45;offen
+63231-03;D11;Erwerbsstatus;Arbeitnehmer/-innen;Milch, andere Molkereiprodukte und Eier;5939;;130;;53;offen
+63231-03;D12;Erwerbsstatus;Arbeitnehmer/-innen;Speisefette und Speiseöle;824;;18;;71;offen
+63231-03;D13;Erwerbsstatus;Arbeitnehmer/-innen;Obst und Nüsse;3152;;69;;79;offen
+63231-03;D14;Erwerbsstatus;Arbeitnehmer/-innen;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;4986;;109;;108;offen
+63231-03;D15;Erwerbsstatus;Arbeitnehmer/-innen;Zucker, Süßwaren und Desserts;2869;;63;;137;offen
+63231-03;D16;Erwerbsstatus;Arbeitnehmer/-innen;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;3593;;78;;151;offen
+63231-03;D17;Erwerbsstatus;Arbeitnehmer/-innen;Nahrungsmittel ohne nähere Bezeichnung;307;;7;;163;offen
+63231-03;D18;Erwerbsstatus;Arbeitnehmer/-innen;alkoholfreie Getränke;4697;;102;;164;offen
+63231-03;D19;Erwerbsstatus;Arbeitnehmer/-innen;Frucht- und Gemüsesäfte;637;;14;;165;ausgeschlossen
+63231-03;D20;Erwerbsstatus;Arbeitnehmer/-innen;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1114;;24;;166;offen
+63231-03;D21;Erwerbsstatus;Arbeitnehmer/-innen;Tee, Mate und andere Pflanzenprodukte für Tees;382;;8;;170;offen
+63231-03;D22;Erwerbsstatus;Arbeitnehmer/-innen;Kakaogetränke;;-;;-;173;offen
+63231-03;D23;Erwerbsstatus;Arbeitnehmer/-innen;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;936;;20;;174;ausgeschlossen
+63231-03;D24;Erwerbsstatus;Arbeitnehmer/-innen;Erfrischungsgetränke (ohne Mineralwasser);1237;;27;;175;offen
+63231-03;D25;Erwerbsstatus;Arbeitnehmer/-innen;andere alkoholfreie Getränke;390;;8;;180;offen
+63231-03;D26;Erwerbsstatus;Arbeitnehmer/-innen;Alkoholische Getränke, Tabakwaren;5695;;124;;183;ausgeschlossen
+63231-03;D27;Erwerbsstatus;Arbeitnehmer/-innen;alkoholische Getränke;3443;;75;;184;ausgeschlossen
+63231-03;D28;Erwerbsstatus;Arbeitnehmer/-innen;Tabakwaren;2252;;49;;193;ausgeschlossen
+63231-03;D29;Erwerbsstatus;Arbeitnehmer/-innen;Nachrichtlich: Käufe im Ausland;742;;16;;197;ausgeschlossen
+63231-03;E5;Erwerbsstatus;Arbeitslose;Nahrungsmittel, Getränke und Tabakwaren;33082;;1000;;4;offen
+63231-03;E6;Erwerbsstatus;Arbeitslose;Nahrungsmittel und alkoholfreie Getränke;28059;;848;;5;offen
+63231-03;E7;Erwerbsstatus;Arbeitslose;Nahrungsmittel;24746;;748;;6;offen
+63231-03;E8;Erwerbsstatus;Arbeitslose;Getreide und Getreideerzeugnisse;3801;;115;;8;Kandidat
+63231-03;E9;Erwerbsstatus;Arbeitslose;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;4753;;144;;31;offen
+63231-03;E10;Erwerbsstatus;Arbeitslose;Fisch, Fischwaren und andere Meeresfrüchte;804;;24;;45;offen
+63231-03;E11;Erwerbsstatus;Arbeitslose;Milch, andere Molkereiprodukte und Eier;4195;;127;;53;offen
+63231-03;E12;Erwerbsstatus;Arbeitslose;Speisefette und Speiseöle;625;;19;;71;offen
+63231-03;E13;Erwerbsstatus;Arbeitslose;Obst und Nüsse;2510;;76;;79;offen
+63231-03;E14;Erwerbsstatus;Arbeitslose;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;3551;;107;;108;offen
+63231-03;E15;Erwerbsstatus;Arbeitslose;Zucker, Süßwaren und Desserts;1935;;58;;137;offen
+63231-03;E16;Erwerbsstatus;Arbeitslose;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;2308;;70;;151;offen
+63231-03;E17;Erwerbsstatus;Arbeitslose;Nahrungsmittel ohne nähere Bezeichnung;262;();8;();163;offen
+63231-03;E18;Erwerbsstatus;Arbeitslose;alkoholfreie Getränke;3313;;100;;164;offen
+63231-03;E19;Erwerbsstatus;Arbeitslose;Frucht- und Gemüsesäfte;388;;12;;165;ausgeschlossen
+63231-03;E20;Erwerbsstatus;Arbeitslose;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;684;;21;;166;offen
+63231-03;E21;Erwerbsstatus;Arbeitslose;Tee, Mate und andere Pflanzenprodukte für Tees;389;;12;;170;offen
+63231-03;E22;Erwerbsstatus;Arbeitslose;Kakaogetränke;;-;;-;173;offen
+63231-03;E23;Erwerbsstatus;Arbeitslose;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;732;;22;;174;ausgeschlossen
+63231-03;E24;Erwerbsstatus;Arbeitslose;Erfrischungsgetränke (ohne Mineralwasser);819;;25;;175;offen
+63231-03;E25;Erwerbsstatus;Arbeitslose;andere alkoholfreie Getränke;301;();9;();180;offen
+63231-03;E26;Erwerbsstatus;Arbeitslose;Alkoholische Getränke, Tabakwaren;5024;;152;;183;ausgeschlossen
+63231-03;E27;Erwerbsstatus;Arbeitslose;alkoholische Getränke;1987;;60;;184;ausgeschlossen
+63231-03;E28;Erwerbsstatus;Arbeitslose;Tabakwaren;3037;();92;();193;ausgeschlossen
+63231-03;E29;Erwerbsstatus;Arbeitslose;Nachrichtlich: Käufe im Ausland;;/;;/;197;ausgeschlossen
+63231-03;F5;Erwerbsstatus;Nichterwerbstätige: insgesamt;Nahrungsmittel, Getränke und Tabakwaren;38171;;1000;;4;offen
+63231-03;F6;Erwerbsstatus;Nichterwerbstätige: insgesamt;Nahrungsmittel und alkoholfreie Getränke;33343;;874;;5;offen
+63231-03;F7;Erwerbsstatus;Nichterwerbstätige: insgesamt;Nahrungsmittel;29946;;785;;6;offen
+63231-03;F8;Erwerbsstatus;Nichterwerbstätige: insgesamt;Getreide und Getreideerzeugnisse;4831;;127;;8;Kandidat
+63231-03;F9;Erwerbsstatus;Nichterwerbstätige: insgesamt;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;5873;;154;;31;offen
+63231-03;F10;Erwerbsstatus;Nichterwerbstätige: insgesamt;Fisch, Fischwaren und andere Meeresfrüchte;1297;;34;;45;offen
+63231-03;F11;Erwerbsstatus;Nichterwerbstätige: insgesamt;Milch, andere Molkereiprodukte und Eier;4965;;130;;53;offen
+63231-03;F12;Erwerbsstatus;Nichterwerbstätige: insgesamt;Speisefette und Speiseöle;935;;24;;71;offen
+63231-03;F13;Erwerbsstatus;Nichterwerbstätige: insgesamt;Obst und Nüsse;3143;;82;;79;offen
+63231-03;F14;Erwerbsstatus;Nichterwerbstätige: insgesamt;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;4048;;106;;108;offen
+63231-03;F15;Erwerbsstatus;Nichterwerbstätige: insgesamt;Zucker, Süßwaren und Desserts;2241;;59;;137;offen
+63231-03;F16;Erwerbsstatus;Nichterwerbstätige: insgesamt;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;2389;;63;;151;offen
+63231-03;F17;Erwerbsstatus;Nichterwerbstätige: insgesamt;Nahrungsmittel ohne nähere Bezeichnung;225;;6;;163;offen
+63231-03;F18;Erwerbsstatus;Nichterwerbstätige: insgesamt;alkoholfreie Getränke;3397;;89;;164;offen
+63231-03;F19;Erwerbsstatus;Nichterwerbstätige: insgesamt;Frucht- und Gemüsesäfte;489;;13;;165;ausgeschlossen
+63231-03;F20;Erwerbsstatus;Nichterwerbstätige: insgesamt;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1098;;29;;166;offen
+63231-03;F21;Erwerbsstatus;Nichterwerbstätige: insgesamt;Tee, Mate und andere Pflanzenprodukte für Tees;288;;8;;170;offen
+63231-03;F22;Erwerbsstatus;Nichterwerbstätige: insgesamt;Kakaogetränke;;-;;-;173;offen
+63231-03;F23;Erwerbsstatus;Nichterwerbstätige: insgesamt;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;776;;20;;174;ausgeschlossen
+63231-03;F24;Erwerbsstatus;Nichterwerbstätige: insgesamt;Erfrischungsgetränke (ohne Mineralwasser);618;;16;;175;offen
+63231-03;F25;Erwerbsstatus;Nichterwerbstätige: insgesamt;andere alkoholfreie Getränke;127;;3;;180;offen
+63231-03;F26;Erwerbsstatus;Nichterwerbstätige: insgesamt;Alkoholische Getränke, Tabakwaren;4828;;126;;183;ausgeschlossen
+63231-03;F27;Erwerbsstatus;Nichterwerbstätige: insgesamt;alkoholische Getränke;3486;;91;;184;ausgeschlossen
+63231-03;F28;Erwerbsstatus;Nichterwerbstätige: insgesamt;Tabakwaren;1342;;35;;193;ausgeschlossen
+63231-03;F29;Erwerbsstatus;Nichterwerbstätige: insgesamt;Nachrichtlich: Käufe im Ausland;408;;11;;197;ausgeschlossen
+63231-03;G5;Erwerbsstatus;Nichterwerbstätige: Studierende;Nahrungsmittel, Getränke und Tabakwaren;23733;;1000;;4;offen
+63231-03;G6;Erwerbsstatus;Nichterwerbstätige: Studierende;Nahrungsmittel und alkoholfreie Getränke;21980;;926;;5;offen
+63231-03;G7;Erwerbsstatus;Nichterwerbstätige: Studierende;Nahrungsmittel;19782;;834;;6;offen
+63231-03;G8;Erwerbsstatus;Nichterwerbstätige: Studierende;Getreide und Getreideerzeugnisse;3414;;144;;8;Kandidat
+63231-03;G9;Erwerbsstatus;Nichterwerbstätige: Studierende;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;2101;;89;;31;offen
+63231-03;G10;Erwerbsstatus;Nichterwerbstätige: Studierende;Fisch, Fischwaren und andere Meeresfrüchte;410;();17;();45;offen
+63231-03;G11;Erwerbsstatus;Nichterwerbstätige: Studierende;Milch, andere Molkereiprodukte und Eier;3514;;148;;53;offen
+63231-03;G12;Erwerbsstatus;Nichterwerbstätige: Studierende;Speisefette und Speiseöle;378;;16;;71;offen
+63231-03;G13;Erwerbsstatus;Nichterwerbstätige: Studierende;Obst und Nüsse;1740;;73;;79;offen
+63231-03;G14;Erwerbsstatus;Nichterwerbstätige: Studierende;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;3713;;156;;108;offen
+63231-03;G15;Erwerbsstatus;Nichterwerbstätige: Studierende;Zucker, Süßwaren und Desserts;1208;;51;;137;offen
+63231-03;G16;Erwerbsstatus;Nichterwerbstätige: Studierende;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;3173;;134;;151;offen
+63231-03;G17;Erwerbsstatus;Nichterwerbstätige: Studierende;Nahrungsmittel ohne nähere Bezeichnung;;/;;/;163;offen
+63231-03;G18;Erwerbsstatus;Nichterwerbstätige: Studierende;alkoholfreie Getränke;2197;;93;;164;offen
+63231-03;G19;Erwerbsstatus;Nichterwerbstätige: Studierende;Frucht- und Gemüsesäfte;351;;15;;165;ausgeschlossen
+63231-03;G20;Erwerbsstatus;Nichterwerbstätige: Studierende;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;411;();17;();166;offen
+63231-03;G21;Erwerbsstatus;Nichterwerbstätige: Studierende;Tee, Mate und andere Pflanzenprodukte für Tees;166;();7;();170;offen
+63231-03;G22;Erwerbsstatus;Nichterwerbstätige: Studierende;Kakaogetränke;;-;;-;173;offen
+63231-03;G23;Erwerbsstatus;Nichterwerbstätige: Studierende;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;290;();12;();174;ausgeschlossen
+63231-03;G24;Erwerbsstatus;Nichterwerbstätige: Studierende;Erfrischungsgetränke (ohne Mineralwasser);693;;29;;175;offen
+63231-03;G25;Erwerbsstatus;Nichterwerbstätige: Studierende;andere alkoholfreie Getränke;286;();12;();180;offen
+63231-03;G26;Erwerbsstatus;Nichterwerbstätige: Studierende;Alkoholische Getränke, Tabakwaren;1753;;74;;183;ausgeschlossen
+63231-03;G27;Erwerbsstatus;Nichterwerbstätige: Studierende;alkoholische Getränke;1506;;63;;184;ausgeschlossen
+63231-03;G28;Erwerbsstatus;Nichterwerbstätige: Studierende;Tabakwaren;247;();10;();193;ausgeschlossen
+63231-03;G29;Erwerbsstatus;Nichterwerbstätige: Studierende;Nachrichtlich: Käufe im Ausland;;/;;/;197;ausgeschlossen
+63231-03;H5;Erwerbsstatus;Nichterwerbstätige: im Ruhestand;Nahrungsmittel, Getränke und Tabakwaren;39825;;1000;;4;offen
+63231-03;H6;Erwerbsstatus;Nichterwerbstätige: im Ruhestand;Nahrungsmittel und alkoholfreie Getränke;34656;;870;;5;offen
+63231-03;H7;Erwerbsstatus;Nichterwerbstätige: im Ruhestand;Nahrungsmittel;31204;;784;;6;offen
+63231-03;H8;Erwerbsstatus;Nichterwerbstätige: im Ruhestand;Getreide und Getreideerzeugnisse;5017;;126;;8;Kandidat
+63231-03;H9;Erwerbsstatus;Nichterwerbstätige: im Ruhestand;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;6314;;159;;31;offen
+63231-03;H10;Erwerbsstatus;Nichterwerbstätige: im Ruhestand;Fisch, Fischwaren und andere Meeresfrüchte;1425;;36;;45;offen
+63231-03;H11;Erwerbsstatus;Nichterwerbstätige: im Ruhestand;Milch, andere Molkereiprodukte und Eier;5138;;129;;53;offen
+63231-03;H12;Erwerbsstatus;Nichterwerbstätige: im Ruhestand;Speisefette und Speiseöle;1012;;25;;71;offen
+63231-03;H13;Erwerbsstatus;Nichterwerbstätige: im Ruhestand;Obst und Nüsse;3331;;84;;79;offen
+63231-03;H14;Erwerbsstatus;Nichterwerbstätige: im Ruhestand;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;4131;;104;;108;offen
+63231-03;H15;Erwerbsstatus;Nichterwerbstätige: im Ruhestand;Zucker, Süßwaren und Desserts;2322;;58;;137;offen
+63231-03;H16;Erwerbsstatus;Nichterwerbstätige: im Ruhestand;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;2281;;57;;151;offen
+63231-03;H17;Erwerbsstatus;Nichterwerbstätige: im Ruhestand;Nahrungsmittel ohne nähere Bezeichnung;233;;6;;163;offen
+63231-03;H18;Erwerbsstatus;Nichterwerbstätige: im Ruhestand;alkoholfreie Getränke;3452;;87;;164;offen
+63231-03;H19;Erwerbsstatus;Nichterwerbstätige: im Ruhestand;Frucht- und Gemüsesäfte;492;;12;;165;ausgeschlossen
+63231-03;H20;Erwerbsstatus;Nichterwerbstätige: im Ruhestand;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1176;;30;;166;offen
+63231-03;H21;Erwerbsstatus;Nichterwerbstätige: im Ruhestand;Tee, Mate und andere Pflanzenprodukte für Tees;295;;7;;170;offen
+63231-03;H22;Erwerbsstatus;Nichterwerbstätige: im Ruhestand;Kakaogetränke;;-;;-;173;offen
+63231-03;H23;Erwerbsstatus;Nichterwerbstätige: im Ruhestand;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;809;;20;;174;ausgeschlossen
+63231-03;H24;Erwerbsstatus;Nichterwerbstätige: im Ruhestand;Erfrischungsgetränke (ohne Mineralwasser);577;;14;;175;offen
+63231-03;H25;Erwerbsstatus;Nichterwerbstätige: im Ruhestand;andere alkoholfreie Getränke;103;;3;;180;offen
+63231-03;H26;Erwerbsstatus;Nichterwerbstätige: im Ruhestand;Alkoholische Getränke, Tabakwaren;5169;;130;;183;ausgeschlossen
+63231-03;H27;Erwerbsstatus;Nichterwerbstätige: im Ruhestand;alkoholische Getränke;3824;;96;;184;ausgeschlossen
+63231-03;H28;Erwerbsstatus;Nichterwerbstätige: im Ruhestand;Tabakwaren;1345;;34;;193;ausgeschlossen
+63231-03;H29;Erwerbsstatus;Nichterwerbstätige: im Ruhestand;Nachrichtlich: Käufe im Ausland;427;;11;;197;ausgeschlossen
+63231-04;B5;Nettoeinkommen;Haushalte insgesamt;Nahrungsmittel, Getränke und Tabakwaren;42984;;1000;;4;offen
+63231-04;B6;Nettoeinkommen;Haushalte insgesamt;Nahrungsmittel und alkoholfreie Getränke;37583;;874;;5;offen
+63231-04;B7;Nettoeinkommen;Haushalte insgesamt;Nahrungsmittel;33377;;776;;6;offen
+63231-04;B8;Nettoeinkommen;Haushalte insgesamt;Getreide und Getreideerzeugnisse;5704;;133;;8;Kandidat
+63231-04;B9;Nettoeinkommen;Haushalte insgesamt;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;6220;;145;;31;offen
+63231-04;B10;Nettoeinkommen;Haushalte insgesamt;Fisch, Fischwaren und andere Meeresfrüchte;1143;;27;;45;offen
+63231-04;B11;Nettoeinkommen;Haushalte insgesamt;Milch, andere Molkereiprodukte und Eier;5583;;130;;53;offen
+63231-04;B12;Nettoeinkommen;Haushalte insgesamt;Speisefette und Speiseöle;873;;20;;71;offen
+63231-04;B13;Nettoeinkommen;Haushalte insgesamt;Obst und Nüsse;3164;;74;;79;offen
+63231-04;B14;Nettoeinkommen;Haushalte insgesamt;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;4642;;108;;108;offen
+63231-04;B15;Nettoeinkommen;Haushalte insgesamt;Zucker, Süßwaren und Desserts;2628;;61;;137;offen
+63231-04;B16;Nettoeinkommen;Haushalte insgesamt;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;3122;;73;;151;offen
+63231-04;B17;Nettoeinkommen;Haushalte insgesamt;Nahrungsmittel ohne nähere Bezeichnung;297;;7;;163;offen
+63231-04;B18;Nettoeinkommen;Haushalte insgesamt;alkoholfreie Getränke;4207;;98;;164;offen
+63231-04;B19;Nettoeinkommen;Haushalte insgesamt;Frucht- und Gemüsesäfte;583;;14;;165;ausgeschlossen
+63231-04;B20;Nettoeinkommen;Haushalte insgesamt;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1107;;26;;166;offen
+63231-04;B21;Nettoeinkommen;Haushalte insgesamt;Tee, Mate und andere Pflanzenprodukte für Tees;352;;8;;170;offen
+63231-04;B22;Nettoeinkommen;Haushalte insgesamt;Kakaogetränke;;-;;-;173;offen
+63231-04;B23;Nettoeinkommen;Haushalte insgesamt;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;878;;20;;174;ausgeschlossen
+63231-04;B24;Nettoeinkommen;Haushalte insgesamt;Erfrischungsgetränke (ohne Mineralwasser);987;;23;;175;offen
+63231-04;B25;Nettoeinkommen;Haushalte insgesamt;andere alkoholfreie Getränke;299;;7;;180;offen
+63231-04;B26;Nettoeinkommen;Haushalte insgesamt;Alkoholische Getränke, Tabakwaren;5400;;126;;183;ausgeschlossen
+63231-04;B27;Nettoeinkommen;Haushalte insgesamt;alkoholische Getränke;3464;;81;;184;ausgeschlossen
+63231-04;B28;Nettoeinkommen;Haushalte insgesamt;Tabakwaren;1936;;45;;193;ausgeschlossen
+63231-04;B29;Nettoeinkommen;Haushalte insgesamt;Nachrichtlich: Käufe im Ausland;601;;14;;197;ausgeschlossen
+63231-04;C5;Nettoeinkommen;Unter 1000 EUR;Nahrungsmittel, Getränke und Tabakwaren;23017;;1000;;4;offen
+63231-04;C6;Nettoeinkommen;Unter 1000 EUR;Nahrungsmittel und alkoholfreie Getränke;19847;;862;;5;offen
+63231-04;C7;Nettoeinkommen;Unter 1000 EUR;Nahrungsmittel;17551;;763;;6;offen
+63231-04;C8;Nettoeinkommen;Unter 1000 EUR;Getreide und Getreideerzeugnisse;3053;;133;;8;Kandidat
+63231-04;C9;Nettoeinkommen;Unter 1000 EUR;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;2666;;116;;31;offen
+63231-04;C10;Nettoeinkommen;Unter 1000 EUR;Fisch, Fischwaren und andere Meeresfrüchte;700;;30;;45;offen
+63231-04;C11;Nettoeinkommen;Unter 1000 EUR;Milch, andere Molkereiprodukte und Eier;3070;;133;;53;offen
+63231-04;C12;Nettoeinkommen;Unter 1000 EUR;Speisefette und Speiseöle;449;;20;;71;offen
+63231-04;C13;Nettoeinkommen;Unter 1000 EUR;Obst und Nüsse;1595;;69;;79;offen
+63231-04;C14;Nettoeinkommen;Unter 1000 EUR;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;2758;;120;;108;offen
+63231-04;C15;Nettoeinkommen;Unter 1000 EUR;Zucker, Süßwaren und Desserts;1220;;53;;137;offen
+63231-04;C16;Nettoeinkommen;Unter 1000 EUR;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;1859;;81;;151;offen
+63231-04;C17;Nettoeinkommen;Unter 1000 EUR;Nahrungsmittel ohne nähere Bezeichnung;;/;;/;163;offen
+63231-04;C18;Nettoeinkommen;Unter 1000 EUR;alkoholfreie Getränke;2297;;100;;164;offen
+63231-04;C19;Nettoeinkommen;Unter 1000 EUR;Frucht- und Gemüsesäfte;416;;18;;165;ausgeschlossen
+63231-04;C20;Nettoeinkommen;Unter 1000 EUR;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;580;;25;;166;offen
+63231-04;C21;Nettoeinkommen;Unter 1000 EUR;Tee, Mate und andere Pflanzenprodukte für Tees;258;();11;();170;offen
+63231-04;C22;Nettoeinkommen;Unter 1000 EUR;Kakaogetränke;;-;;-;173;offen
+63231-04;C23;Nettoeinkommen;Unter 1000 EUR;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;328;();14;();174;ausgeschlossen
+63231-04;C24;Nettoeinkommen;Unter 1000 EUR;Erfrischungsgetränke (ohne Mineralwasser);570;;25;;175;offen
+63231-04;C25;Nettoeinkommen;Unter 1000 EUR;andere alkoholfreie Getränke;145;();6;();180;offen
+63231-04;C26;Nettoeinkommen;Unter 1000 EUR;Alkoholische Getränke, Tabakwaren;3170;;138;;183;ausgeschlossen
+63231-04;C27;Nettoeinkommen;Unter 1000 EUR;alkoholische Getränke;1513;;66;;184;ausgeschlossen
+63231-04;C28;Nettoeinkommen;Unter 1000 EUR;Tabakwaren;1657;();72;();193;ausgeschlossen
+63231-04;C29;Nettoeinkommen;Unter 1000 EUR;Nachrichtlich: Käufe im Ausland;;/;;/;197;ausgeschlossen
+63231-04;D5;Nettoeinkommen;1000 bis unter 1300 EUR;Nahrungsmittel, Getränke und Tabakwaren;24215;;1000;;4;offen
+63231-04;D6;Nettoeinkommen;1000 bis unter 1300 EUR;Nahrungsmittel und alkoholfreie Getränke;20757;;857;;5;offen
+63231-04;D7;Nettoeinkommen;1000 bis unter 1300 EUR;Nahrungsmittel;18345;;758;;6;offen
+63231-04;D8;Nettoeinkommen;1000 bis unter 1300 EUR;Getreide und Getreideerzeugnisse;2964;;122;;8;Kandidat
+63231-04;D9;Nettoeinkommen;1000 bis unter 1300 EUR;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;3126;;129;;31;offen
+63231-04;D10;Nettoeinkommen;1000 bis unter 1300 EUR;Fisch, Fischwaren und andere Meeresfrüchte;607;;25;;45;offen
+63231-04;D11;Nettoeinkommen;1000 bis unter 1300 EUR;Milch, andere Molkereiprodukte und Eier;3033;;125;;53;offen
+63231-04;D12;Nettoeinkommen;1000 bis unter 1300 EUR;Speisefette und Speiseöle;554;;23;;71;offen
+63231-04;D13;Nettoeinkommen;1000 bis unter 1300 EUR;Obst und Nüsse;1831;;76;;79;offen
+63231-04;D14;Nettoeinkommen;1000 bis unter 1300 EUR;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;2675;;110;;108;offen
+63231-04;D15;Nettoeinkommen;1000 bis unter 1300 EUR;Zucker, Süßwaren und Desserts;1253;;52;;137;offen
+63231-04;D16;Nettoeinkommen;1000 bis unter 1300 EUR;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;2061;;85;;151;offen
+63231-04;D17;Nettoeinkommen;1000 bis unter 1300 EUR;Nahrungsmittel ohne nähere Bezeichnung;241;();10;();163;offen
+63231-04;D18;Nettoeinkommen;1000 bis unter 1300 EUR;alkoholfreie Getränke;2413;;100;;164;offen
+63231-04;D19;Nettoeinkommen;1000 bis unter 1300 EUR;Frucht- und Gemüsesäfte;323;;13;;165;ausgeschlossen
+63231-04;D20;Nettoeinkommen;1000 bis unter 1300 EUR;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;639;;26;;166;offen
+63231-04;D21;Nettoeinkommen;1000 bis unter 1300 EUR;Tee, Mate und andere Pflanzenprodukte für Tees;208;;9;;170;offen
+63231-04;D22;Nettoeinkommen;1000 bis unter 1300 EUR;Kakaogetränke;;-;;-;173;offen
+63231-04;D23;Nettoeinkommen;1000 bis unter 1300 EUR;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;501;;21;;174;ausgeschlossen
+63231-04;D24;Nettoeinkommen;1000 bis unter 1300 EUR;Erfrischungsgetränke (ohne Mineralwasser);495;;20;;175;offen
+63231-04;D25;Nettoeinkommen;1000 bis unter 1300 EUR;andere alkoholfreie Getränke;247;();10;();180;offen
+63231-04;D26;Nettoeinkommen;1000 bis unter 1300 EUR;Alkoholische Getränke, Tabakwaren;3458;;143;;183;ausgeschlossen
+63231-04;D27;Nettoeinkommen;1000 bis unter 1300 EUR;alkoholische Getränke;1673;;69;;184;ausgeschlossen
+63231-04;D28;Nettoeinkommen;1000 bis unter 1300 EUR;Tabakwaren;1785;();74;();193;ausgeschlossen
+63231-04;D29;Nettoeinkommen;1000 bis unter 1300 EUR;Nachrichtlich: Käufe im Ausland;;/;;/;197;ausgeschlossen
+63231-04;E5;Nettoeinkommen;1300 bis unter 1500 EUR;Nahrungsmittel, Getränke und Tabakwaren;27316;;1000;;4;offen
+63231-04;E6;Nettoeinkommen;1300 bis unter 1500 EUR;Nahrungsmittel und alkoholfreie Getränke;22808;;835;;5;offen
+63231-04;E7;Nettoeinkommen;1300 bis unter 1500 EUR;Nahrungsmittel;20474;;750;;6;offen
+63231-04;E8;Nettoeinkommen;1300 bis unter 1500 EUR;Getreide und Getreideerzeugnisse;3061;;112;;8;Kandidat
+63231-04;E9;Nettoeinkommen;1300 bis unter 1500 EUR;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;3345;;122;;31;offen
+63231-04;E10;Nettoeinkommen;1300 bis unter 1500 EUR;Fisch, Fischwaren und andere Meeresfrüchte;715;;26;;45;offen
+63231-04;E11;Nettoeinkommen;1300 bis unter 1500 EUR;Milch, andere Molkereiprodukte und Eier;3527;;129;;53;offen
+63231-04;E12;Nettoeinkommen;1300 bis unter 1500 EUR;Speisefette und Speiseöle;549;;20;;71;offen
+63231-04;E13;Nettoeinkommen;1300 bis unter 1500 EUR;Obst und Nüsse;2072;;76;;79;offen
+63231-04;E14;Nettoeinkommen;1300 bis unter 1500 EUR;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;3029;;111;;108;offen
+63231-04;E15;Nettoeinkommen;1300 bis unter 1500 EUR;Zucker, Süßwaren und Desserts;1593;;58;;137;offen
+63231-04;E16;Nettoeinkommen;1300 bis unter 1500 EUR;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;2181;;80;;151;offen
+63231-04;E17;Nettoeinkommen;1300 bis unter 1500 EUR;Nahrungsmittel ohne nähere Bezeichnung;401;();15;();163;offen
+63231-04;E18;Nettoeinkommen;1300 bis unter 1500 EUR;alkoholfreie Getränke;2334;;85;;164;offen
+63231-04;E19;Nettoeinkommen;1300 bis unter 1500 EUR;Frucht- und Gemüsesäfte;300;();11;();165;ausgeschlossen
+63231-04;E20;Nettoeinkommen;1300 bis unter 1500 EUR;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;707;;26;;166;offen
+63231-04;E21;Nettoeinkommen;1300 bis unter 1500 EUR;Tee, Mate und andere Pflanzenprodukte für Tees;190;();7;();170;offen
+63231-04;E22;Nettoeinkommen;1300 bis unter 1500 EUR;Kakaogetränke;;-;;-;173;offen
+63231-04;E23;Nettoeinkommen;1300 bis unter 1500 EUR;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;437;;16;;174;ausgeschlossen
+63231-04;E24;Nettoeinkommen;1300 bis unter 1500 EUR;Erfrischungsgetränke (ohne Mineralwasser);562;;21;;175;offen
+63231-04;E25;Nettoeinkommen;1300 bis unter 1500 EUR;andere alkoholfreie Getränke;137;();5;();180;offen
+63231-04;E26;Nettoeinkommen;1300 bis unter 1500 EUR;Alkoholische Getränke, Tabakwaren;4508;;165;;183;ausgeschlossen
+63231-04;E27;Nettoeinkommen;1300 bis unter 1500 EUR;alkoholische Getränke;1991;;73;;184;ausgeschlossen
+63231-04;E28;Nettoeinkommen;1300 bis unter 1500 EUR;Tabakwaren;2517;();92;();193;ausgeschlossen
+63231-04;E29;Nettoeinkommen;1300 bis unter 1500 EUR;Nachrichtlich: Käufe im Ausland;;/;;/;197;ausgeschlossen
+63231-04;F5;Nettoeinkommen;1500 bis unter 2000 EUR;Nahrungsmittel, Getränke und Tabakwaren;29662;;1000;;4;offen
+63231-04;F6;Nettoeinkommen;1500 bis unter 2000 EUR;Nahrungsmittel und alkoholfreie Getränke;25763;;869;;5;offen
+63231-04;F7;Nettoeinkommen;1500 bis unter 2000 EUR;Nahrungsmittel;22666;;764;;6;offen
+63231-04;F8;Nettoeinkommen;1500 bis unter 2000 EUR;Getreide und Getreideerzeugnisse;3561;;120;;8;Kandidat
+63231-04;F9;Nettoeinkommen;1500 bis unter 2000 EUR;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;3919;;132;;31;offen
+63231-04;F10;Nettoeinkommen;1500 bis unter 2000 EUR;Fisch, Fischwaren und andere Meeresfrüchte;834;;28;;45;offen
+63231-04;F11;Nettoeinkommen;1500 bis unter 2000 EUR;Milch, andere Molkereiprodukte und Eier;3827;;129;;53;offen
+63231-04;F12;Nettoeinkommen;1500 bis unter 2000 EUR;Speisefette und Speiseöle;666;;22;;71;offen
+63231-04;F13;Nettoeinkommen;1500 bis unter 2000 EUR;Obst und Nüsse;2300;;78;;79;offen
+63231-04;F14;Nettoeinkommen;1500 bis unter 2000 EUR;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;3282;;111;;108;offen
+63231-04;F15;Nettoeinkommen;1500 bis unter 2000 EUR;Zucker, Süßwaren und Desserts;1741;;59;;137;offen
+63231-04;F16;Nettoeinkommen;1500 bis unter 2000 EUR;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;2311;;78;;151;offen
+63231-04;F17;Nettoeinkommen;1500 bis unter 2000 EUR;Nahrungsmittel ohne nähere Bezeichnung;226;();8;();163;offen
+63231-04;F18;Nettoeinkommen;1500 bis unter 2000 EUR;alkoholfreie Getränke;3098;;104;;164;offen
+63231-04;F19;Nettoeinkommen;1500 bis unter 2000 EUR;Frucht- und Gemüsesäfte;420;;14;;165;ausgeschlossen
+63231-04;F20;Nettoeinkommen;1500 bis unter 2000 EUR;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;957;;32;;166;offen
+63231-04;F21;Nettoeinkommen;1500 bis unter 2000 EUR;Tee, Mate und andere Pflanzenprodukte für Tees;273;;9;;170;offen
+63231-04;F22;Nettoeinkommen;1500 bis unter 2000 EUR;Kakaogetränke;;-;;-;173;offen
+63231-04;F23;Nettoeinkommen;1500 bis unter 2000 EUR;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;663;;22;;174;ausgeschlossen
+63231-04;F24;Nettoeinkommen;1500 bis unter 2000 EUR;Erfrischungsgetränke (ohne Mineralwasser);572;;19;;175;offen
+63231-04;F25;Nettoeinkommen;1500 bis unter 2000 EUR;andere alkoholfreie Getränke;213;;7;;180;offen
+63231-04;F26;Nettoeinkommen;1500 bis unter 2000 EUR;Alkoholische Getränke, Tabakwaren;3899;;131;;183;ausgeschlossen
+63231-04;F27;Nettoeinkommen;1500 bis unter 2000 EUR;alkoholische Getränke;2073;;70;;184;ausgeschlossen
+63231-04;F28;Nettoeinkommen;1500 bis unter 2000 EUR;Tabakwaren;1826;;62;;193;ausgeschlossen
+63231-04;F29;Nettoeinkommen;1500 bis unter 2000 EUR;Nachrichtlich: Käufe im Ausland;341;();11;();197;ausgeschlossen
+63231-04;G5;Nettoeinkommen;2000 bis unter 2600 EUR;Nahrungsmittel, Getränke und Tabakwaren;32740;;1000;;4;offen
+63231-04;G6;Nettoeinkommen;2000 bis unter 2600 EUR;Nahrungsmittel und alkoholfreie Getränke;28935;;884;;5;offen
+63231-04;G7;Nettoeinkommen;2000 bis unter 2600 EUR;Nahrungsmittel;25680;;784;;6;offen
+63231-04;G8;Nettoeinkommen;2000 bis unter 2600 EUR;Getreide und Getreideerzeugnisse;4166;;127;;8;Kandidat
+63231-04;G9;Nettoeinkommen;2000 bis unter 2600 EUR;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;4670;;143;;31;offen
+63231-04;G10;Nettoeinkommen;2000 bis unter 2600 EUR;Fisch, Fischwaren und andere Meeresfrüchte;882;;27;;45;offen
+63231-04;G11;Nettoeinkommen;2000 bis unter 2600 EUR;Milch, andere Molkereiprodukte und Eier;4388;;134;;53;offen
+63231-04;G12;Nettoeinkommen;2000 bis unter 2600 EUR;Speisefette und Speiseöle;715;;22;;71;offen
+63231-04;G13;Nettoeinkommen;2000 bis unter 2600 EUR;Obst und Nüsse;2619;;80;;79;offen
+63231-04;G14;Nettoeinkommen;2000 bis unter 2600 EUR;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;3705;;113;;108;offen
+63231-04;G15;Nettoeinkommen;2000 bis unter 2600 EUR;Zucker, Süßwaren und Desserts;2041;;62;;137;offen
+63231-04;G16;Nettoeinkommen;2000 bis unter 2600 EUR;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;2292;;70;;151;offen
+63231-04;G17;Nettoeinkommen;2000 bis unter 2600 EUR;Nahrungsmittel ohne nähere Bezeichnung;202;();6;();163;offen
+63231-04;G18;Nettoeinkommen;2000 bis unter 2600 EUR;alkoholfreie Getränke;3254;;99;;164;offen
+63231-04;G19;Nettoeinkommen;2000 bis unter 2600 EUR;Frucht- und Gemüsesäfte;470;;14;;165;ausgeschlossen
+63231-04;G20;Nettoeinkommen;2000 bis unter 2600 EUR;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;860;;26;;166;offen
+63231-04;G21;Nettoeinkommen;2000 bis unter 2600 EUR;Tee, Mate und andere Pflanzenprodukte für Tees;274;;8;;170;offen
+63231-04;G22;Nettoeinkommen;2000 bis unter 2600 EUR;Kakaogetränke;;-;;-;173;offen
+63231-04;G23;Nettoeinkommen;2000 bis unter 2600 EUR;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;678;;21;;174;ausgeschlossen
+63231-04;G24;Nettoeinkommen;2000 bis unter 2600 EUR;Erfrischungsgetränke (ohne Mineralwasser);750;;23;;175;offen
+63231-04;G25;Nettoeinkommen;2000 bis unter 2600 EUR;andere alkoholfreie Getränke;223;;7;;180;offen
+63231-04;G26;Nettoeinkommen;2000 bis unter 2600 EUR;Alkoholische Getränke, Tabakwaren;3806;;116;;183;ausgeschlossen
+63231-04;G27;Nettoeinkommen;2000 bis unter 2600 EUR;alkoholische Getränke;2296;;70;;184;ausgeschlossen
+63231-04;G28;Nettoeinkommen;2000 bis unter 2600 EUR;Tabakwaren;1510;;46;;193;ausgeschlossen
+63231-04;G29;Nettoeinkommen;2000 bis unter 2600 EUR;Nachrichtlich: Käufe im Ausland;296;();9;();197;ausgeschlossen
+63231-04;H5;Nettoeinkommen;2600 bis unter 3600 EUR;Nahrungsmittel, Getränke und Tabakwaren;39380;;1000;;4;offen
+63231-04;H6;Nettoeinkommen;2600 bis unter 3600 EUR;Nahrungsmittel und alkoholfreie Getränke;34324;;872;;5;offen
+63231-04;H7;Nettoeinkommen;2600 bis unter 3600 EUR;Nahrungsmittel;30540;;776;;6;offen
+63231-04;H8;Nettoeinkommen;2600 bis unter 3600 EUR;Getreide und Getreideerzeugnisse;5032;;128;;8;Kandidat
+63231-04;H9;Nettoeinkommen;2600 bis unter 3600 EUR;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;5736;;146;;31;offen
+63231-04;H10;Nettoeinkommen;2600 bis unter 3600 EUR;Fisch, Fischwaren und andere Meeresfrüchte;992;;25;;45;offen
+63231-04;H11;Nettoeinkommen;2600 bis unter 3600 EUR;Milch, andere Molkereiprodukte und Eier;4996;;127;;53;offen
+63231-04;H12;Nettoeinkommen;2600 bis unter 3600 EUR;Speisefette und Speiseöle;795;;20;;71;offen
+63231-04;H13;Nettoeinkommen;2600 bis unter 3600 EUR;Obst und Nüsse;3003;;76;;79;offen
+63231-04;H14;Nettoeinkommen;2600 bis unter 3600 EUR;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;4174;;106;;108;offen
+63231-04;H15;Nettoeinkommen;2600 bis unter 3600 EUR;Zucker, Süßwaren und Desserts;2511;;64;;137;offen
+63231-04;H16;Nettoeinkommen;2600 bis unter 3600 EUR;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;3044;;77;;151;offen
+63231-04;H17;Nettoeinkommen;2600 bis unter 3600 EUR;Nahrungsmittel ohne nähere Bezeichnung;257;;7;;163;offen
+63231-04;H18;Nettoeinkommen;2600 bis unter 3600 EUR;alkoholfreie Getränke;3784;;96;;164;offen
+63231-04;H19;Nettoeinkommen;2600 bis unter 3600 EUR;Frucht- und Gemüsesäfte;496;;13;;165;ausgeschlossen
+63231-04;H20;Nettoeinkommen;2600 bis unter 3600 EUR;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;971;;25;;166;offen
+63231-04;H21;Nettoeinkommen;2600 bis unter 3600 EUR;Tee, Mate und andere Pflanzenprodukte für Tees;336;;9;;170;offen
+63231-04;H22;Nettoeinkommen;2600 bis unter 3600 EUR;Kakaogetränke;;-;;-;173;offen
+63231-04;H23;Nettoeinkommen;2600 bis unter 3600 EUR;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;788;;20;;174;ausgeschlossen
+63231-04;H24;Nettoeinkommen;2600 bis unter 3600 EUR;Erfrischungsgetränke (ohne Mineralwasser);879;;22;;175;offen
+63231-04;H25;Nettoeinkommen;2600 bis unter 3600 EUR;andere alkoholfreie Getränke;314;;8;;180;offen
+63231-04;H26;Nettoeinkommen;2600 bis unter 3600 EUR;Alkoholische Getränke, Tabakwaren;5056;;128;;183;ausgeschlossen
+63231-04;H27;Nettoeinkommen;2600 bis unter 3600 EUR;alkoholische Getränke;2978;;76;;184;ausgeschlossen
+63231-04;H28;Nettoeinkommen;2600 bis unter 3600 EUR;Tabakwaren;2077;;53;;193;ausgeschlossen
+63231-04;H29;Nettoeinkommen;2600 bis unter 3600 EUR;Nachrichtlich: Käufe im Ausland;399;();10;();197;ausgeschlossen
+63231-04;I5;Nettoeinkommen;3600 bis unter 5000 EUR;Nahrungsmittel, Getränke und Tabakwaren;46977;;1000;;4;offen
+63231-04;I6;Nettoeinkommen;3600 bis unter 5000 EUR;Nahrungsmittel und alkoholfreie Getränke;40978;;872;;5;offen
+63231-04;I7;Nettoeinkommen;3600 bis unter 5000 EUR;Nahrungsmittel;36369;;774;;6;offen
+63231-04;I8;Nettoeinkommen;3600 bis unter 5000 EUR;Getreide und Getreideerzeugnisse;6256;;133;;8;Kandidat
+63231-04;I9;Nettoeinkommen;3600 bis unter 5000 EUR;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;6856;;146;;31;offen
+63231-04;I10;Nettoeinkommen;3600 bis unter 5000 EUR;Fisch, Fischwaren und andere Meeresfrüchte;1188;;25;;45;offen
+63231-04;I11;Nettoeinkommen;3600 bis unter 5000 EUR;Milch, andere Molkereiprodukte und Eier;6121;;130;;53;offen
+63231-04;I12;Nettoeinkommen;3600 bis unter 5000 EUR;Speisefette und Speiseöle;966;;21;;71;offen
+63231-04;I13;Nettoeinkommen;3600 bis unter 5000 EUR;Obst und Nüsse;3479;;74;;79;offen
+63231-04;I14;Nettoeinkommen;3600 bis unter 5000 EUR;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;4968;;106;;108;offen
+63231-04;I15;Nettoeinkommen;3600 bis unter 5000 EUR;Zucker, Süßwaren und Desserts;2845;;61;;137;offen
+63231-04;I16;Nettoeinkommen;3600 bis unter 5000 EUR;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;3364;;72;;151;offen
+63231-04;I17;Nettoeinkommen;3600 bis unter 5000 EUR;Nahrungsmittel ohne nähere Bezeichnung;326;;7;;163;offen
+63231-04;I18;Nettoeinkommen;3600 bis unter 5000 EUR;alkoholfreie Getränke;4609;;98;;164;offen
+63231-04;I19;Nettoeinkommen;3600 bis unter 5000 EUR;Frucht- und Gemüsesäfte;646;;14;;165;ausgeschlossen
+63231-04;I20;Nettoeinkommen;3600 bis unter 5000 EUR;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1196;;25;;166;offen
+63231-04;I21;Nettoeinkommen;3600 bis unter 5000 EUR;Tee, Mate und andere Pflanzenprodukte für Tees;412;;9;;170;offen
+63231-04;I22;Nettoeinkommen;3600 bis unter 5000 EUR;Kakaogetränke;;-;;-;173;offen
+63231-04;I23;Nettoeinkommen;3600 bis unter 5000 EUR;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;973;;21;;174;ausgeschlossen
+63231-04;I24;Nettoeinkommen;3600 bis unter 5000 EUR;Erfrischungsgetränke (ohne Mineralwasser);1079;;23;;175;offen
+63231-04;I25;Nettoeinkommen;3600 bis unter 5000 EUR;andere alkoholfreie Getränke;304;;6;;180;offen
+63231-04;I26;Nettoeinkommen;3600 bis unter 5000 EUR;Alkoholische Getränke, Tabakwaren;5999;;128;;183;ausgeschlossen
+63231-04;I27;Nettoeinkommen;3600 bis unter 5000 EUR;alkoholische Getränke;3867;;82;;184;ausgeschlossen
+63231-04;I28;Nettoeinkommen;3600 bis unter 5000 EUR;Tabakwaren;2131;;45;;193;ausgeschlossen
+63231-04;I29;Nettoeinkommen;3600 bis unter 5000 EUR;Nachrichtlich: Käufe im Ausland;505;();11;();197;ausgeschlossen
+63231-04;J5;Nettoeinkommen;5000 und mehr EUR;Nahrungsmittel, Getränke und Tabakwaren;59857;;1000;;4;offen
+63231-04;J6;Nettoeinkommen;5000 und mehr EUR;Nahrungsmittel und alkoholfreie Getränke;52645;;880;;5;offen
+63231-04;J7;Nettoeinkommen;5000 und mehr EUR;Nahrungsmittel;46809;;782;;6;offen
+63231-04;J8;Nettoeinkommen;5000 und mehr EUR;Getreide und Getreideerzeugnisse;8363;;140;;8;Kandidat
+63231-04;J9;Nettoeinkommen;5000 und mehr EUR;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;9004;;150;;31;offen
+63231-04;J10;Nettoeinkommen;5000 und mehr EUR;Fisch, Fischwaren und andere Meeresfrüchte;1635;;27;;45;offen
+63231-04;J11;Nettoeinkommen;5000 und mehr EUR;Milch, andere Molkereiprodukte und Eier;7802;;130;;53;offen
+63231-04;J12;Nettoeinkommen;5000 und mehr EUR;Speisefette und Speiseöle;1160;;19;;71;offen
+63231-04;J13;Nettoeinkommen;5000 und mehr EUR;Obst und Nüsse;4207;;70;;79;offen
+63231-04;J14;Nettoeinkommen;5000 und mehr EUR;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;6417;;107;;108;offen
+63231-04;J15;Nettoeinkommen;5000 und mehr EUR;Zucker, Süßwaren und Desserts;3703;;62;;137;offen
+63231-04;J16;Nettoeinkommen;5000 und mehr EUR;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;4138;;69;;151;offen
+63231-04;J17;Nettoeinkommen;5000 und mehr EUR;Nahrungsmittel ohne nähere Bezeichnung;380;;6;;163;offen
+63231-04;J18;Nettoeinkommen;5000 und mehr EUR;alkoholfreie Getränke;5835;;97;;164;offen
+63231-04;J19;Nettoeinkommen;5000 und mehr EUR;Frucht- und Gemüsesäfte;809;;14;;165;ausgeschlossen
+63231-04;J20;Nettoeinkommen;5000 und mehr EUR;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1501;;25;;166;offen
+63231-04;J21;Nettoeinkommen;5000 und mehr EUR;Tee, Mate und andere Pflanzenprodukte für Tees;447;;7;;170;offen
+63231-04;J22;Nettoeinkommen;5000 und mehr EUR;Kakaogetränke;;-;;-;173;offen
+63231-04;J23;Nettoeinkommen;5000 und mehr EUR;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;1237;;21;;174;ausgeschlossen
+63231-04;J24;Nettoeinkommen;5000 und mehr EUR;Erfrischungsgetränke (ohne Mineralwasser);1441;;24;;175;offen
+63231-04;J25;Nettoeinkommen;5000 und mehr EUR;andere alkoholfreie Getränke;399;;7;;180;offen
+63231-04;J26;Nettoeinkommen;5000 und mehr EUR;Alkoholische Getränke, Tabakwaren;7212;;120;;183;ausgeschlossen
+63231-04;J27;Nettoeinkommen;5000 und mehr EUR;alkoholische Getränke;5266;;88;;184;ausgeschlossen
+63231-04;J28;Nettoeinkommen;5000 und mehr EUR;Tabakwaren;1946;;33;;193;ausgeschlossen
+63231-04;J29;Nettoeinkommen;5000 und mehr EUR;Nachrichtlich: Käufe im Ausland;1104;;18;;197;ausgeschlossen
+63231-05;B5;Haushaltstyp;Haushalte insgesamt;Nahrungsmittel, Getränke und Tabakwaren;42984;;1000;;4;offen
+63231-05;B6;Haushaltstyp;Haushalte insgesamt;Nahrungsmittel und alkoholfreie Getränke;37583;;874;;5;offen
+63231-05;B7;Haushaltstyp;Haushalte insgesamt;Nahrungsmittel;33377;;776;;6;offen
+63231-05;B8;Haushaltstyp;Haushalte insgesamt;Getreide und Getreideerzeugnisse;5704;;133;;8;Kandidat
+63231-05;B9;Haushaltstyp;Haushalte insgesamt;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;6220;;145;;31;offen
+63231-05;B10;Haushaltstyp;Haushalte insgesamt;Fisch, Fischwaren und andere Meeresfrüchte;1143;;27;;45;offen
+63231-05;B11;Haushaltstyp;Haushalte insgesamt;Milch, andere Molkereiprodukte und Eier;5583;;130;;53;offen
+63231-05;B12;Haushaltstyp;Haushalte insgesamt;Speisefette und Speiseöle;873;;20;;71;offen
+63231-05;B13;Haushaltstyp;Haushalte insgesamt;Obst und Nüsse;3164;;74;;79;offen
+63231-05;B14;Haushaltstyp;Haushalte insgesamt;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;4642;;108;;108;offen
+63231-05;B15;Haushaltstyp;Haushalte insgesamt;Zucker, Süßwaren und Desserts;2628;;61;;137;offen
+63231-05;B16;Haushaltstyp;Haushalte insgesamt;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;3122;;73;;151;offen
+63231-05;B17;Haushaltstyp;Haushalte insgesamt;Nahrungsmittel ohne nähere Bezeichnung;297;;7;;163;offen
+63231-05;B18;Haushaltstyp;Haushalte insgesamt;alkoholfreie Getränke;4207;;98;;164;offen
+63231-05;B19;Haushaltstyp;Haushalte insgesamt;Frucht- und Gemüsesäfte;583;;14;;165;ausgeschlossen
+63231-05;B20;Haushaltstyp;Haushalte insgesamt;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1107;;26;;166;offen
+63231-05;B21;Haushaltstyp;Haushalte insgesamt;Tee, Mate und andere Pflanzenprodukte für Tees;352;;8;;170;offen
+63231-05;B22;Haushaltstyp;Haushalte insgesamt;Kakaogetränke;;-;;-;173;offen
+63231-05;B23;Haushaltstyp;Haushalte insgesamt;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;878;;20;;174;ausgeschlossen
+63231-05;B24;Haushaltstyp;Haushalte insgesamt;Erfrischungsgetränke (ohne Mineralwasser);987;;23;;175;offen
+63231-05;B25;Haushaltstyp;Haushalte insgesamt;andere alkoholfreie Getränke;299;;7;;180;offen
+63231-05;B26;Haushaltstyp;Haushalte insgesamt;Alkoholische Getränke, Tabakwaren;5400;;126;;183;ausgeschlossen
+63231-05;B27;Haushaltstyp;Haushalte insgesamt;alkoholische Getränke;3464;;81;;184;ausgeschlossen
+63231-05;B28;Haushaltstyp;Haushalte insgesamt;Tabakwaren;1936;;45;;193;ausgeschlossen
+63231-05;B29;Haushaltstyp;Haushalte insgesamt;Nachrichtlich: Käufe im Ausland;601;;14;;197;ausgeschlossen
+63231-05;C5;Haushaltstyp;Alleinlebende zusammen;Nahrungsmittel, Getränke und Tabakwaren;26935;;1000;;4;offen
+63231-05;C6;Haushaltstyp;Alleinlebende zusammen;Nahrungsmittel und alkoholfreie Getränke;22898;;850;;5;offen
+63231-05;C7;Haushaltstyp;Alleinlebende zusammen;Nahrungsmittel;20257;;752;;6;offen
+63231-05;C8;Haushaltstyp;Alleinlebende zusammen;Getreide und Getreideerzeugnisse;3285;;122;;8;Kandidat
+63231-05;C9;Haushaltstyp;Alleinlebende zusammen;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;3259;;121;;31;offen
+63231-05;C10;Haushaltstyp;Alleinlebende zusammen;Fisch, Fischwaren und andere Meeresfrüchte;703;;26;;45;offen
+63231-05;C11;Haushaltstyp;Alleinlebende zusammen;Milch, andere Molkereiprodukte und Eier;3377;;125;;53;offen
+63231-05;C12;Haushaltstyp;Alleinlebende zusammen;Speisefette und Speiseöle;557;;21;;71;offen
+63231-05;C13;Haushaltstyp;Alleinlebende zusammen;Obst und Nüsse;2084;;77;;79;offen
+63231-05;C14;Haushaltstyp;Alleinlebende zusammen;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;2950;;110;;108;offen
+63231-05;C15;Haushaltstyp;Alleinlebende zusammen;Zucker, Süßwaren und Desserts;1645;;61;;137;offen
+63231-05;C16;Haushaltstyp;Alleinlebende zusammen;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;2176;;81;;151;offen
+63231-05;C17;Haushaltstyp;Alleinlebende zusammen;Nahrungsmittel ohne nähere Bezeichnung;220;;8;;163;offen
+63231-05;C18;Haushaltstyp;Alleinlebende zusammen;alkoholfreie Getränke;2642;;98;;164;offen
+63231-05;C19;Haushaltstyp;Alleinlebende zusammen;Frucht- und Gemüsesäfte;361;;13;;165;ausgeschlossen
+63231-05;C20;Haushaltstyp;Alleinlebende zusammen;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;750;;28;;166;offen
+63231-05;C21;Haushaltstyp;Alleinlebende zusammen;Tee, Mate und andere Pflanzenprodukte für Tees;255;;9;;170;offen
+63231-05;C22;Haushaltstyp;Alleinlebende zusammen;Kakaogetränke;;-;;-;173;offen
+63231-05;C23;Haushaltstyp;Alleinlebende zusammen;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;508;;19;;174;ausgeschlossen
+63231-05;C24;Haushaltstyp;Alleinlebende zusammen;Erfrischungsgetränke (ohne Mineralwasser);579;;22;;175;offen
+63231-05;C25;Haushaltstyp;Alleinlebende zusammen;andere alkoholfreie Getränke;188;;7;;180;offen
+63231-05;C26;Haushaltstyp;Alleinlebende zusammen;Alkoholische Getränke, Tabakwaren;4037;;150;;183;ausgeschlossen
+63231-05;C27;Haushaltstyp;Alleinlebende zusammen;alkoholische Getränke;2299;;85;;184;ausgeschlossen
+63231-05;C28;Haushaltstyp;Alleinlebende zusammen;Tabakwaren;1737;;64;;193;ausgeschlossen
+63231-05;C29;Haushaltstyp;Alleinlebende zusammen;Nachrichtlich: Käufe im Ausland;371;;14;;197;ausgeschlossen
+63231-05;D5;Haushaltstyp;Alleinlebende Männer;Nahrungsmittel, Getränke und Tabakwaren;27662;;1000;;4;offen
+63231-05;D6;Haushaltstyp;Alleinlebende Männer;Nahrungsmittel und alkoholfreie Getränke;22597;;817;;5;offen
+63231-05;D7;Haushaltstyp;Alleinlebende Männer;Nahrungsmittel;19687;;712;;6;offen
+63231-05;D8;Haushaltstyp;Alleinlebende Männer;Getreide und Getreideerzeugnisse;3467;;125;;8;Kandidat
+63231-05;D9;Haushaltstyp;Alleinlebende Männer;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;3663;;132;;31;offen
+63231-05;D10;Haushaltstyp;Alleinlebende Männer;Fisch, Fischwaren und andere Meeresfrüchte;673;;24;;45;offen
+63231-05;D11;Haushaltstyp;Alleinlebende Männer;Milch, andere Molkereiprodukte und Eier;3185;;115;;53;offen
+63231-05;D12;Haushaltstyp;Alleinlebende Männer;Speisefette und Speiseöle;474;;17;;71;offen
+63231-05;D13;Haushaltstyp;Alleinlebende Männer;Obst und Nüsse;1600;;58;;79;offen
+63231-05;D14;Haushaltstyp;Alleinlebende Männer;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;2552;;92;;108;offen
+63231-05;D15;Haushaltstyp;Alleinlebende Männer;Zucker, Süßwaren und Desserts;1484;;54;;137;offen
+63231-05;D16;Haushaltstyp;Alleinlebende Männer;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;2305;;83;;151;offen
+63231-05;D17;Haushaltstyp;Alleinlebende Männer;Nahrungsmittel ohne nähere Bezeichnung;284;;10;;163;offen
+63231-05;D18;Haushaltstyp;Alleinlebende Männer;alkoholfreie Getränke;2910;;105;;164;offen
+63231-05;D19;Haushaltstyp;Alleinlebende Männer;Frucht- und Gemüsesäfte;375;;14;;165;ausgeschlossen
+63231-05;D20;Haushaltstyp;Alleinlebende Männer;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;759;;27;;166;offen
+63231-05;D21;Haushaltstyp;Alleinlebende Männer;Tee, Mate und andere Pflanzenprodukte für Tees;214;;8;;170;offen
+63231-05;D22;Haushaltstyp;Alleinlebende Männer;Kakaogetränke;;-;;-;173;offen
+63231-05;D23;Haushaltstyp;Alleinlebende Männer;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;530;;19;;174;ausgeschlossen
+63231-05;D24;Haushaltstyp;Alleinlebende Männer;Erfrischungsgetränke (ohne Mineralwasser);810;;29;;175;offen
+63231-05;D25;Haushaltstyp;Alleinlebende Männer;andere alkoholfreie Getränke;222;;8;;180;offen
+63231-05;D26;Haushaltstyp;Alleinlebende Männer;Alkoholische Getränke, Tabakwaren;5065;;183;;183;ausgeschlossen
+63231-05;D27;Haushaltstyp;Alleinlebende Männer;alkoholische Getränke;3004;;109;;184;ausgeschlossen
+63231-05;D28;Haushaltstyp;Alleinlebende Männer;Tabakwaren;2061;;75;;193;ausgeschlossen
+63231-05;D29;Haushaltstyp;Alleinlebende Männer;Nachrichtlich: Käufe im Ausland;410;();15;();197;ausgeschlossen
+63231-05;E5;Haushaltstyp;Alleinlebende Frauen;Nahrungsmittel, Getränke und Tabakwaren;26448;;1000;;4;offen
+63231-05;E6;Haushaltstyp;Alleinlebende Frauen;Nahrungsmittel und alkoholfreie Getränke;23100;;873;;5;offen
+63231-05;E7;Haushaltstyp;Alleinlebende Frauen;Nahrungsmittel;20638;;780;;6;offen
+63231-05;E8;Haushaltstyp;Alleinlebende Frauen;Getreide und Getreideerzeugnisse;3164;;120;;8;Kandidat
+63231-05;E9;Haushaltstyp;Alleinlebende Frauen;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;2989;;113;;31;offen
+63231-05;E10;Haushaltstyp;Alleinlebende Frauen;Fisch, Fischwaren und andere Meeresfrüchte;722;;27;;45;offen
+63231-05;E11;Haushaltstyp;Alleinlebende Frauen;Milch, andere Molkereiprodukte und Eier;3506;;133;;53;offen
+63231-05;E12;Haushaltstyp;Alleinlebende Frauen;Speisefette und Speiseöle;613;;23;;71;offen
+63231-05;E13;Haushaltstyp;Alleinlebende Frauen;Obst und Nüsse;2408;;91;;79;offen
+63231-05;E14;Haushaltstyp;Alleinlebende Frauen;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;3217;;122;;108;offen
+63231-05;E15;Haushaltstyp;Alleinlebende Frauen;Zucker, Süßwaren und Desserts;1753;;66;;137;offen
+63231-05;E16;Haushaltstyp;Alleinlebende Frauen;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;2090;;79;;151;offen
+63231-05;E17;Haushaltstyp;Alleinlebende Frauen;Nahrungsmittel ohne nähere Bezeichnung;177;;7;;163;offen
+63231-05;E18;Haushaltstyp;Alleinlebende Frauen;alkoholfreie Getränke;2462;;93;;164;offen
+63231-05;E19;Haushaltstyp;Alleinlebende Frauen;Frucht- und Gemüsesäfte;353;;13;;165;ausgeschlossen
+63231-05;E20;Haushaltstyp;Alleinlebende Frauen;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;744;;28;;166;offen
+63231-05;E21;Haushaltstyp;Alleinlebende Frauen;Tee, Mate und andere Pflanzenprodukte für Tees;282;;11;;170;offen
+63231-05;E22;Haushaltstyp;Alleinlebende Frauen;Kakaogetränke;;-;;-;173;offen
+63231-05;E23;Haushaltstyp;Alleinlebende Frauen;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;494;;19;;174;ausgeschlossen
+63231-05;E24;Haushaltstyp;Alleinlebende Frauen;Erfrischungsgetränke (ohne Mineralwasser);425;;16;;175;offen
+63231-05;E25;Haushaltstyp;Alleinlebende Frauen;andere alkoholfreie Getränke;164;;6;;180;offen
+63231-05;E26;Haushaltstyp;Alleinlebende Frauen;Alkoholische Getränke, Tabakwaren;3348;;127;;183;ausgeschlossen
+63231-05;E27;Haushaltstyp;Alleinlebende Frauen;alkoholische Getränke;1828;;69;;184;ausgeschlossen
+63231-05;E28;Haushaltstyp;Alleinlebende Frauen;Tabakwaren;1520;;57;;193;ausgeschlossen
+63231-05;E29;Haushaltstyp;Alleinlebende Frauen;Nachrichtlich: Käufe im Ausland;344;();13;();197;ausgeschlossen
+63231-05;F5;Haushaltstyp;Alleinerziehende;Nahrungsmittel, Getränke und Tabakwaren;42328;;1000;;4;offen
+63231-05;F6;Haushaltstyp;Alleinerziehende;Nahrungsmittel und alkoholfreie Getränke;37094;;876;;5;offen
+63231-05;F7;Haushaltstyp;Alleinerziehende;Nahrungsmittel;32499;;768;;6;offen
+63231-05;F8;Haushaltstyp;Alleinerziehende;Getreide und Getreideerzeugnisse;5957;;141;;8;Kandidat
+63231-05;F9;Haushaltstyp;Alleinerziehende;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;5232;;124;;31;offen
+63231-05;F10;Haushaltstyp;Alleinerziehende;Fisch, Fischwaren und andere Meeresfrüchte;638;;15;;45;offen
+63231-05;F11;Haushaltstyp;Alleinerziehende;Milch, andere Molkereiprodukte und Eier;5291;;125;;53;offen
+63231-05;F12;Haushaltstyp;Alleinerziehende;Speisefette und Speiseöle;612;;14;;71;offen
+63231-05;F13;Haushaltstyp;Alleinerziehende;Obst und Nüsse;3325;;79;;79;offen
+63231-05;F14;Haushaltstyp;Alleinerziehende;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;4516;;107;;108;offen
+63231-05;F15;Haushaltstyp;Alleinerziehende;Zucker, Süßwaren und Desserts;3252;;77;;137;offen
+63231-05;F16;Haushaltstyp;Alleinerziehende;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;3495;;83;;151;offen
+63231-05;F17;Haushaltstyp;Alleinerziehende;Nahrungsmittel ohne nähere Bezeichnung;;/;;/;163;offen
+63231-05;F18;Haushaltstyp;Alleinerziehende;alkoholfreie Getränke;4595;;109;;164;offen
+63231-05;F19;Haushaltstyp;Alleinerziehende;Frucht- und Gemüsesäfte;752;;18;;165;ausgeschlossen
+63231-05;F20;Haushaltstyp;Alleinerziehende;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;823;;19;;166;offen
+63231-05;F21;Haushaltstyp;Alleinerziehende;Tee, Mate und andere Pflanzenprodukte für Tees;409;;10;;170;offen
+63231-05;F22;Haushaltstyp;Alleinerziehende;Kakaogetränke;;-;;-;173;offen
+63231-05;F23;Haushaltstyp;Alleinerziehende;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;902;;21;;174;ausgeschlossen
+63231-05;F24;Haushaltstyp;Alleinerziehende;Erfrischungsgetränke (ohne Mineralwasser);1118;;26;;175;offen
+63231-05;F25;Haushaltstyp;Alleinerziehende;andere alkoholfreie Getränke;591;;14;;180;offen
+63231-05;F26;Haushaltstyp;Alleinerziehende;Alkoholische Getränke, Tabakwaren;5234;;124;;183;ausgeschlossen
+63231-05;F27;Haushaltstyp;Alleinerziehende;alkoholische Getränke;2277;;54;;184;ausgeschlossen
+63231-05;F28;Haushaltstyp;Alleinerziehende;Tabakwaren;2958;();70;();193;ausgeschlossen
+63231-05;F29;Haushaltstyp;Alleinerziehende;Nachrichtlich: Käufe im Ausland;;/;;/;197;ausgeschlossen
+63231-05;G5;Haushaltstyp;Paare;Nahrungsmittel, Getränke und Tabakwaren;53578;;1000;;4;offen
+63231-05;G6;Haushaltstyp;Paare;Nahrungsmittel und alkoholfreie Getränke;47222;;881;;5;offen
+63231-05;G7;Haushaltstyp;Paare;Nahrungsmittel;42188;;787;;6;offen
+63231-05;G8;Haushaltstyp;Paare;Getreide und Getreideerzeugnisse;7317;;137;;8;Kandidat
+63231-05;G9;Haushaltstyp;Paare;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;8185;;153;;31;offen
+63231-05;G10;Haushaltstyp;Paare;Fisch, Fischwaren und andere Meeresfrüchte;1454;;27;;45;offen
+63231-05;G11;Haushaltstyp;Paare;Milch, andere Molkereiprodukte und Eier;6992;;131;;53;offen
+63231-05;G12;Haushaltstyp;Paare;Speisefette und Speiseöle;1097;;20;;71;offen
+63231-05;G13;Haushaltstyp;Paare;Obst und Nüsse;4024;;75;;79;offen
+63231-05;G14;Haushaltstyp;Paare;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;5737;;107;;108;offen
+63231-05;G15;Haushaltstyp;Paare;Zucker, Süßwaren und Desserts;3339;;62;;137;offen
+63231-05;G16;Haushaltstyp;Paare;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;3706;;69;;151;offen
+63231-05;G17;Haushaltstyp;Paare;Nahrungsmittel ohne nähere Bezeichnung;336;;6;;163;offen
+63231-05;G18;Haushaltstyp;Paare;alkoholfreie Getränke;5035;;94;;164;offen
+63231-05;G19;Haushaltstyp;Paare;Frucht- und Gemüsesäfte;717;;13;;165;ausgeschlossen
+63231-05;G20;Haushaltstyp;Paare;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1369;;26;;166;offen
+63231-05;G21;Haushaltstyp;Paare;Tee, Mate und andere Pflanzenprodukte für Tees;375;;7;;170;offen
+63231-05;G22;Haushaltstyp;Paare;Kakaogetränke;;-;;-;173;offen
+63231-05;G23;Haushaltstyp;Paare;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;1057;;20;;174;ausgeschlossen
+63231-05;G24;Haushaltstyp;Paare;Erfrischungsgetränke (ohne Mineralwasser);1199;;22;;175;offen
+63231-05;G25;Haushaltstyp;Paare;andere alkoholfreie Getränke;317;;6;;180;offen
+63231-05;G26;Haushaltstyp;Paare;Alkoholische Getränke, Tabakwaren;6356;;119;;183;ausgeschlossen
+63231-05;G27;Haushaltstyp;Paare;alkoholische Getränke;4589;;86;;184;ausgeschlossen
+63231-05;G28;Haushaltstyp;Paare;Tabakwaren;1767;;33;;193;ausgeschlossen
+63231-05;G29;Haushaltstyp;Paare;Nachrichtlich: Käufe im Ausland;843;;16;;197;ausgeschlossen
+63231-05;H5;Haushaltstyp;Paare ohne Kind;Nahrungsmittel, Getränke und Tabakwaren;49239;;1000;;4;offen
+63231-05;H6;Haushaltstyp;Paare ohne Kind;Nahrungsmittel und alkoholfreie Getränke;42691;;867;;5;offen
+63231-05;H7;Haushaltstyp;Paare ohne Kind;Nahrungsmittel;38384;;780;;6;offen
+63231-05;H8;Haushaltstyp;Paare ohne Kind;Getreide und Getreideerzeugnisse;6336;;129;;8;Kandidat
+63231-05;H9;Haushaltstyp;Paare ohne Kind;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;7651;;155;;31;offen
+63231-05;H10;Haushaltstyp;Paare ohne Kind;Fisch, Fischwaren und andere Meeresfrüchte;1543;;31;;45;offen
+63231-05;H11;Haushaltstyp;Paare ohne Kind;Milch, andere Molkereiprodukte und Eier;6315;;128;;53;offen
+63231-05;H12;Haushaltstyp;Paare ohne Kind;Speisefette und Speiseöle;1098;;22;;71;offen
+63231-05;H13;Haushaltstyp;Paare ohne Kind;Obst und Nüsse;3745;;76;;79;offen
+63231-05;H14;Haushaltstyp;Paare ohne Kind;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;5331;;108;;108;offen
+63231-05;H15;Haushaltstyp;Paare ohne Kind;Zucker, Süßwaren und Desserts;2926;;59;;137;offen
+63231-05;H16;Haushaltstyp;Paare ohne Kind;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;3137;;64;;151;offen
+63231-05;H17;Haushaltstyp;Paare ohne Kind;Nahrungsmittel ohne nähere Bezeichnung;301;;6;;163;offen
+63231-05;H18;Haushaltstyp;Paare ohne Kind;alkoholfreie Getränke;4307;;87;;164;offen
+63231-05;H19;Haushaltstyp;Paare ohne Kind;Frucht- und Gemüsesäfte;571;;12;;165;ausgeschlossen
+63231-05;H20;Haushaltstyp;Paare ohne Kind;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1350;;27;;166;offen
+63231-05;H21;Haushaltstyp;Paare ohne Kind;Tee, Mate und andere Pflanzenprodukte für Tees;335;;7;;170;offen
+63231-05;H22;Haushaltstyp;Paare ohne Kind;Kakaogetränke;;-;;-;173;offen
+63231-05;H23;Haushaltstyp;Paare ohne Kind;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;969;;20;;174;ausgeschlossen
+63231-05;H24;Haushaltstyp;Paare ohne Kind;Erfrischungsgetränke (ohne Mineralwasser);883;;18;;175;offen
+63231-05;H25;Haushaltstyp;Paare ohne Kind;andere alkoholfreie Getränke;200;;4;;180;offen
+63231-05;H26;Haushaltstyp;Paare ohne Kind;Alkoholische Getränke, Tabakwaren;6548;;133;;183;ausgeschlossen
+63231-05;H27;Haushaltstyp;Paare ohne Kind;alkoholische Getränke;4990;;101;;184;ausgeschlossen
+63231-05;H28;Haushaltstyp;Paare ohne Kind;Tabakwaren;1557;;32;;193;ausgeschlossen
+63231-05;H29;Haushaltstyp;Paare ohne Kind;Nachrichtlich: Käufe im Ausland;792;;16;;197;ausgeschlossen
+63231-05;I5;Haushaltstyp;Paare mit Kind(ern);Nahrungsmittel, Getränke und Tabakwaren;61654;;1000;;4;offen
+63231-05;I6;Haushaltstyp;Paare mit Kind(ern);Nahrungsmittel und alkoholfreie Getränke;55654;;903;;5;offen
+63231-05;I7;Haushaltstyp;Paare mit Kind(ern);Nahrungsmittel;49266;;799;;6;offen
+63231-05;I8;Haushaltstyp;Paare mit Kind(ern);Getreide und Getreideerzeugnisse;9144;;148;;8;Kandidat
+63231-05;I9;Haushaltstyp;Paare mit Kind(ern);lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;9179;;149;;31;offen
+63231-05;I10;Haushaltstyp;Paare mit Kind(ern);Fisch, Fischwaren und andere Meeresfrüchte;1288;;21;;45;offen
+63231-05;I11;Haushaltstyp;Paare mit Kind(ern);Milch, andere Molkereiprodukte und Eier;8253;;134;;53;offen
+63231-05;I12;Haushaltstyp;Paare mit Kind(ern);Speisefette und Speiseöle;1093;;18;;71;offen
+63231-05;I13;Haushaltstyp;Paare mit Kind(ern);Obst und Nüsse;4544;;74;;79;offen
+63231-05;I14;Haushaltstyp;Paare mit Kind(ern);Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;6493;;105;;108;offen
+63231-05;I15;Haushaltstyp;Paare mit Kind(ern);Zucker, Süßwaren und Desserts;4108;;67;;137;offen
+63231-05;I16;Haushaltstyp;Paare mit Kind(ern);Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;4765;;77;;151;offen
+63231-05;I17;Haushaltstyp;Paare mit Kind(ern);Nahrungsmittel ohne nähere Bezeichnung;400;;6;;163;offen
+63231-05;I18;Haushaltstyp;Paare mit Kind(ern);alkoholfreie Getränke;6388;;104;;164;offen
+63231-05;I19;Haushaltstyp;Paare mit Kind(ern);Frucht- und Gemüsesäfte;989;;16;;165;ausgeschlossen
+63231-05;I20;Haushaltstyp;Paare mit Kind(ern);Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1405;;23;;166;offen
+63231-05;I21;Haushaltstyp;Paare mit Kind(ern);Tee, Mate und andere Pflanzenprodukte für Tees;451;;7;;170;offen
+63231-05;I22;Haushaltstyp;Paare mit Kind(ern);Kakaogetränke;;-;;-;173;offen
+63231-05;I23;Haushaltstyp;Paare mit Kind(ern);Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;1221;;20;;174;ausgeschlossen
+63231-05;I24;Haushaltstyp;Paare mit Kind(ern);Erfrischungsgetränke (ohne Mineralwasser);1785;;29;;175;offen
+63231-05;I25;Haushaltstyp;Paare mit Kind(ern);andere alkoholfreie Getränke;536;;9;;180;offen
+63231-05;I26;Haushaltstyp;Paare mit Kind(ern);Alkoholische Getränke, Tabakwaren;6000;;97;;183;ausgeschlossen
+63231-05;I27;Haushaltstyp;Paare mit Kind(ern);alkoholische Getränke;3843;;62;;184;ausgeschlossen
+63231-05;I28;Haushaltstyp;Paare mit Kind(ern);Tabakwaren;2157;;35;;193;ausgeschlossen
+63231-05;I29;Haushaltstyp;Paare mit Kind(ern);Nachrichtlich: Käufe im Ausland;939;();15;();197;ausgeschlossen
+63231-05;J5;Haushaltstyp;Sonstige Haushalte;Nahrungsmittel, Getränke und Tabakwaren;60373;;1000;;4;offen
+63231-05;J6;Haushaltstyp;Sonstige Haushalte;Nahrungsmittel und alkoholfreie Getränke;53649;;889;;5;offen
+63231-05;J7;Haushaltstyp;Sonstige Haushalte;Nahrungsmittel;47192;;782;;6;offen
+63231-05;J8;Haushaltstyp;Sonstige Haushalte;Getreide und Getreideerzeugnisse;8183;;136;;8;Kandidat
+63231-05;J9;Haushaltstyp;Sonstige Haushalte;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;9620;;159;;31;offen
+63231-05;J10;Haushaltstyp;Sonstige Haushalte;Fisch, Fischwaren und andere Meeresfrüchte;1679;;28;;45;offen
+63231-05;J11;Haushaltstyp;Sonstige Haushalte;Milch, andere Molkereiprodukte und Eier;8180;;135;;53;offen
+63231-05;J12;Haushaltstyp;Sonstige Haushalte;Speisefette und Speiseöle;1228;;20;;71;offen
+63231-05;J13;Haushaltstyp;Sonstige Haushalte;Obst und Nüsse;3800;;63;;79;offen
+63231-05;J14;Haushaltstyp;Sonstige Haushalte;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;6562;;109;;108;offen
+63231-05;J15;Haushaltstyp;Sonstige Haushalte;Zucker, Süßwaren und Desserts;3319;;55;;137;offen
+63231-05;J16;Haushaltstyp;Sonstige Haushalte;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;4172;;69;;151;offen
+63231-05;J17;Haushaltstyp;Sonstige Haushalte;Nahrungsmittel ohne nähere Bezeichnung;448;();7;();163;offen
+63231-05;J18;Haushaltstyp;Sonstige Haushalte;alkoholfreie Getränke;6457;;107;;164;offen
+63231-05;J19;Haushaltstyp;Sonstige Haushalte;Frucht- und Gemüsesäfte;819;;14;;165;ausgeschlossen
+63231-05;J20;Haushaltstyp;Sonstige Haushalte;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1476;;24;;166;offen
+63231-05;J21;Haushaltstyp;Sonstige Haushalte;Tee, Mate und andere Pflanzenprodukte für Tees;577;;10;;170;offen
+63231-05;J22;Haushaltstyp;Sonstige Haushalte;Kakaogetränke;;-;;-;173;offen
+63231-05;J23;Haushaltstyp;Sonstige Haushalte;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;1482;;25;;174;ausgeschlossen
+63231-05;J24;Haushaltstyp;Sonstige Haushalte;Erfrischungsgetränke (ohne Mineralwasser);1580;;26;;175;offen
+63231-05;J25;Haushaltstyp;Sonstige Haushalte;andere alkoholfreie Getränke;524;;9;;180;offen
+63231-05;J26;Haushaltstyp;Sonstige Haushalte;Alkoholische Getränke, Tabakwaren;6723;;111;;183;ausgeschlossen
+63231-05;J27;Haushaltstyp;Sonstige Haushalte;alkoholische Getränke;3858;;64;;184;ausgeschlossen
+63231-05;J28;Haushaltstyp;Sonstige Haushalte;Tabakwaren;2866;;47;;193;ausgeschlossen
+63231-05;J29;Haushaltstyp;Sonstige Haushalte;Nachrichtlich: Käufe im Ausland;672;();11;();197;ausgeschlossen
+63231-06;B5;Kinder;Haushalte insgesamt;Nahrungsmittel, Getränke und Tabakwaren;42984;;1000;;4;offen
+63231-06;B6;Kinder;Haushalte insgesamt;Nahrungsmittel und alkoholfreie Getränke;37583;;874;;5;offen
+63231-06;B7;Kinder;Haushalte insgesamt;Nahrungsmittel;33377;;776;;6;offen
+63231-06;B8;Kinder;Haushalte insgesamt;Getreide und Getreideerzeugnisse;5704;;133;;8;Kandidat
+63231-06;B9;Kinder;Haushalte insgesamt;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;6220;;145;;31;offen
+63231-06;B10;Kinder;Haushalte insgesamt;Fisch, Fischwaren und andere Meeresfrüchte;1143;;27;;45;offen
+63231-06;B11;Kinder;Haushalte insgesamt;Milch, andere Molkereiprodukte und Eier;5583;;130;;53;offen
+63231-06;B12;Kinder;Haushalte insgesamt;Speisefette und Speiseöle;873;;20;;71;offen
+63231-06;B13;Kinder;Haushalte insgesamt;Obst und Nüsse;3164;;74;;79;offen
+63231-06;B14;Kinder;Haushalte insgesamt;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;4642;;108;;108;offen
+63231-06;B15;Kinder;Haushalte insgesamt;Zucker, Süßwaren und Desserts;2628;;61;;137;offen
+63231-06;B16;Kinder;Haushalte insgesamt;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;3122;;73;;151;offen
+63231-06;B17;Kinder;Haushalte insgesamt;Nahrungsmittel ohne nähere Bezeichnung;297;;7;;163;offen
+63231-06;B18;Kinder;Haushalte insgesamt;alkoholfreie Getränke;4207;;98;;164;offen
+63231-06;B19;Kinder;Haushalte insgesamt;Frucht- und Gemüsesäfte;583;;14;;165;ausgeschlossen
+63231-06;B20;Kinder;Haushalte insgesamt;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1107;;26;;166;offen
+63231-06;B21;Kinder;Haushalte insgesamt;Tee, Mate und andere Pflanzenprodukte für Tees;352;;8;;170;offen
+63231-06;B22;Kinder;Haushalte insgesamt;Kakaogetränke;;-;;-;173;offen
+63231-06;B23;Kinder;Haushalte insgesamt;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;878;;20;;174;ausgeschlossen
+63231-06;B24;Kinder;Haushalte insgesamt;Erfrischungsgetränke (ohne Mineralwasser);987;;23;;175;offen
+63231-06;B25;Kinder;Haushalte insgesamt;andere alkoholfreie Getränke;299;;7;;180;offen
+63231-06;B26;Kinder;Haushalte insgesamt;Alkoholische Getränke, Tabakwaren;5400;;126;;183;ausgeschlossen
+63231-06;B27;Kinder;Haushalte insgesamt;alkoholische Getränke;3464;;81;;184;ausgeschlossen
+63231-06;B28;Kinder;Haushalte insgesamt;Tabakwaren;1936;;45;;193;ausgeschlossen
+63231-06;B29;Kinder;Haushalte insgesamt;Nachrichtlich: Käufe im Ausland;601;;14;;197;ausgeschlossen
+63231-06;C5;Kinder;Alleinerziehende und Paare mit Kind(ern) zusammen;Nahrungsmittel, Getränke und Tabakwaren;58076;;1000;;4;offen
+63231-06;C6;Kinder;Alleinerziehende und Paare mit Kind(ern) zusammen;Nahrungsmittel und alkoholfreie Getränke;52217;;899;;5;offen
+63231-06;C7;Kinder;Alleinerziehende und Paare mit Kind(ern) zusammen;Nahrungsmittel;46161;;795;;6;offen
+63231-06;C8;Kinder;Alleinerziehende und Paare mit Kind(ern) zusammen;Getreide und Getreideerzeugnisse;8553;;147;;8;Kandidat
+63231-06;C9;Kinder;Alleinerziehende und Paare mit Kind(ern) zusammen;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;8448;;145;;31;offen
+63231-06;C10;Kinder;Alleinerziehende und Paare mit Kind(ern) zusammen;Fisch, Fischwaren und andere Meeresfrüchte;1167;;20;;45;offen
+63231-06;C11;Kinder;Alleinerziehende und Paare mit Kind(ern) zusammen;Milch, andere Molkereiprodukte und Eier;7705;;133;;53;offen
+63231-06;C12;Kinder;Alleinerziehende und Paare mit Kind(ern) zusammen;Speisefette und Speiseöle;1004;;17;;71;offen
+63231-06;C13;Kinder;Alleinerziehende und Paare mit Kind(ern) zusammen;Obst und Nüsse;4319;;74;;79;offen
+63231-06;C14;Kinder;Alleinerziehende und Paare mit Kind(ern) zusammen;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;6127;;105;;108;offen
+63231-06;C15;Kinder;Alleinerziehende und Paare mit Kind(ern) zusammen;Zucker, Süßwaren und Desserts;3949;;68;;137;offen
+63231-06;C16;Kinder;Alleinerziehende und Paare mit Kind(ern) zusammen;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;4530;;78;;151;offen
+63231-06;C17;Kinder;Alleinerziehende und Paare mit Kind(ern) zusammen;Nahrungsmittel ohne nähere Bezeichnung;359;;6;;163;offen
+63231-06;C18;Kinder;Alleinerziehende und Paare mit Kind(ern) zusammen;alkoholfreie Getränke;6056;;104;;164;offen
+63231-06;C19;Kinder;Alleinerziehende und Paare mit Kind(ern) zusammen;Frucht- und Gemüsesäfte;945;;16;;165;ausgeschlossen
+63231-06;C20;Kinder;Alleinerziehende und Paare mit Kind(ern) zusammen;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1297;;22;;166;offen
+63231-06;C21;Kinder;Alleinerziehende und Paare mit Kind(ern) zusammen;Tee, Mate und andere Pflanzenprodukte für Tees;443;;8;;170;offen
+63231-06;C22;Kinder;Alleinerziehende und Paare mit Kind(ern) zusammen;Kakaogetränke;;-;;-;173;offen
+63231-06;C23;Kinder;Alleinerziehende und Paare mit Kind(ern) zusammen;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;1162;;20;;174;ausgeschlossen
+63231-06;C24;Kinder;Alleinerziehende und Paare mit Kind(ern) zusammen;Erfrischungsgetränke (ohne Mineralwasser);1662;;29;;175;offen
+63231-06;C25;Kinder;Alleinerziehende und Paare mit Kind(ern) zusammen;andere alkoholfreie Getränke;547;;9;;180;offen
+63231-06;C26;Kinder;Alleinerziehende und Paare mit Kind(ern) zusammen;Alkoholische Getränke, Tabakwaren;5859;;101;;183;ausgeschlossen
+63231-06;C27;Kinder;Alleinerziehende und Paare mit Kind(ern) zusammen;alkoholische Getränke;3553;;61;;184;ausgeschlossen
+63231-06;C28;Kinder;Alleinerziehende und Paare mit Kind(ern) zusammen;Tabakwaren;2305;;40;;193;ausgeschlossen
+63231-06;C29;Kinder;Alleinerziehende und Paare mit Kind(ern) zusammen;Nachrichtlich: Käufe im Ausland;790;();14;();197;ausgeschlossen
+63231-06;D5;Kinder;Alleinerziehende;Nahrungsmittel, Getränke und Tabakwaren;42328;;1000;;4;offen
+63231-06;D6;Kinder;Alleinerziehende;Nahrungsmittel und alkoholfreie Getränke;37094;;876;;5;offen
+63231-06;D7;Kinder;Alleinerziehende;Nahrungsmittel;32499;;768;;6;offen
+63231-06;D8;Kinder;Alleinerziehende;Getreide und Getreideerzeugnisse;5957;;141;;8;Kandidat
+63231-06;D9;Kinder;Alleinerziehende;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;5232;;124;;31;offen
+63231-06;D10;Kinder;Alleinerziehende;Fisch, Fischwaren und andere Meeresfrüchte;638;;15;;45;offen
+63231-06;D11;Kinder;Alleinerziehende;Milch, andere Molkereiprodukte und Eier;5291;;125;;53;offen
+63231-06;D12;Kinder;Alleinerziehende;Speisefette und Speiseöle;612;;14;;71;offen
+63231-06;D13;Kinder;Alleinerziehende;Obst und Nüsse;3325;;79;;79;offen
+63231-06;D14;Kinder;Alleinerziehende;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;4516;;107;;108;offen
+63231-06;D15;Kinder;Alleinerziehende;Zucker, Süßwaren und Desserts;3252;;77;;137;offen
+63231-06;D16;Kinder;Alleinerziehende;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;3495;;83;;151;offen
+63231-06;D17;Kinder;Alleinerziehende;Nahrungsmittel ohne nähere Bezeichnung;;/;;/;163;offen
+63231-06;D18;Kinder;Alleinerziehende;alkoholfreie Getränke;4595;;109;;164;offen
+63231-06;D19;Kinder;Alleinerziehende;Frucht- und Gemüsesäfte;752;;18;;165;ausgeschlossen
+63231-06;D20;Kinder;Alleinerziehende;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;823;;19;;166;offen
+63231-06;D21;Kinder;Alleinerziehende;Tee, Mate und andere Pflanzenprodukte für Tees;409;;10;;170;offen
+63231-06;D22;Kinder;Alleinerziehende;Kakaogetränke;;-;;-;173;offen
+63231-06;D23;Kinder;Alleinerziehende;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;902;;21;;174;ausgeschlossen
+63231-06;D24;Kinder;Alleinerziehende;Erfrischungsgetränke (ohne Mineralwasser);1118;;26;;175;offen
+63231-06;D25;Kinder;Alleinerziehende;andere alkoholfreie Getränke;591;;14;;180;offen
+63231-06;D26;Kinder;Alleinerziehende;Alkoholische Getränke, Tabakwaren;5234;;124;;183;ausgeschlossen
+63231-06;D27;Kinder;Alleinerziehende;alkoholische Getränke;2277;;54;;184;ausgeschlossen
+63231-06;D28;Kinder;Alleinerziehende;Tabakwaren;2958;();70;();193;ausgeschlossen
+63231-06;D29;Kinder;Alleinerziehende;Nachrichtlich: Käufe im Ausland;;/;;/;197;ausgeschlossen
+63231-06;E5;Kinder;Alleinerziehende mit einem Kind;Nahrungsmittel, Getränke und Tabakwaren;36789;;1000;;4;offen
+63231-06;E6;Kinder;Alleinerziehende mit einem Kind;Nahrungsmittel und alkoholfreie Getränke;31945;;868;;5;offen
+63231-06;E7;Kinder;Alleinerziehende mit einem Kind;Nahrungsmittel;27667;;752;;6;offen
+63231-06;E8;Kinder;Alleinerziehende mit einem Kind;Getreide und Getreideerzeugnisse;5280;;144;;8;Kandidat
+63231-06;E9;Kinder;Alleinerziehende mit einem Kind;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;4171;;113;;31;offen
+63231-06;E10;Kinder;Alleinerziehende mit einem Kind;Fisch, Fischwaren und andere Meeresfrüchte;600;();16;();45;offen
+63231-06;E11;Kinder;Alleinerziehende mit einem Kind;Milch, andere Molkereiprodukte und Eier;4431;;120;;53;offen
+63231-06;E12;Kinder;Alleinerziehende mit einem Kind;Speisefette und Speiseöle;586;;16;;71;offen
+63231-06;E13;Kinder;Alleinerziehende mit einem Kind;Obst und Nüsse;2679;;73;;79;offen
+63231-06;E14;Kinder;Alleinerziehende mit einem Kind;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;3900;;106;;108;offen
+63231-06;E15;Kinder;Alleinerziehende mit einem Kind;Zucker, Süßwaren und Desserts;2795;;76;;137;offen
+63231-06;E16;Kinder;Alleinerziehende mit einem Kind;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;3089;;84;;151;offen
+63231-06;E17;Kinder;Alleinerziehende mit einem Kind;Nahrungsmittel ohne nähere Bezeichnung;;/;;/;163;offen
+63231-06;E18;Kinder;Alleinerziehende mit einem Kind;alkoholfreie Getränke;4278;;116;;164;offen
+63231-06;E19;Kinder;Alleinerziehende mit einem Kind;Frucht- und Gemüsesäfte;644;;17;;165;ausgeschlossen
+63231-06;E20;Kinder;Alleinerziehende mit einem Kind;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;886;();24;();166;offen
+63231-06;E21;Kinder;Alleinerziehende mit einem Kind;Tee, Mate und andere Pflanzenprodukte für Tees;296;();8;();170;offen
+63231-06;E22;Kinder;Alleinerziehende mit einem Kind;Kakaogetränke;;-;;-;173;offen
+63231-06;E23;Kinder;Alleinerziehende mit einem Kind;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;826;();22;();174;ausgeschlossen
+63231-06;E24;Kinder;Alleinerziehende mit einem Kind;Erfrischungsgetränke (ohne Mineralwasser);1044;;28;;175;offen
+63231-06;E25;Kinder;Alleinerziehende mit einem Kind;andere alkoholfreie Getränke;581;();16;();180;offen
+63231-06;E26;Kinder;Alleinerziehende mit einem Kind;Alkoholische Getränke, Tabakwaren;4844;;132;;183;ausgeschlossen
+63231-06;E27;Kinder;Alleinerziehende mit einem Kind;alkoholische Getränke;2154;();59;();184;ausgeschlossen
+63231-06;E28;Kinder;Alleinerziehende mit einem Kind;Tabakwaren;2691;();73;();193;ausgeschlossen
+63231-06;E29;Kinder;Alleinerziehende mit einem Kind;Nachrichtlich: Käufe im Ausland;;/;;/;197;ausgeschlossen
+63231-06;F5;Kinder;Alleinerziehende mit zwei und mehr Kindern;Nahrungsmittel, Getränke und Tabakwaren;50378;;1000;;4;offen
+63231-06;F6;Kinder;Alleinerziehende mit zwei und mehr Kindern;Nahrungsmittel und alkoholfreie Getränke;44577;;885;;5;offen
+63231-06;F7;Kinder;Alleinerziehende mit zwei und mehr Kindern;Nahrungsmittel;39521;;784;;6;offen
+63231-06;F8;Kinder;Alleinerziehende mit zwei und mehr Kindern;Getreide und Getreideerzeugnisse;6940;;138;;8;Kandidat
+63231-06;F9;Kinder;Alleinerziehende mit zwei und mehr Kindern;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;6774;;134;;31;offen
+63231-06;F10;Kinder;Alleinerziehende mit zwei und mehr Kindern;Fisch, Fischwaren und andere Meeresfrüchte;693;();14;();45;offen
+63231-06;F11;Kinder;Alleinerziehende mit zwei und mehr Kindern;Milch, andere Molkereiprodukte und Eier;6542;;130;;53;offen
+63231-06;F12;Kinder;Alleinerziehende mit zwei und mehr Kindern;Speisefette und Speiseöle;648;();13;();71;offen
+63231-06;F13;Kinder;Alleinerziehende mit zwei und mehr Kindern;Obst und Nüsse;4264;;85;;79;offen
+63231-06;F14;Kinder;Alleinerziehende mit zwei und mehr Kindern;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;5412;;107;;108;offen
+63231-06;F15;Kinder;Alleinerziehende mit zwei und mehr Kindern;Zucker, Süßwaren und Desserts;3916;;78;;137;offen
+63231-06;F16;Kinder;Alleinerziehende mit zwei und mehr Kindern;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;4086;;81;;151;offen
+63231-06;F17;Kinder;Alleinerziehende mit zwei und mehr Kindern;Nahrungsmittel ohne nähere Bezeichnung;;/;;/;163;offen
+63231-06;F18;Kinder;Alleinerziehende mit zwei und mehr Kindern;alkoholfreie Getränke;5056;;100;;164;offen
+63231-06;F19;Kinder;Alleinerziehende mit zwei und mehr Kindern;Frucht- und Gemüsesäfte;910;();18;();165;ausgeschlossen
+63231-06;F20;Kinder;Alleinerziehende mit zwei und mehr Kindern;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;731;();15;();166;offen
+63231-06;F21;Kinder;Alleinerziehende mit zwei und mehr Kindern;Tee, Mate und andere Pflanzenprodukte für Tees;573;();11;();170;offen
+63231-06;F22;Kinder;Alleinerziehende mit zwei und mehr Kindern;Kakaogetränke;;-;;-;173;offen
+63231-06;F23;Kinder;Alleinerziehende mit zwei und mehr Kindern;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;1013;();20;();174;ausgeschlossen
+63231-06;F24;Kinder;Alleinerziehende mit zwei und mehr Kindern;Erfrischungsgetränke (ohne Mineralwasser);1224;();24;();175;offen
+63231-06;F25;Kinder;Alleinerziehende mit zwei und mehr Kindern;andere alkoholfreie Getränke;605;();12;();180;offen
+63231-06;F26;Kinder;Alleinerziehende mit zwei und mehr Kindern;Alkoholische Getränke, Tabakwaren;5801;();115;();183;ausgeschlossen
+63231-06;F27;Kinder;Alleinerziehende mit zwei und mehr Kindern;alkoholische Getränke;2456;();49;();184;ausgeschlossen
+63231-06;F28;Kinder;Alleinerziehende mit zwei und mehr Kindern;Tabakwaren;3346;();66;();193;ausgeschlossen
+63231-06;F29;Kinder;Alleinerziehende mit zwei und mehr Kindern;Nachrichtlich: Käufe im Ausland;;/;;/;197;ausgeschlossen
+63231-06;G5;Kinder;Paare mit Kind(ern);Nahrungsmittel, Getränke und Tabakwaren;61654;;1000;;4;offen
+63231-06;G6;Kinder;Paare mit Kind(ern);Nahrungsmittel und alkoholfreie Getränke;55654;;903;;5;offen
+63231-06;G7;Kinder;Paare mit Kind(ern);Nahrungsmittel;49266;;799;;6;offen
+63231-06;G8;Kinder;Paare mit Kind(ern);Getreide und Getreideerzeugnisse;9144;;148;;8;Kandidat
+63231-06;G9;Kinder;Paare mit Kind(ern);lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;9179;;149;;31;offen
+63231-06;G10;Kinder;Paare mit Kind(ern);Fisch, Fischwaren und andere Meeresfrüchte;1288;;21;;45;offen
+63231-06;G11;Kinder;Paare mit Kind(ern);Milch, andere Molkereiprodukte und Eier;8253;;134;;53;offen
+63231-06;G12;Kinder;Paare mit Kind(ern);Speisefette und Speiseöle;1093;;18;;71;offen
+63231-06;G13;Kinder;Paare mit Kind(ern);Obst und Nüsse;4544;;74;;79;offen
+63231-06;G14;Kinder;Paare mit Kind(ern);Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;6493;;105;;108;offen
+63231-06;G15;Kinder;Paare mit Kind(ern);Zucker, Süßwaren und Desserts;4108;;67;;137;offen
+63231-06;G16;Kinder;Paare mit Kind(ern);Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;4765;;77;;151;offen
+63231-06;G17;Kinder;Paare mit Kind(ern);Nahrungsmittel ohne nähere Bezeichnung;400;;6;;163;offen
+63231-06;G18;Kinder;Paare mit Kind(ern);alkoholfreie Getränke;6388;;104;;164;offen
+63231-06;G19;Kinder;Paare mit Kind(ern);Frucht- und Gemüsesäfte;989;;16;;165;ausgeschlossen
+63231-06;G20;Kinder;Paare mit Kind(ern);Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1405;;23;;166;offen
+63231-06;G21;Kinder;Paare mit Kind(ern);Tee, Mate und andere Pflanzenprodukte für Tees;451;;7;;170;offen
+63231-06;G22;Kinder;Paare mit Kind(ern);Kakaogetränke;;-;;-;173;offen
+63231-06;G23;Kinder;Paare mit Kind(ern);Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;1221;;20;;174;ausgeschlossen
+63231-06;G24;Kinder;Paare mit Kind(ern);Erfrischungsgetränke (ohne Mineralwasser);1785;;29;;175;offen
+63231-06;G25;Kinder;Paare mit Kind(ern);andere alkoholfreie Getränke;536;;9;;180;offen
+63231-06;G26;Kinder;Paare mit Kind(ern);Alkoholische Getränke, Tabakwaren;6000;;97;;183;ausgeschlossen
+63231-06;G27;Kinder;Paare mit Kind(ern);alkoholische Getränke;3843;;62;;184;ausgeschlossen
+63231-06;G28;Kinder;Paare mit Kind(ern);Tabakwaren;2157;;35;;193;ausgeschlossen
+63231-06;G29;Kinder;Paare mit Kind(ern);Nachrichtlich: Käufe im Ausland;939;();15;();197;ausgeschlossen
+63231-06;H5;Kinder;Paare mit einem Kind;Nahrungsmittel, Getränke und Tabakwaren;54560;;1000;;4;offen
+63231-06;H6;Kinder;Paare mit einem Kind;Nahrungsmittel und alkoholfreie Getränke;48676;;892;;5;offen
+63231-06;H7;Kinder;Paare mit einem Kind;Nahrungsmittel;42772;;784;;6;offen
+63231-06;H8;Kinder;Paare mit einem Kind;Getreide und Getreideerzeugnisse;7811;;143;;8;Kandidat
+63231-06;H9;Kinder;Paare mit einem Kind;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;7637;;140;;31;offen
+63231-06;H10;Kinder;Paare mit einem Kind;Fisch, Fischwaren und andere Meeresfrüchte;1232;;23;;45;offen
+63231-06;H11;Kinder;Paare mit einem Kind;Milch, andere Molkereiprodukte und Eier;6972;;128;;53;offen
+63231-06;H12;Kinder;Paare mit einem Kind;Speisefette und Speiseöle;932;;17;;71;offen
+63231-06;H13;Kinder;Paare mit einem Kind;Obst und Nüsse;4060;;74;;79;offen
+63231-06;H14;Kinder;Paare mit einem Kind;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;5895;;108;;108;offen
+63231-06;H15;Kinder;Paare mit einem Kind;Zucker, Süßwaren und Desserts;3417;;63;;137;offen
+63231-06;H16;Kinder;Paare mit einem Kind;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;4456;;82;;151;offen
+63231-06;H17;Kinder;Paare mit einem Kind;Nahrungsmittel ohne nähere Bezeichnung;359;();7;();163;offen
+63231-06;H18;Kinder;Paare mit einem Kind;alkoholfreie Getränke;5904;;108;;164;offen
+63231-06;H19;Kinder;Paare mit einem Kind;Frucht- und Gemüsesäfte;883;;16;;165;ausgeschlossen
+63231-06;H20;Kinder;Paare mit einem Kind;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1245;;23;;166;offen
+63231-06;H21;Kinder;Paare mit einem Kind;Tee, Mate und andere Pflanzenprodukte für Tees;444;;8;;170;offen
+63231-06;H22;Kinder;Paare mit einem Kind;Kakaogetränke;;-;;-;173;offen
+63231-06;H23;Kinder;Paare mit einem Kind;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;1035;;19;;174;ausgeschlossen
+63231-06;H24;Kinder;Paare mit einem Kind;Erfrischungsgetränke (ohne Mineralwasser);1890;;35;;175;offen
+63231-06;H25;Kinder;Paare mit einem Kind;andere alkoholfreie Getränke;408;;7;;180;offen
+63231-06;H26;Kinder;Paare mit einem Kind;Alkoholische Getränke, Tabakwaren;5883;;108;;183;ausgeschlossen
+63231-06;H27;Kinder;Paare mit einem Kind;alkoholische Getränke;3649;;67;;184;ausgeschlossen
+63231-06;H28;Kinder;Paare mit einem Kind;Tabakwaren;2234;;41;;193;ausgeschlossen
+63231-06;H29;Kinder;Paare mit einem Kind;Nachrichtlich: Käufe im Ausland;656;();12;();197;ausgeschlossen
+63231-06;I5;Kinder;Paare mit zwei Kindern;Nahrungsmittel, Getränke und Tabakwaren;61773;;1000;;4;offen
+63231-06;I6;Kinder;Paare mit zwei Kindern;Nahrungsmittel und alkoholfreie Getränke;56139;;909;;5;offen
+63231-06;I7;Kinder;Paare mit zwei Kindern;Nahrungsmittel;49924;;808;;6;offen
+63231-06;I8;Kinder;Paare mit zwei Kindern;Getreide und Getreideerzeugnisse;9315;;151;;8;Kandidat
+63231-06;I9;Kinder;Paare mit zwei Kindern;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;9495;;154;;31;offen
+63231-06;I10;Kinder;Paare mit zwei Kindern;Fisch, Fischwaren und andere Meeresfrüchte;1292;;21;;45;offen
+63231-06;I11;Kinder;Paare mit zwei Kindern;Milch, andere Molkereiprodukte und Eier;8381;;136;;53;offen
+63231-06;I12;Kinder;Paare mit zwei Kindern;Speisefette und Speiseöle;1087;;18;;71;offen
+63231-06;I13;Kinder;Paare mit zwei Kindern;Obst und Nüsse;4577;;74;;79;offen
+63231-06;I14;Kinder;Paare mit zwei Kindern;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;6370;;103;;108;offen
+63231-06;I15;Kinder;Paare mit zwei Kindern;Zucker, Süßwaren und Desserts;4200;;68;;137;offen
+63231-06;I16;Kinder;Paare mit zwei Kindern;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;4855;;79;;151;offen
+63231-06;I17;Kinder;Paare mit zwei Kindern;Nahrungsmittel ohne nähere Bezeichnung;351;();6;();163;offen
+63231-06;I18;Kinder;Paare mit zwei Kindern;alkoholfreie Getränke;6215;;101;;164;offen
+63231-06;I19;Kinder;Paare mit zwei Kindern;Frucht- und Gemüsesäfte;960;;16;;165;ausgeschlossen
+63231-06;I20;Kinder;Paare mit zwei Kindern;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1510;;24;;166;offen
+63231-06;I21;Kinder;Paare mit zwei Kindern;Tee, Mate und andere Pflanzenprodukte für Tees;397;;6;;170;offen
+63231-06;I22;Kinder;Paare mit zwei Kindern;Kakaogetränke;;-;;-;173;offen
+63231-06;I23;Kinder;Paare mit zwei Kindern;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;1155;;19;;174;ausgeschlossen
+63231-06;I24;Kinder;Paare mit zwei Kindern;Erfrischungsgetränke (ohne Mineralwasser);1544;;25;;175;offen
+63231-06;I25;Kinder;Paare mit zwei Kindern;andere alkoholfreie Getränke;649;;11;;180;offen
+63231-06;I26;Kinder;Paare mit zwei Kindern;Alkoholische Getränke, Tabakwaren;5634;;91;;183;ausgeschlossen
+63231-06;I27;Kinder;Paare mit zwei Kindern;alkoholische Getränke;3942;;64;;184;ausgeschlossen
+63231-06;I28;Kinder;Paare mit zwei Kindern;Tabakwaren;1691;();27;();193;ausgeschlossen
+63231-06;I29;Kinder;Paare mit zwei Kindern;Nachrichtlich: Käufe im Ausland;805;();13;();197;ausgeschlossen
+63231-06;J5;Kinder;Paare mit drei und mehr Kindern;Nahrungsmittel, Getränke und Tabakwaren;77943;;1000;;4;offen
+63231-06;J6;Kinder;Paare mit drei und mehr Kindern;Nahrungsmittel und alkoholfreie Getränke;70682;;907;;5;offen
+63231-06;J7;Kinder;Paare mit drei und mehr Kindern;Nahrungsmittel;62697;;804;;6;offen
+63231-06;J8;Kinder;Paare mit drei und mehr Kindern;Getreide und Getreideerzeugnisse;11802;;151;;8;Kandidat
+63231-06;J9;Kinder;Paare mit drei und mehr Kindern;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;11936;;153;;31;offen
+63231-06;J10;Kinder;Paare mit drei und mehr Kindern;Fisch, Fischwaren und andere Meeresfrüchte;1406;;18;;45;offen
+63231-06;J11;Kinder;Paare mit drei und mehr Kindern;Milch, andere Molkereiprodukte und Eier;10909;;140;;53;offen
+63231-06;J12;Kinder;Paare mit drei und mehr Kindern;Speisefette und Speiseöle;1488;;19;;71;offen
+63231-06;J13;Kinder;Paare mit drei und mehr Kindern;Obst und Nüsse;5591;;72;;79;offen
+63231-06;J14;Kinder;Paare mit drei und mehr Kindern;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;8219;;105;;108;offen
+63231-06;J15;Kinder;Paare mit drei und mehr Kindern;Zucker, Süßwaren und Desserts;5478;;70;;137;offen
+63231-06;J16;Kinder;Paare mit drei und mehr Kindern;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;5244;;67;;151;offen
+63231-06;J17;Kinder;Paare mit drei und mehr Kindern;Nahrungsmittel ohne nähere Bezeichnung;;/;;/;163;offen
+63231-06;J18;Kinder;Paare mit drei und mehr Kindern;alkoholfreie Getränke;7985;;102;;164;offen
+63231-06;J19;Kinder;Paare mit drei und mehr Kindern;Frucht- und Gemüsesäfte;1312;;17;;165;ausgeschlossen
+63231-06;J20;Kinder;Paare mit drei und mehr Kindern;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1499;;19;;166;offen
+63231-06;J21;Kinder;Paare mit drei und mehr Kindern;Tee, Mate und andere Pflanzenprodukte für Tees;612;();8;();170;offen
+63231-06;J22;Kinder;Paare mit drei und mehr Kindern;Kakaogetränke;;-;;-;173;offen
+63231-06;J23;Kinder;Paare mit drei und mehr Kindern;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;1837;;24;;174;ausgeschlossen
+63231-06;J24;Kinder;Paare mit drei und mehr Kindern;Erfrischungsgetränke (ohne Mineralwasser);2190;;28;;175;offen
+63231-06;J25;Kinder;Paare mit drei und mehr Kindern;andere alkoholfreie Getränke;535;();7;();180;offen
+63231-06;J26;Kinder;Paare mit drei und mehr Kindern;Alkoholische Getränke, Tabakwaren;7260;;93;;183;ausgeschlossen
+63231-06;J27;Kinder;Paare mit drei und mehr Kindern;alkoholische Getränke;4031;;52;;184;ausgeschlossen
+63231-06;J28;Kinder;Paare mit drei und mehr Kindern;Tabakwaren;3229;();41;();193;ausgeschlossen
+63231-06;J29;Kinder;Paare mit drei und mehr Kindern;Nachrichtlich: Käufe im Ausland;;/;;/;197;ausgeschlossen
+63231-07;B5;Gebietsstand;Deutschland;Nahrungsmittel, Getränke und Tabakwaren;42984;;1000;;4;offen
+63231-07;B6;Gebietsstand;Deutschland;Nahrungsmittel und alkoholfreie Getränke;37583;;874;;5;offen
+63231-07;B7;Gebietsstand;Deutschland;Nahrungsmittel;33377;;776;;6;offen
+63231-07;B8;Gebietsstand;Deutschland;Getreide und Getreideerzeugnisse;5704;;133;;8;Kandidat
+63231-07;B9;Gebietsstand;Deutschland;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;6220;;145;;31;offen
+63231-07;B10;Gebietsstand;Deutschland;Fisch, Fischwaren und andere Meeresfrüchte;1143;;27;;45;offen
+63231-07;B11;Gebietsstand;Deutschland;Milch, andere Molkereiprodukte und Eier;5583;;130;;53;offen
+63231-07;B12;Gebietsstand;Deutschland;Speisefette und Speiseöle;873;;20;;71;offen
+63231-07;B13;Gebietsstand;Deutschland;Obst und Nüsse;3164;;74;;79;offen
+63231-07;B14;Gebietsstand;Deutschland;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;4642;;108;;108;offen
+63231-07;B15;Gebietsstand;Deutschland;Zucker, Süßwaren und Desserts;2628;;61;;137;offen
+63231-07;B16;Gebietsstand;Deutschland;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;3122;;73;;151;offen
+63231-07;B17;Gebietsstand;Deutschland;Nahrungsmittel ohne nähere Bezeichnung;297;;7;;163;offen
+63231-07;B18;Gebietsstand;Deutschland;alkoholfreie Getränke;4207;;98;;164;offen
+63231-07;B19;Gebietsstand;Deutschland;Frucht- und Gemüsesäfte;583;;14;;165;ausgeschlossen
+63231-07;B20;Gebietsstand;Deutschland;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1107;;26;;166;offen
+63231-07;B21;Gebietsstand;Deutschland;Tee, Mate und andere Pflanzenprodukte für Tees;352;;8;;170;offen
+63231-07;B22;Gebietsstand;Deutschland;Kakaogetränke;;-;;-;173;offen
+63231-07;B23;Gebietsstand;Deutschland;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;878;;20;;174;ausgeschlossen
+63231-07;B24;Gebietsstand;Deutschland;Erfrischungsgetränke (ohne Mineralwasser);987;;23;;175;offen
+63231-07;B25;Gebietsstand;Deutschland;andere alkoholfreie Getränke;299;;7;;180;offen
+63231-07;B26;Gebietsstand;Deutschland;Alkoholische Getränke, Tabakwaren;5400;;126;;183;ausgeschlossen
+63231-07;B27;Gebietsstand;Deutschland;alkoholische Getränke;3464;;81;;184;ausgeschlossen
+63231-07;B28;Gebietsstand;Deutschland;Tabakwaren;1936;;45;;193;ausgeschlossen
+63231-07;B29;Gebietsstand;Deutschland;Nachrichtlich: Käufe im Ausland;601;;14;;197;ausgeschlossen
+63231-07;C5;Gebietsstand;Früheres Bundesgebiet ohne Berlin-West;Nahrungsmittel, Getränke und Tabakwaren;43603;;1000;;4;offen
+63231-07;C6;Gebietsstand;Früheres Bundesgebiet ohne Berlin-West;Nahrungsmittel und alkoholfreie Getränke;38167;;875;;5;offen
+63231-07;C7;Gebietsstand;Früheres Bundesgebiet ohne Berlin-West;Nahrungsmittel;33870;;777;;6;offen
+63231-07;C8;Gebietsstand;Früheres Bundesgebiet ohne Berlin-West;Getreide und Getreideerzeugnisse;5871;;135;;8;Kandidat
+63231-07;C9;Gebietsstand;Früheres Bundesgebiet ohne Berlin-West;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;6316;;145;;31;offen
+63231-07;C10;Gebietsstand;Früheres Bundesgebiet ohne Berlin-West;Fisch, Fischwaren und andere Meeresfrüchte;1181;;27;;45;offen
+63231-07;C11;Gebietsstand;Früheres Bundesgebiet ohne Berlin-West;Milch, andere Molkereiprodukte und Eier;5686;;130;;53;offen
+63231-07;C12;Gebietsstand;Früheres Bundesgebiet ohne Berlin-West;Speisefette und Speiseöle;851;;20;;71;offen
+63231-07;C13;Gebietsstand;Früheres Bundesgebiet ohne Berlin-West;Obst und Nüsse;3129;;72;;79;offen
+63231-07;C14;Gebietsstand;Früheres Bundesgebiet ohne Berlin-West;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;4706;;108;;108;offen
+63231-07;C15;Gebietsstand;Früheres Bundesgebiet ohne Berlin-West;Zucker, Süßwaren und Desserts;2639;;61;;137;offen
+63231-07;C16;Gebietsstand;Früheres Bundesgebiet ohne Berlin-West;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;3196;;73;;151;offen
+63231-07;C17;Gebietsstand;Früheres Bundesgebiet ohne Berlin-West;Nahrungsmittel ohne nähere Bezeichnung;294;;7;;163;offen
+63231-07;C18;Gebietsstand;Früheres Bundesgebiet ohne Berlin-West;alkoholfreie Getränke;4297;;99;;164;offen
+63231-07;C19;Gebietsstand;Früheres Bundesgebiet ohne Berlin-West;Frucht- und Gemüsesäfte;582;;13;;165;ausgeschlossen
+63231-07;C20;Gebietsstand;Früheres Bundesgebiet ohne Berlin-West;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1111;;25;;166;offen
+63231-07;C21;Gebietsstand;Früheres Bundesgebiet ohne Berlin-West;Tee, Mate und andere Pflanzenprodukte für Tees;347;;8;;170;offen
+63231-07;C22;Gebietsstand;Früheres Bundesgebiet ohne Berlin-West;Kakaogetränke;;-;;-;173;offen
+63231-07;C23;Gebietsstand;Früheres Bundesgebiet ohne Berlin-West;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;935;;21;;174;ausgeschlossen
+63231-07;C24;Gebietsstand;Früheres Bundesgebiet ohne Berlin-West;Erfrischungsgetränke (ohne Mineralwasser);1033;;24;;175;offen
+63231-07;C25;Gebietsstand;Früheres Bundesgebiet ohne Berlin-West;andere alkoholfreie Getränke;290;;7;;180;offen
+63231-07;C26;Gebietsstand;Früheres Bundesgebiet ohne Berlin-West;Alkoholische Getränke, Tabakwaren;5436;;125;;183;ausgeschlossen
+63231-07;C27;Gebietsstand;Früheres Bundesgebiet ohne Berlin-West;alkoholische Getränke;3502;;80;;184;ausgeschlossen
+63231-07;C28;Gebietsstand;Früheres Bundesgebiet ohne Berlin-West;Tabakwaren;1934;;44;;193;ausgeschlossen
+63231-07;C29;Gebietsstand;Früheres Bundesgebiet ohne Berlin-West;Nachrichtlich: Käufe im Ausland;578;;13;;197;ausgeschlossen
+63231-07;D5;Gebietsstand;Neue Länder und Berlin;Nahrungsmittel, Getränke und Tabakwaren;40552;;1000;;4;offen
+63231-07;D6;Gebietsstand;Neue Länder und Berlin;Nahrungsmittel und alkoholfreie Getränke;35292;;870;;5;offen
+63231-07;D7;Gebietsstand;Neue Länder und Berlin;Nahrungsmittel;31438;;775;;6;offen
+63231-07;D8;Gebietsstand;Neue Länder und Berlin;Getreide und Getreideerzeugnisse;5050;;125;;8;Kandidat
+63231-07;D9;Gebietsstand;Neue Länder und Berlin;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;5842;;144;;31;offen
+63231-07;D10;Gebietsstand;Neue Länder und Berlin;Fisch, Fischwaren und andere Meeresfrüchte;993;;24;;45;offen
+63231-07;D11;Gebietsstand;Neue Länder und Berlin;Milch, andere Molkereiprodukte und Eier;5180;;128;;53;offen
+63231-07;D12;Gebietsstand;Neue Länder und Berlin;Speisefette und Speiseöle;956;;24;;71;offen
+63231-07;D13;Gebietsstand;Neue Länder und Berlin;Obst und Nüsse;3299;;81;;79;offen
+63231-07;D14;Gebietsstand;Neue Länder und Berlin;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;4393;;108;;108;offen
+63231-07;D15;Gebietsstand;Neue Länder und Berlin;Zucker, Süßwaren und Desserts;2585;;64;;137;offen
+63231-07;D16;Gebietsstand;Neue Länder und Berlin;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;2833;;70;;151;offen
+63231-07;D17;Gebietsstand;Neue Länder und Berlin;Nahrungsmittel ohne nähere Bezeichnung;306;;8;;163;offen
+63231-07;D18;Gebietsstand;Neue Länder und Berlin;alkoholfreie Getränke;3854;;95;;164;offen
+63231-07;D19;Gebietsstand;Neue Länder und Berlin;Frucht- und Gemüsesäfte;589;;15;;165;ausgeschlossen
+63231-07;D20;Gebietsstand;Neue Länder und Berlin;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1092;;27;;166;offen
+63231-07;D21;Gebietsstand;Neue Länder und Berlin;Tee, Mate und andere Pflanzenprodukte für Tees;374;;9;;170;offen
+63231-07;D22;Gebietsstand;Neue Länder und Berlin;Kakaogetränke;;-;;-;173;offen
+63231-07;D23;Gebietsstand;Neue Länder und Berlin;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;658;;16;;174;ausgeschlossen
+63231-07;D24;Gebietsstand;Neue Länder und Berlin;Erfrischungsgetränke (ohne Mineralwasser);807;;20;;175;offen
+63231-07;D25;Gebietsstand;Neue Länder und Berlin;andere alkoholfreie Getränke;335;;8;;180;offen
+63231-07;D26;Gebietsstand;Neue Länder und Berlin;Alkoholische Getränke, Tabakwaren;5260;;130;;183;ausgeschlossen
+63231-07;D27;Gebietsstand;Neue Länder und Berlin;alkoholische Getränke;3315;;82;;184;ausgeschlossen
+63231-07;D28;Gebietsstand;Neue Länder und Berlin;Tabakwaren;1945;;48;;193;ausgeschlossen
+63231-07;D29;Gebietsstand;Neue Länder und Berlin;Nachrichtlich: Käufe im Ausland;690;;17;;197;ausgeschlossen
+63231-08;B5;Land;Baden-Württemberg;Nahrungsmittel, Getränke und Tabakwaren;45330;;1000;;4;offen
+63231-08;B6;Land;Baden-Württemberg;Nahrungsmittel und alkoholfreie Getränke;40041;;883;;5;offen
+63231-08;B7;Land;Baden-Württemberg;Nahrungsmittel;35449;;782;;6;offen
+63231-08;B8;Land;Baden-Württemberg;Getreide und Getreideerzeugnisse;6276;;138;;8;Kandidat
+63231-08;B9;Land;Baden-Württemberg;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;6406;;141;;31;offen
+63231-08;B10;Land;Baden-Württemberg;Fisch, Fischwaren und andere Meeresfrüchte;1136;;25;;45;offen
+63231-08;B11;Land;Baden-Württemberg;Milch, andere Molkereiprodukte und Eier;5979;;132;;53;offen
+63231-08;B12;Land;Baden-Württemberg;Speisefette und Speiseöle;958;;21;;71;offen
+63231-08;B13;Land;Baden-Württemberg;Obst und Nüsse;3490;;77;;79;offen
+63231-08;B14;Land;Baden-Württemberg;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;5207;;115;;108;offen
+63231-08;B15;Land;Baden-Württemberg;Zucker, Süßwaren und Desserts;2403;;53;;137;offen
+63231-08;B16;Land;Baden-Württemberg;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;3340;;74;;151;offen
+63231-08;B17;Land;Baden-Württemberg;Nahrungsmittel ohne nähere Bezeichnung;254;();6;();163;offen
+63231-08;B18;Land;Baden-Württemberg;alkoholfreie Getränke;4592;;101;;164;offen
+63231-08;B19;Land;Baden-Württemberg;Frucht- und Gemüsesäfte;652;;14;;165;ausgeschlossen
+63231-08;B20;Land;Baden-Württemberg;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1118;;25;;166;offen
+63231-08;B21;Land;Baden-Württemberg;Tee, Mate und andere Pflanzenprodukte für Tees;323;;7;;170;offen
+63231-08;B22;Land;Baden-Württemberg;Kakaogetränke;;-;;-;173;offen
+63231-08;B23;Land;Baden-Württemberg;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;1118;;25;;174;ausgeschlossen
+63231-08;B24;Land;Baden-Württemberg;Erfrischungsgetränke (ohne Mineralwasser);1131;;25;;175;offen
+63231-08;B25;Land;Baden-Württemberg;andere alkoholfreie Getränke;250;;6;;180;offen
+63231-08;B26;Land;Baden-Württemberg;Alkoholische Getränke, Tabakwaren;5289;;117;;183;ausgeschlossen
+63231-08;B27;Land;Baden-Württemberg;alkoholische Getränke;3599;;79;;184;ausgeschlossen
+63231-08;B28;Land;Baden-Württemberg;Tabakwaren;1690;;37;;193;ausgeschlossen
+63231-08;B29;Land;Baden-Württemberg;Nachrichtlich: Käufe im Ausland;676;();15;();197;ausgeschlossen
+63231-08;C5;Land;Bayern;Nahrungsmittel, Getränke und Tabakwaren;43305;;1000;;4;offen
+63231-08;C6;Land;Bayern;Nahrungsmittel und alkoholfreie Getränke;37624;;869;;5;offen
+63231-08;C7;Land;Bayern;Nahrungsmittel;33419;;772;;6;offen
+63231-08;C8;Land;Bayern;Getreide und Getreideerzeugnisse;5999;;139;;8;Kandidat
+63231-08;C9;Land;Bayern;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;6298;;145;;31;offen
+63231-08;C10;Land;Bayern;Fisch, Fischwaren und andere Meeresfrüchte;1098;;25;;45;offen
+63231-08;C11;Land;Bayern;Milch, andere Molkereiprodukte und Eier;5352;;124;;53;offen
+63231-08;C12;Land;Bayern;Speisefette und Speiseöle;836;;19;;71;offen
+63231-08;C13;Land;Bayern;Obst und Nüsse;3123;;72;;79;offen
+63231-08;C14;Land;Bayern;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;4586;;106;;108;offen
+63231-08;C15;Land;Bayern;Zucker, Süßwaren und Desserts;2531;;58;;137;offen
+63231-08;C16;Land;Bayern;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;3144;;73;;151;offen
+63231-08;C17;Land;Bayern;Nahrungsmittel ohne nähere Bezeichnung;453;;10;;163;offen
+63231-08;C18;Land;Bayern;alkoholfreie Getränke;4205;;97;;164;offen
+63231-08;C19;Land;Bayern;Frucht- und Gemüsesäfte;609;;14;;165;ausgeschlossen
+63231-08;C20;Land;Bayern;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1147;;26;;166;offen
+63231-08;C21;Land;Bayern;Tee, Mate und andere Pflanzenprodukte für Tees;301;;7;;170;offen
+63231-08;C22;Land;Bayern;Kakaogetränke;;-;;-;173;offen
+63231-08;C23;Land;Bayern;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;839;;19;;174;ausgeschlossen
+63231-08;C24;Land;Bayern;Erfrischungsgetränke (ohne Mineralwasser);1003;;23;;175;offen
+63231-08;C25;Land;Bayern;andere alkoholfreie Getränke;306;;7;;180;offen
+63231-08;C26;Land;Bayern;Alkoholische Getränke, Tabakwaren;5681;;131;;183;ausgeschlossen
+63231-08;C27;Land;Bayern;alkoholische Getränke;4052;;94;;184;ausgeschlossen
+63231-08;C28;Land;Bayern;Tabakwaren;1629;;38;;193;ausgeschlossen
+63231-08;C29;Land;Bayern;Nachrichtlich: Käufe im Ausland;632;();15;();197;ausgeschlossen
+63231-08;D5;Land;Berlin;Nahrungsmittel, Getränke und Tabakwaren;40936;;1000;;4;offen
+63231-08;D6;Land;Berlin;Nahrungsmittel und alkoholfreie Getränke;35847;;876;;5;offen
+63231-08;D7;Land;Berlin;Nahrungsmittel;31702;;774;;6;offen
+63231-08;D8;Land;Berlin;Getreide und Getreideerzeugnisse;4994;;122;;8;Kandidat
+63231-08;D9;Land;Berlin;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;4924;;120;;31;offen
+63231-08;D10;Land;Berlin;Fisch, Fischwaren und andere Meeresfrüchte;1094;;27;;45;offen
+63231-08;D11;Land;Berlin;Milch, andere Molkereiprodukte und Eier;5459;;133;;53;offen
+63231-08;D12;Land;Berlin;Speisefette und Speiseöle;880;;21;;71;offen
+63231-08;D13;Land;Berlin;Obst und Nüsse;3324;;81;;79;offen
+63231-08;D14;Land;Berlin;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;4866;;119;;108;offen
+63231-08;D15;Land;Berlin;Zucker, Süßwaren und Desserts;2371;;58;;137;offen
+63231-08;D16;Land;Berlin;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;3243;;79;;151;offen
+63231-08;D17;Land;Berlin;Nahrungsmittel ohne nähere Bezeichnung;547;();13;();163;offen
+63231-08;D18;Land;Berlin;alkoholfreie Getränke;4144;;101;;164;offen
+63231-08;D19;Land;Berlin;Frucht- und Gemüsesäfte;553;;14;;165;ausgeschlossen
+63231-08;D20;Land;Berlin;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1050;;26;;166;offen
+63231-08;D21;Land;Berlin;Tee, Mate und andere Pflanzenprodukte für Tees;598;;15;;170;offen
+63231-08;D22;Land;Berlin;Kakaogetränke;;-;;-;173;offen
+63231-08;D23;Land;Berlin;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;683;;17;;174;ausgeschlossen
+63231-08;D24;Land;Berlin;Erfrischungsgetränke (ohne Mineralwasser);862;;21;;175;offen
+63231-08;D25;Land;Berlin;andere alkoholfreie Getränke;398;();10;();180;offen
+63231-08;D26;Land;Berlin;Alkoholische Getränke, Tabakwaren;5089;;124;;183;ausgeschlossen
+63231-08;D27;Land;Berlin;alkoholische Getränke;2939;;72;;184;ausgeschlossen
+63231-08;D28;Land;Berlin;Tabakwaren;2150;();53;();193;ausgeschlossen
+63231-08;D29;Land;Berlin;Nachrichtlich: Käufe im Ausland;1137;();28;();197;ausgeschlossen
+63231-08;E5;Land;Brandenburg;Nahrungsmittel, Getränke und Tabakwaren;44463;;1000;;4;offen
+63231-08;E6;Land;Brandenburg;Nahrungsmittel und alkoholfreie Getränke;38642;;869;;5;offen
+63231-08;E7;Land;Brandenburg;Nahrungsmittel;34211;;769;;6;offen
+63231-08;E8;Land;Brandenburg;Getreide und Getreideerzeugnisse;5405;;122;;8;Kandidat
+63231-08;E9;Land;Brandenburg;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;6449;;145;;31;offen
+63231-08;E10;Land;Brandenburg;Fisch, Fischwaren und andere Meeresfrüchte;1060;;24;;45;offen
+63231-08;E11;Land;Brandenburg;Milch, andere Molkereiprodukte und Eier;5681;;128;;53;offen
+63231-08;E12;Land;Brandenburg;Speisefette und Speiseöle;1190;;27;;71;offen
+63231-08;E13;Land;Brandenburg;Obst und Nüsse;3579;;80;;79;offen
+63231-08;E14;Land;Brandenburg;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;4761;;107;;108;offen
+63231-08;E15;Land;Brandenburg;Zucker, Süßwaren und Desserts;3100;;70;;137;offen
+63231-08;E16;Land;Brandenburg;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;2761;;62;;151;offen
+63231-08;E17;Land;Brandenburg;Nahrungsmittel ohne nähere Bezeichnung;225;();5;();163;offen
+63231-08;E18;Land;Brandenburg;alkoholfreie Getränke;4432;;100;;164;offen
+63231-08;E19;Land;Brandenburg;Frucht- und Gemüsesäfte;634;;14;;165;ausgeschlossen
+63231-08;E20;Land;Brandenburg;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1258;;28;;166;offen
+63231-08;E21;Land;Brandenburg;Tee, Mate und andere Pflanzenprodukte für Tees;318;;7;;170;offen
+63231-08;E22;Land;Brandenburg;Kakaogetränke;;-;;-;173;offen
+63231-08;E23;Land;Brandenburg;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;733;;16;;174;ausgeschlossen
+63231-08;E24;Land;Brandenburg;Erfrischungsgetränke (ohne Mineralwasser);817;;18;;175;offen
+63231-08;E25;Land;Brandenburg;andere alkoholfreie Getränke;672;();15;();180;offen
+63231-08;E26;Land;Brandenburg;Alkoholische Getränke, Tabakwaren;5821;;131;;183;ausgeschlossen
+63231-08;E27;Land;Brandenburg;alkoholische Getränke;3384;;76;;184;ausgeschlossen
+63231-08;E28;Land;Brandenburg;Tabakwaren;2437;();55;();193;ausgeschlossen
+63231-08;E29;Land;Brandenburg;Nachrichtlich: Käufe im Ausland;;/;;/;197;ausgeschlossen
+63231-08;F5;Land;Bremen;Nahrungsmittel, Getränke und Tabakwaren;39656;;1000;;4;offen
+63231-08;F6;Land;Bremen;Nahrungsmittel und alkoholfreie Getränke;33939;;856;;5;offen
+63231-08;F7;Land;Bremen;Nahrungsmittel;30161;;761;;6;offen
+63231-08;F8;Land;Bremen;Getreide und Getreideerzeugnisse;5178;;131;;8;Kandidat
+63231-08;F9;Land;Bremen;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;4967;();125;();31;offen
+63231-08;F10;Land;Bremen;Fisch, Fischwaren und andere Meeresfrüchte;1516;();38;();45;offen
+63231-08;F11;Land;Bremen;Milch, andere Molkereiprodukte und Eier;4622;;117;;53;offen
+63231-08;F12;Land;Bremen;Speisefette und Speiseöle;645;();16;();71;offen
+63231-08;F13;Land;Bremen;Obst und Nüsse;2906;;73;;79;offen
+63231-08;F14;Land;Bremen;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;4241;;107;;108;offen
+63231-08;F15;Land;Bremen;Zucker, Süßwaren und Desserts;2454;;62;;137;offen
+63231-08;F16;Land;Bremen;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;2788;;70;;151;offen
+63231-08;F17;Land;Bremen;Nahrungsmittel ohne nähere Bezeichnung;;/;;/;163;offen
+63231-08;F18;Land;Bremen;alkoholfreie Getränke;3778;;95;;164;offen
+63231-08;F19;Land;Bremen;Frucht- und Gemüsesäfte;359;();9;();165;ausgeschlossen
+63231-08;F20;Land;Bremen;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1060;();27;();166;offen
+63231-08;F21;Land;Bremen;Tee, Mate und andere Pflanzenprodukte für Tees;283;();7;();170;offen
+63231-08;F22;Land;Bremen;Kakaogetränke;;-;;-;173;offen
+63231-08;F23;Land;Bremen;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;697;();18;();174;ausgeschlossen
+63231-08;F24;Land;Bremen;Erfrischungsgetränke (ohne Mineralwasser);1031;();26;();175;offen
+63231-08;F25;Land;Bremen;andere alkoholfreie Getränke;347;();9;();180;offen
+63231-08;F26;Land;Bremen;Alkoholische Getränke, Tabakwaren;5717;();144;();183;ausgeschlossen
+63231-08;F27;Land;Bremen;alkoholische Getränke;2939;();74;();184;ausgeschlossen
+63231-08;F28;Land;Bremen;Tabakwaren;2778;();70;();193;ausgeschlossen
+63231-08;F29;Land;Bremen;Nachrichtlich: Käufe im Ausland;;/;;/;197;ausgeschlossen
+63231-08;G5;Land;Hamburg;Nahrungsmittel, Getränke und Tabakwaren;38644;;1000;;4;offen
+63231-08;G6;Land;Hamburg;Nahrungsmittel und alkoholfreie Getränke;34681;;897;;5;offen
+63231-08;G7;Land;Hamburg;Nahrungsmittel;30992;;802;;6;offen
+63231-08;G8;Land;Hamburg;Getreide und Getreideerzeugnisse;5233;;135;;8;Kandidat
+63231-08;G9;Land;Hamburg;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;4544;;118;;31;offen
+63231-08;G10;Land;Hamburg;Fisch, Fischwaren und andere Meeresfrüchte;1104;;29;;45;offen
+63231-08;G11;Land;Hamburg;Milch, andere Molkereiprodukte und Eier;5470;;142;;53;offen
+63231-08;G12;Land;Hamburg;Speisefette und Speiseöle;631;;16;;71;offen
+63231-08;G13;Land;Hamburg;Obst und Nüsse;3337;;86;;79;offen
+63231-08;G14;Land;Hamburg;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;4936;;128;;108;offen
+63231-08;G15;Land;Hamburg;Zucker, Süßwaren und Desserts;2449;;63;;137;offen
+63231-08;G16;Land;Hamburg;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;3130;;81;;151;offen
+63231-08;G17;Land;Hamburg;Nahrungsmittel ohne nähere Bezeichnung;;/;;/;163;offen
+63231-08;G18;Land;Hamburg;alkoholfreie Getränke;3689;;95;;164;offen
+63231-08;G19;Land;Hamburg;Frucht- und Gemüsesäfte;625;;16;;165;ausgeschlossen
+63231-08;G20;Land;Hamburg;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;828;;21;;166;offen
+63231-08;G21;Land;Hamburg;Tee, Mate und andere Pflanzenprodukte für Tees;643;();17;();170;offen
+63231-08;G22;Land;Hamburg;Kakaogetränke;;-;;-;173;offen
+63231-08;G23;Land;Hamburg;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;618;;16;;174;ausgeschlossen
+63231-08;G24;Land;Hamburg;Erfrischungsgetränke (ohne Mineralwasser);830;;21;;175;offen
+63231-08;G25;Land;Hamburg;andere alkoholfreie Getränke;146;();4;();180;offen
+63231-08;G26;Land;Hamburg;Alkoholische Getränke, Tabakwaren;3963;;103;;183;ausgeschlossen
+63231-08;G27;Land;Hamburg;alkoholische Getränke;2437;;63;;184;ausgeschlossen
+63231-08;G28;Land;Hamburg;Tabakwaren;1526;();39;();193;ausgeschlossen
+63231-08;G29;Land;Hamburg;Nachrichtlich: Käufe im Ausland;;/;;/;197;ausgeschlossen
+63231-08;H5;Land;Hessen;Nahrungsmittel, Getränke und Tabakwaren;43620;;1000;;4;offen
+63231-08;H6;Land;Hessen;Nahrungsmittel und alkoholfreie Getränke;37747;;865;;5;offen
+63231-08;H7;Land;Hessen;Nahrungsmittel;33123;;759;;6;offen
+63231-08;H8;Land;Hessen;Getreide und Getreideerzeugnisse;5732;;131;;8;Kandidat
+63231-08;H9;Land;Hessen;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;6235;;143;;31;offen
+63231-08;H10;Land;Hessen;Fisch, Fischwaren und andere Meeresfrüchte;1262;;29;;45;offen
+63231-08;H11;Land;Hessen;Milch, andere Molkereiprodukte und Eier;5433;;125;;53;offen
+63231-08;H12;Land;Hessen;Speisefette und Speiseöle;790;;18;;71;offen
+63231-08;H13;Land;Hessen;Obst und Nüsse;3024;;69;;79;offen
+63231-08;H14;Land;Hessen;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;4536;;104;;108;offen
+63231-08;H15;Land;Hessen;Zucker, Süßwaren und Desserts;2659;;61;;137;offen
+63231-08;H16;Land;Hessen;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;3117;;71;;151;offen
+63231-08;H17;Land;Hessen;Nahrungsmittel ohne nähere Bezeichnung;335;();8;();163;offen
+63231-08;H18;Land;Hessen;alkoholfreie Getränke;4624;;106;;164;offen
+63231-08;H19;Land;Hessen;Frucht- und Gemüsesäfte;520;;12;;165;ausgeschlossen
+63231-08;H20;Land;Hessen;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1038;;24;;166;offen
+63231-08;H21;Land;Hessen;Tee, Mate und andere Pflanzenprodukte für Tees;356;;8;;170;offen
+63231-08;H22;Land;Hessen;Kakaogetränke;;-;;-;173;offen
+63231-08;H23;Land;Hessen;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;1211;;28;;174;ausgeschlossen
+63231-08;H24;Land;Hessen;Erfrischungsgetränke (ohne Mineralwasser);1190;;27;;175;offen
+63231-08;H25;Land;Hessen;andere alkoholfreie Getränke;309;;7;;180;offen
+63231-08;H26;Land;Hessen;Alkoholische Getränke, Tabakwaren;5872;;135;;183;ausgeschlossen
+63231-08;H27;Land;Hessen;alkoholische Getränke;3773;;86;;184;ausgeschlossen
+63231-08;H28;Land;Hessen;Tabakwaren;2100;;48;;193;ausgeschlossen
+63231-08;H29;Land;Hessen;Nachrichtlich: Käufe im Ausland;337;();8;();197;ausgeschlossen
+63231-08;I5;Land;Mecklenburg-Vorpommern;Nahrungsmittel, Getränke und Tabakwaren;42856;;1000;;4;offen
+63231-08;I6;Land;Mecklenburg-Vorpommern;Nahrungsmittel und alkoholfreie Getränke;37026;;864;;5;offen
+63231-08;I7;Land;Mecklenburg-Vorpommern;Nahrungsmittel;33181;;774;;6;offen
+63231-08;I8;Land;Mecklenburg-Vorpommern;Getreide und Getreideerzeugnisse;5098;;119;;8;Kandidat
+63231-08;I9;Land;Mecklenburg-Vorpommern;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;6073;;142;;31;offen
+63231-08;I10;Land;Mecklenburg-Vorpommern;Fisch, Fischwaren und andere Meeresfrüchte;1183;;28;;45;offen
+63231-08;I11;Land;Mecklenburg-Vorpommern;Milch, andere Molkereiprodukte und Eier;5440;;127;;53;offen
+63231-08;I12;Land;Mecklenburg-Vorpommern;Speisefette und Speiseöle;1005;;23;;71;offen
+63231-08;I13;Land;Mecklenburg-Vorpommern;Obst und Nüsse;3386;;79;;79;offen
+63231-08;I14;Land;Mecklenburg-Vorpommern;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;4882;;114;;108;offen
+63231-08;I15;Land;Mecklenburg-Vorpommern;Zucker, Süßwaren und Desserts;3073;;72;;137;offen
+63231-08;I16;Land;Mecklenburg-Vorpommern;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;2779;;65;;151;offen
+63231-08;I17;Land;Mecklenburg-Vorpommern;Nahrungsmittel ohne nähere Bezeichnung;;/;;/;163;offen
+63231-08;I18;Land;Mecklenburg-Vorpommern;alkoholfreie Getränke;3846;;90;;164;offen
+63231-08;I19;Land;Mecklenburg-Vorpommern;Frucht- und Gemüsesäfte;707;;17;;165;ausgeschlossen
+63231-08;I20;Land;Mecklenburg-Vorpommern;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;939;;22;;166;offen
+63231-08;I21;Land;Mecklenburg-Vorpommern;Tee, Mate und andere Pflanzenprodukte für Tees;378;();9;();170;offen
+63231-08;I22;Land;Mecklenburg-Vorpommern;Kakaogetränke;;-;;-;173;offen
+63231-08;I23;Land;Mecklenburg-Vorpommern;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;689;;16;;174;ausgeschlossen
+63231-08;I24;Land;Mecklenburg-Vorpommern;Erfrischungsgetränke (ohne Mineralwasser);840;;20;;175;offen
+63231-08;I25;Land;Mecklenburg-Vorpommern;andere alkoholfreie Getränke;292;();7;();180;offen
+63231-08;I26;Land;Mecklenburg-Vorpommern;Alkoholische Getränke, Tabakwaren;5830;;136;;183;ausgeschlossen
+63231-08;I27;Land;Mecklenburg-Vorpommern;alkoholische Getränke;3180;;74;;184;ausgeschlossen
+63231-08;I28;Land;Mecklenburg-Vorpommern;Tabakwaren;2650;();62;();193;ausgeschlossen
+63231-08;I29;Land;Mecklenburg-Vorpommern;Nachrichtlich: Käufe im Ausland;;/;;/;197;ausgeschlossen
+63231-08;J5;Land;Niedersachsen;Nahrungsmittel, Getränke und Tabakwaren;43513;;1000;;4;offen
+63231-08;J6;Land;Niedersachsen;Nahrungsmittel und alkoholfreie Getränke;37693;;866;;5;offen
+63231-08;J7;Land;Niedersachsen;Nahrungsmittel;33360;;767;;6;offen
+63231-08;J8;Land;Niedersachsen;Getreide und Getreideerzeugnisse;5625;;129;;8;Kandidat
+63231-08;J9;Land;Niedersachsen;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;6007;;138;;31;offen
+63231-08;J10;Land;Niedersachsen;Fisch, Fischwaren und andere Meeresfrüchte;1166;;27;;45;offen
+63231-08;J11;Land;Niedersachsen;Milch, andere Molkereiprodukte und Eier;5890;;135;;53;offen
+63231-08;J12;Land;Niedersachsen;Speisefette und Speiseöle;786;;18;;71;offen
+63231-08;J13;Land;Niedersachsen;Obst und Nüsse;2884;;66;;79;offen
+63231-08;J14;Land;Niedersachsen;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;4710;;108;;108;offen
+63231-08;J15;Land;Niedersachsen;Zucker, Süßwaren und Desserts;2913;;67;;137;offen
+63231-08;J16;Land;Niedersachsen;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;3116;;72;;151;offen
+63231-08;J17;Land;Niedersachsen;Nahrungsmittel ohne nähere Bezeichnung;263;();6;();163;offen
+63231-08;J18;Land;Niedersachsen;alkoholfreie Getränke;4334;;100;;164;offen
+63231-08;J19;Land;Niedersachsen;Frucht- und Gemüsesäfte;615;;14;;165;ausgeschlossen
+63231-08;J20;Land;Niedersachsen;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1122;;26;;166;offen
+63231-08;J21;Land;Niedersachsen;Tee, Mate und andere Pflanzenprodukte für Tees;374;;9;;170;offen
+63231-08;J22;Land;Niedersachsen;Kakaogetränke;;-;;-;173;offen
+63231-08;J23;Land;Niedersachsen;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;889;;20;;174;ausgeschlossen
+63231-08;J24;Land;Niedersachsen;Erfrischungsgetränke (ohne Mineralwasser);1030;;24;;175;offen
+63231-08;J25;Land;Niedersachsen;andere alkoholfreie Getränke;303;;7;;180;offen
+63231-08;J26;Land;Niedersachsen;Alkoholische Getränke, Tabakwaren;5820;;134;;183;ausgeschlossen
+63231-08;J27;Land;Niedersachsen;alkoholische Getränke;3334;;77;;184;ausgeschlossen
+63231-08;J28;Land;Niedersachsen;Tabakwaren;2486;;57;;193;ausgeschlossen
+63231-08;J29;Land;Niedersachsen;Nachrichtlich: Käufe im Ausland;304;();7;();197;ausgeschlossen
+63231-08;K5;Land;Nordrhein-Westfalen;Nahrungsmittel, Getränke und Tabakwaren;43382;;1000;;4;offen
+63231-08;K6;Land;Nordrhein-Westfalen;Nahrungsmittel und alkoholfreie Getränke;38094;;878;;5;offen
+63231-08;K7;Land;Nordrhein-Westfalen;Nahrungsmittel;33849;;780;;6;offen
+63231-08;K8;Land;Nordrhein-Westfalen;Getreide und Getreideerzeugnisse;5809;;134;;8;Kandidat
+63231-08;K9;Land;Nordrhein-Westfalen;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;6362;;147;;31;offen
+63231-08;K10;Land;Nordrhein-Westfalen;Fisch, Fischwaren und andere Meeresfrüchte;1148;;26;;45;offen
+63231-08;K11;Land;Nordrhein-Westfalen;Milch, andere Molkereiprodukte und Eier;5742;;132;;53;offen
+63231-08;K12;Land;Nordrhein-Westfalen;Speisefette und Speiseöle;803;;19;;71;offen
+63231-08;K13;Land;Nordrhein-Westfalen;Obst und Nüsse;2946;;68;;79;offen
+63231-08;K14;Land;Nordrhein-Westfalen;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;4734;;109;;108;offen
+63231-08;K15;Land;Nordrhein-Westfalen;Zucker, Süßwaren und Desserts;2744;;63;;137;offen
+63231-08;K16;Land;Nordrhein-Westfalen;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;3309;;76;;151;offen
+63231-08;K17;Land;Nordrhein-Westfalen;Nahrungsmittel ohne nähere Bezeichnung;252;;6;;163;offen
+63231-08;K18;Land;Nordrhein-Westfalen;alkoholfreie Getränke;4245;;98;;164;offen
+63231-08;K19;Land;Nordrhein-Westfalen;Frucht- und Gemüsesäfte;570;;13;;165;ausgeschlossen
+63231-08;K20;Land;Nordrhein-Westfalen;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1091;;25;;166;offen
+63231-08;K21;Land;Nordrhein-Westfalen;Tee, Mate und andere Pflanzenprodukte für Tees;359;;8;;170;offen
+63231-08;K22;Land;Nordrhein-Westfalen;Kakaogetränke;;-;;-;173;offen
+63231-08;K23;Land;Nordrhein-Westfalen;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;872;;20;;174;ausgeschlossen
+63231-08;K24;Land;Nordrhein-Westfalen;Erfrischungsgetränke (ohne Mineralwasser);1060;;24;;175;offen
+63231-08;K25;Land;Nordrhein-Westfalen;andere alkoholfreie Getränke;292;;7;;180;offen
+63231-08;K26;Land;Nordrhein-Westfalen;Alkoholische Getränke, Tabakwaren;5288;;122;;183;ausgeschlossen
+63231-08;K27;Land;Nordrhein-Westfalen;alkoholische Getränke;3290;;76;;184;ausgeschlossen
+63231-08;K28;Land;Nordrhein-Westfalen;Tabakwaren;1997;;46;;193;ausgeschlossen
+63231-08;K29;Land;Nordrhein-Westfalen;Nachrichtlich: Käufe im Ausland;671;();15;();197;ausgeschlossen
+63231-08;L5;Land;Rheinland-Pfalz;Nahrungsmittel, Getränke und Tabakwaren;44310;;1000;;4;offen
+63231-08;L6;Land;Rheinland-Pfalz;Nahrungsmittel und alkoholfreie Getränke;38184;;862;;5;offen
+63231-08;L7;Land;Rheinland-Pfalz;Nahrungsmittel;34099;;770;;6;offen
+63231-08;L8;Land;Rheinland-Pfalz;Getreide und Getreideerzeugnisse;5828;;132;;8;Kandidat
+63231-08;L9;Land;Rheinland-Pfalz;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;6981;;158;;31;offen
+63231-08;L10;Land;Rheinland-Pfalz;Fisch, Fischwaren und andere Meeresfrüchte;996;;22;;45;offen
+63231-08;L11;Land;Rheinland-Pfalz;Milch, andere Molkereiprodukte und Eier;5727;;129;;53;offen
+63231-08;L12;Land;Rheinland-Pfalz;Speisefette und Speiseöle;973;;22;;71;offen
+63231-08;L13;Land;Rheinland-Pfalz;Obst und Nüsse;3135;;71;;79;offen
+63231-08;L14;Land;Rheinland-Pfalz;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;4548;;103;;108;offen
+63231-08;L15;Land;Rheinland-Pfalz;Zucker, Süßwaren und Desserts;2451;;55;;137;offen
+63231-08;L16;Land;Rheinland-Pfalz;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;3177;;72;;151;offen
+63231-08;L17;Land;Rheinland-Pfalz;Nahrungsmittel ohne nähere Bezeichnung;283;();6;();163;offen
+63231-08;L18;Land;Rheinland-Pfalz;alkoholfreie Getränke;4085;;92;;164;offen
+63231-08;L19;Land;Rheinland-Pfalz;Frucht- und Gemüsesäfte;513;;12;;165;ausgeschlossen
+63231-08;L20;Land;Rheinland-Pfalz;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1007;;23;;166;offen
+63231-08;L21;Land;Rheinland-Pfalz;Tee, Mate und andere Pflanzenprodukte für Tees;302;;7;;170;offen
+63231-08;L22;Land;Rheinland-Pfalz;Kakaogetränke;;-;;-;173;offen
+63231-08;L23;Land;Rheinland-Pfalz;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;967;;22;;174;ausgeschlossen
+63231-08;L24;Land;Rheinland-Pfalz;Erfrischungsgetränke (ohne Mineralwasser);1042;;24;;175;offen
+63231-08;L25;Land;Rheinland-Pfalz;andere alkoholfreie Getränke;254;();6;();180;offen
+63231-08;L26;Land;Rheinland-Pfalz;Alkoholische Getränke, Tabakwaren;6125;;138;;183;ausgeschlossen
+63231-08;L27;Land;Rheinland-Pfalz;alkoholische Getränke;3628;;82;;184;ausgeschlossen
+63231-08;L28;Land;Rheinland-Pfalz;Tabakwaren;2497;();56;();193;ausgeschlossen
+63231-08;L29;Land;Rheinland-Pfalz;Nachrichtlich: Käufe im Ausland;;/;;/;197;ausgeschlossen
+63231-08;M5;Land;Saarland;Nahrungsmittel, Getränke und Tabakwaren;44124;;1000;;4;offen
+63231-08;M6;Land;Saarland;Nahrungsmittel und alkoholfreie Getränke;38047;;862;;5;offen
+63231-08;M7;Land;Saarland;Nahrungsmittel;34084;;772;;6;offen
+63231-08;M8;Land;Saarland;Getreide und Getreideerzeugnisse;5847;;133;;8;Kandidat
+63231-08;M9;Land;Saarland;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;6859;();155;();31;offen
+63231-08;M10;Land;Saarland;Fisch, Fischwaren und andere Meeresfrüchte;1385;();31;();45;offen
+63231-08;M11;Land;Saarland;Milch, andere Molkereiprodukte und Eier;5096;;115;;53;offen
+63231-08;M12;Land;Saarland;Speisefette und Speiseöle;1095;();25;();71;offen
+63231-08;M13;Land;Saarland;Obst und Nüsse;3422;();78;();79;offen
+63231-08;M14;Land;Saarland;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;4173;();95;();108;offen
+63231-08;M15;Land;Saarland;Zucker, Süßwaren und Desserts;2965;();67;();137;offen
+63231-08;M16;Land;Saarland;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;3026;();69;();151;offen
+63231-08;M17;Land;Saarland;Nahrungsmittel ohne nähere Bezeichnung;;/;;/;163;offen
+63231-08;M18;Land;Saarland;alkoholfreie Getränke;3964;();90;();164;offen
+63231-08;M19;Land;Saarland;Frucht- und Gemüsesäfte;400;();9;();165;ausgeschlossen
+63231-08;M20;Land;Saarland;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1384;();31;();166;offen
+63231-08;M21;Land;Saarland;Tee, Mate und andere Pflanzenprodukte für Tees;378;();9;();170;offen
+63231-08;M22;Land;Saarland;Kakaogetränke;;-;;-;173;offen
+63231-08;M23;Land;Saarland;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;889;();20;();174;ausgeschlossen
+63231-08;M24;Land;Saarland;Erfrischungsgetränke (ohne Mineralwasser);651;();15;();175;offen
+63231-08;M25;Land;Saarland;andere alkoholfreie Getränke;;/;;/;180;offen
+63231-08;M26;Land;Saarland;Alkoholische Getränke, Tabakwaren;6077;();138;();183;ausgeschlossen
+63231-08;M27;Land;Saarland;alkoholische Getränke;3359;();76;();184;ausgeschlossen
+63231-08;M28;Land;Saarland;Tabakwaren;;/;;/;193;ausgeschlossen
+63231-08;M29;Land;Saarland;Nachrichtlich: Käufe im Ausland;;/;;/;197;ausgeschlossen
+63231-08;N5;Land;Sachsen;Nahrungsmittel, Getränke und Tabakwaren;40889;;1000;;4;offen
+63231-08;N6;Land;Sachsen;Nahrungsmittel und alkoholfreie Getränke;35614;;871;;5;offen
+63231-08;N7;Land;Sachsen;Nahrungsmittel;31831;;778;;6;offen
+63231-08;N8;Land;Sachsen;Getreide und Getreideerzeugnisse;5317;;130;;8;Kandidat
+63231-08;N9;Land;Sachsen;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;6016;;147;;31;offen
+63231-08;N10;Land;Sachsen;Fisch, Fischwaren und andere Meeresfrüchte;858;;21;;45;offen
+63231-08;N11;Land;Sachsen;Milch, andere Molkereiprodukte und Eier;5205;;127;;53;offen
+63231-08;N12;Land;Sachsen;Speisefette und Speiseöle;986;;24;;71;offen
+63231-08;N13;Land;Sachsen;Obst und Nüsse;3410;;83;;79;offen
+63231-08;N14;Land;Sachsen;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;4433;;108;;108;offen
+63231-08;N15;Land;Sachsen;Zucker, Süßwaren und Desserts;2544;;62;;137;offen
+63231-08;N16;Land;Sachsen;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;2838;;69;;151;offen
+63231-08;N17;Land;Sachsen;Nahrungsmittel ohne nähere Bezeichnung;223;();5;();163;offen
+63231-08;N18;Land;Sachsen;alkoholfreie Getränke;3783;;93;;164;offen
+63231-08;N19;Land;Sachsen;Frucht- und Gemüsesäfte;627;;15;;165;ausgeschlossen
+63231-08;N20;Land;Sachsen;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1134;;28;;166;offen
+63231-08;N21;Land;Sachsen;Tee, Mate und andere Pflanzenprodukte für Tees;430;;11;;170;offen
+63231-08;N22;Land;Sachsen;Kakaogetränke;;-;;-;173;offen
+63231-08;N23;Land;Sachsen;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;611;;15;;174;ausgeschlossen
+63231-08;N24;Land;Sachsen;Erfrischungsgetränke (ohne Mineralwasser);716;;18;;175;offen
+63231-08;N25;Land;Sachsen;andere alkoholfreie Getränke;265;;6;;180;offen
+63231-08;N26;Land;Sachsen;Alkoholische Getränke, Tabakwaren;5275;;129;;183;ausgeschlossen
+63231-08;N27;Land;Sachsen;alkoholische Getränke;3431;;84;;184;ausgeschlossen
+63231-08;N28;Land;Sachsen;Tabakwaren;1844;();45;();193;ausgeschlossen
+63231-08;N29;Land;Sachsen;Nachrichtlich: Käufe im Ausland;729;();18;();197;ausgeschlossen
+63231-08;O5;Land;Sachsen-Anhalt;Nahrungsmittel, Getränke und Tabakwaren;36892;;1000;;4;offen
+63231-08;O6;Land;Sachsen-Anhalt;Nahrungsmittel und alkoholfreie Getränke;32612;;884;;5;offen
+63231-08;O7;Land;Sachsen-Anhalt;Nahrungsmittel;29095;;789;;6;offen
+63231-08;O8;Land;Sachsen-Anhalt;Getreide und Getreideerzeugnisse;4566;;124;;8;Kandidat
+63231-08;O9;Land;Sachsen-Anhalt;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;6316;;171;;31;offen
+63231-08;O10;Land;Sachsen-Anhalt;Fisch, Fischwaren und andere Meeresfrüchte;813;;22;;45;offen
+63231-08;O11;Land;Sachsen-Anhalt;Milch, andere Molkereiprodukte und Eier;4699;;127;;53;offen
+63231-08;O12;Land;Sachsen-Anhalt;Speisefette und Speiseöle;702;;19;;71;offen
+63231-08;O13;Land;Sachsen-Anhalt;Obst und Nüsse;2842;;77;;79;offen
+63231-08;O14;Land;Sachsen-Anhalt;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;3746;;102;;108;offen
+63231-08;O15;Land;Sachsen-Anhalt;Zucker, Süßwaren und Desserts;2591;;70;;137;offen
+63231-08;O16;Land;Sachsen-Anhalt;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;2560;;69;;151;offen
+63231-08;O17;Land;Sachsen-Anhalt;Nahrungsmittel ohne nähere Bezeichnung;262;();7;();163;offen
+63231-08;O18;Land;Sachsen-Anhalt;alkoholfreie Getränke;3516;;95;;164;offen
+63231-08;O19;Land;Sachsen-Anhalt;Frucht- und Gemüsesäfte;527;;14;;165;ausgeschlossen
+63231-08;O20;Land;Sachsen-Anhalt;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;959;;26;;166;offen
+63231-08;O21;Land;Sachsen-Anhalt;Tee, Mate und andere Pflanzenprodukte für Tees;274;;7;;170;offen
+63231-08;O22;Land;Sachsen-Anhalt;Kakaogetränke;;-;;-;173;offen
+63231-08;O23;Land;Sachsen-Anhalt;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;683;;19;;174;ausgeschlossen
+63231-08;O24;Land;Sachsen-Anhalt;Erfrischungsgetränke (ohne Mineralwasser);787;;21;;175;offen
+63231-08;O25;Land;Sachsen-Anhalt;andere alkoholfreie Getränke;286;();8;();180;offen
+63231-08;O26;Land;Sachsen-Anhalt;Alkoholische Getränke, Tabakwaren;4280;;116;;183;ausgeschlossen
+63231-08;O27;Land;Sachsen-Anhalt;alkoholische Getränke;2774;;75;;184;ausgeschlossen
+63231-08;O28;Land;Sachsen-Anhalt;Tabakwaren;1507;();41;();193;ausgeschlossen
+63231-08;O29;Land;Sachsen-Anhalt;Nachrichtlich: Käufe im Ausland;;/;;/;197;ausgeschlossen
+63231-08;P5;Land;Schleswig-Holstein;Nahrungsmittel, Getränke und Tabakwaren;44920;;1000;;4;offen
+63231-08;P6;Land;Schleswig-Holstein;Nahrungsmittel und alkoholfreie Getränke;39637;;882;;5;offen
+63231-08;P7;Land;Schleswig-Holstein;Nahrungsmittel;34971;;779;;6;offen
+63231-08;P8;Land;Schleswig-Holstein;Getreide und Getreideerzeugnisse;5620;;125;;8;Kandidat
+63231-08;P9;Land;Schleswig-Holstein;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;6675;;149;;31;offen
+63231-08;P10;Land;Schleswig-Holstein;Fisch, Fischwaren und andere Meeresfrüchte;1105;;25;;45;offen
+63231-08;P11;Land;Schleswig-Holstein;Milch, andere Molkereiprodukte und Eier;5922;;132;;53;offen
+63231-08;P12;Land;Schleswig-Holstein;Speisefette und Speiseöle;858;;19;;71;offen
+63231-08;P13;Land;Schleswig-Holstein;Obst und Nüsse;3264;;73;;79;offen
+63231-08;P14;Land;Schleswig-Holstein;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;4722;;105;;108;offen
+63231-08;P15;Land;Schleswig-Holstein;Zucker, Süßwaren und Desserts;3121;;69;;137;offen
+63231-08;P16;Land;Schleswig-Holstein;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;3611;;80;;151;offen
+63231-08;P17;Land;Schleswig-Holstein;Nahrungsmittel ohne nähere Bezeichnung;;/;;/;163;offen
+63231-08;P18;Land;Schleswig-Holstein;alkoholfreie Getränke;4667;;104;;164;offen
+63231-08;P19;Land;Schleswig-Holstein;Frucht- und Gemüsesäfte;645;;14;;165;ausgeschlossen
+63231-08;P20;Land;Schleswig-Holstein;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1313;;29;;166;offen
+63231-08;P21;Land;Schleswig-Holstein;Tee, Mate und andere Pflanzenprodukte für Tees;304;;7;;170;offen
+63231-08;P22;Land;Schleswig-Holstein;Kakaogetränke;;-;;-;173;offen
+63231-08;P23;Land;Schleswig-Holstein;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;783;;17;;174;ausgeschlossen
+63231-08;P24;Land;Schleswig-Holstein;Erfrischungsgetränke (ohne Mineralwasser);1357;;30;;175;offen
+63231-08;P25;Land;Schleswig-Holstein;andere alkoholfreie Getränke;264;();6;();180;offen
+63231-08;P26;Land;Schleswig-Holstein;Alkoholische Getränke, Tabakwaren;5283;;118;;183;ausgeschlossen
+63231-08;P27;Land;Schleswig-Holstein;alkoholische Getränke;2700;;60;;184;ausgeschlossen
+63231-08;P28;Land;Schleswig-Holstein;Tabakwaren;2584;();58;();193;ausgeschlossen
+63231-08;P29;Land;Schleswig-Holstein;Nachrichtlich: Käufe im Ausland;;/;;/;197;ausgeschlossen
+63231-08;Q5;Land;Thüringen;Nahrungsmittel, Getränke und Tabakwaren;38032;;1000;;4;offen
+63231-08;Q6;Land;Thüringen;Nahrungsmittel und alkoholfreie Getränke;33539;;882;;5;offen
+63231-08;Q7;Land;Thüringen;Nahrungsmittel;29762;;783;;6;offen
+63231-08;Q8;Land;Thüringen;Getreide und Getreideerzeugnisse;5022;;132;;8;Kandidat
+63231-08;Q9;Land;Thüringen;lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;5765;;152;;31;offen
+63231-08;Q10;Land;Thüringen;Fisch, Fischwaren und andere Meeresfrüchte;906;;24;;45;offen
+63231-08;Q11;Land;Thüringen;Milch, andere Molkereiprodukte und Eier;4821;;127;;53;offen
+63231-08;Q12;Land;Thüringen;Speisefette und Speiseöle;881;;23;;71;offen
+63231-08;Q13;Land;Thüringen;Obst und Nüsse;2910;;77;;79;offen
+63231-08;Q14;Land;Thüringen;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;3951;;104;;108;offen
+63231-08;Q15;Land;Thüringen;Zucker, Süßwaren und Desserts;2502;;66;;137;offen
+63231-08;Q16;Land;Thüringen;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;2891;;76;;151;offen
+63231-08;Q17;Land;Thüringen;Nahrungsmittel ohne nähere Bezeichnung;;/;;/;163;offen
+63231-08;Q18;Land;Thüringen;alkoholfreie Getränke;3776;;99;;164;offen
+63231-08;Q19;Land;Thüringen;Frucht- und Gemüsesäfte;526;;14;;165;ausgeschlossen
+63231-08;Q20;Land;Thüringen;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;903;;24;;166;offen
+63231-08;Q21;Land;Thüringen;Tee, Mate und andere Pflanzenprodukte für Tees;369;;10;;170;offen
+63231-08;Q22;Land;Thüringen;Kakaogetränke;;-;;-;173;offen
+63231-08;Q23;Land;Thüringen;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;777;;20;;174;ausgeschlossen
+63231-08;Q24;Land;Thüringen;Erfrischungsgetränke (ohne Mineralwasser);893;;23;;175;offen
+63231-08;Q25;Land;Thüringen;andere alkoholfreie Getränke;309;();8;();180;offen
+63231-08;Q26;Land;Thüringen;Alkoholische Getränke, Tabakwaren;4494;;118;;183;ausgeschlossen
+63231-08;Q27;Land;Thüringen;alkoholische Getränke;3033;;80;;184;ausgeschlossen
+63231-08;Q28;Land;Thüringen;Tabakwaren;1461;();38;();193;ausgeschlossen
+63231-08;Q29;Land;Thüringen;Nachrichtlich: Käufe im Ausland;;/;;/;197;ausgeschlossen

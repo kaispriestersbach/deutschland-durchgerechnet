@@ -2,7 +2,7 @@
 
 [Auftrag #14](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/14) · [Prüfliste](bestand.json) · [Reproduktion](pruefen.py) · [Gegenproben](../test_d2.py)
 
-**D2.1 ist eine interne technische Vorfassung.** Der [Quellstand mit C3.2](https://github.com/kaispriestersbach/deutschland-durchgerechnet/tree/7ff7ac7e5c1d18ec93013d765853d545861a33e9) bezeichnet die Demo vor Hinzufügen der D2-Werkzeuge. Dafür benötigt man die aktuelle D2-Arbeitskopie oder das daraus gebaute Prüfpaket. Die [zwei moderierten D1-Runden](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/13) mit Menschen und der Nachtest ihrer Korrekturen fehlen. D-P ist gesperrt. Weder ein bestandener Test noch eine Prüfsumme erteilt die Freigabe.
+**D2.2 ist eine interne technische Vorfassung.** Der [Quellstand mit C3.2](https://github.com/kaispriestersbach/deutschland-durchgerechnet/tree/10fa69ad86354eedc069ea5fcc1d4b1e7b173637) enthält die Korrektur für nur einmal lesbare Jobdaten vom 23.12.2026. Die Angaben zum Lohn und die vier bisherigen Sollausgaben bleiben unverändert. Dafür benötigt man die aktuelle D2-Arbeitskopie oder das daraus gebaute Prüfpaket. Die [zwei moderierten D1-Runden](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/13) mit Menschen und der Nachtest ihrer Korrekturen fehlen. D-P ist gesperrt. Weder ein bestandener Test noch eine Prüfsumme erteilt die Freigabe.
 
 ## In einer leeren Umgebung wiederholen
 

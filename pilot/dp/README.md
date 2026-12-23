@@ -1,10 +1,12 @@
 # D-P · Externe Prüfung der Implementierung
 
-[Auftrag #15](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/15) · [Acht Prüftage](auftrag.json) · [Prüfakte und Votenbogen](votum.md) · [Formale Prüfung](pruefen.py) · [Tests](../test_dp.py)
+[Auftrag #15](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/15) · [Acht Prüftage](auftrag-0.3.1.json) · [Prüfakte und Votenbogen](votum.md) · [Formale Prüfung](pruefen.py) · [Tests](../test_dp.py)
 
-**Offen, 20.12.2026.** Geplant sind acht externe Personentage in den Pilotwochen 14 und 15, zusätzlich zu den 100 internen Tagen. Der tatsächliche Aufwand ist unbekannt. Es liegen keine externe Besetzung, Unabhängigkeitserklärung, Nachprüfung oder schriftliche Abnahme vor. Der [technische Kandidat C3.2](https://github.com/kaispriestersbach/deutschland-durchgerechnet/commit/7ff7ac7e5c1d18ec93013d765853d545861a33e9) enthält korrigierte Beleglinks und die angepasste Fußzeile. [D2](../d2/README.md) hat ihn noch nicht zur Prüfung übergeben. Die Ergebnisse und geprüften Korrekturen aus [D1](../d1/README.md) stehen aus.
+**Offen, 23.12.2026.** Geplant sind acht externe Personentage in den Pilotwochen 14 und 15, zusätzlich zu den 100 internen Tagen. Der tatsächliche Aufwand ist unbekannt. Es liegen keine externe Besetzung, Unabhängigkeitserklärung, Nachprüfung oder schriftliche Abnahme vor. Der [technische Kandidat C3.2](https://github.com/kaispriestersbach/deutschland-durchgerechnet/commit/10fa69ad86354eedc069ea5fcc1d4b1e7b173637) enthält die korrigierte Verarbeitung der Jobdaten. [D2](../d2/README.md) hat ihn noch nicht zur Prüfung übergeben. Die Ergebnisse und geprüften Korrekturen aus [D1](../d1/README.md) stehen aus.
 
 [P11](../../forschung/p11/README.md) behandelt das Forschungsdesign in fünf separat kalkulierten Tagen. Hier prüft die externe Fachperson U die fertige Implementierung. Beide Prüfungen haben eigene Versionen, Rollenbelege, Befundlisten und Voten. Die Forschungsleitung L entscheidet erst in [D3](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/16) über jede weitere Nutzung. Weder ein Softwaretest noch ein KI-Beitrag zählt als menschliche Prüfung.
+
+Die archivierte [Fassung DP.1](auftrag.json) bleibt Teil der historischen Prüfungen F5 und H1. Für diesen Auftrag gilt DP.2.
 
 ## Vor der Einsicht
 
