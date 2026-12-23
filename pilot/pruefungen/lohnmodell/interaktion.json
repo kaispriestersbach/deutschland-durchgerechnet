@@ -1,0 +1,19 @@
+{
+  "fassung":"I.1",
+  "quelle":"https://doku.iab.de/discussionpapers/2023/dp0823.pdf",
+  "studie":"vom Berge und Umkehrer, IAB Discussion Paper 8/2023, Tabellen 4 und 7 B, S. 22 und 42. Juni bis Juni. SIAB 7519 v1.",
+  "t4":"Differenz von Differenzen. Schätzer und robuste Standardfehler als Anteile. Stabiler Hauptjob ohne Nebenjob bzw. Hauptminijob. Unter 8,50 gegenüber 12,50 bis unter 20,50.",
+  "voll_teil":[0.0128,0.0023],
+  "mini_regulaer":[0.0174,0.0044],
+  "t7":"Einfache Abweichungen vom Vorperiodenmittel je Lohnklasse, keine kausalen Einzelwahrscheinlichkeiten. Nur relative Gewichte unter den Kandidaten. Erste Spalte bei 8,50 mal Juni-Stunden über 450 Euro, zweite sonst.",
+  "band_cent":[350,550,650,750,850],
+  "bindet":[0.0328,0.0465,0.0426,0.0343],
+  "frei":[0.0305,0.0301,0.0171,0.0047],
+  "se_bindet":[0.0085,0.0073,0.0062,0.0076],
+  "se_frei":[0.0059,0.0065,0.0050,0.0044],
+  "mini":"https://ying-liang.com/pdf/Paper_MW_minijobs.pdf#page=13",
+  "annahme":"Zusatzwechsel von Januar bis Juni aufbauen. Gesamtziele der Minijobs aus F, Abgänge unabhängig von der Bindung. Vollzeit zu Teilzeit bei stabilen Einfachjobs mit typischen Stunden aus normalen Teilzeitwechseln. Im neuen Teilzeitjob gilt mindestens der Mindestlohn. Keine weitere Stundenkürzung.",
+  "stunden":"2015 Aprilquotienten aus E für durchgehend gleiche Form und gleichen Betrieb. 2022 unveränderte H-Ziele beim selben Betrieb, inklusive interner Wechsel.",
+  "oktober":"https://www.mindestlohn-kommission.de/shareddocs/downloads/de/Abgeschlossene-Forschungsprojekte/2025/Auswirkungen-Beschaeftigungsbewegung-Lohnstruktur.pdf?__blob=publicationFile&v=4#page=81",
+  "grenze":"2022 kein zusätzlicher Wechsel im Hauptlauf. Stresstest 450 Euro bei festgehaltenen Wechseln und Stundenfaktoren."
+}

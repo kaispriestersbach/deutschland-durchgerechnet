@@ -1,0 +1,24 @@
+{
+  "fassung":"H.1",
+  "verfahren":"Zwei Gruppen aus E auf G.1 neu schätzen. Je Profil gleicher quadratischer Verlust. Umwandlung und Abgang bereits im Lernkontrast. Weder Bruttoziele noch November und Dezember 2022 anpassen.",
+  "april":"https://www.baua.de/DE/Angebote/Publikationen/Aufsaetze/artikel3943.pdf?__blob=publicationFile&v=2#page=20",
+  "april_daten":"Ohlert, Tabelle 6, A und C. Niedriglohnspalte und breitere Gegenprobe aus arbeitszeit.json. Eigene Quotienten.",
+  "soep":"https://ftp.iza.org/report_pdfs/iza_report_83.pdf",
+  "stelle":"Bonin et al., Tab. 4.10 und 8.14, PDF 109 und 153. Zweijahresstichprobe. Jeweils Koeffizient und robuster Standardfehler mal 100. Vergleichsjahr 2014. Kontrollen für Beschäftigungswechsel. Placebo 2012 bis 2014.",
+  "vertrag":{
+    "welle15":{"sv":[-3.75,1.56],"kurz":[-3.05,6.89]},
+    "welle16":{"sv":[-2.54,1.95],"kurz":[-13.47,8.17]}
+  },
+  "real":{
+    "welle15":{"sv":[-1.47,1.68],"kurz":[1.46,7.58]},
+    "welle16":{"sv":[-1.27,2.04],"kurz":[-13.42,8.49]}
+  },
+  "placebo_vertrag":{"sv":[-1.54,1.87],"kurz":[-11.98,7.69]},
+  "zeit":"Regulärer Faktor bei zeitabhängiger SOEP-Gegenprobe bis April konstant, bis Januar 2016 linear zum zweiten Niveau, danach konstant. Gemeinsamer Minijobfaktor. Gewichtung über den inversen quadrierten Standardfehler ohne Kovarianzen.",
+  "anker":[4,13],
+  "oktober":"https://docs.iza.org/dp17575.pdf#page=39",
+  "oktober_daten":"Bossler, Chittka und Schank. B1, Spalte 3, 10,45 bis 11,99. Logkoeffizienten mal 100 relativ zu 12 bis 12,99. September abziehen. Minijobs aus Begleittext zu Abbildung 5 als Näherung aus arbeitszeit.json.",
+  "stunden_2022":{"sep":-0.33,"okt":-1.44,"nov":-1.41,"dez":-1.14},
+  "brutto":"https://doi.org/10.1515/jbnst-2018-0077",
+  "brutto_se":{"welle15":2.63,"welle16":3.40}
+}

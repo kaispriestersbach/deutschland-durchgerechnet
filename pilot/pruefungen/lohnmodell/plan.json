@@ -1,0 +1,17 @@
+{
+  "fassung": "C.1, 22.12.2026",
+  "zweck": "Retrospektive Entwicklung an zwei bekannten Reformen. Keine Vorregistrierung oder unabhängige Validierung.",
+  "lernen": "2015 anhand des Fensters 2014 bis 2016 und 2022 anhand des Oktoberkontrasts. Nur Stundenlohn und Arbeitszeit. Zwei gemeinsame Parameter. Bonin und Burauel gleichgewichtet, ein gemeinsamer Parametersatz. Zusätzlich nur 2015 und nur 2022.",
+  "gewicht": "Je Reform gleiches Gewicht für quadratische Abweichung in Logpunkten. Bei der Zeit 2015 zwei Formen, relativ mit 1/SE² gewichtet. Erst Lohn, dann Zeit.",
+  "ziele": "Primär Monatsbrutto der beiden Hauptfenster, getrennt je Reform. Zusätzlich Juni 2015, November und Dezember 2022. Keine Monatswerte im Verlust. Kein unabhängiges Monatsziel bei Q35 wegen Addition der Logeffekte.",
+  "varianten": "B, keine Reaktion, voller Boden ohne Zeitreaktion, C gemeinsam und je einzeln gelernt. C bei gleichen Parametern ohne Grenzanreiz, bei festgehaltener 450-Euro-Grenze, mit sechsmonatigem Anlauf der allgemeinen Stundenreaktion sowie mit früheren Lohnskalen für 2022.",
+  "stunden_2015": "Bonin et al. Tabellen 4.10 und 8.14, 2014 bis 2016 je Form wie reaktionen.json. Einjahresdaten nur zur Prüfung. Unterschiedliche Minijob-Schätzungen im Bericht und im Aufsatz.",
+  "lohn_2015": "Burauel et al., Tabellen 6 und 7. Spalten 3 und 2 für 2014 bis 2015, 6 und 4 für 2014 bis 2016. Tabelle 8 zur Kontrolle.",
+  "einjahr_lohn": [3.96,2.11],
+  "einjahr_monat": [1.09,2.63],
+  "einjahr_mini_alternativ": [-3.05,6.89],
+  "lohn_2022": "Bossler, Chittka und Schank. September 2022, 10,45 bis unter 12 Euro, Mittelwert aus dem Text zur Abbildung 2. Prüfkontraste aus der IZA-Fassung Tabelle B1.",
+  "quelle_2022": "https://doi.org/10.1515/ger-2025-0062",
+  "september_cent": 1117,
+  "transfer_sha256": "34115fd528e642be23ae359c346fed22d8440d78c2f2d01d0ba4ba62bc8bb84c"
+}

@@ -1,0 +1,38 @@
+{
+  "fassung":"F.1 · Wechsel der Beschäftigungsform, 22.12.2026",
+  "typ":"Retrospektive Entwicklung, keine unabhängige Validierung",
+  "grundlage":"E.1 mit zwei Gruppen. Alle bestehenden Hintergrundwechsel und die Lohn- und Stundenreaktion unveränderter Beschäftigungen bleiben erhalten.",
+  "bossler":{
+    "quelle":"https://ying-liang.com/pdf/Paper_MW_minijobs.pdf#page=13",
+    "stelle":"Bossler, Liang und Schank (2026), Tabellen 8 und 9. Koeffizient je Einheit regionaler Betroffenheit und Standardfehler, jeweils Juni bis Juni. Ausschließlich Minijobs ohne Mehrfachbeschäftigung am Ausgangspunkt.",
+    "betroffen":0.432, "gesamt":[0.068,0.009], "regulaer":[0.037,0.003], "ohne":[0.032,0.009],
+    "intern":[0.034,0.003], "extern":[0.003,0.002]
+  },
+  "iab":{
+    "quelle":"https://doku.iab.de/kurzber/2017/kb1117.pdf#page=7",
+    "stelle":"vom Berge und Weber, Abbildung 2. Interne Umwandlungen jeweils im Januar. Anteil Teilzeit am Zuwachs, zusätzlich Anteil im Bestand der Umwandlungen 2015.",
+    "teil":[40220,91416], "voll":[12869,18079], "stabil_sechs_monate":0.82
+  },
+  "bonin":{
+    "quelle":"https://www.mindestlohn-kommission.de/shareddocs/downloads/de/Abgeschlossene-Forschungsprojekte/2018/auswirkung-beschaeftigung-arbeitszeit.pdf?__blob=publicationFile&v=2#page=75",
+    "stelle":"Abschnitt 3.4.5, Fußnote 43. Tagesentgelt unter 17 Euro, 17 bis 28 Euro. Rest oberhalb. Alle Umwandlungen, keine Kausalschätzung.",
+    "intern":[0.137,0.334],"extern":[0.063,0.273]
+  },
+  "ihs":{
+    "quelle":"https://www.mindestlohn-kommission.de/shareddocs/downloads/de/Abgeschlossene-Forschungsprojekte/2025/Auswirkungen-Beschaeftigungsbewegung-Lohnstruktur.pdf?__blob=publicationFile&v=3#page=75",
+    "stelle":"Bekhtiar et al. (2025), Abschnitt 5.2, Tabellen und Abbildungen 5.4, 5.9 und 5.10. Kein gesicherter Zusatzwechsel im vierten Quartal. Betriebsnenner.",
+    "q2_2022_prozent_alle":[0.24,0.14]
+  },
+  "sauer":{
+    "quelle":"https://www.laser.fau.de/papers/paper/591.pdf#page=29",
+    "stelle":"Sauer, Collischon und Riphahn (2026), Tabelle 3. Regulärer Job nach 12 und 24 Monaten, ermittelt über die Verdienstschwelle. Langjähriges Mittel, keine Reformwirkung.",
+    "jahr":0.14,"zwei_jahre":0.23
+  },
+  "annahmen":{
+    "transport":"Zusatzwechsel auf das untere Band konzentriert. Einmaliger Impuls, bei natürlichem Status- oder Betriebswechsel oder zusätzlichem Job zurück auf den Referenzpfad. Kalibrierung der zusätzlichen Anteile für Juni 2015 an acht Lernstarts, Auswertung an 16 anderen Starts.",
+    "lohn":"Annahmen zu den Zielverdiensten der drei Teilzeitklassen in Euro bei 8,50. Vollzeit mit 160 Stunden. 2022 nur für Sensitivität mit dem Mindestlohn skaliert.",
+    "teil_euro":[480,680,950], "tief":[465,550,870], "hoch":[505,820,1080], "voll_stunden":160,
+    "oktober":"Kein zusätzlicher Schub in der Hauptvariante. Teilweise oder volle Übertragung der Zusatzquoten aus 2015 als Gegenprobe.",
+    "stichtag":"Keine reformbedingten zusätzlichen Neueinstellungen oder umgekehrten Übergänge quantifiziert. Keine Bilanz der Gesamtbeschäftigung."
+  }
+}

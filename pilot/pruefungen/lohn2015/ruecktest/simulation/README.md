@@ -1,8 +1,18 @@
 # Erwerbsverläufe rund um die Mindestlohneinführung 2015
 
+**[Gemeinsame Verhaltensregel für 2015 und 2022](../../../lohnmodell/README.md)** · Lohnlücke, Minijobgrenze, zeitlicher Verlauf und Übertragung auf die jeweils andere Reform.
+
+**[Rücktest der unveränderten Gruppenregel von 2015 an der 12-Euro-Stufe](../../../lohn2022/Transfer.md)** · Vergleich mit den veröffentlichten Lohn- und Stundenreaktionen im Oktober 2022.
+
 [Konzept](../README.md) · [L1-Protokoll](../../../../../forschung/p04/lohn.md) · [Prüfregeln](../../../../../forschung/p04/README.md) · [Tests](../../../../test_simulation2015.py) · [Auftrag #21](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/21)
 
-**Entwicklungsversuch 1 · ausschließlich erfundene Daten.** Die Software prüft, ob ein Verfahren unter bekannten Bedingungen die richtige Antwort liefert. Sämtliche Häufigkeiten, Löhne, Reaktionen und Abhängigkeiten sind konstruiert. Aus ihnen lässt sich keine Wirkung für Deutschland ableiten. Die historischen Eingaben, die Prüfung durch unabhängige Personen und die Zustimmung zur Datennutzung fehlen weiterhin.
+**[Ausgangsbevölkerung und erneute Prüfung der Reaktionen](Bevoelkerung.md)** · Verteilung der Löhne und Arbeitszeiten im SOEP, Übergänge vor der Reform und Sensitivität gegenüber dem gewählten Stichtag.
+
+**[Verhaltensreaktionen aus Studien](Reaktionen.md)** · Zwei Ansätze für Lohn und Arbeitszeit, getrennte Prüfung der Austritte und ein Gegenversuch mit niedrigeren Ausgangslöhnen. Beide Ansätze bleiben experimentell.
+
+**[Kalibrierung mit öffentlichen Daten](Kalibrierung.md)** · Gruppenquoten aus dem IAB-Arbeitsmarktspiegel und Monatsverdienste aus Destatis-Tabellen, getrennte Prüfjahre und eine Gegenrechnung für April 2027. Die angepassten Übergangsraten sind als eigener Versuch verfügbar.
+
+**Entwicklungsversuch 1 · ausschließlich erfundene Daten.** Die Software prüft, ob ein Verfahren unter bekannten Bedingungen die richtige Antwort liefert. Sämtliche Häufigkeiten, Löhne, Reaktionen und Abhängigkeiten dieses Grundversuchs sind konstruiert. Aus ihnen lässt sich keine Wirkung für Deutschland ableiten. Die historischen Eingaben, die Prüfung durch unabhängige Personen und die Zustimmung zur Datennutzung fehlen weiterhin.
 
 **[Blindprobe, Haushaltsvergleich und soziale Folgen](Versuche.md)** · Acht künstliche Welten, vollständige Budgetvergleiche mit EUROMOD, gemeinsame Geld- und Zeitverteilung und interaktive Offline-Auswertung.
 

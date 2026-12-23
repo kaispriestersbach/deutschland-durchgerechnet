@@ -1,0 +1,13 @@
+{
+  "fassung":"G.1 · Hintergrundübergänge",
+  "quelle":"https://www.iaw.edu/abgeschlossene_iaw-gutachten.html?file=files%2Fdokumente%2FRWI_IAW-Bericht_Vergleich_Datenquellen_Uebergaenge_am_Arbeitsmarkt.pdf",
+  "sha256_pdf":"c45f1f1f7d3d9f25bdcb0b266c1284895bb339c9e1758b1c6392abfdc2cbeae3",
+  "beleg":"Bachmann et al. (RWI/IAW, 2018), SOEP v32.1, ungewichtete Fälle 2013 auf 2014. Tabelle 21 S. 53 (PDF 56), Tabelle 15 S. 46 (PDF 49), Anhang B.4 S. 71.",
+  "folge":["voll","teil","kurz","selbst","ausbildung","arbeitslos","ohne_alg","sonstige"],
+  "t21":[[1632,103,10,18,15,92,16,72],[134,872,100,14,10,78,12,86],[16,80,272,6,12,17,5,84]],
+  "t15":[[7946,262,22,71,24,166,23,234],[407,2504,133,37,13,121,22,183],[28,140,415,12,24,26,8,130],[62,57,7,1150,6,16,6,55],[156,29,6,4,392,31,6,59],[163,155,44,24,21,937,76,201],[39,20,5,2,10,49,56,58],[162,253,200,61,151,133,68,2980]],
+  "varianten":{"niedrig":"Tabelle 21 unter 12 Euro und Wiedereintritt aus Tabelle 15","gesamt":"Tabelle 15 für alle Ausgangsformen"},
+  "annahmen":"Ein Jahr entspricht zwölf gleichartigen Schritten. Außerhalb der drei Formen kein modellierter Hauptverdienst. Wiedereintritt gemischt nach Fallzahlen aller übrigen Zustände. Lohnklasse bedingt auf vorhandenen Zieljob. Gleiche Übergänge für beide Reformen.",
+  "stunden":"Bisherige Ausgangsformen beibehalten, bei neuen Angeboten Stunden aus der jeweiligen Form und soweit möglich Lohnklasse. Regelmäßige Stunden an der 450-Euro-Grenze begrenzen oder anheben. Monatsschocks zusätzlich.",
+  "eta":{"2015":{"kurz":0.062004,"teil":0.29469197598530894,"voll":0.29469197598530894},"2022":{"kurz":0.28882,"teil":0.11690646843112759,"voll":0.11690646843112759}}
+}

@@ -1,0 +1,15 @@
+{
+  "fassung":"O.1",
+  "de":{
+    "quelle":"https://docs.iza.org/dp959.pdf#page=36",
+    "sha256":"3e08b8852ca6a2b7372cadedd3ddb3b26ae9d102552d259970265b6ba99ff5a3",
+    "beleg":"Bauer, Bonin und Sunde, IZA DP 959, Abb. 2, September bis September. Westdeutsche Vollzeit, privat, 25 bis 55 Jahre, gleicher Arbeitgeber und Beruf. Jahre nach dem Bruch 1984.",
+    "messung":"Je Grafik 101 Klassen um exakt null. Höhen in Prozent, horizontale Achse in Logdifferenzen. Jedes Jahr auf sichtbare Masse normieren und gleich gewichten."
+  },
+  "us":{
+    "quelle":"https://bfi.uchicago.edu/wp-content/uploads/BFI-2019-42-WP.pdf#page=68",
+    "sha256":"992d4d556424222ea95766c7538369194e731583f8248bdbc5f5e866cd4227fc",
+    "beleg":"Grigsby, Hurst und Yildirmaz, BFI WP 2019-42, Abb. A7, 2008 bis 2016, Stundenbasis, je Panel erste vier schwarze Rauten auf der Grundlohnachse bis P20, gleich gewichtet."
+  },
+  "varianten":{"O":"Deutsche Verdienständerungen 1985 bis 1997","grund":"US-Grundlohn, untere vier Gruppen","hoch":"Deutsche Verdienständerungen 1990 bis 1992","breit":"Deutsche Häufigkeiten, SOEP-Streuung innerhalb der Vorzeichen"}
+}

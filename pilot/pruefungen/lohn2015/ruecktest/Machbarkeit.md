@@ -4,7 +4,7 @@
 
 **Die bisher geprüften Standardquellen reichen einzeln für die geplante Hauptfrage nicht aus.** Der SOEP-Fragebogen erfasst den Vormonat des Interviews. Das Tagesentgelt in den Beschäftigungsmeldungen verteilt dagegen einen Gesamtbetrag über einen Meldezeitraum. Beide Größen können vom tatsächlich im Januar 2016 verdienten Brutto über alle abhängigen Jobs abweichen. Eine Verknüpfung oder ergänzende Abrechnung ist weder belegt noch bewilligt.
 
-**Von drei Voranfragen ist hier eine Antwort ausgewertet.** Das [FDZ der Statistischen Ämter](#auskunft-der-statistischen-ämter) bestätigt zwei unabhängige Ausschlussgründe für die damaligen Verdiensterhebungen. Der Januar 2016 fehlt und die ursprünglich Betroffenen lassen sich nicht weiterverfolgen. Die Anfragen an das IAB und das SOEP sind getrennt zu bewerten.
+**Zwei der drei angefragten Stellen haben geantwortet.** Das [FDZ der BA im IAB](#auskunft-des-fdz-der-ba-im-iab) bestätigt, dass seine Verwaltungsdaten den tatsächlichen Monatsverdienst nicht abbilden. Bei den damaligen Verdiensterhebungen der [Statistischen Ämter](#auskunft-der-statistischen-ämter) fehlen sowohl der Januar 2016 als auch die Zuordnung derselben Personen über die Zeit. Die Antwort des SOEP steht noch aus.
 
 Es gab keinen Zugriff auf Forschungsdaten und keine unabhängige Freigabe. Der [Methodenvergleich](simulation/Robustheit.md) verwendet ausschließlich Kunstfälle. Die zehn Arbeitstage im Konzept sind ein Plan. Die beiden offenen Abnahmekriterien bleiben offen.
 
@@ -38,13 +38,29 @@ Belege sind jeweils Tabelle 2.1 und ihre Fußnoten im [Methodenbericht 2013](htt
 |---|---|---|
 | Damaliger Stand | [DIW zur Auslieferung](https://www.diw.de/de/diw_01.c.504489.de/soeben_veroeffentlicht__soep_version_30__1984-2013.html) von v30beta im Dezember 2014. Vorläufige Gewichte für M. | Archivierte Dateien, Stand der Variablen und Rechte. Die endgültige v30 vom Mai 2015 getrennt halten. |
 | Nebentätigkeiten | [SOEP 2016, Fragen 93–98](https://www.diw.de/documents/publikationen/73/diw_01.c.571045.de/diw_ssp0345.pdf) erfasst unter anderem einen Vormonatsbetrag und die aktuelle Anzahl der Nebentätigkeiten. | Welche Tätigkeiten deckt der Betrag ab? Sind ausgeschiedene und parallele abhängige Jobs vollständig, selbstständige Einkünfte getrennt und Zeiträume identisch? |
-| Person und Betrieb | [SIAB 7523, Datenreport 02/2025, Abschnitte 5.1–5.3](https://doku.iab.de/fdz/reporte/2025/DR_02-25.pdf) beschreibt persnr_siab, betrnr_siab und quelle. | Verknüpfbarkeit innerhalb des genehmigten Auszugs, Geltungsbereich der Meldungen und Grenzen bei Wechsel. Ein fehlender Meldesatz kann auch eine Erfassungslücke sein. |
+| Person und Betrieb | [SIAB 7523, Datenreport 02/2025, Abschnitte 5.1–5.3](https://doku.iab.de/fdz/reporte/2025/DR_02-25.pdf#page=34) beschreibt persnr_siab, betnr_siab und quelle. | Verknüpfbarkeit innerhalb des genehmigten Auszugs, Geltungsbereich der Meldungen und Grenzen bei Wechsel. Ein fehlender Meldesatz kann auch eine Erfassungslücke sein. |
 | Zeitraum | Derselbe Report unterscheidet begorig/endorig der Originalmeldung von begepi/endepi der aufgeteilten Episode. | Für Ausgangsinformationen, die über die Originalmeldung gemittelt sind, deren Ende prüfen. Eine im Oktober endende Teilepisode kann aus einer bis Dezember reichenden Meldung stammen. |
 | Geld | [SIAB, Abschnitt 5.5.1](https://doku.iab.de/fdz/reporte/2025/DR_02-25.pdf#page=46) leitet tentgelt in der Beschäftigtenhistorik aus Zeitraumentgelt und Kalendertagen ab. Kappung und Einmalzahlungen beachten. | Laufende Bruttobeträge nach Verdienstmonat und Job mit Korrekturen und belegten Nullen. Das Rechenbeispiel unten zeigt die Lücke. |
 | Stunden | [SIAB 7521, Datenreport 02/2023](https://doku.iab.de/fdz/reporte/2023/DR_02-23.pdf#page=12) dokumentiert korrigierte Zusatzangaben für 2010–2014. | Zeitbezug, Messart, tatsächlich 2014 verfügbare Fassung und gesonderte Stundenquelle 2016. Eine spätere Dokumentation belegt keinen damaligen Zugang. |
 | Vergleich der Verdienststruktur | [VSE 2014, Metadaten](https://www.forschungsdatenzentrum.de/sites/default/files/vse_2014_on-site_mdr2.pdf#page=47) beschreiben MVERDIENSTGESAMT für April, ARBEITSSTUNDENBEZAHLT ohne Überstunden und UEBERSTUNDENBEZAHLT. Fehlende Stunden konnten aus Wochenstunden mal 4,345 ergänzt werden. | Laut FDZ lassen sich gemeldete, geschätzte und aus Wochenstunden berechnete Werte von ARBEITSSTUNDENBEZAHLT nicht unterscheiden. Eine Auswertung nur gemeldeter Stunden ist damit ausgeschlossen. |
 | Geltungsbereich | [Historische §§ 20, 22 und 24](https://media.offenegesetze.de/bgbl1/2014/bgbl1_2014_39.pdf#page=9) und [Fallunterscheidungen in F1](../../../f1/README.md). | Nachweis je Job und Zeitraum für Alter, Abschluss, Ausbildung, Praktikumsart, Vorbeschäftigung, Langzeitarbeitslosigkeit, vorrangige Tarife und Zustellung. Unbekannte Ansprüche nicht als Kontrolle zählen. |
 | Soziale Messung | [SOEP 2013, Frage 158](https://www.diw.de/documents/publikationen/73/diw_01.c.570648.de/diw_ssp0180.pdf) und [2016, Frage 175](https://www.diw.de/documents/publikationen/73/diw_01.c.571045.de/diw_ssp0345.pdf) fragen nach gegenwärtiger Lebenszufriedenheit. | Gleiche Personen, Teilnahme nach Arbeitsplatzverlust, Filter, Modus und Vergleichbarkeit der Skala gemäß [P07](../../../../forschung/p07/README.md). Der Interviewzeitpunkt ist kein Verdienstmonat. |
+
+### Auskunft des FDZ der BA im IAB
+
+**Voranfrage zur SIAB · Auswertung vom 22.12.2026.** Die drei Antworten betreffen unterschiedliche Teile des Prüfplans.
+
+1. **Monatsbrutto.** Betriebe übermitteln über die Sozialversicherung keine monatlichen Lohnabrechnungen. Das FDZ bietet kein ergänzendes Datenprodukt mit den angefragten Monatswerten an. Arbeitgeber und Lohnabrechnungsdienstleister sind mögliche Anlaufstellen. Dem FDZ ist dort kein etablierter Zugang für Externe bekannt.
+2. **Wissensstand Ende 2014.** Eine SIAB-Fassung mit den angefragten Merkmalen und dem passenden zeitlichen Stand existiert laut FDZ nicht. Andere archivierte Fassungen stellt es nur in begründeten Replikationsfällen bereit. Welche Einzelangaben zum Herbst 2013 bis Ende 2014 verfügbar waren, bleibt offen. Eine heutige Rekonstruktion wäre eine rückblickende Analyse.
+3. **Beschäftigung am 31.01.2016.** Das FDZ hält diese Stichtagsfrage mit der SIAB grundsätzlich für untersuchbar. Die Antwort klärt weder die genaue Abgrenzung der Ausgangsgruppe noch die Behandlung paralleler Meldungen, Betriebswechsel und Erfassungslücken.
+
+**Zugang.** Die wissenschaftliche Einrichtung, an der die Forschenden tätig sind, muss einen Antrag stellen und nach positiver Prüfung einen Nutzungsvertrag schließen. Das FDZ schließt keine Verträge mit Privatpersonen und übernimmt keine Auftragsauswertungen. Auch wenn nur eine Ergebnistabelle benötigt wird, müssen zugelassene Forschende die Auswertung selbst durchführen. Siehe [FDZ zu § 282 Abs. 7 SGB III](https://fdz.iab.de/datenzugang/rechtsgrundlagen/) und [Antrag und Datenfernverarbeitung](https://fdz.iab.de/datenzugang/gastaufenthalt/).
+
+**Vorschlag für Prüfauftrag C.** Für welchen Anteil der im Ausgangsmonat B als niedrig entlohnt eingestuften Personen liegt am 31.01.2016 mindestens eine Beschäftigungsmeldung vor? Vor einem Antrag klären, ob sich Stunden und Entgelt für B in der gewählten Fassung zeitlich passend zuordnen lassen. Fehlt diese Grundlage, lässt sich die Gruppe unter 8,50 Euro so nicht bestimmen.
+
+- Die Ausgangsgruppe vor der Auswertung festlegen und jede Person im Nenner behalten. Im Zähler zählt jede Person mit mindestens einer gültigen Beschäftigungsmeldung am Stichtag einmal. Reine Einmalzahlungen ausschließen und Unterbrechungen gesondert prüfen.
+- Ein Beispiel mit erfundenen Daten zeigt den Unterschied. Wer anfangs nur bei einer Bäckerei und am Stichtag bei derselben Bäckerei und einem Café gemeldet ist, zählt einmal als beschäftigt. Ein Betrieb ist hinzugekommen. Das belegt keinen Wechsel. Auch bei vollständig anderen Betriebsnummern kann der Arbeitgeber derselbe sein, etwa nach einem Filialwechsel. Siehe [Datenreport, Abschnitt 5.1.2](https://doku.iab.de/fdz/reporte/2025/DR_02-25.pdf#page=34).
+- Fehlende Meldungen und unklare Zuordnungen getrennt ausweisen. Beides belegt weder Erwerbslosigkeit noch null Euro Verdienst. Die Stichtagsquote allein misst auch keinen ursächlichen Beitrag des Mindestlohns.
 
 ### Auskunft der Statistischen Ämter
 
@@ -97,12 +113,31 @@ python3 -B pilot/pruefungen/lohn2015/ruecktest/pruefen.py
 python3 -B -m unittest pilot.test_ruecktest2015
 ```
 
+### Was passiert, wenn wir nur den ursprünglichen Betrieb sehen?
+
+Der [Versuch zur Betriebssicht](simulation/betriebssicht.py) verwendet ausschließlich synthetische Verläufe. Wir wählen im Oktober 2013 dieselben 720 Personen aus und vergleichen im Januar 2016 zwei Modellläufe. Der Pfad „Reaktion“ lässt unter anderem Stundenkürzungen und zusätzliche Austritte zu. Der Pfad „ohne“ enthält keinen zusätzlichen Eingriff. Ausgangsgruppe und Zufallsziehungen bleiben gleich. Die eingeschränkte Sicht beginnt erst bei der Auswertung des Zielmonats.
+
+| Monatliches Brutto je Person im Modell | Ohne Eingriff | Mit Reaktion | Differenz |
+|---|---:|---:|---:|
+| Alle 720 Personen, alle Jobs | 837,69 € | 830,90 € | −6,79 € |
+| Nur Personen mit Job im ursprünglichen Hauptbetrieb, alle Jobs | 831,13 € | 837,14 € | +6,00 € |
+| Dieselbe Auswahl je Pfad, nur Lohn aus dem ursprünglichen Hauptbetrieb | 815,34 € | 821,12 € | +5,78 € |
+
+**Schon die Auswahl dreht das Vorzeichen.** Im ersten Pfad sehen wir im ursprünglichen Hauptbetrieb noch 338 Personen, im zweiten 325. Wir vergleichen dadurch unterschiedlich zusammengesetzte Gruppen. Das Ausblenden weiterer Jobs verändert die Differenz anschließend um rund −0,22 €. Alle Differenzen beruhen auf ungerundeten Mitteln.
+
+Im Pfad „Reaktion“ fehlen beim Blick auf den Ausgangsbetrieb 395 Personen. Im Modell arbeiten davon 351 anderswo und 44 haben keinen Job. Bei 47 der 325 sichtbaren Personen fehlt zusätzlich Verdienst aus einem anderen Betrieb. Die vollständige künstliche Welt macht diese Unterscheidung möglich. Aus einer fehlenden Abrechnung allein ließe sie sich nicht ableiten.
+
+Das Beispiel belegt einen möglichen Messfehler. Vorzeichen, Größen und Wechselhäufigkeiten sind keine empirischen Befunde für Deutschland. Reproduktion im Projektstamm mit `python3 -B -m pilot.pruefungen.lohn2015.ruecktest.simulation.betriebssicht` (Startwert 2015, 24 Regionen).
+
 ## 5 · Vorläufige Entscheidung und nächste Schritte
+
+**Aktueller Arbeitsweg ohne externe Partner.** Die [Kalibrierung mit öffentlichen Daten](simulation/Kalibrierung.md) prüft Beschäftigung und Betriebsverbleib an IAB-Gruppenquoten sowie Monatsverdienste an Destatis-Tabellen. Sie erweitert die [Querschnitte 2022](../../lohn2022/README.md) um weitere Zeitpunkte. Die folgenden Daten- und Zugangsfragen bleiben für eine spätere empirische Prüfung dokumentiert. Die Partnersuche ruht.
 
 | Auftrag | Stand | Nächster entscheidender Nachweis |
 |---|---|---|
-| A · Verdienst unter Reform | Exakte Messung zurückgestellt | Z klärt zuerst, ob echte Monatsabrechnungen über Betriebswechsel und parallele Jobs hinweg einschließlich Abgängen verfügbar sind. Sonst die Frage nach gemeldeter Beschäftigung am 31.01.2016 getrennt planen. |
+| A · Verdienst unter Reform | Mit den geprüften IAB- und Verdienstdaten nicht messbar | Z prüft bei möglichen Abrechnungspartnern zuerst, ob sie für dieselben Personen den Vorlauf und Januar 2016 einschließlich paralleler Jobs, Wechsel und belegter Abgänge abdecken. Der historische Informationsstand ist gesondert nachzuweisen. |
 | B · Reformbeitrag | Gesperrt | A und B sichten unabhängig die früheren Signale und Sonderregeln. Vor Zielzugriff Vergleichsgruppen, mögliche Übertragung, Drift, Ausfälle, Schwellen und Präzision mit L und U begründen. |
-| C · Begleitfragen | Als eigener Entwurf weiterverfolgen | Z klärt die Verknüpfbarkeit der SOEP-Wellen und Interviewdaten. Für die Arbeitszeit und Arbeitsdruck fehlen eigene durchgängige Messnachweise. |
+| C · Beschäftigung | Stichtagsvergleich grundsätzlich möglich | Z klärt wissenschaftlichen Träger, Auswertungsteam und Eignung der Stundenangaben für die Ausgangsgruppe vor einem SIAB-Antrag. |
+| C · Weitere Begleitfragen | SOEP-Antwort ausstehend | Z klärt die Verknüpfbarkeit der SOEP-Wellen und Interviewdaten. Für Arbeitszeit und Arbeitsdruck fehlen durchgängige Messnachweise. |
 
-**Nächster organisatorischer Schritt.** Träger, unabhängige Rollen, Finanzierung und geschützte Umgebung klären. Rückmeldungen zu den [Fragen an die Datenstellen](Arbeitsbogen.md#fragen-für-die-datenstellen) nach Monatsbezug, Vollständigkeit und zulässigen Zugriffswegen auswerten. Die Voranfragen begründen noch keinen Datenzugang. Für die eigentliche Prüfung braucht es anschließend getrennte Zugriffsrechte, eine protokollierte Abgabe, eine vom Modellteam unabhängige Zielauswertung und ein schriftliches Votum. Bis dahin keine empirische Freigabe.
+**Bei einer späteren Wiederaufnahme der Partnersuche.** Träger, unabhängige Rollen, Finanzierung und geschützte Umgebung klären. Rückmeldungen zu den [Fragen an die Datenstellen](Arbeitsbogen.md#fragen-für-die-datenstellen) nach Monatsbezug, Vollständigkeit und zulässigen Zugriffswegen auswerten. Die Voranfragen begründen noch keinen Datenzugang. Für die eigentliche Prüfung braucht es anschließend getrennte Zugriffsrechte, eine protokollierte Abgabe, eine vom Modellteam unabhängige Zielauswertung und ein schriftliches Votum. Bis dahin keine empirische Freigabe.
