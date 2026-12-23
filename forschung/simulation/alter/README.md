@@ -1,5 +1,7 @@
 # Wer trägt Rente und Pflege bis 2045?
 
+**#82 · [Wer bezahlt Rente und Pflege?](Finanzierung.md)** Neun Finanzierungswege zeigen, wie sich die Last bis 2070 auf Haushaltseinkommen, private Arbeitskosten und Staatsschulden verteilt.
+
 **[Folgerechnung bis 2070](Langfrist.md)** Die folgenden Zahlen beschreiben den Bedarf der Kassen. Der neue Vergleich ergänzt die öffentlichen Arbeitgeberkosten, die fortbestehenden Pensionen und die späteren Rentenansprüche. Für die Beurteilung einer Ersparnis ist diese Folgerechnung maßgeblich.
 
 **#82 · Arbeitsstand vom 23. Dezember 2026** · [Rechenweg und Daten](Methode.md) · [Jahreswerte](ergebnisse/jahre.csv) · [Annahmen ändern](ergebnisse/annahmen.csv) · [Programmnachweise](ergebnisse/belege.csv)
