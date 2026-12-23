@@ -4,6 +4,16 @@
 
 **Stichtag 23. Dezember 2026.** Der [Rechenstand 227f882](https://github.com/kaispriestersbach/deutschland-durchgerechnet/tree/227f8822591c5763843bf460f9d573bdf204b0cd) enthält die Eingaben, die Integration und die fünf Ergebnistabellen. Der nachfolgende Berichtscommit ergänzt Dokumentation, Druckfassung und Integritätsprüfung. Für die vollständige Reproduktion den Berichtscommit verwenden. Ein späterer Branchstand oder die spätere Fassung eines verlinkten Webdokuments kann abweichen.
 
+## Neue Rechnung auf dem sechsten Steuerlauf
+
+Die [Gesamtbilanz mit Lauf 6](lauf6/README.md) verbindet die sieben Hauptvarianten des Steuer- und Transfermodells samt Sozialversicherung mit den übrigen Jahresbausteinen. Wir berechnen 168 Jahreskonten und 30 Gruppen je Konto. Die früheren fünf Tabellen und die Druckfassung bleiben als Vergleich erhalten. Für die neuere Fassung gelten [eigene Konten und Quellen](lauf6/Methode.md). Die zusätzlichen Rechnungsschritte sind im Projektstamm separat aufrufbar.
+
+```sh
+python3 -B -m forschung.simulation.gesamt.lauf6.pruefen
+python3 -B -m unittest forschung.test_gesamt_lauf6
+python3 -B -m forschung.simulation.gesamt.lauf6.ansicht
+```
+
 ## Ergänzungen bei der Zusammenführung in main
 
 Für den exakten Berichtsstand gilt [9e91bc4 mit der ursprünglichen Prüfliste über 1.301 Dateien](https://github.com/kaispriestersbach/deutschland-durchgerechnet/tree/9e91bc420734bd239f94da71e74dab920d3970d4/forschung/simulation/gesamt). Die Tabelle unten dokumentiert die Eingaben dieser Fassung. Der integrierte Stand enthält zusätzlich die folgenden Erweiterungen. Die Prüfliste im jeweiligen Checkout gehört zu dessen Dateistand.
@@ -15,7 +25,7 @@ Für den exakten Berichtsstand gilt [9e91bc4 mit der ursprünglichen Prüfliste 
 * Der [vierte Steuerlauf](../steuer/ueberleitung/README.md) vergleicht Steuerfälle und laufende Haushaltseinkommen. Er bewahrt die 13 oberen Steuerklassen und rechnet die sieben Programme auf 20.097 Profilen. Die ursprüngliche integrierte Prüfliste vor dieser Ergänzung steht in [46af140](https://github.com/kaispriestersbach/deutschland-durchgerechnet/tree/46af1405926ae2d9b6fc86c793278cedd602f6f9/forschung/simulation/gesamt).
 * #107 bei `ec967b0` untersucht [neun Finanzierungswege für Rente und Pflege](../alter/Finanzierung.md) bis 2070. Die Belastungen erfassen nur die Finanzierung. Die anschließende [Lebenszeitrechnung](../alter/Lebensbilanz.md) bei `24fbdf9` berücksichtigt angenommene Ansprüche und Pflegeleistungen in 21 Gruppen sowie Einzelfällen. Diese Barwerte sind keine Jahressalden. Der [Generationenvergleich](../alter/Generationen.md) bei `52908da` untersucht zusätzlich den Schuldendienst für die Geburtsjahrgänge 1925 bis 2110. Ab 2071 gelten eigene Fortschreibungsannahmen.
 
-Berichtsdateien und die fünf Ergebnistabellen bleiben unverändert. Die ergänzenden Ergebnisse werden weder zu den gemeinsamen Jahreskonten addiert noch als neue Ausgangsbevölkerung der Gesamtbilanz eingesetzt. Der Prüflauf für Alter umfasst nun auch die Finanzierung. Die zusätzlichen Steuerrechnungen lassen sich mit `python3 -B -m forschung.simulation.steuer.spitze.pruefen` und `python3 -B -m forschung.simulation.steuer.ueberleitung.pruefen` prüfen.
+Berichtsdateien und die fünf Ergebnistabellen bleiben unverändert. Die oben aufgeführten Ergänzungen ändern die Jahreskonten der eingefrorenen Fassung nicht. Die neue Integration verwendet dafür eigene Ergebnistabellen. Der Prüflauf für Alter umfasst nun auch die Finanzierung. Die zusätzlichen Steuerrechnungen lassen sich mit `python3 -B -m forschung.simulation.steuer.spitze.pruefen` und `python3 -B -m forschung.simulation.steuer.ueberleitung.pruefen` prüfen.
 
 **Numerische Reproduktion.** Die Erweiterung zur Einkommensspitze nutzt `math.fsum` für die Summierung der Gewichte und Ranggrenzen. Eine Übernahme in die frühere Finanzierungsrechnung veränderte beim Integrationstest die Datei `gruppen.csv`. Deshalb verwenden die gemeinsamen Finanzierungsläufe einschließlich #108 und #109 für diese Schritte weiterhin `sum` wie im Berichtsstand. Der Vergleich prüft alle fünf Dateien ohne Lockerung der Genauigkeit. Für bytegleiche Vergleiche die unten genannte Python-Version verwenden.
 

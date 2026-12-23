@@ -2,6 +2,8 @@
 
 [**Kai Spriestersbach**](https://github.com/kaispriestersbach) · Forscher hinter »Deutschland durchgerechnet«
 
+**Aktuelle interne [Gesamtbilanz mit Steuerlauf 6](forschung/simulation/gesamt/lauf6/README.md)** · Sieben Programme, drei vollständige Umlagen und drei weitere Finanzierungswege. Wir vergleichen die Familienbudgets 2026 bis 2029, die Gewinner und Verlierer und den öffentlichen Finanzierungsbedarf.
+
 **Eingefrorener Forschungsstand vom 23. Dezember 2026** · [Wissenschaftliche Gesamtbilanz](forschung/simulation/gesamt/README.md) · [PDF](forschung/simulation/gesamt/Gesamtbilanz.pdf) · [Tabellen und Reproduktion](forschung/simulation/gesamt/Reproduktion.md)
 
 **Was kommt von einer Reform im Alltag an?** Wie viel Geld bleibt einer Familie am Monatsende? Wer gewinnt Zeit, wer gerät unter Druck?
@@ -101,6 +103,7 @@ Offen sind unter anderem die [getrennte Sichtung der Studien](forschung/p05/READ
 
 Für die Offline-Nutzung das [Projekt als ZIP herunterladen](https://github.com/kaispriestersbach/deutschland-durchgerechnet/archive/refs/heads/main.zip) und entpacken. Die [Startseite](index.html), die Demo und die Lesefassung lassen sich direkt im Browser öffnen.
 
+- `python3 -B -m forschung.simulation.gesamt.lauf6.pruefen` prüft die [Gesamtbilanz mit Steuerlauf 6](forschung/simulation/gesamt/lauf6/README.md). `python3 -B -m forschung.simulation.gesamt.lauf6.ansicht` erstellt die lokale Ansicht aus den Ergebnistabellen in `output/forschung/simulation/gesamt/lauf6/index.html`.
 - `python3 -B -m forschung.simulation.steuer.versicherung.pruefen --lokal` zeigt den [sechsten Steuerlauf](forschung/simulation/steuer/versicherung/README.md) in `output/forschung/simulation/steuer/versicherung/index.html`.
 - `python3 -B -m forschung.simulation.steuer.bandbreiten.pruefen --lokal` zeigt den [fünften Steuerlauf](forschung/simulation/steuer/bandbreiten/README.md) in `output/forschung/simulation/steuer/bandbreiten/index.html`.
 - `python3 -B -m forschung.simulation.steuer.lesarten.pruefen --lokal` zeigt die [Auslegungen strittiger Maßnahmen](forschung/simulation/steuer/lesarten/README.md) in `output/forschung/simulation/steuer/lesarten/index.html`.
