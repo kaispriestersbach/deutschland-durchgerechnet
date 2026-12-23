@@ -1,0 +1,15 @@
+Partei;Umfang;Anzahl;Bestand;Einzelfall;Erweiterung;Offen;Position;Schnittstelle;Variante;Verknüpft;Ziel oder Prüfung
+afd;Kern;61;4;6;2;15;7;1;3;6;17
+afd;Gesamtsuche;139;4;15;2;15;9;41;3;6;44
+bsw;Kern;44;3;6;0;11;2;1;6;2;13
+bsw;Gesamtsuche;70;3;8;0;11;4;11;7;2;24
+fdp;Kern;80;4;10;0;35;4;2;5;3;17
+fdp;Gesamtsuche;121;4;11;0;36;6;29;6;3;26
+gruene;Kern;76;4;2;0;21;5;5;9;0;30
+gruene;Gesamtsuche;143;4;7;0;21;7;43;12;0;49
+linke;Kern;103;18;14;2;44;1;2;2;4;16
+linke;Gesamtsuche;177;18;25;5;45;1;50;4;7;22
+spd;Kern;48;3;5;0;10;3;2;6;1;18
+spd;Gesamtsuche;107;3;8;0;10;9;40;6;1;30
+union;Kern;63;5;6;0;25;4;1;8;1;13
+union;Gesamtsuche;120;5;6;0;25;9;25;13;1;36

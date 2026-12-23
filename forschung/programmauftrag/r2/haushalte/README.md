@@ -1,5 +1,7 @@
 # Welche Haushalte gewinnen oder verlieren?
 
+[Zur Folgerechnung mit Familienbesteuerung, zusätzlichen Transfers und Tarifvarianten](../ausbau/README.md)
+
 **#81 mit #92 · 23. Dezember 2026 · Technische Rechenprobe, keine Hochrechnung**
 
 Zwei Alleinlebende haben im Modell jeweils 7.684 € netto im Monat. Der erste Haushalt hat 11.525 € mehr Schulden als Vermögen. Der zweite besitzt netto fast 1,5 Mio. €. Bei der Linken gewinnt der erste im Jahr 1.865 €, der zweite verliert 5.163 €. Das gemeinsame Einkommen allein erklärt den Unterschied nicht. [Die beiden Profile](ergebnisse/profile.csv) unterscheiden sich im Bestand und damit auch beim unterstellten Kapitalertrag. Allein die laufende Vermögensteuer kostet den zweiten Haushalt im Modell 5.066 €.

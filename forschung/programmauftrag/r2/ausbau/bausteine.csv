@@ -1,0 +1,80 @@
+Modul;Stand;Umsetzung_oder_Grenze;Regeln
+R2;Bestand;Tarife, Soli, Kapital und private Vermögen aus R2. Fehlende Spitzengruppe und Betriebsanteile bleiben offen.;afd-49.1 afd-z015016.1 afd-52.1 afd-51.1 N10 bsw-20.3 fdp-8.1 fdp-8.2 fdp-8.3 fdp-9.1 gruene-44.2 gruene-8.1 gruene-8.2 N19 linke-12.1 linke-12.2 linke-12.3 linke-12.4 linke-z011033.1 linke-67.1 linke-67.2 linke-9.1 linke-9.2 linke-9.3 linke-9.4 linke-z010027.1 spd-21.1 spd-21.2 union-8.1 union-21.1 union-42.3
+Konsum;Bestand;Halbe Nahrung, volle Weitergabe. Produktabgrenzung und Weitergabe variieren.;linke-3.1 spd-29.4 bsw-39.1 linke-z006010.1 linke-z011010.1
+Gastronomie;Variante;Nur Warenkorbprobe mit halber Verpflegung der Klasse und angenommenen 19 % auf 7 %.;afd-46.2 bsw-39.2 fdp-11.1 union-8.2
+Grundzahlung;Bestand;R2-Bedarf, Vermögensgrenze und Antrag nur in der Transferprobe. Keine Dauer- oder Sanktionsannahme aus EVS.;linke-23.1 linke-23.2 linke-z015014.1 union-18.5 union-18.6
+Erwerb;Einzelfall;Nur R2-Erbschafts- und Schenkungsproben. Kein Ereignis aus Beständen erzeugen.;afd-51.2 bsw-21.4 fdp-10.1 fdp-10.2 gruene-43.1 gruene-43.2 linke-11.4 linke-11.5 linke-13.1 linke-13.2 linke-13.3 linke-13.4 linke-z011039.1 spd-22.2 spd-22.3 union-21.2
+R2-Ereignis;Einzelfall;In den zwölf R2-Fällen getrennt getestet. Keine Häufigkeit für EVS unterstellen.;N74 afd-24.2 afd-24.3 linke-41.1 union-18.3 union-22.3
+Familiensplitting;Erweiterung;Kinder als volle Tarifteile, Kindergeld bleibt, keine zusätzliche Kinderfreibetragswirkung. Ersatz des Kindergelds als Gegenprobe.;K-afd-060-004.1 afd-z060005.1
+Kindergeld;Erweiterung;350 Euro je Kind, volle Freistellung in der Grundzahlung. Kein zusätzliches Bündel buchen.;linke-25.4 linke-25.5
+Klimageld;Erweiterung;320 Euro jährlich je Person im Haushalt steuerpflichtig, keine Nachzahlung. Familienbetrag bei Hauptverdienst.;linke-4.1 linke-z007008.1
+Alleinerziehende;Erweiterung;45 % des Textbetrags als erstattbare Gutschrift statt Abzug. Aktueller Bezugsbetrag als Alternative.;linke-z016015.1
+Pauschale;Variante;Grundfreibetrag um 500 bzw. 1500 Euro erhöhen. Keine Ableitung der Armutsgrenze.;bsw-20.4 gruene-44.1 union-2.1
+Tarifstreckung;Variante;Zusätzlich Strecke bis zum Spitzensatz um 5000 bzw. 15000 Euro verlängern. Keine doppelte Tarifentlastung.;bsw-20.5 union-z014005.1 union-2.2
+Beitragsbasis;Variante;Freibetrag und höhere Grenze in R1 für Arbeitnehmer gekoppelt. Ansprüche unverändert, Kostendeckung offen.;bsw-22.1 bsw-22.2 bsw-22.3
+Kindergleichheit;Variante;Vorteil auf Kindergeld begrenzen, alternativ bisherige Günstigerprüfung. Keine eindeutige Höhe.;bsw-z032005.1
+Chancentarif;Variante;Linearer Grenzsatz 14 bis 42 Prozent bis zur genannten Schwelle als Endstufe.;fdp-z014011.1 fdp-z014016.1
+Sparer;Variante;Zusätzliche 250 bzw. 500 Euro je Erwachsenem, nur einmal.;fdp-z016009.1 gruene-z075002.1 gruene-z098020.1
+Steuergutschrift;Variante;Abzug entfällt, 25 bzw. 40 Prozent des Bezugsbetrags. SPD auf Tarifsteuer begrenzt, Grüne erstattbar.;gruene-z083004.1 spd-z027008.1
+Aufstockung;Variante;Erstattbare Erwerbsgutschrift nur bei modellierter Grundzahlung. Anrechnung alternativ testen.;gruene-44.4
+Kapital;Variante;Progression nur in separater Gegenprobe. Unternehmensvorbelastung unbekannt.;gruene-z074001.2
+Wahlrecht;Variante;Wie bei Neuehe als Extremfall mit vollständigem freiwilligem Wechsel. Anteil unbekannt.;gruene-8.3
+Soli;Variante;Im Modell kein zusätzlicher SPD-Soli-Zahler. Integration bei Grünen betragsgleich, Linke mit offenem Spitzennachweis.;spd-z019009.1 gruene-44.3
+Steuerziel;Variante;Zusätzlicher Tarifabzug von 1 bzw. 2 Prozentpunkten über dem Grundfreibetrag, Auslauf und Belastung oben. Zielquote nicht kalibrieren.;spd-27.1 spd-z005011.3 spd-27.2
+Vermögensoption;Variante;Nur Test mit 1 Prozent über 1 Mio. Euro. Keine bezifferte Schwelle oder Zusage der Grünen.;spd-22.1 gruene-43.4
+Kinderausgleich;Variante;Halber bzw. voller Weg zum Grundfreibetrag, proportional höheres Kindergeld. Kein doppelter Abzug.;union-42.1 union-42.2
+Einelternabzug;Variante;Bezugsbetrag um 500 bzw. 1500 Euro anheben.;union-z063022.1
+Entzug;Variante;Vergleich von 50 und 40 statt 60 Prozent Anrechnung auf Erwerb. Wohngeld bleibt separat offen.;fdp-19.6 union-18.4 union-z031021.1
+Vorschuss;Variante;Nur bei einem Kind und angenommenem Vorschuss. Hälftige Anrechnung für Grüne, bei Linken nur Modellwert.;gruene-z083005.1 linke-25.6
+Zuschlag;Variante;Nur Belastungsprobe für zugewiesene Bezieher mit Kindern zum Höchstsatz, Altersstaffel und Verdrängung offen.;linke-27.1
+Kinderbedarf;Variante;Zusätzliche Ausgaben je Kind innerhalb des Restkorbs als Test, Konsumbetrag nicht beobachtet.;afd-94.2 linke-z011011.2
+Grundstück;Einzelfall;Ersterwerb im gesonderten Test, keine Erwerbswahrscheinlichkeit.;afd-35.1 bsw-z017018.1 fdp-45.5 fdp-45.6 K-union-034-006.1
+Rentenarbeit;Einzelfall;Getrennter Erwerbsfall mit erfüllter Altersbedingung.;afd-17.1
+Arbeitslosigkeit;Einzelfall;Ausgewählte Nettoersatzrate bei erfüllter Bedingung, keine Bezugsdauer aus EVS.;bsw-28.1
+Geburt;Einzelfall;Grenzproben bei unterstellter Geburt und Anspruch, kein laufendes Einkommen aus Kinderzahl ableiten.;N70 gruene-50.1 gruene-50.2 linke-25.2 N34 K-spd-026-015.1 K-spd-026-016.1 fdp-30.2
+Vermögensabgabe;Einzelfall;Höchstsatz und Raten am frei gewählten steuerpflichtigen Betrag. Kein Ansatz aus Modellrängen.;linke-11.1 linke-11.2
+Kinderfreibetrag;Variante;Nur mit zusätzlichem Abzug im AfD-Stresstest. Gleichzeitige Inanspruchnahme mit dem Splitting ist unklar.;afd-94.1
+Soli-Grenze;Variante;Bei der Linken als Gegenprobe Soli unterhalb des obersten Modellnetto-Dezils streichen. Keine empirische Rangposition.;linke-12.5
+Betragsziel;Offen;Brutto ohne eindeutige Periode. Keine Tarifgrenze aus 7500 ableiten.;bsw-20.1
+Wohngeld;Offen;Getrennte Mietstufe, Bruttokaltmiete und Wohngeldanspruch fehlen. Kein zweiter Entzug.;fdp-19.7 fdp-19.8 fdp-z020015.1
+Zugang;Offen;Kein Rückschluss auf Arbeitsverweigerung, Erwerbsfähigkeit oder Aufenthaltsstatus aus einer Zahlung.;fdp-27.5 union-18.7
+Fortschreibung;Offen;Einjahresprobe. Referenzindex, Startmonat und Rundung im Verlauf fehlen.;afd-z059004.1 afd-52.2 fdp-z014020.1 fdp-z014020.2 fdp-z016009.2 union-z014013.1 union-z014014.1 gruene-z098020.2 linke-z016015.2
+Klimafinanzierung;Variante;Nur CO₂-Probe mit frei gesetzten Erlösen, Rückgabequoten und Empfängern. Ausgabenpriorität der Union vorab abziehen.;gruene-24.2 gruene-z040013.1 fdp-40.2 union-14.3 union-14.4 union-z024028.1 N36
+Klimaindex;Offen;Pfad des CO₂-Preises und Bezugspunkt fehlen.;linke-z007009.1
+Ereignisabzug;Einzelfall;Nur Test mit zusätzlichem steuerpflichtigem Betrag und erfüllter Bedingung, keine Zuschläge aus Lohn ableiten.;spd-38.4 spd-29.2 fdp-8.4 union-2.4
+Fristen;Einzelfall;Nur zeitliche Schwellen. Keine automatische Sanktion oder Zahlung ableiten.;afd-24.1 fdp-19.1 linke-25.7
+Immobilien;Einzelfall;Verkauf bzw. Eigentumswechsel an gewählten Grenzwerten. Keine Häufigkeit aus Immobilienbesitz.;N09 K-spd-019-030.1 linke-z011042.1 afd-35.2
+Ausland;Einzelfall;Bruttobetrag ohne Abkommensentlastung bei unterstellter Staatenliste. Keine private Belastung zuweisen.;linke-17.1 linke-17.2 linke-17.3
+Sozialstatus;Einzelfall;Nur bestehende Alters- und Tagesgrenzen bei erfüllten Bedingungen. Kein Erkrankungsfall im Haushaltsbestand.;gruene-50.5 gruene-50.6 gruene-51.1
+Vereinszugang;Einzelfall;Nur freiwillig gewählter Ersteintritt mit bekanntem Beitrag. Keine Teilnahme aus Kinderzahl unterstellen.;bsw-33.1 linke-26.1
+Energie;Offen;Verbrauch je Energieträger, Vorbelastung, Weitergabe und EU-Beschluss fehlen.;union-13.4 fdp-z017015.1 fdp-46.2 gruene-z017010.2 linke-z032036.1 union-z036006.1 union-z014022.1
+Auslandsteuer;Offen;Internationale Bemessungsgrundlage, Anrechnung im Wohnsitzland und Beteiligungsverhältnisse fehlen.;gruene-43.3 spd-z019021.1 linke-z010034.1 linke-z013015.1 linke-z013016.1 spd-z064013.1
+Übertragung;Offen;Verwandtschaft, Gegenstand, früherer Erwerb, Begünstigungsnachweis oder Zahlungszeitpunkt fehlen im EVS-Profil.;gruene-z073021.2 linke-z011029.1 linke-z011039.2 linke-z011039.3 spd-z019017.1 union-z010008.1 union-z010008.2 spd-z016019.1
+Tarifzusammenhang;Verknüpft;Richtung oder Regelzusammenhang bereits beim konkreten Tarif berücksichtigt. Kein zweiter Betrag.;linke-z011022.1 linke-z011022.2 afd-46.1 N04 afd-z021003.1 afd-z057010.1 afd-49.2 linke-z005023.1 linke-z005023.2
+Leistungsumbau;Verknüpft;Rahmen für Grundzahlung oder Zuverdienst. Nicht als neue Zahlung neben Teilinstrumenten ansetzen.;afd-11.1 union-18.1 K-bsw-022-006.2 bsw-28.2 fdp-z019022.1 fdp-z020011.1 fdp-z044031.1 spd-z037013.2
+Mitwirkung;Offen;Nachgewiesener Verstoß, Dauer, Zumutbarkeit, Unterbrechungen und Härtefall fehlen. Keine Sanktion aus bloßem Bezug.;N69 bsw-z022014.1 fdp-z019026.1 fdp-z019028.2 fdp-19.2 fdp-19.3 fdp-19.4 union-z031014.1 afd-73.8
+Arbeitslosenversicherung;Offen;Versicherungsmonate, Beschäftigungsverlauf, Pflege, Qualifizierung, Sperrzeiten und Ende fehlen.;bsw-z022010.1 bsw-z022010.2 bsw-z022010.3 linke-z028027.1 linke-z028027.2 linke-41.2 linke-41.3 spd-z012034.1 bsw-z022011.1 bsw-z022011.2 bsw-z022011.3 gruene-z100009.1 bsw-z042011.1
+Kapitalereignis;Offen;Realisierte Gewinne und Verluste, Anlageprodukt, Anschaffungszeitpunkt oder Vertrag fehlen. Kein Ersatz durch Durchschnittsertrag.;fdp-z016011.1 N37 fdp-z010005.1 fdp-z010005.2 fdp-z010013.1 fdp-13.1 fdp-z016010.1 fdp-z021011.1 union-z034017.2 union-z034023.1 union-z034025.1 union-z035024.1
+Verwaltung;Offen;Prüfung, Beratung oder Datenzugriff ohne bezifferte Änderung der Teilnahme, Festsetzung oder Kosten.;fdp-z019028.1 fdp-z020018.1 fdp-z020018.2 fdp-z020018.3 gruene-z037007.1 gruene-z087004.1 K-gruene-100-004.1 linke-9.5 spd-z037016.1 union-18.2 union-z031024.1
+Migration;Offen;Aufenthalt, Rechtskreis, Leistungsart und Haushaltszusammenhang unbekannt. Kein Status aus Einkommen oder Vermögen.;afd-z026007.1 afd-73.4 afd-73.5 afd-73.6 afd-73.7 fdp-27.1 linke-z052018.1
+Leistungshöhe;Offen;Referenzzeitraum, regionaler Bedarf, Alter, Status oder einzelne Vermögenspositionen zusätzlich nötig.;afd-22.2 afd-26.2 afd-z173005.1 fdp-19.5 gruene-z099014.1 gruene-z099015.1 gruene-z100014.1 linke-23.3 linke-z017011.1 linke-z020009.1 linke-z057010.1 K-linke-011-013.1
+Verfahren;Position;Vorauszahlung oder Erklärung ändert allein die modellierte Jahressteuer nicht. Unterjähriger Effekt offen.;fdp-z015028.1 fdp-30.1 gruene-z074010.1 gruene-z074010.2 spd-31.3 union-z018011.1
+Betrieb;Schnittstelle;Unternehmen, Gewinn, Vorsteuer, Verträge oder wirtschaftliche Überwälzung nicht aus Haushaltsnetto bestimmbar.;linke-19.3 afd-z057010.2 K-bsw-017-016.1 fdp-z014026.1 fdp-z016002.2 gruene-z074003.1 gruene-z074016.1 gruene-z105020.2 gruene-z112015.1 gruene-z126003.1 spd-z028012.1 union-z018019.1
+Immobilienbestand;Offen;Verkehrswert, Standort, Veräußerungsgewinn, Mietvertrag oder Anteilskette fehlen. Kein kommunaler Ausgleich ohne Steuerbasis.;afd-z059011.1 K-bsw-017-006.1 fdp-z016012.1 gruene-z074001.1 linke-z009030.1 linke-z009030.2 linke-z009032.2 linke-10.1 linke-z010036.1 linke-z011041.1 linke-z011043.1 union-50.3
+Abzüge;Offen;Ausgaben, Begünstigungsberechtigung, Pendelweg, Erwerbsverlauf oder Umfang der Tätigkeit fehlen.;afd-z020002.1 fdp-z015029.1 fdp-30.3 fdp-30.4 fdp-33.1 fdp-33.2 gruene-z020004.1 gruene-z020004.2 gruene-z083008.1 gruene-z111014.1 linke-z036025.1 spd-29.3 union-2.3 union-z015014.1 union-z018017.1 union-37.1 union-37.2 union-42.5
+Mobilität;Offen;Verkehrsmittel, Fahrzeugmerkmale, Reisen oder Arbeitgeberleistung fehlen.;afd-43.3 fdp-z017018.1 fdp-z043019.1 gruene-z040006.1 gruene-z040020.1 linke-z032001.1 linke-z036026.1 linke-z037026.2 linke-z037030.1 linke-z037030.2 linke-55.5 spd-z007030.1 spd-4.1 spd-4.2
+Waren;Offen;Kein produktspezifisches Budget, Steuersatz oder räumlicher Geltungsbereich. Kein weiterer Vorteil aus demselben Nahrungsbetrag.;afd-103.2 bsw-z012027.1 fdp-z015007.1 gruene-z031010.1 gruene-z074021.1 gruene-z074022.1 linke-3.2 linke-3.3 linke-3.4 linke-12.6 linke-z011011.1 linke-z011012.1 linke-z011012.2 linke-z042031.1 union-z014022.2
+Krise;Offen;Krisenauslöser, Dauer und eigene Bemessungsgrundlage fehlen.;linke-z006055.1 linke-z006055.2 linke-z011001.1
+Zweckbindung;Schnittstelle;Verwendung bestehender Einnahmen ohne eigene Haushaltszahlung.;linke-z038017.1
+Künstler;Schnittstelle;Beruf oder Versicherung und einschlägige Beitragsbasis fehlen.;spd-z051011.1
+Versicherungszeit;Einzelfall;Nur neue Kohorte bei unfreiwilligem Jobverlust. Je zwei volle zusätzliche Jahre ein Monat, keine Altansprüche.;afd-20.1 afd-20.2 afd-20.3 afd-z022001.1
+Depot;Einzelfall;Bruttoeinzahlung ohne Verzinsung, keine verfügbare Geldleistung.;afd-15.3
+Eigenbetreuung;Einzelfall;Altersprüfung bei voller Eigenbetreuung, Betrag und Verdrängung anderer Zahlungen offen.;afd-16.4
+Weiterbildung;Einzelfall;Ersatzrate bei Qualifizierung nach Jobverlust als Alternative zum Arbeitslosengeld.;linke-44.3
+Transaktion;Einzelfall;Einmal je einfachem Wertpapierkauf, keine Überwälzung oder Handelsreaktion.;linke-18.1
+Wohngeldfrist;Einzelfall;Bescheiddatum bei vollständigem Antrag ohne Rückfrage. Auszahlungshöhe bleibt offen.;linke-6.8
+Kindergrundsicherung;Verknüpft;Keine fünfte Zahlung neben Teilinstrumenten. Unterkunft im Modellbedarf enthalten, besondere Bedarfe offen.;linke-z016029.1 linke-27.2 linke-27.3
+Alter;Einzelfall;Nur Lücke zur genannten Schwelle vor regionalem Zuschuss. Alter und beitragsrechtliche Bedingungen nicht aus EVS ableiten.;linke-24.6
+Beitragsgrenze;Einzelfall;Separate Renten- und Krankenversicherungsbasis, keine Addition zum pauschalen R1-Beitrag.;linke-24.3 linke-30.1 linke-30.2 K-linke-018-005.2
+Rechtskreis;Einzelfall;Nur unterstellte Einzelfälle mit expliziter Bedingung, Alternativleistung und Dauer. Kein Status aus dem Modellhaushalt ableitbar.;K-afd-026-010.1 fdp-27.3 fdp-27.8 fdp-27.9 K-bsw-037-001.2
+Kürzung;Einzelfall;Nur bei eigens vorgegebenem Ereignis und ohne Härtefall. Testquote und Dauer sind frei gesetzt.;bsw-z022015.1 fdp-z019029.1 union-z031030.2
