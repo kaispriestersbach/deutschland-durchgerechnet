@@ -2,6 +2,8 @@
 
 **Interner Simulationsstand 0.4 · 23. Dezember 2026** · [Projektziel](../../konzept/Entwicklungsplan-0.4.md) · [Daten, Gleichungen und Modellgrenzen](Methode.md) · [Jahresergebnisse](ergebnisse/jahre.csv) · [Kalibrierung](ergebnisse/abgleich.csv) · [Zweite Rechnung](ergebnisse/kontrolle.csv)
 
+**Aktueller Vergleich für Steuern und Transfers** · Die [eigene Rechnung für sieben Programme](steuer/README.md) berechnet die Beträge je Fall und weist Abweichungen zum ifo aus. Sie enthält eine neue Folgerechnung für 2026 bis 2029. Die folgenden Tabellen dokumentieren den ersten Lauf mit übernommenen Studienwerten.
+
 Wir rechnen ausgewählte Entscheidungen der sieben Programme über vier Jahre gemeinsam durch. Eine Steueränderung kann das verfügbare Einkommen erhöhen. Wie viel davon übrig bleibt, hängt auch von den Maßnahmen für Betriebe und von der Finanzierung ab. Für jedes Paket lassen sich diese Zusammenhänge in der lokalen Ansicht einzeln prüfen.
 
 **Die vollständige Simulation bleibt das Ziel.** Der erste Lauf verwendet für Einkommensteuer, Beiträge und Transfers die veröffentlichten Ergebnisse des [ifo Instituts](https://www.ifo.de/DocDL/sd-2025-digital-02-bloemer-etal-bundestagswahl-2025-wahlprogramme-ZEIT.pdf). Eigene Module ergänzen Lohnuntergrenze, Lebensmittelpreise, CO₂-Preis und Ausgleich, Unternehmensregeln, Altersrenten und Vermögensteuer. Die Annahmen zu Finanzierung und Verhalten stammen teils von uns. Die Programme sind unterschiedlich weit erfasst. Eine Rangfolge der vollständigen Programme lässt sich daraus nicht ableiten.
@@ -39,7 +41,7 @@ Bei der FDP ändert sich für dieselben 96 Profile der Jahresbetrag vor Umlage v
 
 Die [25 eigenen Festlegungen](regeln.csv) verweisen auf 32 Kennungen des [Regelregisters](../programmauftrag/r0/konsens/register.csv). Die erzeugte Tabelle `felder.csv` prüft alle 245 Kombinationen aus Partei und Thema. 179 stehen ausdrücklich auf „offen“, bei weiteren 28 ist der Einzelbeitrag im übernommenen Steuer- und Transferpaket ungeklärt. Auch eine erfasste Teilregel bedeutet keine vollständige Abbildung des Feldes. Beispiele sind Aufenthaltsrecht und Migration, Währungsumstellung, Wohnungsangebot, Pflegezugang und Betreuungszeiten. Unbekannte Wirkungen bleiben offen. Die Schätzung zur inländischen Nachfrage trägt keine BIP- oder Beschäftigungsprognose.
 
-Der nächste Schritt im [Arbeitsplan](../../konzept/Entwicklungsplan-0.4.md) ist die eigene Berechnung der Steuer- und Transferregeln auf derselben kalibrierten Ausgangsbevölkerung. Parallel brauchen wir für die großen ausgelassenen Entscheidungen die Wirkung auf dieselben Personen, ihre Rechte, ihre verfügbare Zeit und die öffentlichen Konten.
+Zu Punkt 1 im [Arbeitsplan](../../konzept/Entwicklungsplan-0.4.md) liegt jetzt eine [eigene Steuer- und Transferrechnung](steuer/README.md) vor. Offene Fragen betreffen insbesondere den tatsächlichen Leistungsbezug, die Einkommensspitze und die Tiefe der Kinderarmut. Parallel brauchen wir für die großen ausgelassenen Entscheidungen die Wirkung auf dieselben Personen, ihre Rechte, ihre verfügbare Zeit und die öffentlichen Konten.
 
 ## Ansicht und Daten reproduzieren
 

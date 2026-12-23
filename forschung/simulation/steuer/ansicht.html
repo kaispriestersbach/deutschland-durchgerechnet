@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="de">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Steuern und Transfers · Deutschland durchgerechnet</title>
+<style>
+:root{--ink:#122c3e;--weak:#425c6c;--paper:#f6f5f0;--blue:#136580;--warm:#a54924;--line:#d5dfe1;--teal:#08665d}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.53 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+header{background:#102e41;color:white;padding:28px 0 42px;border-bottom:5px solid #e6ad58}
+main,header>div{width:min(1140px,93%);margin:auto}main{padding:26px 0 55px}
+h1,h2,h3,p{margin:0}h1{font:500 clamp(36px,5vw,68px)/1.07 Georgia,serif;letter-spacing:-.03em;margin:28px 0 14px}
+h2{font:500 clamp(24px,3vw,34px)/1.18 Georgia,serif;margin:4px 0 14px}h3{font-size:17px;margin:17px 0 9px}
+header p{max-width:770px;color:#deebf1}header b{color:#ffd89f}
+.kicker,.sub{font-size:12px;letter-spacing:.13em;font-weight:720;text-transform:uppercase}.sub{color:var(--blue)}
+.row,.top{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+section,details{background:#fff;border:1px solid var(--line);border-radius:8px;margin:0 0 18px;padding:clamp(16px,2.4vw,30px);min-width:0}
+section p,details p{color:var(--weak);font-size:15px;margin-top:12px;max-width:95ch}
+label{font-weight:600;font-size:13px}select,button{font:inherit;color:var(--ink);border:1px solid #aebfc6;border-radius:4px;padding:9px 11px;background:white;cursor:pointer;max-width:100%}select{display:block;font-size:16px;font-weight:500;margin-top:4px}
+button{border:none;background:none;padding:6px 0;text-align:left;font-weight:650;text-decoration:underline;text-underline-offset:4px;color:var(--blue)}
+button:hover,a:hover{color:var(--warm)}:focus-visible{outline:3px solid #df8932;outline-offset:3px}
+.scroll{overflow-x:auto;margin-top:12px}
+table{width:100%;border-spacing:0;border-collapse:collapse;font-size:15px}
+th,td{text-align:right;border-bottom:1px solid #e4eaeb;white-space:nowrap;padding:9px 12px}
+th{font-size:13px;color:var(--weak);font-weight:650;background:#eff4f4}th:first-child,td:first-child{text-align:left;padding-left:9px;white-space:normal}
+tr:last-child td{border-bottom:none}tr.selected td{background:#e2f2ef}tr.selected td:first-child{box-shadow:inset 4px 0 var(--teal)}
+.pos{color:var(--teal)}.neg{color:var(--warm)}.strong{font-weight:700}
+.meter{position:relative;display:block;width:100%;min-width:90px;height:13px;background:linear-gradient(to right,transparent 49.55%,var(--ink) 49.55%,var(--ink) 50.45%,transparent 50.45%)}
+.meter i{display:block;position:absolute;top:2px;height:9px;border-radius:2px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.grid section{padding:22px}
+.note{padding:14px 18px;border-left:3px solid #dfa243;background:#fdf6e8;color:var(--ink);line-height:1.55}
+.controls{margin:35px 0 15px}.controls h2{margin-bottom:0}small{font-size:13px;color:var(--weak)}
+summary{font-size:18px;font-weight:650;cursor:pointer}a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+nav{display:flex;gap:10px 24px;flex-wrap:wrap;margin-top:15px}footer{margin-top:22px;font-size:14px}
+@media(max-width:820px){.grid{display:block}.grid section{padding:16px}.optional{display:none}header{padding-bottom:26px}td,th{font-size:13px;padding:8px 5px}h1{margin-top:18px}.row label{width:100%}label select{width:100%}}
+@media(max-width:530px){.mini th,.mini td{font-size:12px;padding:8px 3px}.mini th{white-space:normal}.mini th:first-child,.mini td:first-child{padding-left:5px}.mini td:first-child button{white-space:nowrap}.kicker{font-size:10px}section{padding:15px 11px}.row{gap:7px}.grid .meter{min-width:45px}}
+@media print{body{font-size:12px}section,details{break-inside:avoid}header{color:var(--ink);background:white}header p,header b{color:var(--ink)}.grid{display:block}}
+</style>
+<header><div>
+<div class="top kicker"><span>Deutschland durchgerechnet</span><b>Modellrechnung · Bundestagswahl 2025</b></div>
+<h1>Steuern und Transfers</h1>
+<p>Wie verändert sich das verfügbare Einkommen unter den sieben Programmen? Wir rechnen die erfassten Regeln auf derselben synthetischen Bevölkerung durch und vergleichen die Ergebnisse mit der ifo-Studie.</p>
+</div></header>
+<main>
+<section>
+<div class="row"><div><div class="sub">01 / Direkte Wirkung 2025</div><h2>Jährliche Änderung je Kernfamilie</h2></div>
+<label>Gruppe vor der Reform<select id="gruppe"></select></label></div>
+<p id="basis"></p>
+<div class="scroll mini" id="vergleich"></div>
+<p>Alle Beträge in Euro. <b>Eigenes Modell</b> verwendet unsere Auslegung der Programme. <b>Nachbau</b> rechnet mit den veröffentlichten Annahmen des ifo auf unseren Fällen. <b>ifo</b> zeigt den Studienwert. Der Abstand ist unser Ergebnis abzüglich des Studienwerts.</p>
+<p>Direkte Effekte ohne Arbeitszeitänderung und zusätzliche Gegenfinanzierung. Auch Alleinlebende zählen als Kernfamilie. Die zehn Einkommensgruppen enthalten jeweils ein Zehntel der Personen nach bedarfsgewichtetem Ausgangsnetto. Die Zuordnung im ifo-Modell kann abweichen.</p>
+</section>
+<div class="row controls"><div><div class="sub">02 / Eine Partei im Detail</div><h2 id="titel"></h2></div>
+<label>Programm<select id="partei"></select></label></div>
+<div class="grid">
+<section><h3 id="titelkonten"></h3><div id="konten" class="scroll"></div><p id="quote"></p></section>
+<section><h3>Woher kommt der Abstand im Gesamtmittel?</h3><div class="scroll" id="zerlegung"></div><p id="deutung" class="note"></p>
+<p>Wir ändern erst die Anteile der sechs Familientypen und gleichen dann die mittleren Ausgangseinkommen je Typ ab. Was sich dadurch und durch die geänderten Regeln nicht erklären lässt, bleibt als Rest sichtbar. Die Beiträge addieren sich vor Rundung.</p></section>
+</div>
+<section><div class="sub">03 / Verteilung</div><h2>Wer gewinnt und wer verliert?</h2>
+<p>Veränderung in Euro je Jahr für dieselbe Partei. Die Anteile zählen das Modellgewicht der Kernfamilien, bei denen das verfügbare Einkommen steigt oder fällt. Die verbleibenden Fälle bleiben auf den Cent unverändert.</p>
+<div class="scroll" id="verteilung"></div></section>
+<div class="grid">
+<section><h3>Einzelne Entscheidungen im Gesamtmodell</h3><div id="regeln" class="scroll"></div><p>„Einzeln“ aktiviert nur diesen Teil. „Im Paket“ ist die Differenz zum Paket ohne diesen Teil. Wechselwirkungen können mehrfach auftreten. Ein Punkt steht für eine Änderung, die auf null gerundet würde.</p></section>
+<section><h3>Wie stabil ist das Gesamtmittel?</h3><div id="stress" class="scroll"></div><p>Immer eine Änderung gegenüber dem eigenen Hauptlauf. Die Tests verändern entweder eine Modellannahme oder die Population. Die Spannweite ist kein Konfidenzintervall.</p></section>
+</div>
+<section><div class="sub">04 / Einkommensverteilung</div><h2>Wer bleibt unter der Einkommensgrenze?</h2>
+<p>Die Grenze liegt bei 60 % des mittleren bedarfsgewichteten Einkommens (Median). Die feste Grenze hält den Ausgangswert, die bewegliche folgt der neuen Mitte. Beide Anteile beziehen sich auf Personen. Die Kinderspalte zählt nur Minderjährige und verwendet die feste Grenze. Das Modell unterschätzt, wie weit arme Kinder unter der Grenze liegen. Die Werte für Kinder sind deshalb besonders unsicher.</p>
+<div id="sozial" class="scroll"></div>
+<p id="schwelle"></p></section>
+<section><div class="sub">05 / Öffentlicher Haushalt</div><h2>Direkte Budgetwirkungen 2025</h2>
+<div id="haushalt" class="scroll"></div><p>Milliarden Euro im Jahr. Ein Plus bezeichnet einen Zuwachs im jeweiligen Konto. Das Staatskonto schließt hier Sozialkassen und den Rundfunkbeitrag ein. Das Arbeitgeberkonto erfasst geänderte Beiträge. Abgrenzung und Größenordnung der Bevölkerung können vom ifo abweichen.</p>
+<h3 id="titelgewicht"></h3><div id="gewicht" class="scroll"></div>
+<p>Im Hauptlauf stimmen die Anteile unter der amtlichen Grenze mit den Vorgaben aus EU-SILC überein. Bei den Minderjährigen unter dieser Grenze ist die mittlere Lücke im Modell zu klein (Median 7,6 % gegenüber 19,2 %). Die dritte Zeile passt zusätzlich die Tiefe der Armut an. Dabei bekommen wenige Fälle sehr viel Gewicht.</p></section>
+<details open><summary>Zusatzrechnung mit weiteren Maßnahmen ab 2026</summary>
+<p>Hier kommen modellierte Änderungen bei Mindestlohn, Preisen, Klima, Renten, Unternehmen und Vermögen hinzu. Die Steuer- und Transferregeln bleiben real auf dem Stand 2025. Ohne Arbeitsangebotsreaktion. Dieser Abschnitt steht außerhalb des ifo-Vergleichs.</p>
+<div class="row"><h3 id="jahrpartei"></h3><label>Finanzierung<select id="weg"><option value="kredit">Kredit</option><option value="mix">Hälftige Umlage nach Netto</option><option value="netto">Volle Umlage nach Netto</option><option value="kopf">Umlage je erwachsene Person</option></select></label></div>
+<div class="scroll" id="jahre"></div>
+<p>Umlagen sind eigene Annahmen. Zusätzliche Schulden sind kumuliert. Ein negativer Betrag steht für ein Guthaben.</p></details>
+<details><summary>Kalibrierung, Abweichungen und Daten</summary>
+<p id="daten"></p>
+<div class="scroll" id="kalibrierung"></div>
+<p>Die Vergleichsgrößen am Ende sind keine Kalibrierziele. Für den Kindergeldvergleich verwenden wir den Bestand Ende Dezember über zwölf Monate. Die Armutsgrenze aus EU-SILC 2025 bezieht sich auf das Vorjahreseinkommen. Wir passen die Anteile unter der amtlichen Grenze und unter dem Median an. Der Gini-Index und die Tiefe der Armut bleiben zum Vergleich frei. Die aus den diskreten Profilen ermittelte Grenze kann leicht von der amtlichen abweichen.</p>
+</details>
+<footer><strong>Reproduktion und Quellen</strong>
+<p>Interner Arbeitsstand. Die Ermittlung der Effekte beruht auf öffentlichen Gruppenwerten und synthetischen Zuordnungen. Uns liegen keine Einzeldaten des ifo vor. Die Rechnungen decken den modellierten Teil der Programme ab.</p>
+<nav id="links"></nav></footer>
+</main>
+<script>
+"use strict";
+const D=/*DATEN*/, $=id=>document.getElementById(id);
+const fmt=(x,n=0)=>Number(x).toLocaleString("de-DE",{minimumFractionDigits:n,maximumFractionDigits:n});
+const betrag=(x,n=0)=>Math.abs(+x)<.5*10**-n?(+x===0?fmt(0,n):"·"):(x>0?"+":"−")+fmt(Math.abs(x),n);
+const v=(x,n=0)=>'<span class="'+(x<0?"neg":"pos")+'">'+betrag(x,n)+'</span>';
+const gruppen={Gesamt:"Alle Kernfamilien",Single:"Alleinstehend",Eineltern12:"Ein Elternteil, 1–2 Kinder",Eineltern3:"Ein Elternteil, 3+ Kinder",Paar:"Paar ohne Kinder",Familie12:"Paar, 1–2 Kinder",Familie3:"Paar, 3+ Kinder"};
+for(let i=1;i<=10;i++) gruppen["D"+i]=i===1?"Unterste 10 %":i===10?"Oberste 10 %":i+". Zehntel";
+const bloecke={tarif:"Einkommensteuertarif",familie:"Familie und Abzüge",kapital:"Kapitalerträge",soli:"Solidaritätszuschlag",sv:"Sozialversicherung",mini:"Mini- und Midijobs",rente:"Steuern auf Renten und Arbeit im Alter",hilfe:"Bedarfsleistungen",funk:"Rundfunk"};
+const varianten={kapital_sv:"KV und Pflege auf Kapital ab 1.000 €",kapital_sv_hoch:"KV und Pflege auf Kapital ab 6.672 €",neue_ehen:"Alle Ehen wie neue Ehen",umwandlung:"Minijobs wie bei den Grünen",voll:"Voller Bezug",ohne_hilfe:"Keine Bedarfsleistungen",vorschuss:"Vorschuss auch bei volljährigen Kindern",einlohn:"Zwei Löhne zusammengelegt",nur_klein:"Ohne Kindergeld für Volljährige",kapital:"Ohne Kapitaleinkünfte",vermögen:"Ohne liquide Rücklagen",miete:"15 % weniger Warmmiete",spitze:"Spitzenfälle bei 250.000 € gekappt",gewicht:"Vor Anpassung der Gewichte",ohne_silc:"Ohne Vorgaben aus EU-SILC",fein:"Feineres Raster",rentensatz:"83,5 % der Rente steuerpflichtig",gerade:"Eine Progressionszone",getrennt:"Wohngeld und KiZ separat"};
+const texte={afd:"Im eigenen Lauf entfällt die pauschale Senkung aller Grenzsätze um einen Punkt. Wir kombinieren Familiensplitting und Kindergeld ohne zusätzlichen Kinderfreibetrag. Wir lassen Grundsicherung im Alter und Wohngeld nur alternativ zu.",bsw:"Das ifo setzt 379 € Kindergeld im Monat an. Unser Szenario begrenzt den Vorteil für alle auf 255 €. Beide Auslegungen gehen über die unbezifferte Forderung nach Gleichbehandlung hinaus.",union:"Wir lassen beim Bürgergeld die Karenz für das Vermögen entfallen. Liquide Rücklagen bestimmen, wer den Anspruch verliert.",fdp:"Der Nachbau übernimmt die umstrittene Integration von Wohngeld und Kinderzuschlag. Die alternative Leistungswahl ist gesondert berechnet. Die eigene Variante befreit zusätzlich Wohnungen mit ausschließlich Menschen in Ausbildung vom Rundfunkbeitrag.",gruene:"Beide Lesarten verwenden dieselben Eckwerte. Der Saldo hängt besonders an der Besteuerung hoher Einkommen und der Behandlung kleiner Jobs. Welche Einzelfälle beim ifo die Differenz auslösen, ist offen.",linke:"Die Endfassung nennt 53 % ab 85.000 € statt der im ifo-Modell angesetzten 70.000 €. Zusätzlich entfällt bei uns die Anrechnung des Kindergelds auf das Bürgergeld.",spd:"Beide Lesarten verwenden dieselben Eckwerte. Der Gewinn aus der Tarifänderung und die Belastung durch die progressive Kapitalbesteuerung sind gegenläufig. Der individuelle Kapitalbesitz ist modelliert."};
+function opts(id,map){$(id).replaceChildren(...Object.entries(map).map(([k,t])=>new Option(t,k)))}
+function table(id,head,rows,sel=-1){
+ const cell=(x,i,tag)=>'<'+tag+(head[i].startsWith("*")?' class="optional"':"")+'>'+x+'</'+tag+'>';
+ $(id).innerHTML='<table><thead><tr>'+head.map((x,i)=>cell(x.replace(/^\*/,""),i,"th")).join("")+'</tr></thead><tbody>'+rows.map((r,j)=>'<tr'+(j===sel?' class="selected"':"")+'>'+r.map((x,i)=>cell(x,i,"td")).join("")+'</tr>').join("")+'</tbody></table>';
+}
+function bar(x,max){return '<span class="meter" aria-hidden="true"><i style="background:'+(x<0?"var(--warm)":"var(--teal)")+';'+(x<0?"right":"left")+':50%;width:'+49*Math.abs(x)/max+'%"></i></span>'}
+const max=xs=>Math.max(1,...xs.map(x=>Math.abs(x)));
+function draw(){
+ const p=$("partei").value,g=$("gruppe").value, name=D.parteien[p], by=r=>r.partei===p;
+ const rows=D.vergleich.filter(r=>r.gruppe===g), r=rows.find(by), norm=max(rows.map(t=>t.unterschied));
+ $("basis").textContent=fmt(r.gewicht,2)+" Mio. Modellhaushalte in dieser Gruppe. Netto vor Reform bei uns "+fmt(r.netto)+" €, beim ifo "+fmt(r.netto_ifo)+" €.";
+ table("vergleich",["Partei","Eigenes Modell","Nachbau","ifo","Abstand","*Abstand zu ifo"],rows.map(t=>['<button data-p="'+t.partei+'" aria-pressed="'+by(t)+'">'+D.parteien[t.partei]+'</button>','<b>'+betrag(t.saldo)+'</b>',betrag(t.nachbau),betrag(t.ifo),v(t.unterschied),bar(t.unterschied,norm)]),rows.findIndex(by));
+ $("titel").textContent=name+" · "+gruppen[g];$("titelkonten").textContent="Änderungen für die gewählte Gruppe";
+ const c=[["Einkommen- und Kapitalsteuer",+r.est + +r.abgeltung],["Soli",+r.soli],["Steuergutschriften",+r.gutschrift],["Sozialbeiträge",+r.sv],["Kindergeld und Vorschuss",+r.kg + +r.uv],["Bürgergeld und Altersgrundsicherung",+r.bg + +r.gs],["Wohngeld und Kinderzuschlag",+r.wg + +r.kiz],["Rundfunkbeitrag",+r.funk],["Netto insgesamt",+r.saldo]];
+ const cm=max(c.map(x=>x[1]));table("konten",["Haushaltskonto","Wirkung","€/Jahr"],c.map(([k,x])=>[k,bar(x,cm),v(x)]));
+ $("quote").textContent=fmt(r.plus,1)+" % gewinnen, "+fmt(r.minus,1)+" % verlieren. Die mittlere Änderung entspricht "+betrag(r.prozent,2)+" % des Ausgangsnettos.";
+ const q=D.zerlegung.find(t=>by(t)&&t.gruppe==="Gesamt"), ges=D.vergleich.find(t=>by(t)&&t.gruppe==="Gesamt");
+ table("zerlegung",["Gesamte Bevölkerung","€/Jahr"],[["ifo veröffentlicht",betrag(ges.ifo)],["Andere Anteile der Familientypen",v(q.mix)],["Andere Gewichtung nach Ausgangsnetto",v(q.einkommen)],["Verbleibender Unterschied",v(q.rest)],["Eigene Rechnung mit ifo-Regeln",'<b>'+betrag(ges.nachbau)+'</b>'],...D.auslegung.filter(by).map(t=>["Auslegung · "+bloecke[t.block],v(t.beitrag)]),["Eigenes Modell",'<b>'+betrag(ges.saldo)+'</b>']]);
+ $("deutung").textContent=texte[p];
+ const ga=D.vergleich.filter(by).slice(1), gm=max(ga.map(t=>t.saldo));
+ table("verteilung",["Gruppe","*Eigenes Modell","Eigene €","ifo €","Abstand €","Gewinn %","Verlust %"],ga.map(t=>[gruppen[t.gruppe],bar(t.saldo,gm),v(t.saldo),betrag(t.ifo),betrag(t.unterschied),fmt(t.plus,1),fmt(t.minus,1)]),ga.findIndex(t=>t.gruppe===g));
+ table("regeln",["Regel","Einzeln €","Im Paket €"],D.regeln.filter(by).map(t=>[bloecke[t.block],v(t.allein),v(t.beitrag)]));
+ table("stress",["Variante","Ergebnis €","Änderung €"],D.annahmen.filter(by).map(t=>[varianten[t.test],v(t.variante),betrag(t.aenderung)]));
+ const basis=D.sozial[0];
+ table("sozial",["Partei","Grenze €/Monat","Fest %","Beweglich %","Kinder %","Gini"], D.sozial.map(t=>[D.parteien[t.partei]||"Ausgangslage",fmt(t.schwelle_monat),fmt(t.arm_fix,2),fmt(t.arm,2),fmt(t.kinder,2),fmt(t.gini,3)]),D.sozial.findIndex(by));
+ $("schwelle").textContent="Feste Grenze im Modell für Alleinstehende "+fmt(basis.schwelle_monat)+" € monatlich. Ein höherer Gini-Koeffizient steht für mehr Einkommensungleichheit. Kleine Änderungen können durch die begrenzte Zahl der Profile entstehen.";
+ const staat=D.staat.filter(t=>t.lesart==="Programm");
+ table("haushalt",["Partei","Haushalte","Arbeitgeber","Staat","ifo Staat","Abstand"],staat.map(t=>[D.parteien[t.partei],v(t.haushalte,1),v(t.arbeitgeber,1),v(t.staat,1),betrag(t.ifo,1),betrag(t.differenz,1)]),staat.findIndex(by));
+ $("titelgewicht").textContent=name+" · Was ändert sich mit der Gewichtung?";
+ const gew={ohne_silc:"Ohne EU-SILC",standard:"Hauptlauf",tiefe:"Mit Vorgaben zur Armutslücke"};
+ table("gewicht",["Modell","Eigene € je Familie","Nachbau € je Familie","Staat Mrd. €"],D.gewichtung.filter(by).map(t=>[gew[t.variante],v(t.saldo),v(t.nachbau),v(t.staat,1)]),1);
+ $("jahrpartei").textContent=name+" · Alle Kernfamilien";
+ table("jahre",["Jahr","Steuern und Transfers €","Paket vor Umlage €","Umlage €","Nach Umlage €","Schulden Mrd. €"],D.folge.filter(t=>by(t)&&t.weg===$("weg").value).map(t=>[t.jahr,betrag(t.steuer),betrag(t.vor),fmt(t.umlage),v(t.nach),betrag(t.schuld,1)]));
+}
+opts("gruppe",gruppen);opts("partei",D.parteien);$("partei").value="linke";
+$("vergleich").onclick=e=>{let b=e.target.closest("button");if(b){$("partei").value=b.dataset.p;draw();$("titel").scrollIntoView({block:"start"})}};
+for(const id of ["gruppe","partei","weg"])$(id).onchange=draw;
+$("daten").textContent=fmt(D.anzahl)+" synthetische Profile. Die Anpassung verwendet ausschließlich Größen vor der Reform. Die Werte nach Familienform basieren auf dem Mikrozensus mit ergänzender Zuordnung der Kindergeldansprüche. Einkommen und Vermögen in den Einzelprofilen sind modelliert.";
+table("kalibrierung",["Merkmal","Ziel","Ohne EU-SILC","Modell","Verwendung"],D.kalibrierung.map(t=>[t.merkmal,fmt(t.ziel,3),t.ohne_silc?fmt(t.ohne_silc,3):"–",fmt(t.modell,3),t.art]));
+$("links").innerHTML='<a href="https://www.ifo.de/DocDL/sd-2025-digital-02-bloemer-etal-bundestagswahl-2025-wahlprogramme-ZEIT.pdf">ifo-Studie</a><a href="Methode.md">Rechenweg</a>'+["vergleich","zerlegung","auslegung","regeln","annahmen","kalibrierung","staat","sozial","gewichtung","zuordnung","folge","bevoelkerung","faelle","grenzlast"].map(k=>'<a href="'+k+'.csv">'+k+'.csv</a>').join("");
+draw();
+</script>
+</html>

@@ -141,12 +141,20 @@ def eingriff(p, jahr, m):
     steuer = [faktor("steuer")*(a+m.reaktion*(b-a)) for a, b in zip(stat, dyn)]
     etat = faktor("steuer")*((1-m.reaktion)*float(z["Staat_fix"])+m.reaktion*float(z["Staat_reaktion"]))
     rest = -etat-summe(hh, steuer)
-    # Modellübertragung auf Altersrenten. Keine Änderung der Beitragsgrenze
-    # hier, denn diese ist im ifo-Baustein bereits enthalten.
+    vermoegen = [-faktor("vermoegen")*v for v in abgabe(p, m.spitze, m.breite, m.kind)]
+    return weitere(p, jahr, m, hh, steuer, etat, rest, 0., vermoegen)
+
+
+def weitere(p, jahr, m, hh, steuer, etat, rest, arbeitgeber, vermoegen):
+    """Steuerrechnung und weitere Entscheidungen auf identischen Einheiten verbinden."""
+    z = PAKETE[p]
+    tempo = m.tempo[jahr-2026]
+    def faktor(k):
+        return tempo if k in m.kanaele else 0.
+    # Änderungen der Beitragsgrenzen sind im Steuerbaustein enthalten.
     rentenplus = {"bsw": 120., "linke": 1195*(53/48-1)}.get(p, 0.)
     betrag = rentenplus*12*RENTEN/1000*faktor("rente")*m.rentenquote
     rente = verteilen(hh, "renten" if p == "bsw" else "rentenwert", betrag)
-    vermoegen = [-faktor("vermoegen")*v for v in abgabe(p, m.spitze, m.breite, m.kind)]
     # Nominelle Zielwerte werden gegen die jeweilige Referenz geprüft.
     mindest = (13.90, 14.60, 14.60*1.019, 14.60*1.019**2)[jahr-2026]
     ziel = float(z["Lohnziel"] or 0)
@@ -166,7 +174,7 @@ def eingriff(p, jahr, m):
     co2 = [a+b for a, b in zip(verteilen(hh, "energie", faktor("klima")*ersparnis), dividende)]
     energie_firma *= faktor("klima")
     firma = betrieb(z["Unternehmen"], jahr, m)*faktor("betrieb")
-    kosten = firma-brutto+handel+energie_firma
+    kosten = firma-brutto+handel+energie_firma+arbeitgeber
     staat = dict(steuer=etat, lohn=brutto*(1-m.lohnnetto), essen=-summe(hh, preis)-handel,
                  klima=-summe(hh, co2)-energie_firma, betrieb=-firma,
                  rente=-summe(hh, rente), vermoegen=-summe(hh, vermoegen))
@@ -176,8 +184,8 @@ def eingriff(p, jahr, m):
     return dict(steuer=steuer, lohn=lohn, preis=preis, co2=co2, budget=budget, staat=staat,
                 geld=geld, rente=rente, vermoegen=vermoegen,
                 firma=kosten, foerderung=firma, rest=rest, brutto=brutto, handel=handel,
-                angebot=faktor("steuer")*m.reaktion*float(z["Angebot_tsd"]),
-                teilnahme=faktor("steuer")*m.reaktion*float(z["Teilnahme_tsd"]))
+                angebot=faktor("steuer")*m.reaktion*float(z["Angebot_tsd"]) if m.reaktion else 0.,
+                teilnahme=faktor("steuer")*m.reaktion*float(z["Teilnahme_tsd"]) if m.reaktion else 0.)
 
 
 def konsumquoten(hh, m):
@@ -199,7 +207,10 @@ def finanzieren(hh, e, m, weg, zins):
     q = konsumquoten(hh, m)
     mittel = sum(e["staat"].values())-zins
     bedarf = max(0., -mittel)
-    einheit = verteilen(hh, basis, 1.)
+    schluessel = hh
+    if basis == "netto" and any(h["netto"] < 0 for h in hh):
+        schluessel = [dict(h, netto=max(0., h["netto"])) for h in hh]
+    einheit = verteilen(schluessel, basis, 1.)
     for _ in range(25):
         soll = [v*bedarf*anteil for v in einheit]
         last = [min(x, max(0., h["netto"]+v)) for h, x, v in zip(hh, soll, e["geld"])]

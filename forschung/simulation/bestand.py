@@ -18,6 +18,11 @@ def tarifwerte():
 @lru_cache(None)
 def abgabe(p, spitze, breite, kind):
     hh = population(15, breite, kind)
+    return uebertragen(p, spitze, hh)
+
+
+def uebertragen(p, spitze, hh):
+    """Gleiche PHF-Norm auch bei anderer Anzahl von Kernfamilien."""
     if p not in ("bsw", "linke"):
         return (0.,)*len(hh)
     vermoegen_rand, brutto, matrix = rechnen(spitze)

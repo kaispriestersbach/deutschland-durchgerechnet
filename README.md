@@ -8,7 +8,7 @@ Mit »Deutschland durchgerechnet« wollen wir die wirtschaftlichen und sozialen 
 
 [**Startseite ↗**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/) · [**Projektstand ↗**](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/72) · [**Demo starten ↗**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/demo.html) · [**Forschungskonzept interaktiv lesen ↗**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/konzept/Deutschland-durchgerechnet.html) · [**PDF (46 S.)**](konzept/Deutschland-durchgerechnet.pdf) · [**Mitforschen**](#mitforschen)
 
-**Oberstes Ziel der aktuellen Phase ist die vollständige interne Simulation der sieben Programme.** Wir übersetzen die Entscheidungen in begründete Regeln, kalibrieren die Modelle, rechnen die Folgen gemeinsam durch und vergleichen die Ergebnisse. [Erste Ergebnisse und lokale Ansicht](forschung/simulation/README.md) · [Arbeitsplan 0.4](konzept/Entwicklungsplan-0.4.md)
+**Oberstes Ziel der aktuellen Phase ist die vollständige interne Simulation der sieben Programme.** Wir übersetzen die Entscheidungen in begründete Regeln, kalibrieren die Modelle, rechnen die Folgen gemeinsam durch und vergleichen die Ergebnisse. [Eigene Steuer- und Transferrechnung im Vergleich zum ifo](forschung/simulation/steuer/README.md) · [Erste Ergebnisse und lokale Ansicht](forschung/simulation/README.md) · [Arbeitsplan 0.4](konzept/Entwicklungsplan-0.4.md)
 
 Die [Projektentscheidung](konzept/Projektentscheidung.md) hält externe Anfragen ausgesetzt. Für die internen Läufe verwenden wir verfügbare Daten. Ein Paper steht erst nach dieser Phase zur Entscheidung.
 
@@ -37,6 +37,10 @@ Der Pro-Kopf-Ausgleich ist ein eigenes Gedankenexperiment. Er stammt weder aus d
 ## Stand der Forschung
 
 Die zentrale Übersicht zum [**aktuellen Projektstand (Issue #72)**](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/72) zeigt Dir für jeden Meilenstein, welche Aufgaben noch offen sind und wovon sie abhängen. Über die Checkliste gelangst Du zu den einzelnen Issues und den zugehörigen Prüfunterlagen.
+
+**Arbeitsstand 0.4 · [Eigene Steuern und Transfers für sieben Programme](forschung/simulation/steuer/README.md)**
+
+Was ändert die Auslegung einer einzelnen Forderung? Bei der Linken steigt das mittlere Jahresnetto in unserer Rechnung um 421 € allein dadurch, dass der Grenzsteuersatz von 53 % erst ab 85.000 € gilt. Wir zeigen die [Abstände zum ifo](forschung/simulation/steuer/ergebnisse/vergleich.csv) für dieselben 5.243 gewichteten Profile, die Teilbeträge und den ungeklärten Rest. [Annahmen und Grenzen](forschung/simulation/steuer/Methode.md) gehören zu diesen Zwischenwerten.
 
 **Arbeitsstand 0.4 · [Gemeinsame Szenarien 2026–2029](forschung/simulation/README.md)**
 
@@ -71,6 +75,7 @@ Offen sind unter anderem die [getrennte Sichtung der Studien](forschung/p05/READ
 
 Für die Offline-Nutzung das [Projekt als ZIP herunterladen](https://github.com/kaispriestersbach/deutschland-durchgerechnet/archive/refs/heads/main.zip) und entpacken. Die [Startseite](index.html), die Demo und die Lesefassung lassen sich direkt im Browser öffnen.
 
+- `python3 -B -m forschung.simulation.steuer.pruefen --lokal` berechnet die [eigenen Steuern und Transfers](forschung/simulation/steuer/README.md) samt ifo-Vergleich und Folgerechnung. Die Ansicht liegt in `output/forschung/simulation/steuer/index.html`.
 - `python3 -B -m forschung.simulation.pruefen --lokal` erzeugt die [interne Simulation](forschung/simulation/README.md) mit interaktiver Auswertung und sieben CSV-Dateien im Ordner `output/forschung/simulation`. Dazu genügt Python ab 3.9.
 - [demo.html](demo.html) enthält die Wahldemo. Für den optionalen lokalen Quellenlink das [Originalgutachten des ZEW](https://www.zew.de/fileadmin/FTP/gutachten/Bundestagswahlprogramme_ZEW_2025.pdf) unter `quellen/ZEW-2025.pdf` ablegen.
 - [konzept/Deutschland-durchgerechnet.html](konzept/Deutschland-durchgerechnet.html) enthält die interaktive Lesefassung. Auf den Seiten 5 und 6 lassen sich Arbeitsstunden und Kita-Öffnungszeiten verändern.
