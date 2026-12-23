@@ -102,8 +102,9 @@ def merkmale(h, modell):
 
 
 @lru_cache(None)
-def population(modell, tiefe=False, streuung=True, volumen=True, rand=True, typen=True):
-    roh = bestand(kalibriert=False)
+def population(modell, tiefe=False, streuung=True, volumen=True, rand=True, typen=True,
+               *, summieren=fsum):
+    roh = bestand(kalibriert=False, summieren=summieren)
     if streuung:
         roh = tuple(streuen(roh))
     ziele = {**GRUND, **(TYPZIELE if typen else {}), **(RAND if rand else {}),
@@ -120,9 +121,10 @@ def population(modell, tiefe=False, streuung=True, volumen=True, rand=True, type
 
 
 @lru_cache(None)
-def antragsmodell(tiefe=False, streuung=True, rand=True, typen=True):
+def antragsmodell(tiefe=False, streuung=True, rand=True, typen=True, *, summieren=fsum):
     """Wohngeldkurve aus Fallzahl und mittlerem Monatsbetrag auf dem Vorlauf."""
-    vorlauf = population(STANDARD, tiefe, streuung, volumen=False, rand=rand, typen=typen)
+    vorlauf = population(STANDARD, tiefe, streuung, volumen=False, rand=rand, typen=typen,
+                        summieren=summieren)
     anspruch = [(h.w, referenz(h.fall)[1][2]/1200) for h in vorlauf if referenz(h.fall)[1][2]]
     masse = fsum(w for w, x in anspruch)
     potenzial = fsum(w*x for w, x in anspruch)

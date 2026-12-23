@@ -49,7 +49,7 @@ def referenzzeilen(daten, bezugsmodell=None):
             yield Zeile(h, h.w*(b-a), a, b, konto, ag, netto)
 
 
-def raenge(zeilen, personen=True):
+def raenge(zeilen, personen=True, *, summieren=fsum):
     """Äquivalenznetto vor Reform, bei Bindung proportional teilen."""
     gruppen = defaultdict(list)
     for z in zeilen:
@@ -57,10 +57,10 @@ def raenge(zeilen, personen=True):
     def anzahl(z):
         f = z.h.fall
         return z.w*(len(f.erw)+len(f.alter) if personen else 1)
-    dezil = fsum(map(anzahl, zeilen))/10
+    dezil = summieren(map(anzahl, zeilen))/10
     a = 0.
     for _, g in sorted(gruppen.items()):
-        b = a+fsum(map(anzahl, g))/dezil
+        b = a+summieren(map(anzahl, g))/dezil
         # Auch sehr kleine Gewichte behalten, wenn der kumulierte Rang schon
         # auf die nächste Grenze rundet. Alle Fälle dieser Bindung bleiben zusammen.
         if b-a <= 1e-12:

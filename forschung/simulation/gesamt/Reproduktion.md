@@ -4,6 +4,17 @@
 
 **Stichtag 23. Dezember 2026.** Der [Rechenstand 227f882](https://github.com/kaispriestersbach/deutschland-durchgerechnet/tree/227f8822591c5763843bf460f9d573bdf204b0cd) enthält die Eingaben, die Integration und die fünf Ergebnistabellen. Der nachfolgende Berichtscommit ergänzt Dokumentation, Druckfassung und Integritätsprüfung. Für die vollständige Reproduktion den Berichtscommit verwenden. Ein späterer Branchstand oder die spätere Fassung eines verlinkten Webdokuments kann abweichen.
 
+## Ergänzungen bei der Zusammenführung in main
+
+Für den exakten Berichtsstand gilt [9e91bc4 mit der ursprünglichen Prüfliste über 1.301 Dateien](https://github.com/kaispriestersbach/deutschland-durchgerechnet/tree/9e91bc420734bd239f94da71e74dab920d3970d4/forschung/simulation/gesamt). Die Tabelle unten dokumentiert die Eingaben dieser Fassung. Der integrierte Stand enthält zusätzlich zwei später eingegangene Erweiterungen. Die Prüfliste im jeweiligen Checkout gehört zu dessen Dateistand.
+
+* #104 bei `6084419` untersucht [Einkommensspitze und Vermögen](../steuer/spitze/README.md) mit 20.100 Profilen. Der mittlere absolute Abstand zum ifo sinkt über die sieben Gesamtwerte von 425 auf 377 Euro. Im oberen Zehntel steigt er von 602 auf 1.538 Euro.
+* #107 bei `ec967b0` untersucht [neun Finanzierungswege für Rente und Pflege](../alter/Finanzierung.md) bis 2070. Die Belastungen erfassen nur die Finanzierung. Die anschließende [Lebenszeitrechnung](../alter/Lebensbilanz.md) bei `24fbdf9` berücksichtigt angenommene Ansprüche und Pflegeleistungen in 21 Gruppen sowie Einzelfällen. Diese Barwerte sind keine Jahressalden.
+
+Berichtsdateien und die fünf Ergebnistabellen bleiben unverändert. Die ergänzenden Ergebnisse werden weder zu den gemeinsamen Jahreskonten addiert noch als neue Ausgangsbevölkerung der Gesamtbilanz eingesetzt. Der Prüflauf für Alter umfasst nun auch die Finanzierung. Die zusätzliche Steuerrechnung lässt sich mit `python3 -B -m forschung.simulation.steuer.spitze.pruefen` prüfen.
+
+**Numerische Reproduktion.** Die Erweiterung zur Einkommensspitze nutzt `math.fsum` für die Summierung der Gewichte und Ranggrenzen. Eine Übernahme in die frühere Finanzierungsrechnung veränderte beim Integrationstest die Datei `gruppen.csv`. Deshalb verwenden die gemeinsamen Finanzierungsläufe einschließlich #108 und #109 für diese Schritte weiterhin `sum` wie im Berichtsstand. Der Vergleich prüft alle fünf Dateien ohne Lockerung der Genauigkeit. Für bytegleiche Vergleiche die unten genannte Python-Version verwenden.
+
 ## Welche Fassungen gehören dazu?
 
 | Stand | Aufgabe | Git-Commit |

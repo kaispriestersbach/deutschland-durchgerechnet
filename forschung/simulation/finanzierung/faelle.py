@@ -52,7 +52,8 @@ def spitzenfaelle(daten, umgekehrt=False):
 
 @lru_cache(maxsize=1)
 def gemeinsame_faelle(mit_deckung=False):
-    return verbinden(bestand(), mit_deckung)
+    # In den eingefrorenen Finanzierungsrechnungen gilt die Summierung vor #104 (6084419).
+    return verbinden(bestand(summieren=sum), mit_deckung)
 
 
 def verbinden(daten, mit_deckung, modell=None):
@@ -66,7 +67,7 @@ def verbinden(daten, mit_deckung, modell=None):
     # Alle Schwellen auf derselben Achse schneiden, bevor wir Gewinner zählen
     # oder Umlagen am verfügbaren Geld kappen. Eine Kopie erhält nur Teilgewicht.
     nach_id = defaultdict(list)
-    for z in raenge(list(referenzzeilen(daten, modell))):
+    for z in raenge(list(referenzzeilen(daten, modell)), summieren=sum):
         nach_id[z.h.id].append(z)
     for profil in daten:
         f = profil.fall

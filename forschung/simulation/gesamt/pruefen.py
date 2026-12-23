@@ -52,8 +52,9 @@ def rechnung():
     vor = tisch("nutzen/ergebnisse/gruppen.csv", ("partei", "jahr", "weg", "gruppe"))
     alt = tisch("nutzen/ergebnisse/jahre.csv", ("partei", "jahr", "weg"))
     titel, regeln = deckung.mittel(), deckung.register()
-    modell = antragsmodell()
-    daten = population(modell)
+    # Die Gewichte und Ranggrenzen von 9e91bc4 beruhen auf derselben Summenfolge wie #108.
+    modell = antragsmodell(summieren=sum)
+    daten = population(modell, summieren=sum)
     faelle, konten = verbinden(daten, True, modell)
     hh = nutzen.merkmale(ergaenzen(faelle, daten), daten)
     ids = gruppen(hh)
