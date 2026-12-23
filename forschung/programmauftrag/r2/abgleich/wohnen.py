@@ -114,24 +114,25 @@ def kiz_zugang(luecke, wg, kiz, *, abzug=None, sgb_bezug_oder_antrag=None):
 
 def optionen(h, lohn, kapital, konto, p, quelle, kalt, *, kindeseinkommen=(),
              abgesenkt=False, normaltarif=False, nettolohn=None, stufe=3, wg_abgaben=None,
-             kindvermoegen=None, monat=1, kiz_monate=None):
+             kindvermoegen=None, monat=1, kiz_monate=None, zweit=0):
     """Rechnerische Alternativen vor Vorrangprüfung. Alle Beträge monatlich."""
     k = len(h.alter)
     fordere(not kindeseinkommen or len(kindeseinkommen) == k and min(kindeseinkommen) >= 0,
             "Kindeseinkommen je Kind erforderlich")
     bg = anspruch(h, lohn, kapital, konto, p, quelle, kindeseinkommen=sum(kindeseinkommen),
-                  abgesenkt=abgesenkt, normaltarif=normaltarif, nettolohn=nettolohn)
+                  abgesenkt=abgesenkt, normaltarif=normaltarif, nettolohn=nettolohn, zweit=zweit)
     if p == "fdp" and quelle != ZEW:
         return bg, 0, 0
     wk = 1500 if p == "gruene" else 2000 if quelle == ZEW and p == "afd" else 1230
     if wg_abgaben is None:
         wg_abgaben = (konto["Tarif"]+konto["Gutschrift"] < 0, True, True)
     fordere(len(wg_abgaben) == 3, "Steuer, KV/PV und RV getrennt angeben")
-    einkommen = wg_lohn(lohn, 100*wk, *wg_abgaben)
+    loehne = (lohn-zweit, zweit) if zweit else (lohn,)
+    einkommen = sum(wg_lohn(x, 100*wk, *wg_abgaben) for x in loehne)
     y = cent(einkommen+kapital, 12)+h.rest+sum(kindeseinkommen)-(11000 if h.n == 1 and k else 0)
     wg = 0 if p == "fdp" else wohngeld(h.n+k, kalt, y, quelle, p, stufe=stufe)
     # Änderungen der Bürgergeld-Freibeträge nicht ungeprüft auf den KiZ übertragen.
-    arbeit, sonst, _ = anrechenbar(h, lohn, kapital, konto, "", quelle, nettolohn=nettolohn)
+    arbeit, sonst, _ = anrechenbar(h, lohn, kapital, konto, "", quelle, nettolohn=nettolohn, zweit=zweit)
     maximum = 29200 if quelle == ZEW else 37900 if p == "linke" else 29700
     brutto = cent(lohn, 12)
     if kiz_monate is not None:

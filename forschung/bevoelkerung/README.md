@@ -1,10 +1,20 @@
 # Gemeinsame Ausgangshaushalte für #92
 
+[**Robustheitsbilanz und eingefrorener Stand**](bilanz/README.md) · Paarlöhne, Transfers, ifo, ZEW und Finanzierung im Vergleich.
+
+[**Verteilungsprüfung und Paarlöhne 2025**](paare/README.md) · Mikrozensus, EVS-Lohnanteile und Steuer- und Transfervergleich bei unverändertem Haushaltsbrutto.
+
+[**Fortschreibung auf 2025 und neue Steuer- und Transferrechnung**](jahr2025/README.md) · Vergleich auf denselben Profilen und mit aktualisierten Gewichten. Die folgenden Beispiele bleiben auf dem Ausgangsstand 2018.
+
+[**Steuer- und Transferrechnung mit verfeinerten Haushalten**](steuer/README.md) · Vergleich mit den unveränderten 267 Ausgangsprofilen und Abdeckung nach Einkommen.
+
 **23. Dezember 2026 · Synthetische Profile für die Entwicklung · Keine Hochrechnung**
 
 [267 Profile](ergebnisse/haushalte.csv) · [Gewichtete Einkommensdezile und Haushaltstypen](ergebnisse/gruppen.csv) · [Annahmen und Rechenweg](Methode.md) · [Gegenproben](ergebnisse/varianten.csv)
 
 Wir können jetzt für denselben Modellhaushalt fragen, wie viel er verdient, wie viele Kinder dort leben, was er besitzt, was er ausgibt und ob ihm im Szenario eine Sozialleistung zugeordnet wurde. Ausgangspunkt sind 35 veröffentlichte Gruppen der Einkommens- und Verbrauchsstichprobe (EVS) 2018. Die 267 Profile entstehen durch Aufteilung dieser Gruppen. Sie sind keine zusätzlichen Beobachtungen.
+
+[Welche Haushalte gewinnen oder verlieren bei den sieben Programmausschnitten?](../programmauftrag/r2/haushalte/README.md) Die gemeinsame Rechnung verbindet #81 und #92 und zeigt, wann sich das Vorzeichen ändert.
 
 ## Ein Beispiel aus der Monatsrechnung
 

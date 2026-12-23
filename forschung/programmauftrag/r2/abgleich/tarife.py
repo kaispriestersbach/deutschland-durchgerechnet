@@ -131,21 +131,25 @@ def familie(n, k, p, quelle):
     return kg*k, 100*frei*k, 100*allein, kredit
 
 
-def konto(lohn, kapital, n, k, p, quelle, gerade=False, beitraege_fest=False, *, halb=False):
+def konto(lohn, kapital, n, k, p, quelle, gerade=False, beitraege_fest=False, *, halb=False, zweit=0):
     alt = quelle == ZEW
     kg, frei, abzug, kredit = familie(n, k, p, quelle)
     # Geldzufluss ungeteilt. Steuerliche Hinzurechnung folgt dem Freibetragsanteil.
     fordere(not halb or n == 1 and k > 0, "Halber Kinderfreibetrag nur bei getrennten Eltern")
     if halb:
         frei //= 2
-    beitrag, vorsorge = sozial(lohn, k, "" if beitraege_fest else p, quelle)
+    fordere(zweit == 0 or n == 2 and 0 < zweit < lohn and quelle == PROGRAMM, "Zweiter Jahreslohn")
+    loehne = (lohn-zweit, zweit) if zweit else (lohn,)
+    sozialposten = [sozial(x, k, "" if beitraege_fest else p, quelle) for x in loehne]
+    beitrag = sum(b for b, v in sozialposten)
     klima = 0
     if alt and p in ("spd", "fdp", "gruene"):
         klima = 13600*(n+k)
     if p == "linke" and quelle != IFO:
         klima = 32000*(n+k)
     pausch = 1500 if p == "gruene" else 2000 if alt and p == "afd" else 1230
-    basis = max(0, lohn-100*pausch)-vorsorge-3600*n-abzug
+    arbeit = [max(0, x-100*pausch)-v for x, (_, v) in zip(loehne, sozialposten)]
+    basis = sum(arbeit)-3600*n-abzug
     if quelle == PROGRAMM:
         basis += klima
     faktor = n+(k if p == "afd" else 0)
@@ -153,6 +157,22 @@ def konto(lohn, kapital, n, k, p, quelle, gerade=False, beitraege_fest=False, *,
         faktor, basis = 1, basis-1680000
     sparer = {"afd": 2400 if alt else 6672, "fdp": 2000 if alt else 1500}.get(p, 1000)
     ertrag = max(0, kapital-100*n*sparer)
+
+    if zweit and p == "linke":
+        # Einzelbesteuerung mit Übertrag nur des ungenutzten Grundfreibetrags.
+        # Kapital, Klimageld und Kinderfreibeträge je zur Hälfte. Gemeinsame Günstigerprüfung.
+        zusatz = klima+ertrag
+        def einzeln(freibetrag):
+            rest = zusatz-freibetrag
+            a, b = sorted((max(0, x-3600+y) for x, y in
+                           zip(arbeit, (rest-rest//2, rest//2))))
+            return (tarif(a, p, quelle, gerade),
+                    tarif(max(0, b-max(0, 1680000-a)), p, quelle, gerade))
+        kinder = einzeln(frei)
+        est = min(sum(einzeln(0)), sum(kinder)+12*kg)
+        soli = sum(min(55*t, 119*max(0, t-1995000))//1000 for t in kinder)
+        return dict(Tarif=-est, Kapitalsteuer=0, Soli=-soli, Gutschrift=0,
+                    Beiträge=-beitrag, Kindergeld=12*kg, Klimageld=klima)
 
     def weg(progressiv):
         x = basis+(ertrag if progressiv else 0)

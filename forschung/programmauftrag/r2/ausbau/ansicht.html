@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Was ändert die Annahme? · Haushalte und Programme</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f3ee;color:#192f39;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1080px;margin:auto;padding:3rem 4%}header{border-top:5px solid #163a40;padding-top:1.2rem}
+h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.1;margin:.6em 0}
+h1{font-size:clamp(2.2rem,6vw,4rem)}h2{font-size:1.8rem}
+p{max-width:82ch}.tag{color:#22655d;font-size:.81rem;font-weight:750;letter-spacing:.1em;text-transform:uppercase}
+section{margin-top:1.7rem;padding:1.4rem;background:white;border-radius:8px}
+label{min-width:0;display:block;font-size:.87rem;font-weight:650}select{font:inherit;font-weight:450;color:inherit;padding:.6rem;background:white;border:1px solid #89999b;border-radius:4px;width:100%;margin:.3rem 0}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:1em}.note{font-size:.92rem;color:#445b60}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:.67em .4em;border-bottom:1px solid #dee4e3}
+th:first-child{text-align:left}thead th{font-size:.82rem;color:#445b60;vertical-align:bottom}td{white-space:nowrap}
+.plus{color:#096853}.minus{color:#a0391f}.stack{display:flex;height:12px;border-radius:3px;overflow:hidden;min-width:92px}
+.stack i:nth-child(1){background:#188070}.stack i:nth-child(2){background:#c9d0cf}.stack i:nth-child(3){background:#c85c35}
+#hinweis{border-left:4px solid #c78d33;padding-left:.8rem}#detail{background:#edf4f2;padding:1em}
+@media(max-width:720px){main{padding:1.2rem 3%}section{padding:.8rem}.controls{grid-template-columns:1fr;gap:.25rem}
+table{font-size:.82rem}th,td{padding:.65em .18em}thead th{font-size:.7rem}.weit{display:none}tbody th{font-weight:550}#profil,#detail{overflow-wrap:anywhere}table{font-size:clamp(10px,3vw,13px)}}
+</style>
+<main>
+<header><div class="tag">Deutschland durchgerechnet · #81 × #92 · Regeln und Verteilung</div>
+<h1>Was ändert die Annahme?</h1>
+<p>Sieben Programmausschnitte treffen auf dieselben synthetischen Haushalte. Die Beträge zeigen, wie viel im Jahr nach dem Kauf desselben Warenkorbs zusätzlich bleibt oder fehlt.</p>
+<p id="hinweis"><strong>Rechenprobe, keine Hochrechnung.</strong> EVS-Gruppen von 2018 mit R2-Modellregeln für 2026. Umfang und Genauigkeit der erfassten Regeln unterscheiden sich je Partei. Eine Null betrifft nur die gerechneten Posten.</p></header>
+<label>Welche Annahme soll gelten?<select id="probe"></select></label>
+<p id="annahme" class="note"></p>
+<section><h2>Gruppen im Vergleich</h2>
+<div class="controls"><label>Aufteilung<select id="art"></select></label><label>Ausgangsgruppe<select id="gruppe"></select></label></div>
+<p id="deckung" aria-live="polite"></p>
+<table><thead><tr><th>Partei</th><th>Ø im Jahr</th><th class="weit">% des Netto</th><th class="weit">Verteilung</th><th>Plus</th><th>Gleich</th><th>Minus</th></tr></thead><tbody id="gruppen"></tbody></table>
+<p class="note">Die Anteile beziehen sich auf das auswertbare Gewicht der gewählten Gruppe. Die Fünftel folgen dem ursprünglichen Haushaltsnetto oder Nettovermögen. Kinder und Erwachsene werden beim Sortieren nicht umgerechnet.</p></section>
+<section><h2>Ein Haushalt, sieben Ergebnisse</h2>
+<p class="note">Diese Auswahl ist unabhängig von der Gruppe oben. Vergleiche die gewählte Rechnung mit der früheren Fassung auf derselben Teilmenge. Ein Strich steht für einen offenen Wert.</p>
+<div class="controls"><label>Haushaltstyp<select id="typ"></select></label><label>Profil nach Monatsnetto und Vermögen<select id="fall"></select></label></div>
+<p id="profil"></p>
+<table><thead><tr><th>Partei</th><th>Bisher</th><th>Gewählt</th><th class="weit">Differenz</th></tr></thead><tbody id="personen"></tbody></table>
+<p id="grund" class="note"></p>
+<label>Welche Posten ändern sich?<select id="partei"></select></label>
+<p id="detail" aria-live="polite"></p></section>
+<p class="note">Im Grundlauf verdienen Paare das gesamte Einkommen über eine Person. Unterstellt werden 2 % Ertrag auf Geldvermögen bis zur Höhe des positiven Vermögenseinkommens, eine Eigentümerperson und volle Weitergabe für die Hälfte des Nahrungsbudgets. Betriebsanteile, Erbfälle und ein Teil der Programmregeln fehlen. A und B verwenden frei gewählte Tarifparameter. Die Entlastungen sind vor Gegenfinanzierung ausgewiesen, außer bei „Umlage A“. Die Vermögensspitze ist nicht abgebildet.</p>
+</main>
+<script>
+const daten=__DATEN__;
+const $=id=>document.getElementById(id);
+const namen={afd:'AfD',bsw:'BSW',fdp:'FDP',gruene:'Grüne',linke:'Linke',spd:'SPD',union:'Union'};
+const texte={
+ 'Eng':'R2 mit einheitlicher Familienbesteuerung, AfD-Familiensplitting mit Kindergeld, linearer FDP-Tarif und zusätzliche Leistungen der Linken. Auch diese Umsetzung braucht Annahmen. Grundzahlung bleibt fest.',
+ 'Bisher':'Bisherige #81-Rechnung auf die heute auswertbaren Profile begrenzt.',
+ 'Referenzumbau':'Bisherige Programmregeln mit gemeinsamer Prüfung von Kindergeld, Kinderfreibeträgen und Alleinerziehendenabzug.',
+ 'A':'Wie Eng, dazu kleinere frei gesetzte Tarif-, Beitrags- und Familienänderungen. Bei der SPD etwa 1 Prozentpunkt Abzug mit Auslauf. Kein geschätzter Programmwert.',
+ 'B':'Wie A mit größeren Änderungen. Bei der SPD etwa 2 Prozentpunkte Abzug. A und B sind keine statistischen Grenzen.',
+ 'Umlage A':'Die Finanzierungslücke aus A wird anteilig auf Erwerb und Kapital verteilt, höchstens 10 %. Diese Umlage ist eine reine Modellannahme.',
+ 'A auf Transfergruppe':'A mit fester Grundzahlung, eingeschränkt auf die Profile mit zugeordnetem Bezugsstatus. Direkt mit Transfer A vergleichbar.',
+ 'Transfer eng':'Eng mit Neuberechnung der Grundzahlung. Antrag nur bei zugewiesenem Bezug.',
+ 'Transfer A':'A mit Neuberechnung der Grundzahlung. Antrag nur bei zugewiesenem Bezug. Entzug bei FDP und Union 50 statt 60 %, Erwerbsgutschrift bei Grünen, Kindergeld bei der Linken anrechnungsfrei.',
+ 'Transfer B':'Wie Transfer A mit größeren Änderungen, darunter Entzug von 40 statt 60 % bei FDP und Union.',
+ 'Vollbezug A':'Wie Transfer A, aber alle mit zugeordnetem Status beantragen.',
+ 'Zwei Löhne':'A mit gleich hohen Verdiensten bei Paaren anstelle eines Verdienstes.',
+ 'Neuehe':'A mit neuen Ehen bei allen Paaren. Grüne mit Einzelbesteuerung und Übertrag eines Freibetrags.',
+ 'Kinderabzug':'A mit zusätzlicher Günstigerprüfung bei der AfD. Erhöhung um 1.000 € je Kind angenommen.',
+ 'Kein Kindergeld':'A ohne Kindergeld im AfD-Splitting als Stresstest. Kein belegter Wegfall.',
+ 'Kein Klima':'A ohne steuerpflichtiges Klimageld der Linken.',
+ 'Kapital':'A mit progressiver Kapitalbesteuerung bei den Grünen.',
+ 'Vermögenstest':'A mit fiktiver Steuer von 1 % über 1 Mio. € bei SPD und Grünen.',
+ 'Soli':'A ohne Soli bei der Linken unterhalb des obersten Modellnetto-Dezils einschließlich gleicher Grenzwerte in der Spitzengruppe.',
+ 'Satz':'A mit alternativem Tarifverlauf der Linken bis 85.000 €.',
+ 'Waren':'A mit zusätzlicher Gastronomie und Ausgaben für Kinderbedarf im übrigen Budget.',
+ 'Ohne Ertrag':'A ohne steuerpflichtigen Kapitalertrag.',
+ 'Keine Weitergabe':'A ohne Weitergabe der Umsatzsteueränderung an Haushalte.',
+ 'Gutschrift':'A mit höherem Bezugsbetrag für die Gutschrift der Linken für Alleinerziehende.',
+ 'Stufentarif':'A mit zweistufigem Progressionsverlauf aus R2 bei der FDP statt des linearen Verlaufs.',
+ 'CO₂-Rückgabe':'A plus hypothetische Rückgabe aus 200 € Erlös je Person. FDP pauschal 100 %, Grüne gestaffelt 75 %, Union nach anderen Verwendungen 25 %. Linke unverändert 320 € steuerpflichtig. Ohne CO₂-Kosten.',
+ 'Geteilt':'A mit zwei gleichen Vermögensanteilen bei Paaren.',
+ 'Vorschuss':'Transfer A mit unterstelltem Unterhaltsvorschuss bei Alleinerziehenden mit einem Kind.',
+ 'Zuschlag':'Transfer A mit maximalem Zuschlag der Linken je Kind bei zugeordnetem Bezug. Keine Verrechnung mit verdrängten Leistungen.',
+ 'Anrechnung':'Transfer A mit voller Anrechnung der Erwerbsgutschrift der Grünen.'
+};
+const euro=(x,sign=true)=>x==null?'–':x.toLocaleString('de-DE',{style:'currency',currency:'EUR',maximumFractionDigits:2,minimumFractionDigits:0,signDisplay:sign?'exceptZero':'auto'});
+const pct=x=>x==null?'–':x.toLocaleString('de-DE',{maximumFractionDigits:1})+' %';
+const farbe=x=>x>0?'plus':x<0?'minus':'';
+const opt=(id,werte)=>$(id).replaceChildren(...werte.map(([v,t])=>new Option(t,v)));
+const liste=(id,werte)=>opt(id,[...new Set(werte)].map(x=>[x,x]));
+const achsen={Gesamt:'Alle Haushalte',Typ:'Haushaltstyp',Einkommen:'Nettoeinkommen',Vermögen:'Nettovermögen',ALGII:'ALG II und Sozialgeld',Kinder:'Kinderzahl',Nettoklasse:'Monatsnetto nach Klasse'};
+const profile=daten.profile.filter(z=>z.Partei==='afd');
+opt('probe',Object.keys(texte).map(k=>[k,k]));
+opt('art',Object.entries(achsen));opt('partei',Object.entries(namen));
+$('partei').value='linke';
+liste('typ',profile.map(z=>z.Typ));
+function gruppenwahl(){
+ const a=$('art').value;
+ const werte=[...new Set(daten.gruppen.filter(z=>z.Achse===a).map(z=>z.Gruppe))];
+ if(a==='Kinder') werte.sort();
+ opt('gruppe',werte.map(k=>[k,['Einkommen','Vermögen'].includes(a)?k+'. Fünftel (von unten)':a==='Nettoklasse'?(k?'ab '+k+' €':'unter 900 €'):k]));
+ gruppen();
+}
+function gruppen(){
+ const reihen=daten.gruppen.filter(z=>z.Variante===$('probe').value && z.Achse===$('art').value && String(z.Gruppe)===$('gruppe').value);
+ $('deckung').textContent=pct(reihen[0].Deckung_pct)+' des Gruppengewichts auswertbar. Ein Strich bedeutet fehlende Angaben.';
+ $('gruppen').innerHTML=reihen.map(z=>'<tr><th>'+namen[z.Partei]+'</th><td class="'+farbe(z.Saldo_EUR)+'">'+euro(z.Saldo_EUR)+'</td><td class="weit">'+pct(z.Netto_pct)+'</td><td class="weit"><div class="stack">'+[z.Gewinn_pct,z.Gleich_pct,z.Verlust_pct].map(x=>'<i style="width:'+(x||0)+'%"></i>').join('')+'</div></td><td>'+pct(z.Gewinn_pct)+'</td><td>'+pct(z.Gleich_pct)+'</td><td>'+pct(z.Verlust_pct)+'</td></tr>').join('');
+}
+function fallwahl(){
+ opt('fall',profile.filter(z=>z.Typ===$('typ').value).map(z=>[z.ID,euro(z.Netto/1200,false)+' · '+euro(z.Vermögen,false)+' · Kinder '+z.Kinder+' · '+(z.ALGII==null?'Bezug offen':z.ALGII?'mit Bezug':'ohne Bezug')]));
+ fall();
+}
+function fall(){
+ const id=$('fall').value, probe=$('probe').value;
+ const reihen=daten.profile.filter(z=>z.ID===id), h=reihen[0];
+ $('profil').textContent=id+' · ALG II und Sozialgeld im Modell '+(h.ALGII==null?'offen':euro(h.ALGII,false)+' monatlich');
+ const transfer=['A auf Transfergruppe','Transfer eng','Transfer A','Transfer B','Vollbezug A','Vorschuss','Zuschlag','Anrechnung'].includes(probe);
+ $('grund').textContent=(transfer?h.Transferlücke:h.Lücke)||'';
+ const wert=z=>probe==='A auf Transfergruppe'?z.Transferlücke?null:z.A:z[probe];
+ $('personen').innerHTML=reihen.map(z=>{
+ const x=wert(z);
+ return '<tr><th>'+namen[z.Partei]+'</th><td>'+euro(z.Bisher==null||x==null?null:z.Bisher/100)+'</td><td class="'+farbe(x)+'">'+euro(x==null?null:x/100)+'</td><td class="weit">'+euro(x==null?null:(x-z.Bisher)/100)+'</td></tr>';
+ }).join('');
+ const z=reihen.find(z=>z.Partei===$('partei').value);
+ const lauf=['A auf Transfergruppe','Umlage A'].includes(probe)?'A':probe;
+ const t=daten.details[id]?.[z.Partei]?.[lauf];
+ const x=wert(z);
+ const werte=t?Object.entries(t):[];
+ if(probe==='Umlage A' && x!=null) werte.push(['Umlage',x-z.A]);
+ $('detail').textContent=x==null?'Aufschlüsselung fehlt.':probe==='Bisher'?'Die frühere Aufschlüsselung steht in der Vorgängerrechnung.':
+   probe+' · '+namen[z.Partei]+' · '+(werte.map(([k,a])=>k+' '+euro(a/100)).join(' · ')||'Kein geänderter Posten')+' · Summe '+euro(x/100);
+}
+function aktualisiere(){
+ $('annahme').textContent=texte[$('probe').value];gruppen();fall();
+}
+$('probe').onchange=aktualisiere;$('art').onchange=gruppenwahl;$('gruppe').onchange=gruppen;
+$('typ').onchange=fallwahl;$('fall').onchange=fall;$('partei').onchange=fall;
+gruppenwahl();fallwahl();aktualisiere();
+</script>
+</html>

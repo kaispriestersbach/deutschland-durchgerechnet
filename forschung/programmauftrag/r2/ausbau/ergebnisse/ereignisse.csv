@@ -1,0 +1,79 @@
+Partei;Regeln;Voraussetzung;Ergebnisart;Betrag;Einheit
+afd;afd-35.1;Familie 2+2, erstes selbstgenutztes Haus für 600000 Euro, Land setzt um;Restbasis Grunderwerbsteuer;0;EUR
+afd;afd-35.1;Familie 2+2, erstes selbstgenutztes Haus für 900000 Euro, Land setzt um;Restbasis Grunderwerbsteuer;0;EUR
+bsw;bsw-z017018.1;Familie 2+2, erstes selbstgenutztes Haus für 600000 Euro, Land setzt um;Restbasis Grunderwerbsteuer;0;EUR
+bsw;bsw-z017018.1;Familie 2+2, erstes selbstgenutztes Haus für 900000 Euro, Land setzt um;Restbasis Grunderwerbsteuer;0;EUR
+fdp;fdp-45.5 fdp-45.6;Familie 2+2, erstes selbstgenutztes Haus für 600000 Euro, Land setzt um;Restbasis Grunderwerbsteuer;0;EUR
+fdp;fdp-45.5 fdp-45.6;Familie 2+2, erstes selbstgenutztes Haus für 900000 Euro, Land setzt um;Restbasis Grunderwerbsteuer;200000;EUR
+union;K-union-034-006.1;Familie 2+2, erstes selbstgenutztes Haus für 600000 Euro, Land setzt um;Restbasis Grunderwerbsteuer;0;EUR
+union;K-union-034-006.1;Familie 2+2, erstes selbstgenutztes Haus für 900000 Euro, Land setzt um;Restbasis Grunderwerbsteuer;100000;EUR
+afd;afd-35.2;Auslandskäufer außerhalb EU, keine Selbstnutzung, 300000 Euro;Steuer im Szenario;60000;EUR
+linke;linke-z011042.1;Erwerb von 50 Prozent an Objekt für 1 Mio.;Basis aus diesem Eingriff;0;EUR
+linke;linke-z011042.1;Erwerb von 51 Prozent an Objekt für 1 Mio.;Basis aus diesem Eingriff;510000;EUR
+bsw;N09;Verkauf nach elf Jahren mit 40000 Euro Gewinn, nicht selbst genutzt;zusätzliche Basis bei vollständiger Einbeziehung;40000;EUR
+spd;K-spd-019-030.1;Verkauf nach elf Jahren mit 40000 Euro Gewinn, nicht selbst genutzt;zusätzliche Basis bei vollständiger Einbeziehung;40000;EUR
+linke;linke-17.1;10000 Euro in unterstellten unkooperativen Staat;Bruttoeinbehalt;5000;EUR
+linke;linke-17.2;10000 Euro in unterstellten unkooperativen Staat;Bruttoeinbehalt;5000;EUR
+linke;linke-17.3;10000 Euro in unterstellten unkooperativen Staat;Bruttoeinbehalt;5000;EUR
+afd;N70;Geburt nach 19999 Euro Vorbeiträgen, vollständige Gutschrift unterhalb Grenze;Sofortzahlung;0;EUR
+afd;N70;Geburt nach 19999 Euro Vorbeiträgen, vollständige Gutschrift unterhalb Grenze;Gutschrift für spätere Beiträge;20000;EUR
+afd;N70;Geburt nach 20000 Euro Vorbeiträgen, vollständige Gutschrift unterhalb Grenze;Sofortzahlung;20000;EUR
+afd;N70;Geburt nach 20000 Euro Vorbeiträgen, vollständige Gutschrift unterhalb Grenze;Gutschrift für spätere Beiträge;0;EUR
+gruene;gruene-50.1 gruene-50.2;Monatsanspruch vor Grenzen 300 Euro;Elterngeld;500;EUR
+linke;linke-25.2;Vor Mindestbetrag 300 Euro;nur Anhebung zur Untergrenze;120;EUR
+gruene;gruene-50.1 gruene-50.2;Monatsanspruch vor Grenzen 2600 Euro;Elterngeld;2400;EUR
+linke;linke-25.2;Vor Mindestbetrag 2600 Euro;nur Anhebung zur Untergrenze;0;EUR
+fdp;fdp-30.2;Eltern teilen 4 und 10 Monate;volle Dauer;14;Monate
+spd;N34 K-spd-026-015.1 K-spd-026-016.1;Voll ausgeschöpft;gesamte Dauer;18;Monate
+gruene;gruene-50.5 gruene-51.1;13 Jahre, ein Kind, Anspruch je Elternteil;Kinderkrankengeld;15;Tage
+gruene;gruene-50.6 gruene-51.1;13 Jahre, ein Kind, Anspruch alleinerziehend;Kinderkrankengeld;30;Tage
+spd;spd-29.2;42000 Euro Basis, erfüllte Bedingung, 1200 Zuschläge bzw. 2500 Führerschein oder Rentnerfreibetrag;isolierte Tarifersparnis vor Soli und Beiträgen;386.0;EUR
+fdp;fdp-8.4;42000 Euro Basis, erfüllte Bedingung, 1200 Zuschläge bzw. 2500 Führerschein oder Rentnerfreibetrag;isolierte Tarifersparnis vor Soli und Beiträgen;350.0;EUR
+union;union-2.4;42000 Euro Basis, erfüllte Bedingung, 1200 Zuschläge bzw. 2500 Führerschein oder Rentnerfreibetrag;isolierte Tarifersparnis vor Soli und Beiträgen;386.0;EUR
+spd;spd-38.4;42000 Euro Basis, erfüllte Bedingung, 1200 Zuschläge bzw. 2500 Führerschein oder Rentnerfreibetrag;isolierte Tarifersparnis vor Soli und Beiträgen;640.0;EUR
+afd;afd-17.1;42000 Euro Basis, erfüllte Bedingung, 1200 Zuschläge bzw. 2500 Führerschein oder Rentnerfreibetrag;isolierte Tarifersparnis vor Soli und Beiträgen;3522.0;EUR
+bsw;bsw-28.1;Langjährig versichert, letztes Monatsnetto 2200 Euro, kein Angebot;Monatszahlung;1320;EUR
+linke;linke-11.1 linke-11.2;10 Mio. steuerpflichtig zum Höchstsatz, zinsfreie Raten;eine Jahresrate, kein jährlicher Neuanspruch;150000.0;EUR
+afd;afd-24.1;Erwerbsfähig, laufender Bezugsmonat 6;Arbeitspflicht im Test;0;ja=1
+fdp;fdp-19.1;Erstbezug, Monat 6;Intensivphase;1;ja=1
+afd;afd-24.1;Erwerbsfähig, laufender Bezugsmonat 7;Arbeitspflicht im Test;1;ja=1
+fdp;fdp-19.1;Erstbezug, Monat 7;Intensivphase;1;ja=1
+afd;afd-24.1;Erwerbsfähig, laufender Bezugsmonat 12;Arbeitspflicht im Test;1;ja=1
+fdp;fdp-19.1;Erstbezug, Monat 12;Intensivphase;1;ja=1
+afd;afd-24.1;Erwerbsfähig, laufender Bezugsmonat 13;Arbeitspflicht im Test;1;ja=1
+fdp;fdp-19.1;Erstbezug, Monat 13;Intensivphase;0;ja=1
+linke;linke-25.7;Alter 24, Ende am 25. Geburtstag;Altersbedingung erfüllt;1;ja=1
+linke;linke-25.7;Alter 25, Ende am 25. Geburtstag;Altersbedingung erfüllt;0;ja=1
+bsw;bsw-33.1;Erstes Vereinsjahr, Beitrag 90 Euro;Zuschuss bei voller Nutzung;90;EUR
+linke;linke-26.1;Vereinszugang, Beitrag 90 Euro;ersparter Beitrag;90;EUR
+bsw;bsw-33.1;Erstes Vereinsjahr, Beitrag 200 Euro;Zuschuss bei voller Nutzung;150;EUR
+linke;linke-26.1;Vereinszugang, Beitrag 200 Euro;ersparter Beitrag;200;EUR
+afd;afd-20.1 afd-20.2 afd-20.3 afd-z022001.1;Erste Beschäftigung 2026, unfreiwilliger Jobverlust nach 2 vollen Jahren;Bezugsdauer;0;Monate
+afd;afd-20.1 afd-20.2 afd-20.3 afd-z022001.1;Erste Beschäftigung 2026, unfreiwilliger Jobverlust nach 3 vollen Jahren;Bezugsdauer;6;Monate
+afd;afd-20.1 afd-20.2 afd-20.3 afd-z022001.1;Erste Beschäftigung 2026, unfreiwilliger Jobverlust nach 4 vollen Jahren;Bezugsdauer;6;Monate
+afd;afd-20.1 afd-20.2 afd-20.3 afd-z022001.1;Erste Beschäftigung 2026, unfreiwilliger Jobverlust nach 5 vollen Jahren;Bezugsdauer;7;Monate
+afd;afd-15.3;Anspruch ab Geburt durchgängig, ohne Rendite;Depotbeiträge bis 18;21600;EUR
+afd;afd-16.4;Eigenbetreuung mit 2 Jahren;Altersbedingung erfüllt;1;ja=1
+afd;afd-16.4;Eigenbetreuung mit 3 Jahren;Altersbedingung erfüllt;0;ja=1
+linke;linke-6.8;Bescheid nach 3 vollen Monaten;Frist gewahrt;1;ja=1
+linke;linke-6.8;Bescheid nach 4 vollen Monaten;Frist gewahrt;0;ja=1
+linke;linke-44.3;Weiterbildung nach Jobverlust, letztes Monatsnetto 2200 Euro;Monatszahlung;1980;EUR
+linke;linke-24.6;Berechtigt mit 1100 Euro, keine weiteren Einkünfte;monatlicher Mindestzuschlag ohne Mietzuschuss;300;EUR
+linke;linke-18.1;Ein Wertpapierkauf für 10000 Euro;Steuer einer Seite;10.0;EUR
+linke;linke-24.3;9000 Euro Monatslohn, fiktive Grenze 6000 Euro;neue Rentenbeitragsbasis;9000;EUR
+linke;linke-30.1 linke-30.2 K-linke-018-005.2;9000 Euro Monatslohn plus 200 Euro Ertrag;Krankenbeitragsbasis, Lohn auch ungekürzt in Pflegebasis;9200;EUR
+linke;linke-24.3;13000 Euro Monatslohn, fiktive Grenze 6000 Euro;neue Rentenbeitragsbasis;12000;EUR
+linke;linke-30.1 linke-30.2 K-linke-018-005.2;13000 Euro Monatslohn plus 200 Euro Ertrag;Krankenbeitragsbasis, Lohn auch ungekürzt in Pflegebasis;13200;EUR
+fdp;fdp-27.8;rechtskräftig vollziehbare und zumutbare Ausreise, Regelfall, 600 Euro für einen Monat, keine Ersatzleistung angenommen;Änderung der Auszahlung;-600;EUR
+fdp;fdp-27.9;aktive Behinderung der Identitätsfeststellung, 600 Euro für einen Monat, keine Ersatzleistung angenommen;Änderung der Auszahlung;-600;EUR
+bsw;K-bsw-037-001.2;fehlendes Aufenthaltsrecht, 600 Euro für einen Monat, keine Ersatzleistung angenommen;Änderung der Auszahlung;-600;EUR
+afd;K-afd-026-010.1;Kriegsflüchtling aus der Ukraine, Statuswechsel von 600 auf 450 Euro angenommen;monatliche Änderung einschließlich Ersatz;-150;EUR
+afd;K-afd-026-010.1;Kriegsflüchtling aus der Ukraine, Statuswechsel von 600 auf 600 Euro angenommen;monatliche Änderung einschließlich Ersatz;0;EUR
+fdp;fdp-27.3;Kriegsflüchtling aus der Ukraine, Statuswechsel von 600 auf 450 Euro angenommen;monatliche Änderung einschließlich Ersatz;-150;EUR
+fdp;fdp-27.3;Kriegsflüchtling aus der Ukraine, Statuswechsel von 600 auf 600 Euro angenommen;monatliche Änderung einschließlich Ersatz;0;EUR
+bsw;bsw-z022015.1;unbegründete Ablehnung einer Maßnahme, 600 Euro, zusätzliche Kürzung um angenommene 10 % für einen Monat;Änderung der Auszahlung;-60;EUR
+bsw;bsw-z022015.1;unbegründete Ablehnung einer Maßnahme, 600 Euro, zusätzliche Kürzung um angenommene 30 % für einen Monat;Änderung der Auszahlung;-180;EUR
+fdp;fdp-z019029.1;fehlende Initiative, erste Stufe, 600 Euro, zusätzliche Kürzung um angenommene 10 % für einen Monat;Änderung der Auszahlung;-60;EUR
+fdp;fdp-z019029.1;fehlende Initiative, erste Stufe, 600 Euro, zusätzliche Kürzung um angenommene 30 % für einen Monat;Änderung der Auszahlung;-180;EUR
+union;union-z031030.2;festgestellter Verstoß, 600 Euro, zusätzliche Kürzung um angenommene 10 % für einen Monat;Änderung der Auszahlung;-60;EUR
+union;union-z031030.2;festgestellter Verstoß, 600 Euro, zusätzliche Kürzung um angenommene 30 % für einen Monat;Änderung der Auszahlung;-180;EUR

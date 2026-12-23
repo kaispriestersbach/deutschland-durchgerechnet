@@ -1,0 +1,22 @@
+Abb;Brutto;Partei;Prüfpunkt;Beobachtung;Offen
+37;60000;gruene;Hinzuverdienst;Der zusätzliche Bürgergeldanspruch erklärt im Modell 3261,96 Euro. Mit Referenzfreibeträgen verbleiben −17 Euro.;Bezugsbasis und Deckel des Freibetrags sowie Erwerbsgutschrift im ZEW
+37;40000;linke;Wohngeld und KiZ;Die angenommene Steuerfreiheit senkt den pauschalen Einkommensabzug. Fixieren der Quote bringt 1404 Euro zurück. Weitere 648 Euro entfallen auf den KiZ.;Steuerabzug und Vorrang gegenüber erhöhtem Bedarf
+37;60000;fdp;Kein modellierter Transfer;Tarif und Klima ergeben 2462 Euro. Auch bei Standardentzug bleibt die Leistung null.;FDP-Leistungsintegration und steuerliche Bemessungsgrundlage im ZEW
+36;40000;gruene;Hinzuverdienst;Mit Referenzfreibeträgen entfallen 2226 Euro Bürgergeld. Abstand dann +39 Euro.;Einkommensbasis und Gutschrift
+37;40000;fdp;Regelbedarf und Vorrang;Die Absenkung kostet weitere 984 Euro im Jahr. Bürgergeld liegt nur 3,33 Euro monatlich über dem KiZ.;Bedarfsstufen, KiZ-Fortbestand und Anrechnung
+35;40000;linke;Vorschuss und KiZ;Der Vorschuss neutralisiert die Erhöhung des Kindergelds. Gegenläufig ändern sich Leistungen. Der Pfad verschlechtert die vorherige Nähe.;Tatsächlicher Unterhalt und Miete für diesen Typ
+37;40000;bsw;Wohngeld und KiZ;Die feste Steuerabzugsquote verändert den Effekt um +1404 Euro auf +778 Euro. Der Rest beträgt −227 Euro.;Pauschalabzug bei Wegfall der Steuer
+33;20000;gruene;Hinzuverdienst;Mit Referenzfreibeträgen sinkt der Effekt um 1659 Euro auf 433 Euro.;Erwerbsgutschrift und Wahl der Leistung
+35;40000;fdp;Vorschuss und Vorrang;In beiden Zuständen entfallen die Zahlungen von WG und KiZ. Das erklärt den Vorzeichenwechsel und 1656 Euro des alten Abstands.;FDP-Integration und fehlende Mietangabe
+33;20000;bsw;Leistungswechsel;Die feste Quote bringt 753,96 Euro zurück. Selbst ohne Transfers fehlen 364 Euro.;Mindestlohn, Arbeitszeit und Steuerpauschale
+34;20000;linke;Vorschuss und Vorrang;Der Wechsel von WG und KiZ in Bürgergeld liefert 2650,92 Euro zusätzlich zum Klimageld.;Bedarf, Unterhalt und Anrechnung
+35;40000;gruene;Vorschuss und Vorrang;Ohne ergänzende Leistung bleiben 636 Euro aus Tarif und Klima. Der alte Abstand war kleiner.;Erwerbsgutschrift und Mietannahme
+34;40000;afd;Familiensplitting;Der gesamte Effekt stammt aus der Steuer. Die beiden Transferwege greifen im Pfad nicht.;Splitting und vorheriger Leistungsanspruch im ZEW
+34;20000;gruene;Wohngeld;Die Reform bringt 84 Euro zusätzliches Wohngeld und 272 Euro Klima. Die übrige Differenz bleibt offen.;Erwerbsgutschrift und Unterhalt
+34;80000;fdp;Steuerbasis;Halbteilung verändert den Effekt um +242 Euro. Kein Transfer greift.;Tarif und Günstigerprüfung
+37;120000;fdp;Steuerbasis;Tarif und Klima erklären im Modell den ganzen Effekt. Keine Reaktion auf Miet- oder Bezugsvarianten.;Kinderfreibetrag, Hinzurechnung und Tarif
+33;40000;linke;Tarifform;Dieser Single liegt außerhalb des Leistungsbezugs. Die zweite Progressionszone verschlechtert die Übereinstimmung.;Zwischenzone und Mindestlohn
+35;20000;linke;Vorschuss und Vorrang;Der Wechsel zu Bürgergeld liefert 3288,48 Euro. Mietvarianten ändern die Differenz um rund 600 Euro.;Miethöhe, Regelbedarf und Vorschuss
+36;180000;gruene;Saldo nahe null;Tarif, Soli und Klima heben sich fast auf. Keine Transfers.;Rundung und Tarifparameter
+33;20000;afd;Wohngeld;550 Euro weniger Steuer und 600 Euro weniger Wohngeld. Feste Pauschale dreht das Vorzeichen.;Pauschalabzug und Werbungskosten
+33;80000;gruene;Saldo nahe null;133 Euro mehr Steuer stehen 136 Euro Klima gegenüber.;Tarifparameter und Bemessungsgrundlage

@@ -2,11 +2,19 @@
 
 **Aktueller Arbeitsauftrag 0.4** · Die [interne Simulation](../simulation/README.md) der wirtschaftlichen und sozialen Auswirkungen hat Vorrang. Der [Arbeitsplan](../../konzept/Entwicklungsplan-0.4.md) führt R0 bis R9 zusammen. Jeder Modelllauf weist aus, welche Programmteile abgebildet sind und was fehlt.
 
+**Vertiefung zu #81** · [Familien und Transferfälle](r2/familien/README.md) · [Prüfplan für SOEP und PASS](r2/familien/Datenplan.md)
+
 **Konsolidiertes Regelregister · Bundestagswahl 2025 · 22. Dezember 2026**
+
+**#81 · Externer Abgleich** · [Kalibrierung und neue Verteilungsrechnung](r2/abgleich/README.md) · [Studien, Referenzjahre und offene Annahmen](r2/abgleich/Methode.md)
+
+**#81 · Erweiterte Verteilungsrechnung** · [Wer gewinnt und wer verliert unter welchen Annahmen?](r2/ausbau/README.md) · [Forderungen und Lücken](r2/ausbau/ergebnisse/regeln.csv) · [Parameter und Gegenproben](r2/ausbau/Methode.md)
 
 **Steuern, Vermögen, Erbschaften und Transfers** · [Wer gewinnt oder verliert in zwölf Testhaushalten?](r2/README.md) · [Annahmen und Grenzen](r2/Methode.md) · [Programmbelege](r2/ergebnisse/quellen.csv)
 
 **Gemeinsames Referenzmodell** · [Sieben Testhaushalte, zwei Betriebe und öffentliche Konten](r1/README.md) · [Rechenweg und Grenzen](r1/Methode.md) · [Annahmen in 40 Läufen](r1/annahmen.csv)
+
+[Welche Haushalte gewinnen oder verlieren bei den sieben Programmausschnitten?](r2/haushalte/README.md) Die gemeinsame Rechnung verbindet #81 und #92 und zeigt, wann sich das Vorzeichen ändert.
 
 **Gemeinsame Ausgangshaushalte für #92** · [Einkommen, Familie, Vermögen, Konsum und Sozialleistungsbezug](../bevoelkerung/README.md) · Synthetische Profile auf Grundlage der EVS 2018
 
