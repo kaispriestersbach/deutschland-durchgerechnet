@@ -5,6 +5,7 @@ from functools import lru_cache
 
 from .basis import ORT, REGELN, PFADE, Probe
 from .modell import lauf
+from .langfrist import ausgaben as langfrist
 from .rente import muster
 from ..steuer.pruefen import tabelle
 from ..steuer.regeln import fordere
@@ -107,7 +108,7 @@ def main():
     schreiben = parser.parse_args().schreiben
     if schreiben:
         ERG.mkdir(exist_ok=True)
-    for name, daten in ausgaben().items():
+    for name, daten in {**ausgaben(), **langfrist()}.items():
         datei = ERG/(name+'.csv')
         text = tabelle(daten)
         if schreiben:

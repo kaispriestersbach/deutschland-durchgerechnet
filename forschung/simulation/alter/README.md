@@ -1,5 +1,7 @@
 # Wer trägt Rente und Pflege bis 2045?
 
+**[Folgerechnung bis 2070](Langfrist.md)** Die folgenden Zahlen beschreiben den Bedarf der Kassen. Der neue Vergleich ergänzt die öffentlichen Arbeitgeberkosten, die fortbestehenden Pensionen und die späteren Rentenansprüche. Für die Beurteilung einer Ersparnis ist diese Folgerechnung maßgeblich.
+
 **#82 · Arbeitsstand vom 23. Dezember 2026** · [Rechenweg und Daten](Methode.md) · [Jahreswerte](ergebnisse/jahre.csv) · [Annahmen ändern](ergebnisse/annahmen.csv) · [Programmnachweise](ergebnisse/belege.csv)
 
 Die Alterung trifft die beiden Kassen zeitversetzt. In der mittleren [Bevölkerungsvorausberechnung](https://service.destatis.de/bevoelkerungspyramide/) steigt die Zahl der Menschen ab 67 von 17,0 Millionen 2025 auf 20,4 Millionen 2035 und 20,5 Millionen 2045. Die Gruppe ab 80 wächst von 5,9 über 6,4 auf 8,5 Millionen. Bei gleichen Pflegequoten wächst der Leistungsbedarf deshalb besonders nach 2035.

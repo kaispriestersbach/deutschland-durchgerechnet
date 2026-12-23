@@ -5,17 +5,18 @@ from .rente import rente
 from ..steuer.regeln import fordere
 
 
-def lauf(name, t=Probe()):
+def lauf(name, t=Probe(), bis=JAHRE[-1]):
     regel = REGELN[name]
     kapital = monate = 0.
-    for j in JAHRE:
+    for j in range(JAHRE[0], bis+1):
         r = referenz(j)
         pop, mig_jobs, mig_lohn = kohorten(name, j, t)
         mittel = ALTER[2, j]
         wachstum = r['lohn']/50500
         auslastung = 1+(t.arbeit-1)*(j-2025)/20
         jung = erwerb(ALTER[t.variante, j])/erwerb(mittel)*auslastung
-        alt = rentenbestand(pop)/rentenbestand(mittel)
+        # Ab 2046 rechnet die Anschlussrechnung Wanderungsansprüche aus Punkten.
+        alt = rentenbestand(pop if j <= 2045 else ALTER[t.variante, j])/rentenbestand(mittel)
         pf = pflege(pop, j, name, regel, t, wachstum)
         rv = rente(name, regel, j, ALTER[t.variante, j], t)
         # Beitragszahler als Erwerbsköpfe. Einbezug schon Erwerbstätiger erzeugt keine Stelle.

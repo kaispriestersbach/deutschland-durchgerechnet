@@ -27,6 +27,7 @@ class Probe:
     migration: bool = True
     kreis: float = 1.
     beamte: bool = True
+    nur_einstellungen: bool = False
     pflegebasis: float = 1.
     frueh: float = .6
     risiko: float = 1.
@@ -56,20 +57,25 @@ def wanderung(name, auslauf=False):
         b, _, _ = schritt(b, p, j, t, {})
         alter = [0.]*101
         arbeit = lohn = 0.
+        jobs, loehne = [0.]*101, [0.]*101
         for (g, s), n in b.items():
             n /= 1e6
             dauer = j-(g.eintritt or 2025)
             erw, kind = n*(1-g.kinder), n*g.kinder
             alter[8+dauer] += kind
+            chance, hoch = profil(g, s, j, p, t)
             for a, q in ((22, .25), (32, .5), (42, .25)):
                 alter[a+dauer] += erw*q
-            chance, hoch = profil(g, s, j, p, t)
+                jobs[a+dauer] += erw*chance*q
+                loehne[a+dauer] += erw*chance*(26+19*hoch)*q
             arbeit += erw*chance
             lohn += erw*chance*(26+19*hoch)
             if 8+dauer >= 20:
+                jobs[8+dauer] += kind*.6
+                loehne[8+dauer] += kind*.6*30
                 arbeit += kind*.6
                 lohn += kind*.6*30
-        pfad[j] = alter, arbeit, lohn
+        pfad[j] = alter, arbeit, lohn, jobs, loehne
     return pfad
 
 
@@ -89,8 +95,11 @@ def rentenbestand(pop):
 
 def kohorten(name, j, t):
     pop = ALTER[t.variante, j]
-    alt, jobs, lohn = wanderung('referenz')[j]
-    neu, stellen, brutto = wanderung(name if t.migration else 'referenz', t.auslauf)[j]
+    if j > 2045:
+        mengen, jobs, loehne = differenz(name, j, t)
+        return tuple(x+y for x, y in zip(pop, mengen)), sum(jobs), sum(loehne)
+    alt, jobs, lohn, _, _ = wanderung('referenz')[j]
+    neu, stellen, brutto, _, _ = wanderung(name if t.migration else 'referenz', t.auslauf)[j]
     return (tuple(x+y-z for x, y, z in zip(pop, neu, alt)), stellen-jobs, brutto-lohn)
 
 
@@ -119,3 +128,29 @@ def referenz(j):
     r['einnahmen'] = r['ausgaben']
     r['zuschuss'] = r['ausgaben']-sum(r[k] for k in ('beitraege', 'sonst', 'halt', 'muetter'))
     return r
+
+
+# Lebende je 100.000 Geburten. Bis 110 mit der letzten beobachteten Abnahme.
+LEBEN = [(float(r['maennlich'])+float(r['weiblich']))/2 for r in lesen('sterbetafel')]
+for _ in range(10):
+    LEBEN.append(LEBEN[-1]**2/LEBEN[-2])
+
+
+@lru_cache(None)
+def differenz(name, j, t):
+    """Ab 2046 nur den bis 2045 entstandenen Unterschied altern lassen."""
+    jahr = min(2045, j)
+    neu = wanderung(name if t.migration else 'referenz', t.auslauf)[jahr]
+    alt = wanderung('referenz')[jahr]
+    personen, jobs, lohn = [0.]*101, [0.]*101, [0.]*101
+    for a in range(63):
+        b = a+j-jahr
+        s = LEBEN[b]/LEBEN[a]
+        personen[b] = (neu[0][a]-alt[0][a])*s
+        if a < 20 <= b:
+            jobs[b] = personen[b]*.6
+            lohn[b] = jobs[b]*30
+        elif b < 67:
+            jobs[b] = (neu[3][a]-alt[3][a])*s
+            lohn[b] = (neu[4][a]-alt[4][a])*s
+    return personen, jobs, lohn

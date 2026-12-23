@@ -71,16 +71,18 @@ def einbezug(regel, j, t, standard):
         if not ziel or j < beginn or (art == 'beamte' and not t.beamte):
             continue
         # Auf alle Jahrgänge verteilt, jährlich zehn Prozentpunkte mehr im neuen System.
-        def quote(y):
+        def quote(y, a):
+            if art == 'beamte' and t.nur_einstellungen:
+                return float(j-a+25 >= beginn)
             return min(1., max(0., (y-beginn+1)/10))
-        for a in range(25, alter+j-beginn):
+        for a in range(25, min(101, alter+j-beginn)):
             masse = ALTER[t.variante, j][a]*ziel/pool(2025, t.variante)
             if a < alter:
-                zahl += masse*quote(j)
+                zahl += masse*quote(j, a)
                 if art == 'beamte':
-                    beamte += masse*quote(j)
+                    beamte += masse*quote(j, a)
             else:
-                punkte += masse*ep*sum(quote(y) for y in range(beginn, j-a+alter))
+                punkte += masse*ep*sum(quote(y, a) for y in range(max(beginn, j-a+25), j-a+alter))
     return zahl, beamte, (.8*zahl+.3*beamte), punkte*standard/45*.012
 
 

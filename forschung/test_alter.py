@@ -15,7 +15,7 @@ def ende(name, **kwargs):
 
 class Alter(unittest.TestCase):
     def test_jahrgaenge(self):
-        self.assertEqual(len(ALTER), 63)
+        self.assertEqual(len(ALTER), 63+25)
         for pop in ALTER.values():
             self.assertEqual(len(pop), 101)
             self.assertGreater(min(pop), 0)

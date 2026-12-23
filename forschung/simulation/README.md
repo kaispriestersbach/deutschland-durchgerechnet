@@ -1,5 +1,7 @@
 # Was ändert sich für wen?
 
+**#82 · [Welche Entlastung bleibt bis 2070?](alter/Langfrist.md)** Die Folgerechnung erfasst Arbeitgeberbeiträge, fortlaufende Pensionen und nach dem Stichtag fällige Renten. Die ursprüngliche Kassenrechnung bleibt nachvollziehbar.
+
 **#82 · [Rente und Pflege bis 2045](alter/README.md)** Wie sich Beitragszahler, Rentenniveau, Pflegebedarf und Bundesmittel verändern. Die Rechnung verknüpft die Wanderungsunterschiede mit Altersjahrgängen und zeigt, wann die Finanzierung kippt.
 
 **#82 · [Migration, Aufenthalt und Rückkehr](migration/README.md)** Die sieben Szenarien trennen Zu- und Fortzüge, Erwerbstätigkeit, Sozialkassen und Gebietskörperschaften von 2026 bis 2029. Die ursprüngliche Abdeckungsmatrix unten beschreibt den früheren Modellstand.
