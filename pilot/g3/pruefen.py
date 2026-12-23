@@ -20,7 +20,7 @@ STAND = {
     "pilot/g3/instrumente.json": "75641d656758170f39c06934edcc1d228da622edf1bc9eeb3feb29aed64259ed",
     "forschung/p07/messblaetter.json": "fc5882cfdf1c774c06e1eedbc215537e58d749ccec4a6e6790c655542892afd4",
     "forschung/p07/messung.py": "d634316cdcd19328629b15f9e6da5eb03aa40d84c9039592eab24cb72f62bd43",
-    "forschung/p04/messung.py": "cb76b14e1b72ada0b8b4d1d1b11a1602fd41e648a3890a2cf0c89b69977d8572",
+    "forschung/p04/messung.py": "cf27b09d5f4b0a18b0e9854f304c56b95b64dbf6fc390b649a24666394d436d1",
     "konzept/quellen.json": "ea57926e707ab652d3c6badcc0d6cbeb032dd2a868b71c387fb19f62ea629298",
 }
 SCP = ("https://fgz-risc-data.de/f/e/source/Datenportal/Documentation%20SCP%20W1/"

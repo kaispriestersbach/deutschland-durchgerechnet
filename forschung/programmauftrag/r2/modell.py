@@ -1,4 +1,6 @@
 """R2 · Gemeinsame Fälle, Jahresveranlagung und monatliche Leistungen in Cent."""
+from hashlib import sha256
+import json
 from pathlib import Path
 from dataclasses import dataclass
 
@@ -150,17 +152,29 @@ def haushalt(m, j, i, p, v, letztes):
                 Fix=12*preis("Fix"), Mehrnetto=plus)
 
 
-@dataclass
+@dataclass(frozen=True)
 class Jahr:
     journal: Journal
     hh: dict
     staat: dict
     kasse: dict
+    stand: str
+    variante: str
+    partei: str
 
 
 def rechnen(m, p="", v="Direkt", ref=None):
     fordere((p in PARTEIEN and ref is not None or not p and ref is None)
             and v in VARIANTEN, "Unbekannter Lauf")
+    # Auch Änderungen an den zusätzlichen R2-Haushalten nach dem Laden erfassen.
+    fordere(m.r.stand == m.r.fingerabdruck(), "Geänderte R1-Referenz")
+    stand = sha256(json.dumps([m.r.stand, m.f, m.w, m.bestand, r1.JAHRE],
+                              sort_keys=True).encode()).hexdigest()
+    if ref is not None:
+        fordere(isinstance(ref, dict) and ref.keys() == set(r1.JAHRE) and all(
+            isinstance(t, Jahr) and t.journal.jahr == jahr and t.stand == stand
+            and t.variante == v and t.partei == "" for jahr, t in ref.items()
+        ), "Unpassende Referenz für Datenstand, Kalender, Variante oder Rolle")
     r, pfad, plan = m.r, {}, []
     kasse = r.d["Kasse_2025"].copy()
     lauf = r1.Lauf(weg=v if v in r1.WEGE else "Offen")
@@ -184,5 +198,5 @@ def rechnen(m, p="", v="Direkt", ref=None):
         finanz["Zins_später"] = sum(x["Zins"] for x in plan if x["Jahr"] > jahr)
         j.auszug(INLAND)
         fordere(sum(j.saldo.values()) == 0, "Jahressaldo")
-        pfad[jahr] = Jahr(j, hh, finanz, liquid)
+        pfad[jahr] = Jahr(j, hh, finanz, liquid, stand, v, p)
     return pfad

@@ -9,6 +9,8 @@ def monatsbrutto(jobs, *, vollstaendig, ohne_verdienst=False):
     """L1 in Cent. Ein Eintrag je Job, None für eine fehlende Abrechnung."""
     if type(vollstaendig) is not bool or type(ohne_verdienst) is not bool:
         raise ValueError("Nachweisstatus muss ausdrücklich gesetzt sein")
+    # Datenimporte können die Abrechnungen nur einmal liefern.
+    jobs = tuple(jobs)
     if any(x is not None and (type(x) is not int or x < 0) for x in jobs):
         raise ValueError("Brutto je Job als nichtnegative ganze Cent angeben")
     if ohne_verdienst:

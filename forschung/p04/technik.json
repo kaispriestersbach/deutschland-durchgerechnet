@@ -1,0 +1,7 @@
+{
+  "datum": "2026-12-23",
+  "protokollfassung": 1,
+  "vorher": "cb76b14e1b72ada0b8b4d1d1b11a1602fd41e648a3890a2cf0c89b69977d8572",
+  "nachher": "cf27b09d5f4b0a18b0e9854f304c56b95b64dbf6fc390b649a24666394d436d1",
+  "grund": "Einmal lesbare Jobdaten wie Listen behandeln. L1, K1 und die Auswertungssperre bleiben unverändert."
+}

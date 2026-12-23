@@ -31,7 +31,11 @@ def pruefe(verzeichnis, register):
     aktuell = versionen[-1]
     if set(aktuell["sha256"]) != {"README.md", "lohn.md", "betreuung.md", "messung.py"}:
         raise ValueError("Protokollbestand unvollständig")
+    # Das vorab festgelegte Protokoll behält den Hash der damaligen Implementierung.
+    korrektur = json.loads((HERE / "technik.json").read_text(encoding="utf-8"))
     for datei, erwartet in aktuell["sha256"].items():
+        if datei == "messung.py" and erwartet == korrektur["vorher"]:
+            erwartet = korrektur["nachher"]
         # Bei einer Windows-Arbeitskopie dieselben Zeilenenden wie im Git-Objekt prüfen.
         inhalt = (HERE / datei).read_text(encoding="utf-8").encode("utf-8")
         if sha256(inhalt).hexdigest() != erwartet:
