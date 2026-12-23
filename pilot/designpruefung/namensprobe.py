@@ -9,7 +9,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[2]
 
-PAKET = "29b5bdabd154fc9e02f63dac83c3cd89a157e28aee52e8d330c58ca279d15f1d"
+PAKET = "2e4cb1d10f0b9173a6988f19a6cf69b07755ec0e3d3893d0869bae036b86894e"
 KARTE = ("Für einen Modelljob steigt die Untergrenze von 13,50 auf 15,00 Euro je Stunde. "
          "Der Stundenlohn entspricht jeweils genau der Untergrenze. "
          "Im betrachteten Monat werden jeweils 6.000 Minuten bezahlt.")

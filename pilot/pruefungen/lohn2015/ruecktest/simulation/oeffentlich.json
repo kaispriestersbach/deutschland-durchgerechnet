@@ -1,0 +1,56 @@
+{
+  "iab": {
+    "quelle": "https://doku.iab.de/forschungsbericht/2017/fb0217.pdf",
+    "sha256": "b62eb50bab04af8fb8aa5e900e848738465ccdf28621f5a0f1f8fc8cd219aff8",
+    "tabellen": "5.1 Bestand, 5.2 Zugang, 5.4 Umwandlung. Januargruppen, je 1000 Ausgangspersonen, erste vier Spalten",
+    "spalten": ["beschaeftigt_6", "beschaeftigt_12", "betrieb_6", "betrieb_12"],
+    "gruppen": {
+      "bestand": {
+        "2012": [955, 925, 914, 835],
+        "2013": [955, 925, 917, 838],
+        "2014": [957, 925, 918, 838],
+        "2015": [957, 927, 917, 837]
+      },
+      "zugang": {
+        "2012": [777, 700, 668, 505],
+        "2013": [757, 679, 645, 479],
+        "2014": [772, 687, 655, 485],
+        "2015": [779, 705, 663, 500]
+      },
+      "umwandlung": {
+        "2012": [934, 903, 863, 756],
+        "2013": [929, 896, 860, 748],
+        "2014": [937, 901, 864, 756],
+        "2015": [938, 904, 878, 772]
+      }
+    }
+  },
+  "destatis": {
+    "quelle": "https://www.destatis.de/DE/Themen/Arbeit/Verdienste/Mindestloehne/Tabellen/mindestlohnbereich.html",
+    "stand": "2026-12-07",
+    "monate": ["2014-04", "2015-04", "2016-04", "2017-04", "2018-04", "2019-04", "2022-04", "2022-07", "2022-10", "2023-04", "2024-04", "2025-04", "2026-04"],
+    "untergrenze_cent": [null, 850, 850, 884, 884, 919, 982, 1045, 1200, 1200, 1241, 1282, 1390],
+    "hinweis": "2014 unter 8,50 Euro, danach im jeweiligen Lohnband. 2026 gemäß BMAS und Tabellenband, abweichende Fußnote 30,90 Euro verworfen.",
+    "bmas": "https://www.bmas.de/DE/Arbeit/Arbeitsrecht/Mindestlohn/Informationen-zum-Mindestlohn/informationen-zum-mindestlohn-deutsch.html",
+    "formen": {
+      "voll": {
+        "monat_euro": [1283, 1341, 1336, 1350, 1511, 1528, 1584, 1669, 1927, 1839, 2079, 2153, 2344],
+        "stunde_cent": [737, 850, 850, 884, 884, 919, 982, 1045, 1199, 1200, 1241, 1282, 1389],
+        "woche_zehntel": [401, 363, 362, 351, 393, 382, 371, 368, 370, 353, 386, 387, 388],
+        "jobs_tsd_april_2014": 884
+      },
+      "teil": {
+        "monat_euro": [758, 893, 805, 848, 893, 892, 917, 968, 1106, 1096, 1112, 1155, 1249],
+        "stunde_cent": [732, 850, 850, 884, 884, 919, 982, 1045, 1200, 1200, 1241, 1282, 1390],
+        "woche_zehntel": [238, 242, 218, 221, 232, 223, 215, 213, 212, 210, 206, 207, 207],
+        "jobs_tsd_april_2014": 880
+      },
+      "kurz": {
+        "monat_euro": [264, 303, 306, 304, 304, 328, 315, 340, 370, 372, 401, 411, 429],
+        "stunde_cent": [678, 850, 850, 884, 884, 919, 982, 1045, 1200, 1200, 1241, 1282, 1390],
+        "woche_zehntel": [90, 82, 83, 79, 79, 82, 74, 75, 71, 71, 74, 74, 71],
+        "jobs_tsd_april_2014": 2209
+      }
+    }
+  }
+}

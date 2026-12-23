@@ -1,0 +1,334 @@
+id;Dezil;Teilgewicht
+Paar-0-0-0-x;1;5004
+Paar-0-0-1-x;1;20017
+Paar-0-0-2-x;1;3983
+Paar-0-0-3-x;1;996
+Allein-0-0-0-1;1;340985
+Allein-0-0-1-1;1;445798
+Allein-0-0-1-0;1;918144
+Allein-0-0-2-0;1;196058
+Allein-0-0-3-0;1;49015
+Allein-900-0-0-1;1;283991
+Allein-900-0-0-0;1;61832
+Allein-900-0-1-0;1;1383290
+Allein-900-0-2-0;1;282790
+Allein-900-0-3-0;1;70697
+Allein-900-0-0-1;2;136145
+Allein-900-0-0-0;2;29642
+Allein-900-0-1-0;2;663150
+Allein-900-0-2-0;2;135570
+Allein-900-0-3-0;2;33893
+Sonstige-900-offen-0-x;2;7773
+Sonstige-900-offen-1-x;2;31093
+Sonstige-900-offen-2-x;2;8107
+Sonstige-900-offen-3-x;2;2027
+Paar-900-0-0-1;2;30242
+Paar-900-0-1-1;2;14378
+Paar-900-0-1-0;2;106590
+Paar-900-0-2-0;2;34232
+Paar-900-0-3-0;2;8558
+Alleinerziehend-900-1-0-1;2;12185
+Alleinerziehend-900-1-1-1;2;32259
+Alleinerziehend-900-1-1-0;2;16482
+Alleinerziehend-900-1-2-0;2;4859
+Alleinerziehend-900-1-3-0;2;1215
+Alleinerziehend-900-Anzahl offen-0-1;2;1637
+Alleinerziehend-900-Anzahl offen-1-1;2;4333
+Alleinerziehend-900-Anzahl offen-1-0;2;2214
+Alleinerziehend-900-Anzahl offen-2-0;2;653
+Alleinerziehend-900-Anzahl offen-3-0;2;163
+Allein-1300-0-0-1;2;32184
+Allein-1300-0-0-0;2;190487
+Allein-1300-0-1-0;2;890683
+Allein-1300-0-2-0;2;227717
+Allein-1300-0-3-0;2;56929
+Paar-1300-0-0-1;2;27107
+Paar-1300-0-0-0;2;4505
+Paar-1300-0-1-0;2;126450
+Paar-1300-0-2-0;2;44750
+Paar-1300-0-3-0;2;11188
+Alleinerziehend-1300-1-0-1;2;18850
+Alleinerziehend-1300-1-1-1;2;47964
+Alleinerziehend-1300-1-1-0;2;27434
+Alleinerziehend-1300-1-2-0;2;9402
+Alleinerziehend-1300-1-3-0;2;2350
+Alleinerziehend-1300-Anzahl offen-0-1;2;1423
+Alleinerziehend-1300-Anzahl offen-1-1;2;3620
+Alleinerziehend-1300-Anzahl offen-1-0;2;2070
+Alleinerziehend-1300-Anzahl offen-2-0;2;710
+Alleinerziehend-1300-Anzahl offen-3-0;2;177
+Sonstige-1300-offen-0-1;2;10859
+Sonstige-1300-offen-1-1;2;21352
+Sonstige-1300-offen-1-0;2;22085
+Sonstige-1300-offen-2-0;2;14163
+Sonstige-1300-offen-3-0;2;3541
+Allein-1500-0-0-1;2;9286
+Allein-1500-0-0-0;2;130470
+Allein-1500-0-1-0;2;559026
+Allein-1500-0-2-0;2;198734
+Allein-1500-0-3-0;2;49684
+Allein-1500-0-0-1;3;23939
+Allein-1500-0-0-0;3;336341
+Allein-1500-0-1-0;3;1441120
+Allein-1500-0-2-0;3;512320
+Allein-1500-0-3-0;3;128080
+Sonstige-1500-offen-0-1;3;31650
+Sonstige-1500-offen-1-1;3;39540
+Sonstige-1500-offen-1-0;3;87059
+Sonstige-1500-offen-2-0;3;57401
+Sonstige-1500-offen-3-0;3;14350
+Alleinerziehend-1500-1-0-1;3;39033
+Alleinerziehend-1500-1-1-1;3;66443
+Alleinerziehend-1500-1-1-0;3;89687
+Alleinerziehend-1500-1-2-0;3;27070
+Alleinerziehend-1500-1-3-0;3;6767
+Alleinerziehend-1500-2-0-1;3;10397
+Alleinerziehend-1500-2-1-1;3;17699
+Alleinerziehend-1500-2-1-0;3;23891
+Alleinerziehend-1500-2-2-0;3;7210
+Alleinerziehend-1500-2-3-0;3;1803
+Alleinerziehend-1500-Anzahl offen-0-1;3;682
+Alleinerziehend-1500-Anzahl offen-1-1;3;1160
+Alleinerziehend-1500-Anzahl offen-1-0;3;1567
+Alleinerziehend-1500-Anzahl offen-2-0;3;473
+Alleinerziehend-1500-Anzahl offen-3-0;3;118
+Paar-1500-0-0-1;3;28522
+Paar-1500-0-0-0;3;72678
+Paar-1500-0-1-0;3;404798
+Paar-1500-0-2-0;3;199202
+Paar-1500-0-3-0;3;49800
+PaarMitKind-1500-1-0-1;3;13849
+PaarMitKind-1500-1-1-1;3;29670
+PaarMitKind-1500-1-1-0;3;25726
+PaarMitKind-1500-1-2-0;3;19004
+PaarMitKind-1500-1-3-0;3;4751
+PaarMitKind-1500-Anzahl offen-0-1;3;6403
+PaarMitKind-1500-Anzahl offen-1-1;3;13719
+PaarMitKind-1500-Anzahl offen-1-0;3;11894
+PaarMitKind-1500-Anzahl offen-2-0;3;8787
+PaarMitKind-1500-Anzahl offen-3-0;3;2197
+Allein-2000-0-0-x;3;27322
+Allein-2000-0-1-x;3;109288
+Allein-2000-0-2-x;3;55352
+Allein-2000-0-3-x;3;13838
+Allein-2000-0-0-x;4;367507
+Allein-2000-0-1-x;4;1470028
+Allein-2000-0-2-x;4;744532
+Allein-2000-0-3-x;4;186133
+Alleinerziehend-2000-1-0-1;4;27907
+Alleinerziehend-2000-1-1-1;4;13337
+Alleinerziehend-2000-1-1-0;4;98290
+Alleinerziehend-2000-1-2-0;4;27573
+Alleinerziehend-2000-1-3-0;4;6893
+Alleinerziehend-2000-2-0-1;4;15557
+Alleinerziehend-2000-2-1-1;4;7436
+Alleinerziehend-2000-2-1-0;4;54793
+Alleinerziehend-2000-2-2-0;4;15371
+Alleinerziehend-2000-2-3-0;4;3843
+Alleinerziehend-2000-Anzahl offen-0-1;4;3208
+Alleinerziehend-2000-Anzahl offen-1-1;4;1533
+Alleinerziehend-2000-Anzahl offen-1-0;4;11297
+Alleinerziehend-2000-Anzahl offen-2-0;4;3170
+Alleinerziehend-2000-Anzahl offen-3-0;4;792
+Sonstige-2000-offen-0-1;4;44959
+Sonstige-2000-offen-1-1;4;11605
+Sonstige-2000-offen-1-0;4;168230
+Sonstige-2000-offen-2-0;4;116165
+Sonstige-2000-offen-3-0;4;29041
+Paar-2000-0-0-x;4;74470
+Paar-2000-0-1-x;4;297881
+Paar-2000-0-2-x;4;208839
+Paar-2000-0-3-x;4;52210
+Paar-2000-0-0-x;5;98949
+Paar-2000-0-1-x;5;395794
+Paar-2000-0-2-x;5;277486
+Paar-2000-0-3-x;5;69371
+PaarMitKind-2000-1-0-1;5;24450
+PaarMitKind-2000-1-1-1;5;48610
+PaarMitKind-2000-1-1-0;5;49190
+PaarMitKind-2000-1-2-0;5;47800
+PaarMitKind-2000-1-3-0;5;11950
+PaarMitKind-2000-2-0-1;5;19479
+PaarMitKind-2000-2-1-1;5;38728
+PaarMitKind-2000-2-1-0;5;39190
+PaarMitKind-2000-2-2-0;5;38082
+PaarMitKind-2000-2-3-0;5;9521
+PaarMitKind-2000-Anzahl offen-0-1;5;5105
+PaarMitKind-2000-Anzahl offen-1-1;5;10149
+PaarMitKind-2000-Anzahl offen-1-0;5;10271
+PaarMitKind-2000-Anzahl offen-2-0;5;9980
+PaarMitKind-2000-Anzahl offen-3-0;5;2495
+Alleinerziehend-2600-1-0-x;5;23574
+Alleinerziehend-2600-1-1-x;5;94297
+Alleinerziehend-2600-1-2-x;5;38503
+Alleinerziehend-2600-1-3-x;5;9626
+Alleinerziehend-2600-2-0-x;5;9799
+Alleinerziehend-2600-2-1-x;5;39196
+Alleinerziehend-2600-2-2-x;5;16004
+Alleinerziehend-2600-2-3-x;5;4001
+Alleinerziehend-2600-3+-0-x;5;3692
+Alleinerziehend-2600-3+-1-x;5;14770
+Alleinerziehend-2600-3+-2-x;5;6030
+Alleinerziehend-2600-3+-3-x;5;1508
+Allein-2600-0-0-0;5;275523
+Allein-2600-0-1-0;5;1102094
+Allein-2600-0-2-0;5;922706
+Allein-2600-0-3-0;5;230677
+Paar-2600-0-0-x;5;5929
+Paar-2600-0-1-x;5;23715
+Paar-2600-0-2-x;5;27485
+Paar-2600-0-3-x;5;6871
+Paar-2600-0-0-x;6;264575
+Paar-2600-0-1-x;6;1058303
+Paar-2600-0-2-x;6;1226497
+Paar-2600-0-3-x;6;306625
+Sonstige-2600-offen-0-1;6;34084
+Sonstige-2600-offen-0-0;6;30719
+Sonstige-2600-offen-1-0;6;259214
+Sonstige-2600-offen-2-0;6;276786
+Sonstige-2600-offen-3-0;6;69197
+PaarMitKind-2600-1-0-1;6;25202
+PaarMitKind-2600-1-0-0;6;4033
+PaarMitKind-2600-1-1-0;6;116941
+PaarMitKind-2600-1-2-0;6;94480
+PaarMitKind-2600-1-3-0;6;23620
+PaarMitKind-2600-2-0-1;6;19713
+PaarMitKind-2600-2-0-0;6;3155
+PaarMitKind-2600-2-1-0;6;91471
+PaarMitKind-2600-2-2-0;6;73903
+PaarMitKind-2600-2-3-0;6;18476
+PaarMitKind-2600-3-0-1;6;5017
+PaarMitKind-2600-3-0-0;6;803
+PaarMitKind-2600-3-1-0;6;23279
+PaarMitKind-2600-3-2-0;6;18807
+PaarMitKind-2600-3-3-0;6;4702
+PaarMitKind-2600-Anzahl offen-0-1;6;1240
+PaarMitKind-2600-Anzahl offen-0-0;6;198
+PaarMitKind-2600-Anzahl offen-1-0;6;5751
+PaarMitKind-2600-Anzahl offen-2-0;6;4647
+PaarMitKind-2600-Anzahl offen-3-0;6;1162
+PaarMitKind-2600-1-0-1;7;15517
+PaarMitKind-2600-1-0-0;7;2484
+PaarMitKind-2600-1-1-0;7;72004
+PaarMitKind-2600-1-2-0;7;58175
+PaarMitKind-2600-1-3-0;7;14544
+PaarMitKind-2600-2-0-1;7;12138
+PaarMitKind-2600-2-0-0;7;1942
+PaarMitKind-2600-2-1-0;7;56322
+PaarMitKind-2600-2-2-0;7;45504
+PaarMitKind-2600-2-3-0;7;11376
+PaarMitKind-2600-3-0-1;7;3089
+PaarMitKind-2600-3-0-0;7;494
+PaarMitKind-2600-3-1-0;7;14333
+PaarMitKind-2600-3-2-0;7;11581
+PaarMitKind-2600-3-3-0;7;2895
+PaarMitKind-2600-Anzahl offen-0-1;7;763
+PaarMitKind-2600-Anzahl offen-0-0;7;122
+PaarMitKind-2600-Anzahl offen-1-0;7;3541
+PaarMitKind-2600-Anzahl offen-2-0;7;2861
+PaarMitKind-2600-Anzahl offen-3-0;7;715
+Alleinerziehend-3600-1-0-x;7;7942
+Alleinerziehend-3600-1-1-x;7;31768
+Alleinerziehend-3600-1-2-x;7;21032
+Alleinerziehend-3600-1-3-x;7;5258
+Alleinerziehend-3600-2-0-x;7;6017
+Alleinerziehend-3600-2-1-x;7;24066
+Alleinerziehend-3600-2-2-x;7;15934
+Alleinerziehend-3600-2-3-x;7;3983
+Alleinerziehend-3600-Anzahl offen-0-x;7;2286
+Alleinerziehend-3600-Anzahl offen-1-x;7;9146
+Alleinerziehend-3600-Anzahl offen-2-x;7;6054
+Alleinerziehend-3600-Anzahl offen-3-x;7;1514
+Allein-3600-0-0-0;7;94762
+Allein-3600-0-1-0;7;379049
+Allein-3600-0-2-0;7;514551
+Allein-3600-0-3-0;7;128638
+Paar-3600-0-0-x;7;172291
+Paar-3600-0-1-x;7;689164
+Paar-3600-0-2-x;7;1294996
+Paar-3600-0-3-x;7;323749
+Paar-3600-0-0-x;8;32844
+Paar-3600-0-1-x;8;131375
+Paar-3600-0-2-x;8;246865
+Paar-3600-0-3-x;8;61716
+Sonstige-3600-offen-0-1;8;32849
+Sonstige-3600-offen-0-0;8;49895
+Sonstige-3600-offen-1-0;8;330976
+Sonstige-3600-offen-2-0;8;573024
+Sonstige-3600-offen-3-0;8;143256
+PaarMitKind-3600-1-0-x;8;58702
+PaarMitKind-3600-1-1-x;8;234807
+PaarMitKind-3600-1-2-x;8;307593
+PaarMitKind-3600-1-3-x;8;76898
+PaarMitKind-3600-2-0-x;8;58269
+PaarMitKind-3600-2-1-x;8;233075
+PaarMitKind-3600-2-2-x;8;305325
+PaarMitKind-3600-2-3-x;8;76331
+PaarMitKind-3600-3-0-x;8;14719
+PaarMitKind-3600-3-1-x;8;58875
+PaarMitKind-3600-3-2-x;8;77125
+PaarMitKind-3600-3-3-x;8;19281
+PaarMitKind-3600-4+-0-x;8;3463
+PaarMitKind-3600-4+-1-x;8;13853
+PaarMitKind-3600-4+-2-x;8;18147
+PaarMitKind-3600-4+-3-x;8;4537
+Alleinerziehend-5000-1-0-0;8;1860
+Alleinerziehend-5000-1-1-0;8;7442
+Alleinerziehend-5000-1-2-0;8;10958
+Alleinerziehend-5000-1-3-0;8;2740
+Alleinerziehend-5000-2-0-0;8;2022
+Alleinerziehend-5000-2-1-0;8;8089
+Alleinerziehend-5000-2-2-0;8;11911
+Alleinerziehend-5000-2-3-0;8;2978
+Alleinerziehend-5000-Anzahl offen-0-0;8;728
+Alleinerziehend-5000-Anzahl offen-1-0;8;2912
+Alleinerziehend-5000-Anzahl offen-2-0;8;4288
+Alleinerziehend-5000-Anzahl offen-3-0;8;1072
+Paar-5000-0-0-x;8;32506
+Paar-5000-0-1-x;8;130026
+Paar-5000-0-2-x;8;543414
+Paar-5000-0-3-x;8;135854
+Paar-5000-0-0-x;9;90291
+Paar-5000-0-1-x;9;361164
+Paar-5000-0-2-x;9;1509396
+Paar-5000-0-3-x;9;377349
+PaarMitKind-5000-1-0-x;9;31299
+PaarMitKind-5000-1-1-x;9;125197
+PaarMitKind-5000-1-2-x;9;364767
+PaarMitKind-5000-1-3-x;9;91192
+PaarMitKind-5000-2-0-x;9;40224
+PaarMitKind-5000-2-1-x;9;160897
+PaarMitKind-5000-2-2-x;9;468778
+PaarMitKind-5000-2-3-x;9;117195
+PaarMitKind-5000-3-0-x;9;14292
+PaarMitKind-5000-3-1-x;9;57169
+PaarMitKind-5000-3-2-x;9;166563
+PaarMitKind-5000-3-3-x;9;41641
+PaarMitKind-5000-4+-0-x;9;2309
+PaarMitKind-5000-4+-1-x;9;9237
+PaarMitKind-5000-4+-2-x;9;26912
+PaarMitKind-5000-4+-3-x;9;6728
+PaarMitKind-5000-1-0-x;10;19959
+PaarMitKind-5000-1-1-x;10;79835
+PaarMitKind-5000-1-2-x;10;232601
+PaarMitKind-5000-1-3-x;10;58150
+PaarMitKind-5000-2-0-x;10;25650
+PaarMitKind-5000-2-1-x;10;102599
+PaarMitKind-5000-2-2-x;10;298926
+PaarMitKind-5000-2-3-x;10;74731
+PaarMitKind-5000-3-0-x;10;9114
+PaarMitKind-5000-3-1-x;10;36455
+PaarMitKind-5000-3-2-x;10;106213
+PaarMitKind-5000-3-3-x;10;26553
+PaarMitKind-5000-4+-0-x;10;1473
+PaarMitKind-5000-4+-1-x;10;5890
+PaarMitKind-5000-4+-2-x;10;17161
+PaarMitKind-5000-4+-3-x;10;4290
+Allein-5000-0-0-x;10;31200
+Allein-5000-0-1-x;10;124802
+Allein-5000-0-2-x;10;376798
+Allein-5000-0-3-x;10;94200
+Sonstige-5000-offen-0-x;10;96318
+Sonstige-5000-offen-1-x;10;385271
+Sonstige-5000-offen-2-x;10;1483529
+Sonstige-5000-offen-3-x;10;370882

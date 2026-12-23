@@ -1,0 +1,21 @@
+{
+  "fassung": "D.1 · Zeitliche Anpassung, 22.12.2026",
+  "typ": "Nachträgliche Entwicklung, alle Studienwerte bekannt. Kein Blindtest.",
+  "feld": {
+    "quelle": "https://www.diw.de/documents/publikationen/73/diw_01.c.583629.de/diw_ssp0493.pdf#page=24",
+    "stelle": "Tabelle 2.1, Nettohaushalte nach Monat des letzten Haushaltskontakts. Kumuliert Januar bis Oktober bzw. August, in Promille. Verdienst im Vormonat als Näherung.",
+    "2015": [0,288,602,774,860,922,962,988,998,1000],
+    "2016": [0,417,709,871,979,996,999,1000]
+  },
+  "zeit": "2015 ansteigendes Gewicht 1-(1-h)^t ab Januar, Schätzung an beiden Stundenlohnkontrasten der Einführung. Oktober 2022 sofortiges konstantes Gewicht, Schätzung am Oktoberwert. Bei T+12 umfasst t den Startmonat und zwölf Folgemonate.",
+  "gegenproben": "Nur frühes Fenster 2015 zur Schätzung, nur spätes Fenster 2016, November und Dezember 2022 prüfen. Konstantes Gewicht je Ereignis und gemeinsame Kurve. B und C unter identischen Zeitgewichten. Juni wie zuvor, alternativ Kontaktmonat, zeitversetzte Stunden, Stichprobenunsicherheit und Abflachen der 2022er Wirkung prüfen.",
+  "fest": "C.1 Stundenfaktor 0,327 und Minijobregel, Zufallsstarts, Lohnverteilung, Übergänge und Grundmodell unverändert. Lernstarts 3001 bis 3008, 2015 bis 2030 zur Auswertung. Nur Stundenlohnwerte in der Zeitkalibrierung, keine Monatsbruttowerte.",
+  "c_q": 0.7214607186602487,
+  "c_eta": 0.327,
+  "quellen": ["https://doi.org/10.1515/jbnst-2018-0077", "https://docs.iza.org/dp17575.pdf#page=39", "https://doi.org/10.1515/ger-2025-0062"],
+  "sha256": {
+    "pfade.py":"19b842d7c8b809b234fd813f04ac611f1422203da7a10b22d134ac10511f4add",
+    "vergleich.py":"2d6a6f08c95752a2985030e5aa8f848deb63ddd73988a4f14e7b48aac9f0210c",
+    "regel.py":"eec242766c33a252945ba5a90d432c921bbb03c9885d6e7ad97f0229377a0b81"
+  }
+}

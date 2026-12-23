@@ -1,6 +1,6 @@
 # Arbeitsunterlagen zu Phase 0
 
-**Aktuell · 0.3.1** · Die [Fallstudie zur Lebensmittelsteuer](machbarkeit/README.md) verbindet Programmauslegung, Haushaltsdaten, Preisweitergabe und Finanzierung. Die [Auswertung der EVS 2023](machbarkeit/evs2023/README.md) dokumentiert zwei Widersprüche im Original und die Grenzen der Rechnung. Der [Zwölfwochenplan](../konzept/Entwicklungsplan-0.3.1.md) regelt die Reihenfolge. Das [Prüfpaket P11, Fassung 3](p11/Auftrag-0.3.1.md) steht zur internen Vorbereitung bereit.
+**Aktuell · 0.3.1** · Die [Fallstudie zur Lebensmittelsteuer](machbarkeit/README.md) verbindet Programmauslegung, Haushaltsdaten, Preisweitergabe und Finanzierung. Die [Auswertung der EVS 2023](machbarkeit/evs2023/README.md) dokumentiert zwei Widersprüche im Original und die Grenzen der Rechnung. Der [Zwölfwochenplan](../konzept/Entwicklungsplan-0.3.1.md) regelt die Reihenfolge. Das [Prüfpaket P11, Fassung 4](p11/Auftrag-0.3.1.md) steht zur internen Vorbereitung bereit.
 
 **Vorgelagerte Phase −1** · Der [Programmvergleich](programmauftrag/README.md) bestimmt den Bedarf für die gesamte Simulation. Der hier dokumentierte Methodenpilot hat einen engeren Umfang.
 
@@ -9,6 +9,8 @@
 [Zwölf Aufträge und Abnahmekriterien](../konzept/Phase-0.md) · [Entwicklungsplan](../konzept/Entwicklungsplan-0.3.md) · [Register](register.json) · [Literatur](../konzept/quellen.json)
 
 Stand 0.2 ist ein Ausgangsentwurf. Die Pfeile sind zu prüfende Hypothesen. Die Quellenkennungen beziehen sich auf die Reihenfolge im Literaturverzeichnis, beginnend mit Q01. Eine Quelle kann die Messung beschreiben oder die Suche anstoßen, ohne die Wirkung zu belegen. Kein Parameter ist zur Simulation freigegeben.
+
+**Externe Anfragen pausieren.** Zuerst entscheidet die Projektleitung über [Ziel, Trägerschaft, Zusammenarbeit und wissenschaftliche Betreuung](../konzept/Projektentscheidung.md). Das gilt auch für kostenfreie Anfragen und Nachfragen.
 
 ## Arbeitsstand in Phase 0
 

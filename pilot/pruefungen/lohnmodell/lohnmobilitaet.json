@@ -1,0 +1,10 @@
+{
+  "fassung":"M.1",
+  "quelle":"https://ftp.iza.org/report_pdfs/iza_report_83.pdf#page=146",
+  "beleg":"Bonin et al. (2018), SOEP v33 ungewichtet. Tab. 8.9, 2013 bis 2014 für die Anpassung. Tab. 8.10, 2012 bis 2014 für den Zeithorizontvergleich und als Lernziel der Zusatzvariante dauer. Die Zweijahresmatrix ist Teil der älteren Angebotsregel.",
+  "daten":"bevoelkerung.json, bonin.ein_jahr und bonin.vorher, Zeilen 1 und 2. Nur Lohnspalten, durch ihre Summe geteilt.",
+  "fallzahlen_mit_abgang":{"ein_jahr":[794,571],"vorher":[540,415]},
+  "grenzen":{"2015":[850,1000],"2022":[1200,1300]},
+  "varianten":{"L":"L.1","unten":"Nur unter der ersten Schwelle","halb":"Halbe logarithmische Gewichte","M":"Beide Startgruppen","dauer":"Zusätzlich Zweijahresziele über das Vorjahresband"},
+  "anpassung":"Je Profil und Ausgangsgruppe gleiche relative Zielgewichte für interne und externe reguläre Angebote. Unveränderte Minijob- und Rückkehrregeln. Übertragung der relativen Gewichte auf 2022."
+}

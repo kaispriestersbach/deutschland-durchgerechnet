@@ -1,5 +1,9 @@
 # Was lässt sich für Juli und Oktober 2022 getrennt beobachten?
 
+**[Gemeinsame Verhaltensregel für 2015 und 2022](../lohnmodell/README.md)** · Lohnlücke, Minijobgrenze, zeitlicher Verlauf und Übertragung auf die jeweils andere Reform.
+
+**[Rücktest der unveränderten Gruppenregel von 2015 an der 12-Euro-Stufe](Transfer.md)** · Vergleich mit den veröffentlichten Lohn- und Stundenreaktionen im Oktober 2022.
+
 Lohn2022.1 vom 20.12.2026 · [#43](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/43) · [F6.1](../../f6/README.md) · [Tabellenwerte](tabellen.json) · [Rechnung](pruefen.py) · [Tests](../../test_lohn2022.py)
 
 **Die beiden Zeitfenster zeigen bei Minijobs ein unterschiedliches Muster.** Der Monatsverdienst wuchs von April bis Juli relativ stärker als der Stundenlohn. Von Juli bis Oktober blieb er dahinter zurück. Die Unterschiede betreffen wechselnde Gruppen von Jobs am jeweiligen Mindestlohn. Bei betrieblichen Abgängen zeigt eine zweite Untersuchung schon vor beiden Stufen deutliche Unterschiede nach Mindestlohnbetroffenheit. Wer aus einem Betrieb ausscheidet, kann andernorts weiter verdienen.

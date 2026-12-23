@@ -1,0 +1,27 @@
+{
+  "stand": "2026-12-22",
+  "monat": "2027-04",
+  "status": "Lokaler Prüfentwurf, keine unabhängige Registrierung",
+  "ziel": "Durchschnittlicher Bruttomonatsverdienst je Job im jeweiligen Mindestlohnband nach Form, Euro",
+  "quelle": "https://www.destatis.de/DE/Themen/Arbeit/Verdienste/Mindestloehne/Tabellen/mindestlohnbereich.html",
+  "satz_quelle": "https://www.bmas.de/DE/Arbeit/Arbeitsrecht/Mindestlohn/Informationen-zum-Mindestlohn/informationen-zum-mindestlohn-deutsch.html",
+  "satz_cent": 1460,
+  "mass": "Mittlerer absoluter Fehler über alle drei Formen zu gleichen Teilen, bei Bruch oder fehlender Form keine Gesamtwertung. Erste vergleichbare April-Veröffentlichung, Revisionen separat.",
+  "prognosen": {
+    "voll": {
+      "stunden_april_2026_euro": 2461.36,
+      "brutto_konstant_euro": 2344,
+      "modellstunden_euro": 2336.0
+    },
+    "teil": {
+      "stunden_april_2026_euro": 1313.15,
+      "brutto_konstant_euro": 1249,
+      "modellstunden_euro": 1401.6
+    },
+    "kurz": {
+      "stunden_april_2026_euro": 450.4,
+      "brutto_konstant_euro": 429,
+      "modellstunden_euro": 525.6
+    }
+  }
+}

@@ -105,6 +105,13 @@ def budget(m, i, h, p, v, jahr):
                 Ausfallmonate=12-monate if anspruch else 0, Netto=netto)
 
 
+def korbsaetze(p, w, gastro):
+    essen = {"bsw": w["bsw-39.1"], "linke": 0, "spd": w["spd-29.4"]}.get(p, 7)
+    lokal = {"afd": w["afd-46.2"], "bsw": w["bsw-39.2"], "fdp": w["fdp-11.1"],
+             "union": w["union-8.2"]}.get(p, gastro)
+    return essen, lokal
+
+
 def haushalt(m, j, i, p, v, letztes):
     jahr, r, w, f = j.jahr, m.r, m.w, m.f[i]
     alt = m.basis[jahr]
@@ -120,9 +127,7 @@ def haushalt(m, j, i, p, v, letztes):
     j.buche(12, "Soli", i, "Bund", b["Soli"])
     j.buche(12, "Vermögensteuer", i, "Länder", b["Vermögensteuer"])
     gastro = 7 if v == "Gastro schon 7 %" else 19
-    essen = {"bsw": w["bsw-39.1"], "linke": 0, "spd": w["spd-29.4"]}.get(p, 7)
-    lokal = {"afd": w["afd-46.2"], "bsw": w["bsw-39.2"], "fdp": w["fdp-11.1"],
-             "union": w["union-8.2"]}.get(p, gastro)
+    essen, lokal = korbsaetze(p, w, gastro)
     def preis(k):
         return round(f[k]*r.index[jahr])
     rabatt = ust = 0

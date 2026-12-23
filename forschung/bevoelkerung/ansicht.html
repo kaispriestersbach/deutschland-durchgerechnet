@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Haushalte im Modell · Deutschland durchgerechnet</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:30px 4%;max-width:1120px;background:#f6f5f0;color:#173733;font:16px/1.5 system-ui,sans-serif}
+header,section,footer{margin-bottom:20px}small,aside,footer{font-size:.89rem;color:#405854}
+h1,h2,p{margin:0 0 .45rem}h1{font:normal clamp(2.1rem,5vw,3.8rem)/1.07 Georgia,serif;letter-spacing:-.03em}
+h2{font-size:1.04rem}header b,article small{display:block;font-size:.73rem;letter-spacing:.11em;text-transform:uppercase;margin-bottom:10px;color:#186252;font-weight:750}
+section{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+select{display:block;color:inherit;width:100%;margin-top:5px;padding:10px;font:inherit;background:white;border:1px solid #93a49c;border-radius:4px}label{font-size:.9rem;font-weight:600}
+article{background:white;border-top:4px solid #287562;padding:18px;border-radius:3px}
+article:last-child{border-color:#b86a29}article:last-child small{color:#955221}
+strong{font-size:1.9rem;font-variant-numeric:tabular-nums}dl{font-size:.91rem;margin:10px 0}
+dt,dd{margin:0;padding:7px 0}dl div{display:flex;justify-content:space-between;gap:7px;border-top:1px solid #e0e5e2}
+dd{white-space:nowrap;font-weight:650;font-variant-numeric:tabular-nums}
+aside{padding:16px 18px;background:#e6ede8;border-radius:4px;margin-bottom:16px}aside b{color:#173733}#detail{overflow-wrap:anywhere}
+footer{border-top:1px solid #c9d2cd;padding-top:12px}a{color:inherit}
+@media(max-width:850px){section{grid-template-columns:1fr}body{padding:20px 5%}section{gap:10px}}
+</style>
+<header><b>Deutschland durchgerechnet &nbsp; / &nbsp; #92 · EVS 2018</b>
+<h1>Ein Haushalt im Modell</h1>
+<p>Wähle eine Gruppe und vergleiche ihre synthetischen Profile. Die Gruppenmittel bleiben gleich. Vermögen und Leistungsbezug hängen von Annahmen ab.</p></header>
+<section>
+<label>Haushaltstyp<select id="typ"></select></label>
+<label>Monatsnetto der Gruppe<select id="klasse"></select></label>
+<label>Profil innerhalb der Gruppe<select id="profil"></select></label>
+</section>
+<main aria-live="polite">
+<aside id="detail"></aside>
+<section id="karten"></section>
+<aside id="bezug"></aside>
+</main>
+<footer>Die Daten stammen aus der Einkommens- und Verbrauchsstichprobe des Statistischen Bundesamts, Fachserie 15, Hefte 2, 4 und 5. Alle Beträge in Euro. Die Auswahl enthält ausschließlich veröffentlichte Gruppen mit Gewicht. Die fünf unterdrückten Gruppen fehlen. Keine Hochrechnung für Deutschland.</footer>
+<script>
+const daten=__PROFILE__, quelle=__QUELLE__
+const by=id=>document.getElementById(id)
+const typ=by('typ'), klasse=by('klasse'), profil=by('profil')
+const namen={Allein:'Alleinlebend',Alleinerziehend:'Alleinerziehend',Paar:'Paar ohne Kinder',PaarMitKind:'Paar mit Kindern',Sonstige:'Sonstige Haushalte'}
+const euro=x=>x==null?'offen':x.toLocaleString('de-DE')+' €'
+const label=x=>x===null?'Bezug offen':x?'mit Bezug':'ohne Bezug'
+function liste(s,werte){s.replaceChildren(...werte.map(([v,t])=>new Option(t,v)))}
+function klassen(){
+ const stufen=[...new Set(daten.filter(h=>h.typ===typ.value).map(h=>h.ab))]
+ const alt=Number(klasse.value)
+ liste(klasse,stufen.map(x=>[x,x===5000?'ab 5.000 €':(x?x.toLocaleString('de-DE')+' bis ':'')+'unter '+euro([900,1300,1500,2000,2600,3600,5000].find(k=>k>x))]))
+ if(stufen.includes(alt))klasse.value=alt
+ profile()
+}
+function profile(){
+ const hh=daten.filter(h=>h.typ===typ.value&&h.ab===Number(klasse.value))
+ liste(profil,hh.map(h=>[h.id,(h.kinder==='0'||h.kinder==='offen'?'':h.kinder==='Anzahl offen'?'Kinderzahl offen · ':h.kinder+' Kind'+(h.kinder==='1'?'':'er')+' · ')+euro(h.nettovermoegen)+' · '+label(h.algii)]))
+ anzeigen()
+}
+function karte(art,titel,wert,zeilen){
+ return '<article><small>'+art+'</small><h2>'+titel+'</h2><strong>'+euro(wert)+'</strong><dl>'+zeilen.map(([k,v])=>'<div><dt>'+k+'</dt><dd>'+euro(v)+'</dd></div>').join('')+'</dl></article>'
+}
+function anzeigen(){
+ const h=daten.find(h=>h.id===profil.value),z=quelle.find(z=>z.Typ===h.typ&&Number(z.Ab)===h.ab)
+ by('detail').innerHTML='<b>'+namen[h.typ]+' · '+(h.kinder==='offen'?'Kinderzahl offen':h.kinder==='Anzahl offen'?'Kinderzahl offen, mindestens ein Kind':h.kinder==='0'?'ohne Kind im Haushalt':h.kinder+(h.kinder==='1'?' Kind':' Kinder'))+'</b> &nbsp; '+z.Erfasst+' erfasste Haushalte in der Gruppe vor der Aufteilung. '+(h.kleine_zelle?'Kleine Gruppe mit eingeschränkter Aussagekraft. ':'')+'Siehe Heft 4, S. '+z.S4+' und Heft 5, S. '+z.S5+'.'
+ by('karten').innerHTML=karte('Gruppenmittel · Monat','Nettoeinkommen',h.netto,[['Brutto',h.brutto],['davon Erwerb',h.erwerb],['davon aus Vermögen',h.vermoegenseinkommen],['öffentliche Transfers',h.oeffentlich],['übriges Brutto',h.sonstiges_brutto],['Abzüge im Saldo',h.abzug_saldo]])+
+ karte('Gruppenmittel · Monat','Konsumausgaben',h.konsum,[['Wohnen und Energie',h.wohnen],['Nahrung und Getränke¹',h.nahrung],['sonstiger Konsum',h.konsum-h.wohnen-h.nahrung],['Netto minus Konsum',h.nach_konsum],['steuerlicher Teilkorb',h.teilkorb_cent==null?null:h.teilkorb_cent/100]])+
+ karte('Modellannahme · Bestand','Nettovermögen',h.nettovermoegen,[['Geldvermögen',h.geld],['Immobilien',h.immobilien],['Schulden',h.schulden]])
+ by('bezug').innerHTML='<b>ALG II und Sozialgeld im Monat · '+euro(h.algii)+'</b><p>'+(h.algii===null?'Der Betrag für die Gruppe ist unbekannt. Das Modell lässt den Bezug deshalb offen.':'Die EVS weist '+euro(Number(z.ALGII.replace(/[()]/g,"").replace("–","0")))+' je Haushalt der Gruppe aus. '+(z.ALGII.startsWith('(')?'Dieser Wert ist statistisch unsicher. ':'')+'Das Modell ordnet Zahlungen zuerst den niedrigsten Vermögen innerhalb der Gruppe mit gleicher Kinderzahl zu. Sie sind bereits in den öffentlichen Transfers enthalten.')+'</p>¹ Nur alkoholfreie Getränke. Die steuerlich begünstigten Käufe sind unbekannt. Ein negativer Rest zeigt eine Finanzierungslücke im Monatsvergleich.'
+}
+liste(typ,Object.entries(namen))
+typ.value='Alleinerziehend'
+typ.onchange=klassen
+klasse.onchange=profile
+profil.onchange=anzeigen
+klassen()
+klasse.value=1500
+profile()
+profil.selectedIndex=1
+anzeigen()
+</script>
+</html>

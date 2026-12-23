@@ -162,7 +162,24 @@ def schocks(seed, regionen):
     return {(r, m): rng.choice((-3, 0, 0, 3)) for r in range(regionen) for m in NACH}
 
 
-def verlauf(p, seed, regel, umfeld, *, paar=None):
+@dataclass(frozen=True)
+class Mobilitaet:
+    """Monatliche Schwellen je 10.000. Standard bleibt der ursprüngliche Kunstversuch."""
+    ab_kurz: int = 150
+    ab_sonst: int = 85
+    ein: int = 1800
+    wechsel: int = 180
+    formwechsel: int = 120
+
+    def __post_init__(self):
+        if any(type(x) is not int or not 0 <= x <= 10000 for x in vars(self).values()):
+            raise ValueError("Ungültige Übergangsrate")
+
+    def abgang(self, form):
+        return self.ab_kurz if form == "kurz" else self.ab_sonst
+
+
+def verlauf(p, seed, regel, umfeld, *, paar=None, mobilitaet=Mobilitaet(), monate=NACH, markt=None):
     """Alle Zufallszahlen auch für inaktive Zustände ziehen, pro Person fester Strom."""
     rng = Random(f"person/{seed}/{p.id if paar is None else paar}")
     jobs = p.vor[-1]
@@ -170,7 +187,7 @@ def verlauf(p, seed, regel, umfeld, *, paar=None):
     if paar is not None and len(jobs) == 1:
         # Auch ohne Nebenjob dessen Los verbrauchen, damit die Monatslose übereinstimmen.
         rng.randrange(100)
-    for m in NACH:
+    for m in monate:
         # Feste Reihenfolge unabhängig von früheren Ereignissen in beiden Welten.
         ab, ein, wechsel, formwechsel, zweit, ende = (rng.randrange(10000) for _ in range(6))
         form = rng.choice(tuple(FORMEN))
@@ -179,21 +196,32 @@ def verlauf(p, seed, regel, umfeld, *, paar=None):
         zeit = rng.randint(-3, 3)
         los_h, los_n = rng.randrange(100), rng.randrange(100)
         if not jobs:
-            if ein < 1800:
-                jobs = (Job("H" + m, p.id + m, form, angebot, FORMEN[form]),)
+            eintritt = (ein < mobilitaet.ein if markt is None else markt.ziel(None, ein))
+            if eintritt:
+                daten = ((form, angebot, FORMEN[form]) if markt is None else
+                         markt.angebot(eintritt, form, angebot))
+                jobs = (Job("H" + m, p.id + m, *daten),)
                 lose[jobs[0].id] = los_h
         else:
             h, *neben = jobs
-            risiko = 150 if h.form == "kurz" else 85
+            risiko = mobilitaet.abgang(h.form) if markt is None else markt.abgang(h)
             if regel.aktiv and luecke(h, m) and lose[h.id] < regel.einhaltung:
                 risiko += regel.zusatzaustritt
             if ab < risiko:
                 jobs = ()  # gemeinsamer Abgang aus sämtlichen Jobs
             else:
-                if wechsel < 180:
+                if markt is not None:
+                    ziel = markt.ziel(h, ab)
+                    if wechsel < mobilitaet.wechsel:
+                        h = Job("H" + m, p.id + m, *markt.angebot(ziel, form, angebot))
+                        lose[h.id] = los_h
+                    elif ziel != markt.klasse(h) or formwechsel < mobilitaet.formwechsel:
+                        art, lohn, umfang = markt.angebot(ziel, form, angebot)
+                        h = replace(h, form=art, satz=lohn, zeit=umfang)
+                elif wechsel < mobilitaet.wechsel:
                     h = Job("H" + m, p.id + m, form, angebot, FORMEN[form])
                     lose[h.id] = los_h
-                elif formwechsel < 120:
+                elif formwechsel < mobilitaet.formwechsel:
                     h = replace(h, form=form, zeit=FORMEN[form])
                 elif m.endswith("-01"):
                     h = replace(h, satz=max(650, h.satz + sprung))
