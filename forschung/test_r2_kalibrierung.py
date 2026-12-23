@@ -31,9 +31,10 @@ class Kalibrierung(unittest.TestCase):
         ref[2026], ref[2027] = ref[2027], ref[2026]
         with self.assertRaisesRegex(ValueError, "Referenz"):
             rechnen(m, "spd", ref=ref)
+        basis = rechnen(m)
         m.w["spd-29.4"] += 1
-        with self.assertRaisesRegex(ValueError, "Eingaben"):
-            rechnen(m)
+        with self.assertRaisesRegex(ValueError, "Referenz"):
+            rechnen(m, "spd", ref=basis)
 
     def test_beide_raender(self):
         for name in v.SPITZEN:
