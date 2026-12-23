@@ -1,5 +1,7 @@
 # Wer trägt die Finanzierung von Rente und Pflege?
 
+**#82 · [Welche Generation finanziert Rente und Pflege?](Generationen.md)** Die Jahrgänge 1925 bis 2110 im Vergleich mit früherer oder späterer Rückzahlung zusätzlicher Schulden.
+
 **#82 · [Welche Haushalte gewinnen über ihre verbleibende Lebenszeit?](Lebensbilanz.md)** Die Folgerechnung verbindet Rentenzahlungen und Pflegevorteile mit der Finanzierung und prüft, wann die Bilanz kippt.
 
 **#82 · Arbeitsstand 23. Dezember 2026** · [Öffentliche Konten](Langfrist.md) · [Jahresrechnung](ergebnisse/finanzwege.csv) · [Wege im Vergleich](ergebnisse/finanzvergleich.csv) · [Haushaltsgruppen](ergebnisse/finanzgruppen.csv) · [Methode](Finanzierung-Methode.md)

@@ -1,5 +1,7 @@
 # Wer trägt Rente und Pflege bis 2045?
 
+**#82 · [Welche Generation finanziert Rente und Pflege?](Generationen.md)** Die Jahrgänge 1925 bis 2110 im Vergleich mit früherer oder späterer Rückzahlung zusätzlicher Schulden.
+
 **#82 · [Welche Haushalte gewinnen über ihre verbleibende Lebenszeit?](Lebensbilanz.md)** Die Folgerechnung verbindet Rentenzahlungen und Pflegevorteile mit der Finanzierung und prüft, wann die Bilanz kippt.
 
 **#82 · [Wer bezahlt Rente und Pflege?](Finanzierung.md)** Neun Finanzierungswege zeigen, wie sich die Last bis 2070 auf Haushaltseinkommen, private Arbeitskosten und Staatsschulden verteilt.
