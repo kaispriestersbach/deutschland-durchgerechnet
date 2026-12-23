@@ -1,0 +1,87 @@
+regeln;posten;status;abgrenzung
+afd-15.3 afd-z111001.1;baby;modell;Deutsche Neugeborene mit mindestens einem deutschen Elternteil, dauerhafter Inlandsaufenthalt unterstellt
+afd-16.1 afd-16.2 afd-16.3 afd-93.6;geburt;modell;Prämie einmal je Geburt. Sofortzahlung und gestundete Gutschrift getrennt
+afd-16.4;erziehung;offen;Satz und Anspruch bei Eigenbetreuung fehlen
+afd-66.1 afd-66.2;dienst;offen;Keine Zahl Eingezogener oder Ersatzdienstleistender
+afd-7.2;strasse;offen;Sanierung ohne Zusatzvolumen
+afd-98.4 afd-98.5;sprache;offen;Ausbau von Vorschulklassen ohne Umfang oder verbindlichen Förderzeitraum
+afd-29.1;pflegegeld;offen;Höhere Vergütung ohne Satz
+afd-z038011.1 afd-38.3;wohnen;offen;Wohngeldzuschlag nicht beziffert
+afd-35.3;funk;enthalten;Rundfunk bereits im Steuerkonto
+bsw-14.1;forschung;modell;Vier Prozent bis 2030 anteilig öffentlich finanziert
+bsw-33.1;verein;modell;Ein erstes Vereinsjahr mit Zuschuss bis 150 Euro
+bsw-32.3 bsw-32.6 bsw-32.7;sprache;modell;Zusätzliche Sprachbildung bei Bedarf, Tests und Beitragsbefreiung offen
+bsw-41.1 bsw-41.2;mittag;modell;Kostenfreie Kita- und Schulverpflegung
+bsw-37.1;ticket;bestand;Fortführung ohne Preisänderung im festen Vergleich
+bsw-z006020.2;abwehr;offen;Ablehnung der Quote ist keine bezifferte Einsparung
+bsw-45.1;pflegegeld;offen;Orientierung an professioneller Pflege ohne konkrete Stunden oder Sätze
+bsw-z011010.2;netz;offen;Öffentlicher Ausbau ohne Volumen und Eigentumsmodell
+bsw-30.4;rente;enthalten;120 Euro bereits im Rentenkanal
+bsw-30.1 bsw-30.2 bsw-30.3;untergrenzen;offen;Renten nach Versicherungsjahren und Überlappung mit 120 Euro fehlen
+union-22.4;depot;modell;Frühstart für 6 bis unter 18 Jahre
+union-z061003.1;sport;modell;Sportmilliarde über vier Jahre
+union-16.1;forschung;modell;3,5 Prozent bis 2030 anteilig öffentlich finanziert
+union-45.2;digital;modell;Digitalpakt Schule 2.0
+union-45.1;sprache;modell;Verpflichtendes Vorschulprogramm für Kinder mit Förderbedarf
+union-34.2;sold;modell;203.000 Aktive, nur zusätzliche Bezüge
+union-34.1;abwehr;bestand;Zwei-Prozent-Untergrenze bereits erreicht
+union-z010007.1;wohnen;offen;Kein Mehrvolumen für Sozialwohnungen
+union-z074036.1;strasse;offen;Finanzierungssicherung ohne Ausbaupfad
+union-z008034.2;eltern;offen;Verbesserung ohne Höhe
+union-z009023.2;pflege;offen;Kein Personal- oder Sachbudget
+fdp-z008024.1;digital;modell;Digitalpakt Schule 2.0
+fdp-z007027.1;sprache;modell;Zwei Jahre verbindliche Förderung bei Sprachdefiziten
+fdp-48.1 fdp-z048007.1;abwehr;variante;Zwei Prozent erreicht, spätere NATO-Beschlüsse separat
+fdp-30.2;eltern;offen;Neue Partnerbedingung bei 14 Monaten, Verhaltensänderung unbekannt
+fdp-4.4 fdp-4.5;bafoeg;offen;Elternunabhängiger Baukasten ohne gemeinsame Leistungshöhe
+fdp-z010017.1;erasmus;offen;Auslandssemester ohne Teilnahmequote und EU-Anteil
+fdp-42.1;strasse;offen;Zweckbindung der Einnahmen allein bestimmt keine Mehrausgabe
+fdp-z035007.1;pflege;offen;Private Vorsorge ohne Förderhöhe
+fdp-40.2;klima;enthalten;Rückzahlung im Klimakanal
+gruene-12.1;forschung;modell;3,5 Prozent als Schwelle, Ziel darüber ohne Zahl oder Frist
+gruene-z078009.1;sprache;offen;Fortlaufende Förderung ohne abgrenzbaren Umfang
+gruene-33.3;ticket;modell;49 Euro beim Deutschlandticket
+gruene-50.1 gruene-50.2;eltern;modell;Geänderte Unter- und Obergrenze
+gruene-z017010.1;netz;modell;Übernahme der Übertragungsnetzentgelte
+gruene-z040015.1;solar;modell;Eine Million Steckersolargeräte mit Förderung nach Berliner Vorbild
+gruene-87.4;oda;modell;0,7 Prozent des Bruttonationaleinkommens
+gruene-86.1;abwehr;variante;Über zwei Prozent bereits erreicht, spätere NATO-Ziele separat
+gruene-23.2 gruene-31.2;fonds;offen;Deutschlandfonds und Schienenausbau ohne zusätzliche Summe
+gruene-z093008.1;pflege;offen;Höhere Rentenbeiträge für Pflege ohne Tarif
+gruene-z073004.1;stadt;offen;Höhe der Aufstockung fehlt
+gruene-5.1;praemie;enthalten;Ausrüstungsprämie im Unternehmenskanal
+linke-7.1;wohnen;modell;20 Milliarden jährlich mit Abzug für mögliche Überschneidung
+linke-46.1;ktf;modell;65 Milliarden KTF jährlich einschließlich Teilprogramme
+linke-52.3;sanierung;teil;25 Milliarden Sanierung und Heizung im KTF verortet
+linke-z033029.1 linke-z033029.2;bonus;offen;Kommune ist Empfänger, Zahlstelle und Abgrenzung zum KTF offen
+linke-23.1 linke-25.4 linke-27.1;familie;enthalten;Mindestsicherung, Kindergeld und Kinderzuschlag im Steuer- und Transferkonto
+linke-45.1;industrie;kapital;200 Milliarden Fonds für Kredite und Beteiligungen ohne Verlustquote
+linke-47.1;auto;teil;20 Milliarden Schutzschirm im KTF-Kontext
+linke-57.1;bildung;modell;100 Milliarden Sondervermögen als mehrjährige Investition
+linke-78.1;sport;modell;Bundesanteil pro Jahr für 15 Jahre
+linke-55.1;ticket;modell;Neun Euro beim Deutschlandticket
+linke-z006024.1 linke-29.1;gratis;offen;Weitere Befreiungen benötigen Struktur des Ticketbestands
+linke-56.4 linke-56.6;mittag;modell;Kostenfreie Kita- und Schulverpflegung
+linke-56.1;kita;offen;Elternbeiträge bei freien Trägern und Essensanteile nicht getrennt
+linke-z038040.2;sprache;offen;Alltagsintegrierte Sprachbildung ohne abgrenzbaren Umfang
+linke-25.2;eltern;modell;Höheres Mindestelterngeld
+linke-z018024.1 linke-z020010.1;pflege;modell;Zusatzkräfte in Heimen und Krankenhäusern
+linke-z039035.1;lehre;modell;Zusätzliche Lehrkräfte in beruflicher Bildung
+linke-35.1 linke-36.1;oda;modell;0,7 Prozent wie ODA-Ziel interpretiert, Länderunterquote im Gesamtbetrag
+linke-33.2;abwehr;offen;Ablehnung der Quote ohne bezifferte Kürzung
+linke-4.1;klima;enthalten;Klimageld im Klimakanal, Überschneidung mit KTF separat geprüft
+linke-31.2;heim;offen;Langfristiger Wegfall von Eigenanteilen ohne Zeitpfad
+spd-38.3;pass;modell;500 Euro Guthaben im 17. Lebensjahr
+spd-38.2 spd-z035023.1;ticket;bestand;Fortführung zum Vergleichspreis
+spd-z015019.1;digital;modell;Fortsetzung Digitalpakt
+spd-z027004.1 spd-z026032.1;mittag;modell;Kostenfreie Kita- und Schulverpflegung
+spd-35.1;heim;modell;Pflegebezogener Eigenanteil bis 1.000 Euro monatlich
+spd-3.1 spd-3.2;netz;modell;Deckel der Übertragungsnetzentgelte nach Stabilisierung
+spd-60.2;oda;modell;0,7 Prozent des Bruttonationaleinkommens
+spd-31.2 spd-47.1 spd-47.2;eltern;modell;18 Monate einschließlich neuer Partnerbindung
+spd-56.1;abwehr;bestand;Zwei-Prozent-Untergrenze bereits erreicht
+spd-5.1 spd-z008011.1;fonds;kapital;100 Milliarden Startkapital unter Beteiligung privater Geldgeber
+spd-z021024.1;wohnen;offen;Sozialwohnungsbau ohne zusätzliche Jahressumme
+spd-24.1 spd-z021016.1;zimmer;offen;Über 400 Euro fehlen Fallzahlen nach Plattformprüfung und Rechtsweg
+spd-z026024.1;kita;offen;Gebührenfreiheit ohne getrennte Beiträge und Finanzierung
+spd-6.1;praemie;enthalten;Ausrüstungsprämie im Unternehmenskanal

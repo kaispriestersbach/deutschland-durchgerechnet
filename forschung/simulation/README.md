@@ -1,5 +1,7 @@
 # Was ändert sich für wen?
 
+**#80 und #84 · [Welche staatlichen Ausgaben kommen hinzu?](ausgaben/README.md)** 37 zusätzliche Ausgabenpositionen, sieben Programmausschnitte und vier Finanzierungswege für 2026 bis 2029.
+
 **#80 · [Wie viel tragen die konkreten Gegenfinanzierungen?](deckung/README.md)** 50 Programmstellen, acht zusätzlich modellierte Vorschläge und neue Restlücken für 2026 bis 2029. Die folgenden Stände dienen dem Vergleich.
 
 **#80 · [Wer finanziert die sieben Ausschnitte?](finanzierung/README.md)** Die gemeinsame Rechnung zeigt Gewinne, Verluste und Kipppunkte für 26 Gruppen auf denselben 5.243 Profilen. Die folgende erste Rechnung mit übernommenen Studienwerten bleibt als Vergleich erhalten.
