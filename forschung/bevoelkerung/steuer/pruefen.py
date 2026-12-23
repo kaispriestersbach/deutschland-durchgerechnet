@@ -41,7 +41,7 @@ def kontrollen(daten, alt):
                        Fehler_alt=round(abs(vorher-ziel), 2), Fehler_neu=round(abs(nachher-ziel), 2))
 
 
-def grenzen(h, p, weg, z, a, b):
+def grenzen(h, p, weg, z, a, b, *, kdu=KDU):
     """Gemeinsamer fehlender Betrag in beiden Welten. Äußere Grenzen in Jahrescent."""
     x, y = "Anspruch_alt_Monat", "Anspruch_neu_Monat"
     lo = hi = a["Vorteil"]
@@ -49,7 +49,7 @@ def grenzen(h, p, weg, z, a, b):
     maximum = h.oeffentlich-(h.kindergeld_mittel or 0)
     # Innerhalb eines Abschnitts sind beide Ansprüche einzeln monoton, ihr Saldo nicht.
     for euro in range(10, maximum+10, 10):
-        nach = b if euro >= maximum else profil(replace(h, algii=euro), p, weg, z)
+        nach = b if euro >= maximum else profil(replace(h, algii=euro), p, weg, z, kdu=kdu)
         fordere(nach[x] >= vorher[x] and nach[y] >= vorher[y], "Monotonie")
         lo = min(lo, vorher["Vorteil"]-12*(nach[x]-vorher[x]))
         hi = max(hi, vorher["Vorteil"]+12*(nach[y]-vorher[y]))
@@ -57,7 +57,7 @@ def grenzen(h, p, weg, z, a, b):
     return lo, hi
 
 
-def bewerten(f, m):
+def bewerten(f, m, *, kdu=KDU):
     """Alle Parteien und Wege auf gemeinsamem Träger. Grenzen bei fehlendem ALG II."""
     h = f.h
     basis = {p: rechnen(h, p, m, Lauf(1)) for p in PARTEIEN}
@@ -65,8 +65,8 @@ def bewerten(f, m):
     fordere(len(gruende) == 1, "Parteien mit ungleichem Nenner")
     if any(gruende):
         return gruende.pop(), {}
-    zeilen = {(p, FEST): profil(h, p, FEST, z) for p, z in basis.items()}
-    if personen(h) not in KDU:
+    zeilen = {(p, FEST): profil(h, p, FEST, z, kdu=kdu) for p, z in basis.items()}
+    if personen(h) not in kdu:
         return "Haushaltsgröße offen", zeilen
     if h.algii is not None:
         status = "Bisherige Auswahl"
@@ -79,16 +79,16 @@ def bewerten(f, m):
         werte = [0, h.oeffentlich-(h.kindergeld_mittel or 0)]
     for p, z in basis.items():
         for weg in WEGE:
-            a = profil(replace(h, algii=werte[0]), p, weg, z)
+            a = profil(replace(h, algii=werte[0]), p, weg, z, kdu=kdu)
             if len(werte) > 1:
-                b = profil(replace(h, algii=werte[1]), p, weg, z)
+                b = profil(replace(h, algii=werte[1]), p, weg, z, kdu=kdu)
                 # Auch beim kleinsten übrigen Einkommen müssen sämtliche Ansprüche null sein.
                 # Sonst liefern monotone Einzelansprüche eine äußere Schranke der Differenz.
                 x, y = "Anspruch_alt_Monat", "Anspruch_neu_Monat"
                 fordere(0 <= a[x] <= b[x] and 0 <= a[y] <= b[y], "Ansprüche nicht monoton")
                 if b[x] or b[y]:
                     status = "Fehlwert relevant"
-                    a["Unter"], a["Ober"] = grenzen(h, p, weg, z, a, b)
+                    a["Unter"], a["Ober"] = grenzen(h, p, weg, z, a, b, kdu=kdu)
             zeilen[p, weg] = a
     return status, zeilen
 

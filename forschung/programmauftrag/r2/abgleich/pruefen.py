@@ -133,7 +133,7 @@ LAEUFE = ("A", "Programm fest", "A Bezug", "Programm Bezug", "Vollbezug", "57 Pr
           "Gerade fest", "Vorrang Lohnindex", "Beiträge fest")
 
 
-def profil(h, p, name, alt):
+def profil(h, p, name, alt, *, kdu=KDU):
     n, k = personen(h)
     lohn, kapital = alt["Lohn"], alt["Kapital"]
     quelle = IFO if name.startswith("ifo") else ZEW if name.startswith("ZEW") else PROGRAMM
@@ -144,7 +144,7 @@ def profil(h, p, name, alt):
         fordere(h.algii is not None and (not k or h.kindergeld_mittel is not None), "Transferangaben fehlen")
         sonst = h.oeffentlich-h.algii-(h.kindergeld_mittel if k else 0)
         alter = (15,)*k if name == "Jugendliche" else (4, 12, 15)[:k]
-        miete = KDU[n, k]*{"Wohnen +20": 120, "Wohnen -20": 80}.get(name, 100)
+        miete = kdu[n, k]*{"Wohnen +20": 120, "Wohnen -20": 80}.get(name, 100)
         bg = Haushalt(n, alter, miete, 100*sonst, 100*h.geld, name != "Ohne Karenz")
         if name == "Programm Bezug" and not h.algii:
             quote = 0
