@@ -1,5 +1,7 @@
 # Empirische Prüfung von Familienleistungen im Jahr 2024
 
+**Antragsstand** · [Entwürfe für SOEP-Core v42eu und PASS SUF 0625 v1](../leistungen/Antraege.md). Für das Befragungsjahr 2024 müssen die unten aufgeführten Feldnamen und Gewichte vor dem Einsatz in neueren Lieferungen überprüft werden. [Gegenproben mit veröffentlichten Leistungsbeispielen](../leistungen/README.md) zeigen, welche Zusatzmerkmale für die Anspruchsprüfung erforderlich sind.
+
 **Vorbereitung zu #81.** Es wurden öffentliche Erhebungsunterlagen ausgewertet. Für diese Prüfung wurden keine geschützten Einzeldaten verarbeitet oder beantragt. Die beiden Beispieldateien sind frei erfunden. Der Auswerter beginnt **nach** dem quellenspezifischen Zusammenführen und Harmonisieren der Daten. Die konkreten Lieferdateien, Filter und Schlüssel sind vor Ort zu bestätigen.
 
 ## Ziel und Reihenfolge

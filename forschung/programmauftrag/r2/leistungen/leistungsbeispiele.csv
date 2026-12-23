@@ -1,0 +1,41 @@
+Quelle;Seite;Pruefung;Soll;Modell;Gleich
+BMAS;29;Freibetrag bei 100 brutto;100;100.0;1
+BMAS;29;Freibetrag bei 200 brutto;120;120.0;1
+BMAS;29;Freibetrag bei 400 brutto;160;160.0;1
+BMAS;29;Freibetrag bei 800 brutto;268;268.0;1
+BMAS;29;Freibetrag bei 1000 brutto;328;328.0;1
+BMAS;29;Freibetrag bei 1200 brutto;348;348.0;1
+BMAS;29;Freibetrag bei 1500 brutto;378;378.0;1
+BMAS;31;Anrechnung bei 165 brutto;52;52.0;1
+BMAS;31;Anrechnung bei 400 brutto;240;240.0;1
+BMAS;31;Anrechnung bei 800 brutto;367;367.0;1
+FK;13;Kindeseinkommen;162;162.0;1
+FK;15;Elterneinkommen;736;736.0;1
+FK;16;Elterneinkommen;106;106.0;1
+FK;10;Deckung nach hypothetischem KiZ;389;389.0;1
+FK;10;Zugang;regulär;regulär;1
+FK;11;Deckung nach hypothetischem KiZ;-161;-161.0;1
+FK;11;Zugang;nein;nein;1
+FK;12;Deckung nach hypothetischem KiZ;-31;-31.0;1
+FK;12;Zugang;erweitert;erweitert;1
+DA;26;Kindesvermögen Monat 1;0;0.0;1
+DA;27;Kindesvermögen Monat 1;17;17.0;1
+DA;27;Kindesvermögen Monat 2;117;117.0;1
+DA;42;Bemessungszeitraum 1;1453.33;1453.33;1
+DA;42;Bemessungszeitraum 2;1033.33;1033.33;1
+DA;44;Minderung gemischte Einkünfte;14.54;14.54;1
+DA;44;Rente und Erwerb;718;718.0;1
+DA;45;Patchwork gesamt;504;504.0;1
+BMWSB;2;Wohngeld;110;110.0;1
+BMWSB;3;Wohngeld;88;88.0;1
+BMWSB;4;Wohngeld;166;166.0;1
+BMWSB;5;Gesamteinkommen;1638.0;1638.0;1
+BMWSB;5;Wohngeld;320;320.0;1
+BMWSB;6;Gesamteinkommen;1728.0;1728.0;1
+BMWSB;6;Wohngeld;372;372.0;1
+BMWSB;7;Gesamteinkommen;2227.25;2227.25;1
+BMWSB;7;Wohngeld;691;691.0;1
+BMWSB;8;Gesamteinkommen;1710.0;1710.0;1
+BMWSB;8;Wohngeld;485;485.0;1
+BMWSB;9;Gesamteinkommen;1853.25;1853.25;1
+BMWSB;9;Wohngeld;747;747.0;1

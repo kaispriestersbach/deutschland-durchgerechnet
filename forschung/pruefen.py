@@ -87,6 +87,7 @@ def main():
     subprocess.run([sys.executable, HERE / "programmauftrag" / "r2" / "ausbau" / "pruefen.py"], check=True)
     subprocess.run([sys.executable, HERE / "programmauftrag" / "r2" / "abgleich" / "pruefen.py"], check=True)
     subprocess.run([sys.executable, HERE / "programmauftrag" / "r2" / "familien" / "pruefen.py"], check=True)
+    subprocess.run([sys.executable, HERE / "programmauftrag" / "r2" / "leistungen" / "pruefen.py"], check=True)
     subprocess.run([sys.executable, HERE / "machbarkeit" / "pruefen.py"], check=True)
     subprocess.run([sys.executable, HERE / "p01" / "pruefung.py"], check=True)
     check_models(registry)
