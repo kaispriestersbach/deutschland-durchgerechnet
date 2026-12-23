@@ -1,6 +1,6 @@
 # Was ändert sich für wen?
 
-**#72 · [Eingefrorene Gesamtbilanz vom 23. Dezember 2026](gesamt/README.md)** · [PDF](gesamt/Gesamtbilanz.pdf) · [Reproduktion](gesamt/Reproduktion.md). Der gemeinsame Lauf vergleicht beide Bevölkerungsstände unter vier Finanzierungen. Die Zusatzrechnungen zur [Einkommensspitze](steuer/spitze/README.md) und zur [Finanzierung von Rente und Pflege](alter/Finanzierung.md) sind getrennt ausgewiesen. Die fünf Ergebnistabellen der Gesamtbilanz bleiben unverändert.
+**#72 · [Eingefrorene Gesamtbilanz vom 23. Dezember 2026](gesamt/README.md)** · [PDF](gesamt/Gesamtbilanz.pdf) · [Reproduktion](gesamt/Reproduktion.md). Der gemeinsame Lauf vergleicht beide Bevölkerungsstände unter vier Finanzierungen. Die Zusatzrechnungen zur [Einkommensspitze](steuer/ueberleitung/README.md) und zur [Finanzierung von Rente und Pflege](alter/Finanzierung.md) sind getrennt ausgewiesen. Die fünf Ergebnistabellen der Gesamtbilanz bleiben unverändert.
 
 **#80 und #84 · [Welche Eigenzahlungen sparen Familien?](nutzen/README.md)** Vergleich der sieben Ausschnitte bei identischer Finanzierung, mit bisherigen Essensbeiträgen, Standardtickets und Stromrechnungen.
 
@@ -24,7 +24,7 @@
 
 **Interner Simulationsstand 0.4 · 23. Dezember 2026** · [Projektziel](../../konzept/Entwicklungsplan-0.4.md) · [Daten, Gleichungen und Modellgrenzen](Methode.md) · [Jahresergebnisse](ergebnisse/jahre.csv) · [Kalibrierung](ergebnisse/abgleich.csv) · [Zweite Rechnung](ergebnisse/kontrolle.csv)
 
-**Aktueller Vergleich für Steuern und Transfers** · Der [dritte Lauf](steuer/spitze/README.md) verknüpft hohe Einkommen, Vermögen und Kapitalerträge. Er stellt die Abstände zum ifo für alle sieben Programme dem [zweiten Lauf zu niedrigen Einkommen und Leistungsbezug](steuer/bezug/README.md) gegenüber und rechnet die Folgejahre 2026 bis 2029 erneut durch. Die folgenden Tabellen dokumentieren den ersten Lauf mit übernommenen Studienwerten.
+**Aktueller Vergleich für Steuern und Transfers** · Der [vierte Lauf](steuer/ueberleitung/README.md) gleicht hohe Einkommen aus Steuerstatistik und EU-SILC ab. Gegenüber dem [dritten Lauf](steuer/spitze/README.md) sinkt der mittlere absolute Abstand zum ifo oben um 559 € und steigt bei den sieben Gesamtwerten um 26 € pro Jahr. Die folgenden Tabellen dokumentieren den ersten Lauf mit übernommenen Studienwerten.
 
 Wir rechnen ausgewählte Entscheidungen der sieben Programme über vier Jahre gemeinsam durch. Eine Steueränderung kann das verfügbare Einkommen erhöhen. Wie viel davon übrig bleibt, hängt auch von den Maßnahmen für Betriebe und von der Finanzierung ab. Für jedes Paket lassen sich diese Zusammenhänge in der lokalen Ansicht einzeln prüfen.
 
@@ -63,7 +63,7 @@ Bei der FDP ändert sich für dieselben 96 Profile der Jahresbetrag vor Umlage v
 
 Die [25 eigenen Festlegungen](regeln.csv) verweisen auf 32 Kennungen des [Regelregisters](../programmauftrag/r0/konsens/register.csv). Die erzeugte Tabelle `felder.csv` prüft alle 245 Kombinationen aus Partei und Thema. 179 stehen ausdrücklich auf „offen“, bei weiteren 28 ist der Einzelbeitrag im übernommenen Steuer- und Transferpaket ungeklärt. Auch eine erfasste Teilregel bedeutet keine vollständige Abbildung des Feldes. Beispiele sind Aufenthaltsrecht und Migration, Währungsumstellung, Wohnungsangebot, Pflegezugang und Betreuungszeiten. Unbekannte Wirkungen bleiben offen. Die Schätzung zur inländischen Nachfrage trägt keine BIP- oder Beschäftigungsprognose.
 
-Zu Punkt 1 im [Arbeitsplan](../../konzept/Entwicklungsplan-0.4.md) liegt jetzt eine [eigene Steuer- und Transferrechnung](steuer/README.md) vor. Der [zweite Lauf](steuer/bezug/Methode.md) berücksichtigt die Tiefe der Kinderarmut und neue Bezugsdaten. Der [dritte Lauf](steuer/spitze/Methode.md) hält im Hauptmodell die oberen Steuerklassen fest und gewichtet in einer Gegenrechnung nach EU-SILC. Unsicher bleiben insbesondere Anträge bei einem Wechsel der Leistungen, die Höhe realisierter Kapitalerträge und die Konzentration im obersten Prozent. Parallel brauchen wir für die großen ausgelassenen Entscheidungen die Wirkung auf dieselben Personen, ihre Rechte, ihre verfügbare Zeit und die öffentlichen Konten.
+Zu Punkt 1 im [Arbeitsplan](../../konzept/Entwicklungsplan-0.4.md) liegt jetzt eine [eigene Steuer- und Transferrechnung](steuer/README.md) vor. Der [zweite Lauf](steuer/bezug/Methode.md) berücksichtigt die Tiefe der Kinderarmut und neue Bezugsdaten. Der [dritte Lauf](steuer/spitze/Methode.md) hält im Hauptmodell die oberen Steuerklassen fest und gewichtet in einer Gegenrechnung nach EU-SILC. Der [vierte Lauf](steuer/ueberleitung/Methode.md) unterscheidet laufende Haushaltseinkommen von steuerlichen Jahresbeträgen. Unsicher bleiben insbesondere Anträge bei einem Wechsel der Leistungen, die Höhe realisierter Kapitalerträge und die Konzentration im obersten Prozent. Parallel brauchen wir für die großen ausgelassenen Entscheidungen die Wirkung auf dieselben Personen, ihre Rechte, ihre verfügbare Zeit und die öffentlichen Konten.
 
 ## Ansicht und Daten reproduzieren
 

@@ -10,7 +10,7 @@ Mit »Deutschland durchgerechnet« wollen wir die wirtschaftlichen und sozialen 
 
 [**Startseite ↗**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/) · [**Projektstand ↗**](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/72) · [**Demo starten ↗**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/demo.html) · [**Forschungskonzept interaktiv lesen ↗**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/konzept/Deutschland-durchgerechnet.html) · [**PDF (46 S.)**](konzept/Deutschland-durchgerechnet.pdf) · [**Mitforschen**](#mitforschen)
 
-**Oberstes Ziel der aktuellen Phase ist die vollständige interne Simulation der sieben Programme.** Wir übersetzen die Entscheidungen in begründete Regeln, kalibrieren die Modelle, rechnen die Folgen gemeinsam durch und vergleichen die Ergebnisse. [Einkommensspitze und Vergleich mit dem ifo](forschung/simulation/steuer/spitze/README.md) · [Erste Ergebnisse und lokale Ansicht](forschung/simulation/README.md) · [Arbeitsplan 0.4](konzept/Entwicklungsplan-0.4.md)
+**Oberstes Ziel der aktuellen Phase ist die vollständige interne Simulation der sieben Programme.** Wir übersetzen die Entscheidungen in begründete Regeln, kalibrieren die Modelle, rechnen die Folgen gemeinsam durch und vergleichen die Ergebnisse. [Einkommensspitze und Vergleich mit dem ifo](forschung/simulation/steuer/ueberleitung/README.md) · [Erste Ergebnisse und lokale Ansicht](forschung/simulation/README.md) · [Arbeitsplan 0.4](konzept/Entwicklungsplan-0.4.md)
 
 Die [Projektentscheidung](konzept/Projektentscheidung.md) hält externe Anfragen ausgesetzt. Für die internen Läufe verwenden wir verfügbare Daten. Ein Paper steht erst nach dieser Phase zur Entscheidung.
 
@@ -42,9 +42,13 @@ Der Pro-Kopf-Ausgleich ist ein eigenes Gedankenexperiment. Er stammt weder aus d
 
 Die zentrale Übersicht zum [**aktuellen Projektstand (Issue #72)**](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/72) zeigt Dir für jeden Meilenstein, welche Aufgaben noch offen sind und wovon sie abhängen. Über die Checkliste gelangst Du zu den einzelnen Issues und den zugehörigen Prüfunterlagen.
 
+**Arbeitsstand 0.4 · [Einkommensspitze in Steuerstatistik und EU-SILC](forschung/simulation/steuer/ueberleitung/README.md)**
+
+Der [vierte Lauf](forschung/simulation/steuer/ueberleitung/ergebnisse/aenderung.csv) rechnet alle sieben Programme mit 20.097 synthetischen Profilen. Wir schreiben Löhne, Gewinne und Kapitalerträge getrennt fort und bilden für die Befragung gemeinsame Haushalte. Der mittlere absolute Abstand zum ifo sinkt im obersten Zehntel von 1.538 auf 979 € je Kernfamilie und Jahr. Über die sieben Gesamtwerte steigt er von 377 auf 402 €. Die [Gegenproben](forschung/simulation/steuer/ueberleitung/Methode.md) zeigen, wie empfindlich das Ergebnis auf die Zuordnung hoher Einkommen reagiert.
+
 **Arbeitsstand 0.4 · [Gemeinsame Verteilung von Einkommen und Vermögen](forschung/simulation/steuer/spitze/README.md)**
 
-Die [sieben Programme](forschung/simulation/steuer/spitze/ergebnisse/aenderung.csv) treffen jetzt auf dieselben 20.100 synthetischen Profile. Der mittlere absolute Abstand zum ifo sinkt über die sieben Jahresmittel von 425 auf 377 €. Im obersten Einkommenszehntel steigt er von 602 auf 1.538 €. Eine [Gegenrechnung](forschung/simulation/steuer/spitze/ergebnisse/befragung.csv) zeigt, wie viel von der Gewichtung hoher Einkommen nach Steuerstatistik oder EU-SILC abhängt.
+Die [sieben Programme](forschung/simulation/steuer/spitze/ergebnisse/aenderung.csv) treffen im dritten Lauf auf dieselben 20.100 synthetischen Profile. Der mittlere absolute Abstand zum ifo sinkt über die sieben Jahresmittel von 425 auf 377 €. Im obersten Einkommenszehntel steigt er von 602 auf 1.538 €. Eine [Gegenrechnung](forschung/simulation/steuer/spitze/ergebnisse/befragung.csv) zeigt, wie viel von der Gewichtung hoher Einkommen nach Steuerstatistik oder EU-SILC abhängt.
 
 **Arbeitsstand 0.4 · [Niedrige Familieneinkommen und Leistungsbezug](forschung/simulation/steuer/bezug/README.md)**
 
@@ -87,6 +91,7 @@ Offen sind unter anderem die [getrennte Sichtung der Studien](forschung/p05/READ
 
 Für die Offline-Nutzung das [Projekt als ZIP herunterladen](https://github.com/kaispriestersbach/deutschland-durchgerechnet/archive/refs/heads/main.zip) und entpacken. Die [Startseite](index.html), die Demo und die Lesefassung lassen sich direkt im Browser öffnen.
 
+- `python3 -B -m forschung.simulation.steuer.ueberleitung.pruefen --lokal` zeigt den [Abgleich von Steuerstatistik und EU-SILC](forschung/simulation/steuer/ueberleitung/README.md) in `output/forschung/simulation/steuer/ueberleitung/index.html`.
 - `python3 -B -m forschung.simulation.steuer.spitze.pruefen --lokal` erzeugt die [Vergleiche zur Einkommensspitze](forschung/simulation/steuer/spitze/README.md) in `output/forschung/simulation/steuer/spitze/index.html`.
 - `python3 -B -m forschung.simulation.steuer.bezug.pruefen --lokal` zeigt den [Vergleich beider Modellstände](forschung/simulation/steuer/bezug/README.md) mit der neuen Bevölkerung in `output/forschung/simulation/steuer/bezug/index.html`.
 - `python3 -B -m forschung.simulation.steuer.pruefen --lokal` berechnet die [eigenen Steuern und Transfers](forschung/simulation/steuer/README.md) samt ifo-Vergleich und Folgerechnung. Die Ansicht liegt in `output/forschung/simulation/steuer/index.html`.

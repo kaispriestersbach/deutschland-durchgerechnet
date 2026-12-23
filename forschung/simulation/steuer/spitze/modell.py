@@ -64,14 +64,14 @@ WZ = ziele("Vermögen_nach_Brutto", "netto")
 FZ = ziele("Finanz_nach_Brutto", "finanz")
 
 
-def grundlage(daten, zusatz=(), extra=None, beweglich=False):
+def grundlage(daten, zusatz=(), extra=None, beweglich=False, reserve=None):
     q = antragsmodell()
     zeilen = []
     for h in daten:
         x = merkmale(h, q)
         zeilen.append((*x[:-3], x[-1], *(extra(h) if extra else ())))
     ziel = [VORGABEN[k] for k in OHNE_TIEFE]+list(zusatz)
-    neu = kalibrieren(daten, zeilen, ziel, nur_freie=True, begrenzen=beweglich)
+    neu = kalibrieren(daten, zeilen, ziel, nur_freie=True, begrenzen=beweglich, reserve=reserve)
     fordere(len({h.id for h in neu}) == len(neu), "Doppelte ID")
     for v, spalte in zip(ziel, zip(*zeilen)):
         fordere(abs(fsum(h.w*x for h, x in zip(neu, spalte))-v) < 1e-6, "Kalibrierfehler")
@@ -81,12 +81,16 @@ def grundlage(daten, zusatz=(), extra=None, beweglich=False):
 @lru_cache(None)
 def einkommen(index=INDEX, konstant=False):
     """Erster Zwischenschritt mit bisherigem Kapitalansatz. Haushalte unten neu gewichten."""
+    return vorbereiten(list(obere(index, konstant)), {n: round(100*index*v) for n, v in UNTEN.items()})
+
+
+def vorbereiten(spitze, grenzen):
+    """Gemeinsame Vorstufe vor Austausch der Kapitalerträge und PHF-Kopplung."""
     rest = dict(FAMILIEN)
-    spitze = list(obere(index, konstant))
     for h in spitze:
         rest[h.gruppe] -= h.w
     unten = [h for h in population(antragsmodell()) if not h.spitze
-             and basis(h.fall) < round(100*index*UNTEN[1+int(h.fall.ehe)])]
+             and basis(h.fall) < grenzen[1+int(h.fall.ehe)]]
     unten = normieren(unten, rest)
     # Weiter 10 % Gewinnfälle mit Kapital in Höhe eines Drittels des Erwerbsbruttos.
     gewicht = fsum(h.w for h in spitze)
@@ -185,7 +189,7 @@ def grenzen(daten):
     raise ValueError("Keine Einkommensgrenzen")
 
 
-def verbinden(daten, ziel_kapital, silc=None):
+def verbinden(daten, ziel_kapital, silc=None, *, abgleich=grundlage):
     cuts = grenzen(daten)
     fix = {h.id for h in daten if h.spitze}
     # Oberste Punkte können ausschließlich vom festen Steuerblock belegt sein.
@@ -211,7 +215,7 @@ def verbinden(daten, ziel_kapital, silc=None):
                 *((RASTER[h.rang].netto-mu)/1e6*(status(h.fall) == k) for k, mu in BERUFE.items()),
                 *(silc[h.id] if silc is not None else ()))
     if silc is None:
-        return grundlage(daten, werte, zusatz)
+        return abgleich(daten, werte, zusatz)
     # Nur die Gewichtssperre lösen. Fälle und Steuerregeln bleiben dieselben.
     frei = [replace(h, spitze=False) for h in daten]
     neu = grundlage(frei, werte, zusatz, beweglich=True)

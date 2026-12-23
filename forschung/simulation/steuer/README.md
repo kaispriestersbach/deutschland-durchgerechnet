@@ -1,6 +1,6 @@
 # Wie weit liegen wir bei Steuern und Transfers vom ifo entfernt?
 
-> **Aktueller Stand** · Der [dritte Lauf](spitze/README.md) verbindet die Einkommensspitze mit der Vermögensverteilung und vergleicht Steuerstatistik und EU-SILC. Der [zweite Lauf](bezug/README.md) bildet geringe Familieneinkommen und den Leistungsbezug genauer ab und stellt alle 119 Vergleiche gegenüber. Die folgenden Werte bleiben als Ausgangsrechnung erhalten.
+> **Aktueller Stand** · Der [vierte Lauf](ueberleitung/README.md) gleicht Steuerfälle mit der Einkommensverteilung in EU-SILC ab und zeigt die Änderungen im obersten Zehntel sowie insgesamt. Der [dritte Lauf](spitze/README.md) verbindet die Einkommensspitze mit der Vermögensverteilung und vergleicht Steuerstatistik und EU-SILC. Der [zweite Lauf](bezug/README.md) bildet geringe Familieneinkommen und den Leistungsbezug genauer ab und stellt alle 119 Vergleiche gegenüber. Die folgenden Werte bleiben als Ausgangsrechnung erhalten.
 
 **Erste eigene Rechnung vom 23. Dezember 2026** · [Rechenweg und Quellen](Methode.md) · [119 Gruppenvergleiche](ergebnisse/vergleich.csv) · [Staat und Arbeitgeber](ergebnisse/staat.csv) · [Zuordnung zum Programmregister](zuordnung.csv) · [Gesamtprojekt](../../../konzept/Entwicklungsplan-0.4.md)
 
