@@ -1,5 +1,7 @@
 # Welche Haushalte gewinnen über ihre verbleibende Lebenszeit?
 
+**#82 · [Welche Generation finanziert Rente und Pflege?](Generationen.md)** Die Jahrgänge 1925 bis 2110 im Vergleich mit früherer oder späterer Rückzahlung zusätzlicher Schulden.
+
 **#82 · Arbeitsstand 23. Dezember 2026** · [Rechenweg und Grenzen](Lebensverlauf.md) · [21 Gruppen](ergebnisse/lebensbilanz.csv) · [Beispielfälle](ergebnisse/lebensfaelle.csv) · [Finanzierung](Finanzierung.md) · [Öffentliche Konten](Langfrist.md)
 
 **Eine zusätzliche Einzahlung kann später eine höhere Rente auslösen. Ob sie sich für den Haushalt rechnet, hängt auch von seinem Alter und der übrigen Finanzierung ab.** Eine heute 40-jährige angestellte Person mit 50.500 Euro Jahreslohn gewinnt im BSW-Szenario im Mittel 14.591 Euro. Bei gleichem Einkommen aus Selbstständigkeit und angenommenen zehn früheren Versicherungsjahren beträgt der Saldo −6.270 Euro. Die Gruppe der Selbstständigen enthält in diesem Szenario sowohl Gewinner als auch Verlierer.

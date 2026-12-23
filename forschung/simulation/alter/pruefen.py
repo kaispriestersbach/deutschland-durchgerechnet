@@ -8,6 +8,7 @@ from .modell import lauf
 from .langfrist import ausgaben as langfrist
 from .rueckwirkung import ausgaben as finanzierung
 from .lebensbilanz import ausgaben as leben
+from .generationen import ausgaben as generationen
 from .rente import muster
 from ..steuer.pruefen import tabelle
 from ..steuer.regeln import fordere
@@ -110,7 +111,8 @@ def main():
     schreiben = parser.parse_args().schreiben
     if schreiben:
         ERG.mkdir(exist_ok=True)
-    for name, daten in {**ausgaben(), **langfrist(), **finanzierung(), **leben()}.items():
+    tabellen = {**ausgaben(), **langfrist(), **finanzierung(), **leben(), **generationen()}
+    for name, daten in tabellen.items():
         datei = ERG/(name+'.csv')
         text = tabelle(daten)
         if schreiben:

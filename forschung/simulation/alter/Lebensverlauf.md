@@ -76,4 +76,4 @@ python3 -B -m unittest forschung.test_lebensbilanz
 python3 -B -m forschung.simulation.alter.pruefen
 ```
 
-Der zweite Aufruf vergleicht 16 Tabellen bytegenau. Mit `--schreiben` werden sie neu erstellt. Die Tests prüfen unter anderem den Anschluss an die Verteilungsschlüssel, die Punktgutschrift, Zugang und Aufstockung, Pflegehäufigkeiten, Monats- und Jahresbeträge, die Referenz, alle Gruppensalden und die drei Ergebnistabellen im Bericht.
+Der zweite Aufruf vergleicht 19 Tabellen einschließlich der [Generationenrechnung](Generationen-Methode.md) bytegenau. Mit `--schreiben` werden sie neu erstellt. Die Tests prüfen unter anderem den Anschluss an die Verteilungsschlüssel, die Punktgutschrift, Zugang und Aufstockung, Pflegehäufigkeiten, Monats- und Jahresbeträge, die Referenz, alle Gruppensalden und die drei Ergebnistabellen im Bericht.
