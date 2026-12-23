@@ -87,6 +87,8 @@ Bei der Linken führt die volle Erstattung modellbedingt zu knapp 3 € weniger 
 
 ## Reproduktion
 
+Der anschließende [fünfte Lauf](../bandbreiten/README.md) enthält die neuen Hauptregeln und Bandbreiten für alle sieben Parteien.
+
 Aus dem Projektstamm mit Python ab 3.9 und der Standardbibliothek ausführen.
 
 ```sh

@@ -133,13 +133,21 @@ class Paket:
 
 
 @lru_cache(120000)
-def sozial(a, k, sv, mini, kapital_sv_frei=-1, *, rente_frei=False):
+def sozial(a, k, sv, mini, kapital_sv_frei=-1, *, rente_frei=False, linke_kv=None):
     """AN, Vorsorge, AG (ohne interne Transfers RV an KV), pauschalierter Minilohn."""
     rv, kv, gesund, frei_sv = 9660000, 6615000, 855, 0
     if sv == "bsw":
         rv, kv, gesund, frei_sv = 12558000, 8599500, 730, 667200
     if sv == "linke":
         rv, kv, gesund = 19320000, a.brutto, 635
+    ag_gesund = 695 if sv == "linke" else gesund
+    selbst_gesund = 2*gesund
+    if linke_kv is not None:
+        # Ab Lauf 5 bei Selbständigen beide Anteile ansetzen. Historische
+        # Läufe bleiben mit ihrem doppelten Versichertenanteil reproduzierbar.
+        fordere(sv == "linke" and 0 < linke_kv < 1330, "Aufteilung der Krankenversicherung")
+        gesund, ag_gesund = linke_kv, 1330-linke_kv
+        selbst_gesund = gesund+ag_gesund
     scale = 4000 if sv in ("union", "fdp") else 4190
     pv = 180+(60 if not k and not a.rente and not a.ausbildung else -25*min(4, max(0, k-1)))
     grenze = 667200
@@ -174,10 +182,9 @@ def sozial(a, k, sv, mini, kapital_sv_frei=-1, *, rente_frei=False):
         # Nur Arbeitnehmerseite, vorhandene Deckel und bereits verbeitragte
         # Einkünfte beachten. Bei Selbständigen ist Kapital bereits enthalten.
         mehr = min(max(0, kv-x-rente), max(0, a.kapital-kapital_sv_frei))
-    krank = (g+mehr)*(gesund+pv)+rente*(gesund+pv+180)+freiwillig*(2*gesund+pv+180)
+    krank = (g+mehr)*(gesund+pv)+rente*(gesund+pv+180)+freiwillig*(selbst_gesund+pv+180)
     an_sv = beitrag(an_r*1060+krank)
     vorsorge = beitrag(an_r*930+krank-30*g-60*freiwillig)
-    ag_gesund = 695 if sv == "linke" else gesund
     ag += beitrag(min(ges, rv)*1060+min(ges, kv)*(ag_gesund+180))
     if an != ges:
         ag += beitrag((ges-an)*(1060+gesund+180))

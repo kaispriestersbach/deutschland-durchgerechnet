@@ -10,7 +10,7 @@ Mit »Deutschland durchgerechnet« wollen wir die wirtschaftlichen und sozialen 
 
 [**Startseite ↗**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/) · [**Projektstand ↗**](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/72) · [**Demo starten ↗**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/demo.html) · [**Forschungskonzept interaktiv lesen ↗**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/konzept/Deutschland-durchgerechnet.html) · [**PDF (46 S.)**](konzept/Deutschland-durchgerechnet.pdf) · [**Mitforschen**](#mitforschen)
 
-**Oberstes Ziel der aktuellen Phase ist die vollständige interne Simulation der sieben Programme.** Wir übersetzen die Entscheidungen in begründete Regeln, kalibrieren die Modelle, rechnen die Folgen gemeinsam durch und vergleichen die Ergebnisse. [Einzelne Maßnahmen bei Linken, AfD und BSW](forschung/simulation/steuer/lesarten/README.md) · [Einkommensspitze und Vergleich mit dem ifo](forschung/simulation/steuer/ueberleitung/README.md) · [Erste Ergebnisse und lokale Ansicht](forschung/simulation/README.md) · [Arbeitsplan 0.4](konzept/Entwicklungsplan-0.4.md)
+**Oberstes Ziel der aktuellen Phase ist die vollständige interne Simulation der sieben Programme.** Wir übersetzen die Entscheidungen in begründete Regeln, kalibrieren die Modelle, rechnen die Folgen gemeinsam durch und vergleichen die Ergebnisse. [Sieben Programme mit Bandbreiten und ifo-Vergleich](forschung/simulation/steuer/bandbreiten/README.md) · [Einzelne Maßnahmen bei Linken, AfD und BSW](forschung/simulation/steuer/lesarten/README.md) · [Einkommensspitze und Vergleich mit dem ifo](forschung/simulation/steuer/ueberleitung/README.md) · [Erste Ergebnisse und lokale Ansicht](forschung/simulation/README.md) · [Arbeitsplan 0.4](konzept/Entwicklungsplan-0.4.md)
 
 Die [Projektentscheidung](konzept/Projektentscheidung.md) hält externe Anfragen ausgesetzt. Für die internen Läufe verwenden wir verfügbare Daten. Ein Paper steht erst nach dieser Phase zur Entscheidung.
 
@@ -41,6 +41,10 @@ Der Pro-Kopf-Ausgleich ist ein eigenes Gedankenexperiment. Er stammt weder aus d
 **[Gesamtinventur der sieben Programme](forschung/inventur/README.md)** · [35 Themen je Partei](forschung/inventur/Felder.md) · [Prioritäten für die nächsten Modellläufe](konzept/Entwicklungsplan-0.4.1.md). Die gesonderte Vertiefung von #81 pausiert. Für den internen Vergleich kommt zuerst die Frage, wer die Kosten trägt.
 
 Die zentrale Übersicht zum [**aktuellen Projektstand (Issue #72)**](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/72) zeigt Dir für jeden Meilenstein, welche Aufgaben noch offen sind und wovon sie abhängen. Über die Checkliste gelangst Du zu den einzelnen Issues und den zugehörigen Prüfunterlagen.
+
+**Arbeitsstand 0.4 · [Sieben Programme mit Bandbreiten im Vergleich zum ifo](forschung/simulation/steuer/bandbreiten/README.md)**
+
+Der fünfte Steuerlauf umfasst sieben Hauptrechnungen, 22 weitere Varianten und vier getrennte Gegenproben auf derselben Bevölkerung. Mit den neuen Regeln für Die Linke, AfD und BSW sinkt der mittlere absolute Abstand zum ifo von 402 auf 333 € je Kernfamilie und Jahr, im obersten Zehntel von 979 auf 847 €. Nur bei der Linken liegt der veröffentlichte Wert oben innerhalb der [Bandbreite](forschung/simulation/steuer/bandbreiten/ergebnisse/bandbreiten.csv). Insgesamt gilt das für keine der sieben Parteien.
 
 **Arbeitsstand 0.4 · [Einkommensspitze in Steuerstatistik und EU-SILC](forschung/simulation/steuer/ueberleitung/README.md)**
 
@@ -93,6 +97,7 @@ Offen sind unter anderem die [getrennte Sichtung der Studien](forschung/p05/READ
 
 Für die Offline-Nutzung das [Projekt als ZIP herunterladen](https://github.com/kaispriestersbach/deutschland-durchgerechnet/archive/refs/heads/main.zip) und entpacken. Die [Startseite](index.html), die Demo und die Lesefassung lassen sich direkt im Browser öffnen.
 
+- `python3 -B -m forschung.simulation.steuer.bandbreiten.pruefen --lokal` zeigt den [fünften Steuerlauf](forschung/simulation/steuer/bandbreiten/README.md) in `output/forschung/simulation/steuer/bandbreiten/index.html`.
 - `python3 -B -m forschung.simulation.steuer.lesarten.pruefen --lokal` zeigt die [Auslegungen strittiger Maßnahmen](forschung/simulation/steuer/lesarten/README.md) in `output/forschung/simulation/steuer/lesarten/index.html`.
 - `python3 -B -m forschung.simulation.steuer.ueberleitung.pruefen --lokal` zeigt den [Abgleich von Steuerstatistik und EU-SILC](forschung/simulation/steuer/ueberleitung/README.md) in `output/forschung/simulation/steuer/ueberleitung/index.html`.
 - `python3 -B -m forschung.simulation.steuer.spitze.pruefen --lokal` erzeugt die [Vergleiche zur Einkommensspitze](forschung/simulation/steuer/spitze/README.md) in `output/forschung/simulation/steuer/spitze/index.html`.

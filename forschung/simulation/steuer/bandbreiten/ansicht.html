@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sieben Programme im Vergleich mit dem ifo · Deutschland durchgerechnet</title>
+<link rel="icon" href="data:,">
+<style>
+:root{--ink:#112f40;--blue:#126883;--muted:#476272;--border:#cedee3;--pale:#e7f2f4;--orange:#fec36f;--ref:#af520e}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f7f8;color:var(--ink);font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header{background:var(--ink);color:white;border-bottom:4px solid var(--orange)}
+.wrap{max-width:1390px;margin:auto;padding:26px clamp(16px,3vw,42px)}
+header .wrap{padding-top:30px;padding-bottom:24px}
+.kicker{font-size:.77rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:var(--orange)}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(1.75rem,3.8vw,2.7rem);line-height:1.13;letter-spacing:-.034em;margin:.27em 0}
+header p{max-width:83ch;color:#d9e8ef}
+nav{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:.88rem;margin-top:16px}
+a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:3px}
+nav a{color:white}
+main.wrap{padding-top:20px}
+h2{font-size:1.3rem;letter-spacing:-.02em;line-height:1.22}
+h3{font-size:1rem}
+button,select{font:inherit;color:var(--ink);cursor:pointer}
+select{max-width:100%;border:1px solid #9ab6c2;background:white;border-radius:6px;padding:8px 26px 8px 10px;font-weight:600}
+label{display:flex;gap:10px;align-items:center;font-size:.92rem;color:var(--muted)}
+:focus-visible{outline:3px solid #db7512;outline-offset:3px}
+.flex{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.modes{display:flex;background:white;border:1px solid var(--border);padding:3px;border-radius:8px}
+.modes button{border:0;background:none;color:var(--muted);padding:7px 14px;font-size:.93rem;font-weight:650;border-radius:5px}
+.modes [aria-pressed=true]{color:white;background:var(--blue)}
+#hinweis{margin:14px 0 0;font-size:.94rem}
+.legende{display:flex;gap:6px 21px;align-items:center;flex-wrap:wrap;margin:8px 0 16px}
+.legende span{display:inline-flex;align-items:center;gap:8px}
+small,.small,.legende,figcaption{font-size:.83rem;color:var(--muted)}
+.legende i{display:inline-block}
+i.band,i.punkt{background:var(--blue);border-radius:8px}
+i.band{height:7px;width:28px;opacity:.5}
+i.punkt{width:11px;height:11px}
+.alt{background:white;border:1.7px solid var(--ink);height:10px;width:10px;transform:rotate(45deg)}
+.ifo{height:17px;border-left:2px solid var(--ref)}
+#gruppen{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+article,.detail{min-width:0;background:white;border:1px solid var(--border);border-radius:10px;overflow:hidden}
+article .kopf{background:var(--pale);padding:17px 18px 13px}
+.kopf p{margin-top:5px;font-size:.88rem;color:#355667}
+.zahl{font-weight:750;color:var(--ink);white-space:nowrap}
+.zeile,.zeilentitel{display:grid;grid-template-columns:5.2rem minmax(100px,1fr) 5rem minmax(8.7rem,auto);align-items:center;gap:10px;padding:9px 16px}
+.zeile{position:relative;min-height:60px;border-top:1px solid #e3ebee}
+.zeile.aktiv{background:#f0f8fa;box-shadow:inset 4px 0 0 var(--blue)}
+.zeilentitel{font-size:.78rem;color:var(--muted);font-weight:600}
+.rechts{text-align:right}
+.zeile button{border:none;background:none;text-align:left;padding:7px 0;color:var(--blue);font-weight:720;font-size:.94rem}
+.zeile button:hover{text-decoration:underline}
+.linie{position:relative;height:34px;background:linear-gradient(#cedee3,#cedee3) center/100% 1px no-repeat;margin:0 6px}
+.linie i{position:absolute;top:50%;transform:translate(-50%,-50%)}
+.linie .ifo{height:46px;z-index:1}
+.linie .band{transform:translate(0,-50%);height:9px;opacity:.53}
+.linie .punkt{width:12px;height:12px;box-shadow:0 0 0 1px white;z-index:3}
+.linie .alt{transform:translate(-50%,-50%) rotate(45deg);z-index:2}
+.haupt,.spanne{font-size:.9rem;white-space:nowrap;text-align:right}
+.haupt strong{font-size:1rem}
+.haupt small,.spanne small{display:block;font-size:.75rem}
+.note{margin:13px 0 22px;max-width:112ch}
+.detail{margin:12px 0 20px;padding:20px}
+#erklaerung{margin:10px 0 16px;max-width:102ch}
+table{width:100%;border-spacing:0;font-size:.91rem}
+th,td{text-align:right;padding:8px 12px;border-bottom:1px solid #e3ebee}
+thead th{font-weight:650;font-size:.85rem;line-height:1.28;background:#edf4f6}
+tbody th,thead th:first-child{text-align:left}
+tbody th{font-weight:500;max-width:26rem}
+tbody small{display:block;font-weight:500}
+tr.hauptfall{background:#e5f4f6}
+tr.hauptfall th{font-weight:700}
+tr.probe{background:#fff5e7}
+td{white-space:nowrap}
+td b{display:none}
+#fuss{margin:12px 0 0}
+footer{padding:5px 0 18px;border-top:1px solid var(--border)}
+footer nav a{color:var(--blue)}
+footer p{margin-top:14px}
+@media(min-width:1001px) and (max-width:1170px){.zeile,.zeilentitel{padding:8px 12px;grid-template-columns:4.7rem minmax(60px,1fr) 4.3rem auto;gap:7px}.spanne{font-size:.8rem}}
+@media(max-width:1000px){#gruppen{grid-template-columns:1fr}}
+@media(max-width:720px){
+.wrap{padding:18px 12px}
+header .wrap{padding-top:20px}
+label{display:grid;width:100%;gap:4px}
+select{width:100%;min-width:0}
+.detail{padding:16px 12px}
+.modes{width:100%}.modes button{flex:1;padding:9px 2px;font-size:.86rem}
+table,tbody,tbody th{display:block}
+thead{position:absolute;clip-path:inset(100%);height:1px;width:1px;overflow:hidden}
+tr{display:grid;grid-template-columns:1fr 1fr;padding:10px 8px;gap:6px 10px;border-top:1px solid var(--border)}
+td,tbody th{padding:0;text-align:left;border:none}
+td b{display:block;font-weight:500;color:var(--muted);font-size:.76rem;white-space:normal}
+tbody th{grid-column:span 2;font-weight:650;max-width:none}
+.zeile,.zeilentitel{grid-template-columns:4.8rem 1fr auto;gap:4px 8px;padding:10px 12px}
+.zeile .linie{grid-column:1/-1;grid-row:2;height:24px}
+.linie .ifo{height:26px}
+.zeilentitel span:nth-child(2){display:none}
+.zeile button{font-size:.87rem}.haupt strong{font-size:.92rem}.spanne{font-size:.8rem}
+.zeilentitel{font-size:.74rem}
+.zeilentitel span:last-child{min-width:8rem}
+article .kopf{padding:14px}
+}
+@media(max-width:400px){
+ .zeile{grid-template-columns:1fr auto;gap:4px;padding:10px 12px}
+ .zeilentitel{display:none}
+ .zeile button{grid-column:span 2;padding:0 0 2px}
+ .zeile .linie{grid-row:3}
+ .haupt{text-align:left}
+ .haupt:before,.spanne:before{display:block;color:var(--muted);font-size:.72rem}
+ .haupt:before{content:"Hauptwert"}.spanne:before{content:"Bandbreite"}
+}
+@media print{body{background:white}header,nav,.modes,label{display:none}#gruppen{display:block}article,.detail{break-inside:avoid;margin-bottom:16px}.linie,.kopf,tr{print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="kicker">Deutschland durchgerechnet · Lauf 5</div>
+<h1>Sieben Programme im Vergleich mit dem ifo</h1>
+<p>Wie verändern Steuern und Transfers das verfügbare Einkommen? Wir vergleichen 29 Varianten auf denselben 20.097 synthetischen Profilen. Alle Beträge in Euro je Kernfamilie und Jahr, einschließlich Alleinstehender.</p>
+<nav><a href="#details">Einzelne Varianten</a><a href="Ergebnisse.md">Ergebnisse</a><a href="Methode.md">Methode und Quellen</a><a href="bandbreiten.csv" download>Bandbreiten als CSV</a></nav>
+</div></header>
+<main class="wrap">
+<div class="flex">
+<div class="modes" role="group" aria-label="Messgröße">
+<button id="abstand" aria-pressed="true">Abstand zum ifo</button>
+<button id="wirkung" aria-pressed="false">Nettowirkung</button>
+</div>
+<label>Vergleichsgruppe<select id="gruppe"></select></label>
+</div>
+<p id="hinweis"></p>
+<div class="legende">
+<span><i class="band"></i>Bandbreite</span><span><i class="punkt"></i>Hauptwert</span>
+<span><i class="alt"></i>Lauf 4 bei Änderung</span><span><i class="ifo"></i>ifo</span>
+</div>
+<div id="gruppen" aria-live="polite"></div>
+<p class="small note">Die Skala gilt jeweils innerhalb einer Gruppe. Sehr schmale Spannen sind im Diagramm kaum sichtbar. Die Zahlen daneben zeigen die gerundeten Grenzen. Die Zehntel richten sich nach dem bedarfsgewichteten Einkommen vor der Reform. Die Bandbreiten zeigen ausgewählte Annahmen und sind keine Konfidenzintervalle.</p>
+<section class="detail" id="details">
+<div class="flex"><h2>Welche Annahme verändert das Ergebnis?</h2>
+<label>Partei<select id="partei"></select></label></div>
+<p id="erklaerung"></p>
+<table id="varianten" aria-label="Einzelne Varianten in beiden Gruppen"></table>
+<p class="small" id="fuss"></p>
+</section>
+<footer class="small">
+<nav><a href="szenarien.csv" download>Alle Szenarien</a><a href="vergleich.csv" download>Hauptlauf und Studiennachbau</a><a href="beispiele.csv" download>Familienbeispiele</a><a href="kv.csv" download>Beitragssätze</a><a href="sozial.csv" download>Sozialindikatoren</a><a href="staat.csv" download>Öffentliche Konten</a></nav>
+<p>Interne Modellrechnung für 2025 · Statischer Vergleich ohne Beschäftigungsreaktionen, Gegenfinanzierung oder Vermögensteuer. Die Nähe zum ifo ist kein Nachweis der Prognosegüte. Quelle der Vergleichswerte sind die <a href="https://www.ifo.de/DocDL/sd-2025-digital-02-bloemer-etal-bundestagswahl-2025-wahlprogramme-ZEIT.pdf">Tabellen 3 bis 9 der ifo-Studie</a>.</p>
+</footer>
+</main>
+<script>
+"use strict";
+const daten=/*DATEN*/;
+const el=id=>document.getElementById(id);
+const namen=daten.parteien;
+const reihe=["linke","afd","bsw","union","fdp","gruene","spd"];
+const gruppen={Gesamt:"Gesamt",D10:"Oberstes Zehntel",D1:"Unterstes Zehntel"};
+for(let i=2;i<=9;i++) gruppen["D"+i]=i+". Zehntel";
+Object.assign(gruppen,{Single:"Alleinstehende",Paar:"Paare ohne Kinder",Eineltern12:"Ein Elternteil, 1–2 Kinder",Eineltern3:"Ein Elternteil, ab 3 Kindern",Familie12:"Paare mit 1–2 Kindern",Familie3:"Paare ab 3 Kindern"});
+const regeln={
+ linke:"Wir variieren den Verlauf des Steuertarifs und die Verteilung der Krankenversicherungsbeiträge. Die Schwelle von 85.000 € für 53 % und der volle Satz von 13,3 % bei Selbständigen gelten durchgehend. Die zwei Gegenproben ändern jeweils eine weitere Regel.",
+ afd:"Alle Varianten enthalten Familiensplitting. Der Hauptlauf vergleicht den Vorteil aus 12.000 € Kinderfreibetrag mit dem anzurechnenden Kindergeld. Die zwei Gegenproben gewähren beides in voller Höhe.",
+ bsw:"Der Hauptlauf setzt 360 € monatlich je Kind an. Der Betrag entspricht 45 % von 9.600 € geteilt durch zwölf. Wir prüfen auch 255 und 379 € sowie die Kopplung des Mindestunterhalts an das Kindergeld.",
+ union:"Wir prüfen, ob beim Bürgergeld die höhere Vermögensgrenze im ersten Bezugsjahr sofort entfällt oder im Übergang erhalten bleibt.",
+ fdp:"Im Hauptlauf sind Wohngeld und Kinderzuschlag für Erwerbsfähige in der Grundsicherung enthalten. Die Alternative berechnet beide Leistungen getrennt.",
+ gruene:"Wir prüfen zusätzliche Kranken- und Pflegebeiträge auf Kapitalerträge mit zwei verschiedenen Freibeträgen und der bestehenden Beitragsgrenze.",
+ spd:"Wir vergleichen eine Minijobgrenze von 650 € monatlich mit einem weitergehenden Übergang in regulär versicherte Beschäftigung."
+};
+for(const g in gruppen) if(g!=="Gesamt") el("gruppe").add(new Option(gruppen[g],g));
+for(const p of reihe) el("partei").add(new Option(namen[p],p));
+let distanz=true;
+const zahl=x=>Math.abs(x).toLocaleString("de-DE",{maximumFractionDigits:0});
+const wert=x=>(Math.abs(x)<.5?"":x<0?"−":"+")+zahl(x);
+const intervall=(a,b)=>wert(a)===wert(b)?wert(a):wert(a)+" bis "+wert(b);
+const titel={haupt:"Hauptrechnung",band:"Variante",probe:"Gegenprobe außerhalb der Spanne"};
+function zeichneGruppe(g) {
+ const z=reihe.map(p=>daten.bandbreiten.find(d=>d.partei===p && d.gruppe===g));
+ const skala=z.map(d=>distanz?[d.abstand_min,d.abstand_max,d.abstand,d.abstand_alt,0]:[d.minimum,d.maximum,d.haupt,d.bisher,d.ifo]);
+ const lo=Math.min(0,...skala.flat()),hi=Math.max(0,...skala.flat());
+ const pos=x=>3+94*(x-lo)/(hi-lo||1);
+ const mittel=k=>z.reduce((s,d)=>s+Math.abs(d[k]),0)/z.length;
+ const kopf='<div class="kopf"><h2>'+gruppen[g]+'</h2><p>Mittlerer absoluter Abstand <span class="zahl">'+zahl(mittel("abstand_alt"))+' → '+zahl(mittel("abstand"))+' €</span> · ifo in '+z.filter(d=>d.ifo_im_band).length+' von 7 Spannen</p></div>';
+ const zeilen=z.map((d,i)=>{
+   const [a,b,x,y,ref]=skala[i];
+   const marker=(css,v,extra="")=>'<i class="'+css+'" style="left:'+pos(v)+'%;'+extra+'"></i>';
+   const info='Lauf 4 '+wert(y)+', Hauptwert '+wert(x)+', Bandbreite '+intervall(a,b)+', ifo '+wert(d.ifo);
+   const plot=marker("ifo",ref)+marker("band",a,"width:"+(pos(b)-pos(a))+"%")+(Math.abs(x-y)>1e-6?marker("alt",y):"")+marker("punkt",x);
+   const sub=distanz?"Netto "+wert(d.haupt):"Abstand "+wert(d.abstand);
+   return '<div class="zeile '+(d.partei===el("partei").value?"aktiv":"")+'"><button data-partei="'+d.partei+'" aria-label="Varianten für '+namen[d.partei]+' anzeigen">'+namen[d.partei]+'</button>'+
+     '<div class="linie" role="img" aria-label="'+info+'" title="'+info+'">'+plot+'</div>'+
+     '<div class="haupt"><strong>'+wert(x)+'</strong><small>alt '+wert(y)+'</small></div>'+
+     '<div class="spanne">'+intervall(a,b)+'<small>'+sub+' · ifo '+wert(d.ifo)+'</small></div></div>';
+ }).join("");
+ return '<article>'+kopf+'<div class="zeilentitel"><span>Partei</span><span>Min. bis Max.</span><span class="rechts">Hauptwert</span><span class="rechts">Bandbreite</span></div>'+zeilen+'</article>';
+}
+function details(){
+ const p=el("partei").value,g=el("gruppe").value;
+ el("erklaerung").textContent=regeln[p];
+ const rows=daten.szenarien.filter(d=>d.partei===p);
+ const auswahl=rows.filter(d=>d.gruppe==="Gesamt");
+ const spalten=["Gesamt · Netto","Gesamt · Abstand",gruppen[g]+" · Netto",gruppen[g]+" · Abstand"];
+ const kopf="<thead><tr><th>Regel</th>"+spalten.map(k=>"<th>"+k+"</th>").join("")+"</tr></thead>";
+ const body=auswahl.map(d=>{
+    const v=rows.find(z=>z.szenario===d.szenario && z.gruppe===g);
+    const werte=[d.saldo,d.abstand,v.saldo,v.abstand];
+    return '<tr class="'+(d.art==="haupt"?"hauptfall":d.art)+'"><th scope="row">'+d.titel+'<small>'+titel[d.art]+'</small></th>'+werte.map((x,i)=>"<td><b>"+spalten[i]+"</b>"+wert(x)+"</td>").join("")+"</tr>";
+ }).join("");
+ el("varianten").innerHTML=kopf+"<tbody>"+body+"</tbody>";
+ el("fuss").textContent="ifo gesamt "+wert(auswahl[0].ifo)+" € · "+gruppen[g]+" "+wert(rows.find(d=>d.gruppe===g).ifo)+" €. Jede Zeile verwendet für beide Gruppen dieselben Regeln. Alle Werte sind einzeln gerundet.";
+}
+function anzeigen(){
+ el("abstand").setAttribute("aria-pressed",distanz);
+ el("wirkung").setAttribute("aria-pressed",!distanz);
+ el("hinweis").textContent=distanz?"Abstand = eigene Nettowirkung minus ifo. Links von null fällt die Entlastung kleiner oder die Belastung größer aus als beim ifo.":"Positive Nettowirkung bedeutet mehr verfügbares Einkommen, negative weniger. Der orange Strich zeigt den ifo-Wert jeder Partei.";
+ el("gruppen").innerHTML=zeichneGruppe("Gesamt")+zeichneGruppe(el("gruppe").value);
+ details();
+}
+el("wirkung").onclick=()=>{distanz=false;anzeigen()};
+el("abstand").onclick=()=>{distanz=true;anzeigen()};
+el("gruppe").onchange=anzeigen;
+el("partei").onchange=anzeigen;
+el("gruppen").onclick=ev=>{
+ const p=ev.target.dataset.partei;
+ if(p){el("partei").value=p;anzeigen();el("partei").focus({preventScroll:true});el("details").scrollIntoView()}
+};
+anzeigen();
+</script>
+</body>
+</html>
