@@ -2,7 +2,7 @@
 
 **Interne kausale Bestandsaufnahme · P.1 mit Vergleich zu O.1 · erste Revisionsphase**
 
-**Für Oktober 2022 steht die Richtung schon vor der Rechnung fest.** Das modellierte Brutto im Hauptjob kann durch die Reform steigen oder gleich bleiben. Ein Rückgang ist im Hauptlauf rechnerisch ausgeschlossen. Damit trägt das Ergebnis von +31,37 € eine Aussage über die Größe unter den gesetzten Annahmen. Es liefert keine empirische Prüfung des Vorzeichens. Für 2015 sind individuelle Verluste möglich, allerdings nur über wenige vorgegebene Wechsel.
+**Für die Erhöhung im Oktober 2022 steht die Richtung schon vor der Rechnung fest.** Das modellierte Brutto im Hauptjob kann durch die Reform steigen oder gleich bleiben. Ein Rückgang ist im Hauptlauf rechnerisch ausgeschlossen. Damit trägt das Ergebnis von +31,37 € eine Aussage über die Größe unter den gesetzten Annahmen. Es liefert keine empirische Prüfung des Vorzeichens. Für 2015 sind individuelle Verluste möglich, allerdings nur über wenige vorgegebene Wechsel.
 
 [Regelregister mit Quellen und Gegenproben](Regelregister.md) · [Modellbericht P.1](Hoehe.md) · [Prüfprogramm](kausalpruefung.py) · [Tests](../../test_kausalpruefung.py)
 
@@ -60,7 +60,7 @@ Für eine bestehende Stelle mit Stundenlohn w und Mindestlohn m setzt [Regel.eff
 
 **ΔB = q × B⁰ × (exp(g − c) − 1).**
 
-Das Gewicht q liegt zwischen null und eins. Die Schätzung beschränkt η auf denselben Bereich. Für den Deckel gilt d ≤ g, denn das Modell verwendet höchstens 450 € als Bezugsverdienst und mindestens 450 € als Grenze. Also gilt immer c ≤ g und damit ΔB ≥ 0. Auch ein stärkerer Beschäftigungsrückgang durch Stundenkürzungen als der Lohnzuwachs ist in diesem Zweig ausgeschlossen. Bei g = 0 erzeugt die Verbleibsregel keinen Anstieg oberhalb der Schwelle.
+Das Gewicht q liegt zwischen null und eins. Die Schätzung beschränkt η auf denselben Bereich. Für den Deckel gilt d ≤ g, denn das Modell verwendet höchstens 450 € als Bezugsverdienst und mindestens 450 € als Grenze. Also gilt immer c ≤ g und damit ΔB ≥ 0. Die Arbeitszeit kann in diesem Zweig höchstens so weit sinken, dass das Monatsbrutto gleich bleibt. Bei g = 0 erzeugt die Verbleibsregel keinen Anstieg oberhalb der Schwelle.
 
 * **2022** sind alle zusätzlichen Übergänge deaktiviert. Reguläre Abgänge finden in beiden Szenarien statt und tragen null zur Differenz bei. Der Deckel kann unter der Modellannahme w ≥ 10,45 € nicht binden. Selbst 450 € × 12 / 10,45 ergeben nur 516,75 €. Darüber hinaus begrenzt der Code die Bezugsgröße bei monatlichen Schwankungen auf 450 €. Das ist eine Eigenschaft der Modellregel. Ihre Rechnung deckt keine weiteren möglichen Verhaltenswirkungen der 520-€-Grenze ab.
 * **2015** können Abgänge und Wechsel nach Teilzeit einen Verlust erzeugen. In P.1 entfallen am Zielmonat rund 0,54 % des erwarteten Gewichts der Ausgangsgruppe auf Zweige mit negativem Effekt. Das ist keine beobachtete Verlustquote. Rund 0,28 % des Gesamtgewichts entfallen auf Zusatzwechsel trotz inzwischen geschlossener Lohnlücke. Die Berechtigung hängt am früheren Zustand. Ob dieser Impuls fortbesteht, verlangt einen eigenen Test.
