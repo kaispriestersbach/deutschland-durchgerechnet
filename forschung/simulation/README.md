@@ -8,6 +8,8 @@
 
 **#80 · [Wie viel tragen die konkreten Gegenfinanzierungen?](deckung/README.md)** 50 Programmstellen, acht zusätzlich modellierte Vorschläge und neue Restlücken für 2026 bis 2029. Die folgenden Stände dienen dem Vergleich.
 
+**#82, #80 und #84 · [Was bleibt nach den Programmausgaben?](alter/Lebensbudget.md)** Finanzierung, direkte Zahlungen und ersparte private Rechnungen im Lebensverlauf. [Interaktive Ansicht](alter/Lebensbudget-Methode.md#reproduktion).
+
 **#82 und #80 · [Wie viel ändern die vorgeschlagenen Gegenfinanzierungen?](alter/Restfinanzierung.md)** Acht Maßnahmen, 16 Finanzierungswege für die Restlücken und eine Gegenprobe zur Weitergabe der Transaktionssteuer. [Offline-Vergleich](alter/Restfinanzierung-Methode.md#reproduktion).
 
 **#82 · [Welche Ergebnisse hängen von der Finanzierung ab?](alter/Gegenfinanzierung.md)** Alle 16 Kombinationen bei vier Laufzeiten, mit [interaktiver Offline-Ansicht](alter/Gegenfinanzierung-Methode.md#reproduktion).

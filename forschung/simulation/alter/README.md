@@ -1,5 +1,7 @@
 # Wer trägt Rente und Pflege bis 2045?
 
+**#82, #80 und #84 · [Was bleibt nach den Programmausgaben?](Lebensbudget.md)** Finanzierung, direkte Zahlungen und ersparte private Rechnungen im Lebensverlauf. [Interaktive Ansicht](Lebensbudget-Methode.md#reproduktion).
+
 **#82 und #80 · [Wie viel ändern die vorgeschlagenen Gegenfinanzierungen?](Restfinanzierung.md)** Acht Maßnahmen, 16 Finanzierungswege für die Restlücken und eine Gegenprobe zur Weitergabe der Transaktionssteuer. [Offline-Vergleich](Restfinanzierung-Methode.md#reproduktion).
 
 **#82 · [Welche Ergebnisse hängen von der Finanzierung ab?](Gegenfinanzierung.md)** Alle 16 Kombinationen bei vier Laufzeiten, mit [interaktiver Offline-Ansicht](Gegenfinanzierung-Methode.md#reproduktion).

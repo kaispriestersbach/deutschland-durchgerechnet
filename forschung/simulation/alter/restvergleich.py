@@ -7,9 +7,9 @@ from .gegenfinanzierung import ERG, FELDER, SPALTEN, fordere, stabil, tabelle
 from ..deckung.modell import FTT
 
 
-def index(name):
+def index(name, suffix='finanzierung'):
     gruppen = defaultdict(dict)
-    for r in lesen('ergebnisse/'+name+'finanzierung'):
+    for r in lesen('ergebnisse/'+name+suffix):
         if r['partei'] == 'referenz':
             continue
         lauf = gruppen[r['partei'], int(r['geburt']), r['band']]

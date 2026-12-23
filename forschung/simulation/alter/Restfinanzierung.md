@@ -2,6 +2,8 @@
 
 **#82 und #80 · Interne Modellrechnung vom 23. Dezember 2026** · [Annahmen und Reproduktion](Restfinanzierung-Methode.md) · [Vorher und nachher](ergebnisse/restvergleich.csv) · [Lebenssalden](ergebnisse/restfinanzierung.csv) · [Stabilität](ergebnisse/reststabilitaet.csv) · [Staatskonten](ergebnisse/restkonten.csv)
 
+[Folgerechnung mit den Programmausgaben und ersparten Eigenzahlungen](Lebensbudget.md)
+
 **Die acht zusätzlich berechneten Maßnahmen ändern wenig daran, wo die Finanzierung entscheidet.** Bei AfD, BSW, Union und FDP hängt es weiterhin stark von der Verteilung der Restlast ab, ob das obere Vermögenszehntel oder das untere Fünftel eines Jahrgangs besser abschneidet. Bei der Linken liegt das untere Fünftel im Hauptvergleich durchgehend vorn. Bei SPD und Grünen gibt es Ausnahmen in den ältesten untersuchten Jahrgängen.
 
 „Besser“ bedeutet einen größeren Gewinn oder einen kleineren Verlust gegenüber derselben Referenz. Wir vergleichen die Jahrgänge 1959 bis 2005, die 2025 zwischen 20 und 66 Jahre alt waren. Pro Partei prüfen wir vier, acht und zwanzig Jahre Laufzeit sowie eine dauerhafte Umsetzung. Jede Laufzeit kombinieren wir mit 16 Finanzierungen. Die Angaben sind Gruppenmittel aus synthetischen Haushalten. Ein Vergleich zählt einmal, unabhängig davon, wie viele Menschen zur Gruppe gehören.

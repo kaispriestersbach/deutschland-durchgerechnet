@@ -88,13 +88,14 @@ def schluesseljahr(z):
     return tuple(str(z[k]) for k in ('partei', 'dauer', 'steuer', 'sozial', 'jahr'))
 
 
-def rechnung(daten, quelle, weitergabe=False):
+def finanzwege(daten, quelle, weitergabe=False, *, zusatz=None):
     ref = dict(profile('referenz', *daten))
-    alt = {schluesseljahr(z): z for z in lesen('ergebnisse/gegenkonten')}
     jahre, salden = [], []
     for p in FTT if weitergabe else PARTEIEN:
         direkt = dict(profile(p, *daten))
         deckung = deckungsweg(p, quelle, weitergabe)
+        if zusatz is not None:
+            deckung = zusatz(p, deckung)
         for dauer, n in zip(SPALTEN, (*DAUER, 0)):
             schnitte = list(befristet(p, START+n) if n else querschnitte(p))
             gruppen = defaultdict(dict)
@@ -106,6 +107,12 @@ def rechnung(daten, quelle, weitergabe=False):
                                    **{k: werte[paar] for k, paar in zip(FELDER, KOMBIS)},
                                    **richtung(werte)))
             print(p, dauer, 'Weitergabe' if weitergabe else 'Basis', flush=True)
+    return salden, jahre
+
+
+def rechnung(daten, quelle, weitergabe=False):
+    salden, jahre = finanzwege(daten, quelle, weitergabe)
+    alt = {schluesseljahr(z): z for z in lesen('ergebnisse/gegenkonten')}
     for z in jahre:
         vorher = alt[schluesseljahr(z)]
         p, j = z['partei'], z['jahr']

@@ -65,13 +65,13 @@ def sozialpfad(p, schnitte, weg):
         yield dict(d, m=m, privat82=privat, firma82=firma, rest82=rest)
 
 
-def konten(p, dauer, weg, schnitte, daten, ref, jahre, *, deckung=None):
+def konten(p, dauer, weg, schnitte, daten, ref, jahre, *, deckung=None, steuerwege=STEUER):
     bis = None if dauer == 'dauerhaft' else START+DAUER[SPALTEN.index(dauer)]
     pfad = list(sozialpfad(p, schnitte, weg))
     wechsel = (bis, ref) if bis else None
     alt = defaultdict(lambda: defaultdict(float))
-    bestand = {s: {} for s in STEUER}
-    salden = {s: defaultdict(lambda: defaultdict(float)) for s in STEUER}
+    bestand = {s: {} for s in steuerwege}
+    salden = {s: defaultdict(lambda: defaultdict(float)) for s in steuerwege}
     kredit = Teilkredit()
     verlauf = jahresdaten(p, daten, pfad=pfad, wechsel=wechsel)
     for d, (j, skala, zellen) in zip(pfad, verlauf):
@@ -82,7 +82,7 @@ def konten(p, dauer, weg, schnitte, daten, ref, jahre, *, deckung=None):
         for _, i, g, _, bw, _, zahlung, *_ in zellen:
             if g in GEBURTEN:
                 alt[g, i]['alt'] += bw*zahlung
-        for s in STEUER:
+        for s in steuerwege:
             teil = kredit if s == 'halb' else None
             bestand[s], z = jahr(p, s, j, skala, zellen, bestand[s], salden[s], None,
                                  bis=bis, kredit=teil, extern=extern)
@@ -93,7 +93,7 @@ def konten(p, dauer, weg, schnitte, daten, ref, jahre, *, deckung=None):
                                   primaer82=d['primaer'], privat82=d['privat82'],
                                   firma82=d['firma82'], schuld82=d['rest82']))
     for g in GEBURTEN:
-        for s in STEUER:
+        for s in steuerwege:
             werte = [alt[g, i]['alt']+salden[s][g, i]['zusatz'] for i in range(len(P))]
             for band, wert in zip(BAENDER, werte):
                 yield (g, band), s, wert
