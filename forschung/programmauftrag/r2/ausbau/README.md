@@ -1,5 +1,7 @@
 # Welche Haushalte gewinnen und welche verlieren?
 
+**#81 · Externer Abgleich** · [Kalibrierung und neue Verteilungsrechnung](../abgleich/README.md) · [Studien, Referenzjahre und offene Annahmen](../abgleich/Methode.md)
+
 **#81 · Stand 23. Dezember 2026 · Synthetische Rechenprobe mit #92**
 
 Zwei Alleinlebende haben jeweils 7.684 € netto im Monat. Der erste hat 11.525 € Nettoschulden. Er gewinnt im Modell der Linken jährlich **2.060 €**. Der zweite besitzt knapp 1,5 Mio. € netto. Er verliert **4.993 €**, davon entfallen allein 5.066 € auf die Vermögensteuer. Auch der angenommene Kapitalertrag unterscheidet sich. Im vermögendsten Fünftel ist der Durchschnitt trotzdem positiv. Wer nur den Mittelwert betrachtet, übersieht die belasteten Haushalte.

@@ -1,0 +1,73 @@
+Partei;Bereich;Vergleich;Anzahl;Mittel_EUR;MAE_EUR;Max_abs_EUR
+afd;Alle;Gerade_EUR;25;96.55;229.6;1869.0
+afd;Alle;Zwei_Zonen_EUR;25;96.55;229.6;1869.0
+afd;Alle;Modell_EUR;25;-67.69;245.37;2668.0
+afd;Ab 60000;Gerade_EUR;17;2.34;135.19;917.38
+afd;Ab 60000;Zwei_Zonen_EUR;17;2.34;135.19;917.38
+afd;Ab 60000;Modell_EUR;17;2.34;135.19;917.38
+afd;Unter 60000;Gerade_EUR;8;296.75;430.25;1869.0
+afd;Unter 60000;Zwei_Zonen_EUR;8;296.75;430.25;1869.0
+afd;Unter 60000;Modell_EUR;8;-216.5;479.5;2668.0
+bsw;Alle;Gerade_EUR;18;33.28;151.83;913.96
+bsw;Alle;Zwei_Zonen_EUR;18;33.28;151.83;913.96
+bsw;Alle;Modell_EUR;18;-114.72;249.28;1631.0
+bsw;Ab 60000;Gerade_EUR;12;77.25;102.75;287.0
+bsw;Ab 60000;Zwei_Zonen_EUR;12;77.25;102.75;287.0
+bsw;Ab 60000;Modell_EUR;12;77.25;102.75;287.0
+bsw;Unter 60000;Gerade_EUR;6;-54.66;249.99;913.96
+bsw;Unter 60000;Zwei_Zonen_EUR;6;-54.66;249.99;913.96
+bsw;Unter 60000;Modell_EUR;6;-498.66;542.33;1631.0
+fdp;Alle;Gerade_EUR;25;399.8;873.57;7511.96
+fdp;Alle;Zwei_Zonen_EUR;25;399.8;873.57;7511.96
+fdp;Alle;Modell_EUR;25;-296.73;477.06;3060.0
+fdp;Ab 60000;Gerade_EUR;17;-297.07;342.25;2332.0
+fdp;Ab 60000;Zwei_Zonen_EUR;17;-297.07;342.25;2332.0
+fdp;Ab 60000;Modell_EUR;17;-297.07;342.25;2332.0
+fdp;Unter 60000;Gerade_EUR;8;1880.65;2002.62;7511.96
+fdp;Unter 60000;Zwei_Zonen_EUR;8;1880.65;2002.62;7511.96
+fdp;Unter 60000;Modell_EUR;8;-296.0;763.51;3060.0
+gruene;Alle;Gerade_EUR;25;1047.76;1048.19;8263.0
+gruene;Alle;Zwei_Zonen_EUR;25;1047.76;1048.19;8263.0
+gruene;Alle;Modell_EUR;25;419.44;484.19;3244.96
+gruene;Ab 60000;Gerade_EUR;17;304.88;305.51;3244.96
+gruene;Ab 60000;Zwei_Zonen_EUR;17;304.88;305.51;3244.96
+gruene;Ab 60000;Modell_EUR;17;304.88;305.51;3244.96
+gruene;Unter 60000;Gerade_EUR;8;2626.38;2626.38;8263.0
+gruene;Unter 60000;Zwei_Zonen_EUR;8;2626.38;2626.38;8263.0
+gruene;Unter 60000;Modell_EUR;8;662.88;863.88;2265.0
+linke;Alle;Gerade_EUR;25;2458.19;2462.43;5587.32
+linke;Alle;Zwei_Zonen_EUR;25;1210.57;1269.14;5587.32
+linke;Alle;Modell_EUR;25;638.96;889.29;3133.0
+linke;Ab 60000;Gerade_EUR;17;2561.76;2561.76;4490.0
+linke;Ab 60000;Zwei_Zonen_EUR;17;790.14;794.63;3133.0
+linke;Ab 60000;Modell_EUR;17;790.14;794.63;3133.0
+linke;Unter 60000;Gerade_EUR;8;2238.11;2251.36;5587.32
+linke;Unter 60000;Zwei_Zonen_EUR;8;2103.99;2277.49;5587.32
+linke;Unter 60000;Modell_EUR;8;317.68;1090.43;2397.0
+spd;Alle;Gerade_EUR;25;67.1;90.7;367.72
+spd;Alle;Zwei_Zonen_EUR;25;67.1;90.7;367.72
+spd;Alle;Modell_EUR;25;59.9;74.14;367.72
+spd;Ab 60000;Gerade_EUR;17;85.38;87.85;367.72
+spd;Ab 60000;Zwei_Zonen_EUR;17;85.38;87.85;367.72
+spd;Ab 60000;Modell_EUR;17;85.38;87.85;367.72
+spd;Unter 60000;Gerade_EUR;8;28.25;96.75;330.0
+spd;Unter 60000;Zwei_Zonen_EUR;8;28.25;96.75;330.0
+spd;Unter 60000;Modell_EUR;8;5.75;45.0;157.0
+union;Alle;Gerade_EUR;25;23.79;56.43;240.0
+union;Alle;Zwei_Zonen_EUR;25;23.79;56.43;240.0
+union;Alle;Modell_EUR;25;29.47;45.71;229.62
+union;Ab 60000;Gerade_EUR;17;54.75;54.75;229.62
+union;Ab 60000;Zwei_Zonen_EUR;17;54.75;54.75;229.62
+union;Ab 60000;Modell_EUR;17;54.75;54.75;229.62
+union;Unter 60000;Gerade_EUR;8;-42.0;60.0;240.0
+union;Unter 60000;Zwei_Zonen_EUR;8;-42.0;60.0;240.0
+union;Unter 60000;Modell_EUR;8;-24.25;26.5;201.0
+Alle;Alle;Gerade_EUR;168;612.67;724.74;8263.0
+Alle;Alle;Zwei_Zonen_EUR;168;427.01;547.17;8263.0
+Alle;Alle;Modell_EUR;168;104.28;356.43;3244.96
+Alle;Ab 60000;Gerade_EUR;114;412.56;530.85;4490.0
+Alle;Ab 60000;Zwei_Zonen_EUR;114;148.37;267.33;3244.96
+Alle;Ab 60000;Modell_EUR;114;148.37;267.33;3244.96
+Alle;Unter 60000;Gerade_EUR;54;1035.13;1134.05;8263.0
+Alle;Unter 60000;Zwei_Zonen_EUR;54;1015.26;1137.92;8263.0
+Alle;Unter 60000;Modell_EUR;54;11.19;544.53;3060.0
