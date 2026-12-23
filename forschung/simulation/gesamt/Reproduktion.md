@@ -1,0 +1,59 @@
+# Rechenstand und Reproduktion
+
+[Gesamtbilanz](README.md) · [Druckfassung](Gesamtbilanz.pdf) · [Prüfsummen](Stand.sha256) · [Rechnung](pruefen.py) · [Kontrolltests](../../test_gesamtbilanz.py)
+
+**Stichtag 23. Dezember 2026.** Der [Rechenstand 227f882](https://github.com/kaispriestersbach/deutschland-durchgerechnet/tree/227f8822591c5763843bf460f9d573bdf204b0cd) enthält die Eingaben, die Integration und die fünf Ergebnistabellen. Der nachfolgende Berichtscommit ergänzt Dokumentation, Druckfassung und Integritätsprüfung. Für die vollständige Reproduktion den Berichtscommit verwenden. Ein späterer Branchstand oder die spätere Fassung eines verlinkten Webdokuments kann abweichen.
+
+## Welche Fassungen gehören dazu?
+
+| Stand | Aufgabe | Git-Commit |
+|---|---|---|
+| main | Ausgangspunkt einschließlich der eingefrorenen Vorarbeiten | `c2697b206553c979c5cba20ee7977f355fbf6d60` |
+| #103 | Wanderung und Arbeitsmarkt | `78f432009885d88616247db479b82aeedc133675` |
+| #104 | Zweite Bevölkerung und Leistungsbezug | `55709c761844f46274956c3c98510ec22bc2cc0e` |
+| #105 | Deckung aus den Programmen | `cf5fdfe17154449334fda9573c62faf6a3c7b029` |
+| #106 | Zusätzliche Ausgaben | `a303e26a10fe6a7c9bdacbe4753c12eb2e7292b9` |
+| #107 | Alter, Pflege, Dienstherren und Restlasten | `329cd8c96ec479501cca6add435ce2483418627c` |
+| #108 | Private Eigenzahlungen mit der ersten Bevölkerung | `d1b8ec4e8d05f05dbff0e83746fc0cf0a2e8af9a` |
+| Gesamt | Gemeinsamer Lauf mit der zweiten Bevölkerung und Vergleich | `227f8822591c5763843bf460f9d573bdf204b0cd` |
+
+#108 enthält #105 und #106. #107 enthält #103. Die Integration verbindet beide Linien und #104. Für den amtlichen und wissenschaftlichen Quellenstand gelten die in den verlinkten Methoden dokumentierten Jahrgänge und Definitionen. Die Prüfliste sichert die versionierten Dateien unter `forschung`, `pilot`, `konzept` und die Projekt-README mit Ausnahme der Prüfliste selbst. Onlinequellen und lokale Arbeitsprodukte sind nicht Teil der Prüfung.
+
+## Prüfungen
+
+Im Projektstamm mit Python 3.9 oder neuer und Standardbibliothek arbeiten. Geprüft mit CPython 3.9.6. Die erste Prüfung vergleicht nur Dateiinhalte. Die zweite prüft Tabellenidentitäten. Die dritte rechnet die zweite Bevölkerung durch und vergleicht die fünf Tabellen byteweise. Die Läufe nacheinander ausführen.
+
+```sh
+python3 -B -m forschung.simulation.gesamt.stand
+python3 -B -m unittest forschung.test_gesamtbilanz
+python3 -B -m forschung.simulation.gesamt.pruefen
+```
+
+Die erste Bevölkerung und die beiden demografischen Vorstufen werden im gemeinsamen Lauf aus fixierten Tabellen gelesen. Um auch diese wieder zu berechnen und den Gesamtbestand der Forschungstests zu prüfen, aus dem Projektstamm ausführen.
+
+```sh
+export PYTHONPATH="$PWD:$PWD/forschung"
+python3 -B -m forschung.simulation.nutzen.pruefen
+python3 -B -m forschung.simulation.migration.pruefen
+python3 -B -m forschung.simulation.alter.pruefen
+python3 -B -m unittest discover -s forschung
+python3 -B pilot/pruefungen/lohnmodell/abschluss/pruefen.py
+```
+
+Für Q.4 gilt die [gesonderte Anleitung](../../../pilot/pruefungen/lohnmodell/abschluss/README.md). Der zusätzliche Schalter `--ergebnisse` benötigt die dort genannten lokalen Ausgaben. Die Gesamtbilanz braucht diese Dateien nicht. Abweichungen vor einer Änderung untersuchen. Der Schalter `--schreiben` der Simulation überschreibt Sollwerte und gehört nicht zur Prüfung. Für neue Fragestellungen einen neuen Stand anlegen und die bisherigen Referenzen erhalten.
+
+## Datenwörterbuch
+
+Alle fünf CSV-Dateien verwenden UTF-8, Semikolon als Trenner und Dezimalpunkt. Die Angaben sind einzeln gerundet. Bei der Haushaltsrechnung gilt die Kaufkraft des Modelljahrs 2025. Positive Änderungen begünstigen jeweils das genannte Konto. Bedarf und Schulden sind als positive Beträge ausgewiesen.
+
+* [Bausteine](ergebnisse/bausteine.csv) mit 28 Zeilen. Sieben Ausgangssalden in Milliarden Euro je Programm und Jahr ergeben `grund`. Wir addieren `deckung` und ziehen den zusätzlichen Nettoaufwand `mehr` ab. Die vier privaten Ersparnisse ergeben `erspart`. Diese Umverteilung vom Gegenkonto an die Familien verändert den Staatssaldo nicht.
+* [Jahreskonten](ergebnisse/jahre.csv) mit 112 Zeilen. Die vier Wege heißen `kredit`, `mix`, `netto` und `kopf`. Der unmittelbare Staatssaldo `direkt` abzüglich Vorjahresschuld mal 1 % zuzüglich erhobener Umlage ergibt `saldo`. Eine wegen Kappung nicht erhobene Umlage steht in `ausfall`. Der Schuldenstand ist die Vorjahresschuld abzüglich Saldo. Beträge in Milliarden Euro außer den Familienmitteln in Euro. `arm_fix`, `arm_rel` und `kinder_fix` sind Änderungen in Prozentpunkten. Für Gini-Punkte `gini` mit 100 multiplizieren. `direkt_alt` und `schuld_alt` beziehen sich auf #108.
+* [Gruppen](ergebnisse/gruppen.csv) mit 2.912 Zeilen. Pro Jahreskonto 26 überlappende Gruppen. `bisher` ist das Mittel aus #108 und `neu` das entsprechende Mittel mit #104 einschließlich Eigenzahlungen. `differenz` ist neu minus bisher. `ohne_ersparnis` zieht nur die ersparten Eigenzahlungen aus dem neuen Mittel ab. `eng`, `weit` und `umverteilt` variieren Umfang bzw. Zurechnung dieser Ersparnisse bei festem Staatssaldo. Alle Mittel in Euro je Kernfamilie und Jahr. `wechsel_bezug` vergleicht beide Modellstände beim selben Weg.
+* [Robustheit](ergebnisse/robustheit.csv) mit 728 Zeilen. Minimum und Maximum über beide Bevölkerungen und vier Wege. Die vier Einzelspalten zeigen die zweite Bevölkerung. Für `wechsel_alt`, `wechsel_neu` und `wechsel_beide` ist die Bedingung jeweils Minimum unter −0,005 und Maximum über +0,005 Euro. 1 bedeutet erfüllt. Zur Kontrolle in Kapitel 11 auf 2026 sowie D1 bis D10 oder die sechs Familientypen filtern und die Indikatoren summieren.
+* [Demografie](ergebnisse/demografie.csv) mit sieben Zeilen. Personen und Erwerbstätige als Bestandsdifferenzen in Personen Ende 2029, öffentlicher Saldo im Jahr 2029 in Millionen Euro. Kassen und konsolidierter Saldo 2045 sowie Barwerte zum Ende 2025 in Milliarden Euro. Restlasten sind vom Barwert der Zahlungen abzuziehen. Die Zuordnung läuft nur über den Programmschlüssel.
+
+## Reichweite der Zusammenführung
+
+Die neue Berechnung übernimmt die Antragsneigung aus dem [Bezugsmodell](../steuer/bezug/Methode.md) und zerlegt Gewichte vor Umlage und Mittelbildung. Die [Fallbildung](../finanzierung/faelle.py) gibt denselben erweiterten Bestand an Ausgaben und Nutzung weiter. Jede der 119 Steuer- und Transferzellen wird auf Wirkung und Gewicht geprüft. Die Kontrollen schließen die sieben öffentlichen Steuerkonten, die Finanzierung samt Zins, die Gegenkonten der Haushalte und sämtliche Gruppen des früheren Laufs ein.
+
+Alternativrechnungen aus den Einzelstudien sind dort dokumentiert. Die [erste Simulation](../README.md) übernahm ifo-Werte. Die dort offenen Abgrenzungsreste fließen nicht in die heutige Deckung ein. Die [EVS-Prüfung](../../bevoelkerung/bilanz/README.md), [Q.4](../../../pilot/pruefungen/lohnmodell/Abschlussbericht.md) und die [Prüfungen zur Teilhabe](../../README.md) dienen der Einordnung. Die Tests belegen keine externe Validierung. Die [Projektentscheidung](../../../konzept/Projektentscheidung.md) und die offenen [Prüfaufträge](../../p11/README.md) bleiben bestehen.

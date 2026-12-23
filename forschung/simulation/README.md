@@ -1,5 +1,7 @@
 # Was ändert sich für wen?
 
+**#72 · [Eingefrorene Gesamtbilanz vom 23. Dezember 2026](gesamt/README.md)** · [PDF](gesamt/Gesamtbilanz.pdf) · [Reproduktion](gesamt/Reproduktion.md). Der gemeinsame Lauf vergleicht beide Bevölkerungsstände unter vier Finanzierungen. Die folgenden Einzelstände bleiben als frühere Vergleiche erhalten.
+
 **#80 und #84 · [Welche Eigenzahlungen sparen Familien?](nutzen/README.md)** Vergleich der sieben Ausschnitte bei identischer Finanzierung, mit bisherigen Essensbeiträgen, Standardtickets und Stromrechnungen.
 
 **#80 und #84 · [Welche staatlichen Ausgaben kommen hinzu?](ausgaben/README.md)** 37 zusätzliche Ausgabenpositionen, sieben Programmausschnitte und vier Finanzierungswege für 2026 bis 2029.

@@ -1,5 +1,7 @@
 # Arbeitsunterlagen zu Phase 0
 
+**Gesamtbilanz vom 23. Dezember 2026** · [Bericht und Grenzen](simulation/gesamt/README.md) · [Druckfassung](simulation/gesamt/Gesamtbilanz.pdf) · [Rechenstand und Prüfungen](simulation/gesamt/Reproduktion.md). Die Einzeluntersuchungen dokumentieren die Entwicklung bis zu diesem Stand.
+
 **Aktuell · 0.4** · Vorrang hat die vollständige interne Simulation der sieben Programme. [Erste Ergebnisse, Modellvarianten und Kalibrierung](simulation/README.md) · [Reihenfolge und Kriterien](../konzept/Entwicklungsplan-0.4.md). Der bisherige Methodenpilot bleibt gesondert dokumentiert.
 
 Die [Lebensmittelsteuer](machbarkeit/README.md) dient als Testfall für Preisweitergabe und Finanzierung. Die [Auswertung der EVS 2023](machbarkeit/evs2023/README.md) dokumentiert zwei Widersprüche im Original. Das [Prüfpaket P11, Fassung 4](p11/Auftrag-0.3.1.md) bleibt für eine spätere Prüfung erhalten.

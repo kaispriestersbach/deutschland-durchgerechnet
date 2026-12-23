@@ -2,6 +2,8 @@
 
 [**Kai Spriestersbach**](https://github.com/kaispriestersbach) · Forscher hinter »Deutschland durchgerechnet«
 
+**Eingefrorener Forschungsstand vom 23. Dezember 2026** · [Wissenschaftliche Gesamtbilanz](forschung/simulation/gesamt/README.md) · [PDF](forschung/simulation/gesamt/Gesamtbilanz.pdf) · [Tabellen und Reproduktion](forschung/simulation/gesamt/Reproduktion.md)
+
 **Was kommt von einer Reform im Alltag an?** Wie viel Geld bleibt einer Familie am Monatsende? Wer gewinnt Zeit, wer gerät unter Druck?
 
 Mit »Deutschland durchgerechnet« wollen wir die wirtschaftlichen und sozialen Folgen deutscher Wahlprogramme vergleichbar machen. Der öffentliche Szenariorechner soll zeigen, was sich für Haushalte, Unternehmen und Staat ändert und wie sicher sich das jeweils sagen lässt.
