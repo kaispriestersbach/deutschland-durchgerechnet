@@ -77,7 +77,9 @@ Die [SIAB](https://fdz.iab.de/unsere-datenprodukte/personen-und-haushaltsdaten/s
 
 **Grenze.** Das [Tagesentgelt, FDZ 02/2025, S. 44–45](https://doku.iab.de/fdz/reporte/2025/DR_02-25.pdf#page=46) verteilt gemeldetes Entgelt auf Kalendertage der Ursprungsmeldung. Es kann Sonderzahlungen enthalten. Mit 31 multipliziert liefert es keinen gesicherten Januarverdienst. Ein nachträglich erstelltes Stundenmodul darf nicht ungeprüft in das Modell von 2014 einfließen.
 
-**Anfrageziel.** Historische Auslieferungsstände, Meldungsgrenzen, parallele Jobs, regionale Schlüssel, frühere Stundendefinition und mögliche Zusatzquellen klären. Bei fehlender Monatsmessung nur Übergänge in gemeldeter Beschäftigung prüfen.
+**Nachtrag vom 22.12.2026.** Laut [Auskunft des IAB](Machbarkeit.md#auskunft-des-fdz-der-ba-im-iab) bietet das FDZ weder die angefragten Monatsabrechnungen noch eine SIAB-Fassung mit dem benötigten historischen Stand und Merkmalsumfang an. Archivierte Fassungen sind begründeten Replikationsfällen vorbehalten.
+
+> **Eigene Begleitfrage zu Beschäftigung.** Für welchen Anteil der Ausgangsgruppe liegt am 31. Januar 2016 mindestens eine Beschäftigungsmeldung vor? Das IAB hält diese Frage grundsätzlich für untersuchbar. Vor einem Antrag brauchen wir eine wissenschaftliche Einrichtung mit eigenem Auswertungsteam und eine belastbare Zuordnung der niedrig entlohnten Personen im Ausgangsmonat. [Zählweise und Grenzen](Machbarkeit.md#auskunft-des-fdz-der-ba-im-iab)
 
 ### 2 · DIW Berlin und SOEP
 
@@ -90,8 +92,6 @@ Die Personenfragebögen [2013, Frage 77](https://www.diw.de/documents/publikatio
 **Nachtrag vom 22.12.2026.** Laut [FDZ-Auskunft](Machbarkeit.md#auskunft-der-statistischen-ämter) scheiden die damaligen Verdiensterhebungen als Quelle für den Januarverdienst der Ausgangsgruppe aus. Sie erfassen den April und erlauben nur die Verknüpfung von Betrieben über die Zeit. Für einen eigenen Betriebsvergleich siehe [Ohlerts Betriebspanel 2014/15](https://doi.org/10.1515/jbnst-2024-0025).
 
 Offen bleibt, ob andere Stellen echte Monatsabrechnungen einschließlich paralleler Jobs und Betriebswechsel bereitstellen können. Aus dem Ausscheiden aus einer einzelnen Lohnbuchhaltung lässt sich keine Erwerbslosigkeit ableiten.
-
-> **Vorschlag für die kleinere IAB-Studie.** Aus den in B aktiven Meldungen einen Niedriglohnindikator mit dokumentierter Stundenkorrektur bilden. Bei gleicher Personenkennung jede gemeldete Beschäftigung am 31. Januar 2016 suchen. Anteil mit Meldung und Anteil mit Betriebswechsel getrennt ausweisen. Meldelücken sind keine belegte Erwerbslosigkeit. Eine nachträglich korrigierte Fassung erlaubt nur diesen rückblickenden Vergleich.
 
 ## 05 · Wie wir zwei Verläufe simulieren
 

@@ -1,0 +1,29 @@
+{
+  "fassung":"J.1",
+  "raten":"normal.json, Bachmann et al. Tab. 21, SOEP 2013/14 unter 12 Euro",
+  "stellen":{
+    "quelle":"https://www.diw.de/documents/publikationen/73/diw_01.c.347227.de/diw_sp0268.pdf#page=35",
+    "sha256":"38e8ae12aefac236d57f7f09dc287f93947830f0ff4f476ab1c7d5ff78c4c7fa",
+    "tabelle":"Gash, Mertens und Romeu Gordo (2010), A.2, SOEP 1996 bis 2006, Frauen in Partnerschaft, 21189 Beobachtungen. Prozent ohne und mit Stellenwechsel. Viertes Paar als Teilzeit zu Vollzeit gelesen, geprüft gegen A.1.",
+    "voll":{"voll":[36.28,2.12],"teil":[2.48,0.24]},
+    "teil":{"voll":[2.49,0.39],"teil":[21.87,1.02]},
+    "a1":[0.0662,0.1115]
+  },
+  "stunden":{
+    "quelle":"https://docs.iza.org/dp9735.pdf#page=30",
+    "tabelle":"Knaus und Otterbach, IZA DP 9735, A.4 und A.5. Tatsächliche Wochenstundenänderung bei Arbeitszeitwunsch über 2,5 Stunden Differenz. Je Zielrichtung zuerst Männer, dann Frauen. Jeweils Zahl der Stellenwechsler, Änderung und Änderung der vergleichbaren Bleibenden. Keine Beschränkung auf Statuswechsel.",
+    "teil":{"extern":[[1627,-3.145,-1.521],[1186,-4.205,-1.600]],"intern":[[340,-1.130,-1.212],[322,-1.193,-1.156]]},
+    "voll":{"extern":[[452,8.410,4.318],[819,8.949,2.594]],"intern":[[65,9.168,4.561],[93,10.942,3.722]]}
+  },
+  "bestand":{
+    "quelle15":"https://www.mindestlohn-kommission.de/shareddocs/downloads/de/Bericht/erster-bericht.pdf?__blob=publicationFile&v=2#page=109",
+    "quelle22":"https://www.mindestlohn-kommission.de/shareddocs/downloads/de/Bericht/fuenfter-bericht.pdf?__blob=publicationFile&v=4#page=130",
+    "tabelle":"Mindestlohnkommission Abb. 34 und 3.9. April 2014 unter 8,50 und April 2022 unter 9,87 Euro je Stunde. Bezahlte Wochenstunden ohne bezahlte Überstunden. Gegenprobe SOEP Abb. 3.10, vereinbarte Stunden 2022 unter 10,50.",
+    "2015":{"voll":40.1,"teil":23.8},
+    "2022":{"voll":37.5,"teil":20.4},
+    "soep":{"voll":40.5,"teil":21.9}
+  },
+  "iab":0.02,
+  "iab_quelle":"https://doku.iab.de/discussionpapers/2023/dp0823.pdf#page=21",
+  "annahme":"SOEP-Stellenanteile für durchgehend reguläre Wege. Externer Anteil unter Stellenwechseln nach Richtung, auf Diagonale gepoolt. Gleiche Geschlechtergewichte im Stundenabstand. Monatsfaktor 4,33. IAB-Niveau nur in Gegenprobe."
+}

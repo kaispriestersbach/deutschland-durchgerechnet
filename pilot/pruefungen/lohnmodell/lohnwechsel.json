@@ -1,0 +1,29 @@
+{
+  "fassung":"K.1",
+  "raten":"normal.json, Tabelle 21. J.1 liefert Betriebswahrscheinlichkeiten und Stunden.",
+  "verbleib":{
+    "quelle":"https://ftp.iza.org/report_pdfs/iza_report_83.pdf#page=101",
+    "stelle":"Bonin et al. (2018), Tab. 4.7 Spalte 3, SOEP 2013/14 und 2014/15. Probit-Koeffizient für Lohn unter 8,50 auf Weiterbeschäftigung, mit Kontrollen. Tab. 8.9 nur zum Vergleich, Prozent und N für 2013/14.",
+    "probit":-0.19,"se":0.09,"roh":[[6.55,794],[3.68,571]]
+  },
+  "iab":{
+    "quelle":"https://doku.iab.de/discussionpapers/2023/dp0823.pdf#page=21",
+    "stelle":"vom Berge und Umkehrer (2023), S. 21 und Tab. 4. Vorreformniveau der Behandlungsgruppe. Vollzeit zu Teilzeit bei stabilen Einfachjobs und Hauptminijob zu regulär.",
+    "voll_teil":0.02,
+    "mini_regulaer":0.10
+  },
+  "betrieb22":{
+    "quelle":"https://docs.iza.org/dp17575.pdf#page=39",
+    "stelle":"Bossler, Chittka und Schank, Tabelle B1, Spalte 4. Unterschied im Verbleib nach drei Monaten gegenüber 12 bis 12,99 Euro. Juli bis September 2022 als Endmonate vor der Erhöhung. Vergleich mit um drei Monate verschobenen synthetischen Verläufen ohne Reform.",
+    "vorher":[-0.0168,-0.0130,-0.0148]
+  },
+  "lohn":{
+    "quelle":"https://www.rwi-essen.de/fileadmin/user_upload/RWI/Publikationen/Ruhr_Economic_Papers/REP_25_1182.pdf#page=37",
+    "stelle":"Bachmann, Heinze und Klauser (2025), Ruhr Economic Papers 1182, Tab. A1 und Tab. 4 I (4). SOEP 2013 bis 2019, 20 bis 60 Jahre, sozialversicherungspflichtig. Prozentuale Stundenlohnänderung über ein Jahr. Freiwillige Stellenwechsel nach Abgrenzung der Studie.",
+    "wechsel":11.058,
+    "verbleib":5.120,
+    "bereinigt":3.868
+  },
+  "annahmen":"Jahresblöcke ab Panelstart. Gewicht je Form aus dem synthetischen Panel. Oberes Band als Restgruppe. Probit-Abstand für den Verbleib in den drei Formen je Startform übertragen. IAB-Nenner angenähert. RWI-Abstand für durchgehend reguläre Wege in beiden Jahren. Alle weiteren Regeln aus J.1.",
+  "varianten":{"J":"Referenz","form":"Nur Lohnband für Übergänge","lohn":"Nur Lohnsortierung bei Wechsel","K":"Beides","bereinigt":"K mit kleinerem RWI-Ziel","ohne_iab":"K ohne beide IAB-Niveaus"}
+}

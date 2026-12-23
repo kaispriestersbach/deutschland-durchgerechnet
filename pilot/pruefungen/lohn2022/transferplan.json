@@ -1,0 +1,17 @@
+{
+  "fassung": "Transfer B 1.0, 22.12.2026",
+  "status": "Nachträglich. Q35 und Destatis bereits bekannt. Keine Vorregistrierung.",
+  "modell": "Gruppenpfad B unverändert, je einmal ab Oktober. Keine zusätzliche Anhebung, keine zusätzlichen Austritte, keine Neuschätzung.",
+  "ziel": "Primär Monatsbrutto, dazu Stundenlohn und Zeit im selben Betrieb. Q35 Tabelle B1, Oktober/Juli minus September/Juni, jeweils relativ zum Band 12,00 bis 12,99 Euro. Betriebsverbleib separat.",
+  "kontrollen": "Null, nur Lohn und mechanischer Boden bei gleicher Zeit. Absolute Abweichung je Größe. November und Dezember gegen dieselbe September-Referenz. Keine Wahl nach Ergebnis.",
+  "population": "2015er Kunstpanel, direkter Start Juli 2022. Unteres Gitter 300 bis unter 850 Cent linear auf 1045 bis unter 1200, nahes Band 850 bis unter 1000 auf 1200 bis unter 1300. Als Gegenprobe proportionale Löhne mit Juli-Untergrenze. Jeweils Mini-Basisstunden auf 450 Euro begrenzt. Zusätzlich gesamter Bereich der möglichen Formgewichte.",
+  "zeit": "Stabile Vergleichsdifferenz ohne Eingriff angenommen. Drei Monate bis zum Endpunkt, 15 Monate bis Oktober 2023. T+12 nur Szenario. Destatis separat als Prüfung der Stundenkomponente bei bekanntem Satz.",
+  "starts": [2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,2027,2028,2029,2030],
+  "sha256": {
+    "reaktionen.json": "1532f6ed1a482f248201bf349b6a4a594da66f22e123bf40b0a563ba9629ab48",
+    "reaktionen.py": "aa6898fd1e985c0240ad9d6f583151927ec2f21bd740375ac6730aa0f9b60318",
+    "modell.py": "595275720c9adfc0593dbdfb0d5a581f0293bb52286ee18444f42f4bec18528d",
+    "bevoelkerung.py": "5aa7354c24189a38c022cffdbdae86c1bbcc01f9275e2ce290164abd1dc97bb0",
+    "bevoelkerung.json": "c08293e41389a58e61dc01df204c6d0c911846ae1a431da1260015c4e573e002"
+  }
+}

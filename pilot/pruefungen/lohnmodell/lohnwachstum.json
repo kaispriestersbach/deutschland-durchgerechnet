@@ -1,0 +1,22 @@
+{
+  "fassung":"L.1",
+  "rwi":{
+    "quelle":"https://www.rwi-essen.de/fileadmin/user_upload/RWI/Publikationen/Ruhr_Economic_Papers/REP_25_1182.pdf#page=15",
+    "sha256":"e92180bb2a7aff522917744a6e20278ce9a89dbe516524eedc5c28417c8a0167",
+    "beleg":"Bachmann, Heinze und Klauser 2025, Abb. 2 und Tab. A1. SOEP 2013 bis 2019, 20 bis 60 Jahre, SV, tatsächliche Stunden. Prozentuale Jahresänderung des Stundenlohns. Graue und gelbe Balken in Pixeln, keine Fallzahlen.",
+    "messung":"pdfimages -f 15 -l 15, PPM 860 x 516. Zeilen 19 bis 382 ab 0. Spalten round(462.6 + i * 18.31) grau mit Rot < 199 bzw. round(472.8 + i * 18.31) gelb mit Rot minus Blau > 10, i von -19 bis 19. Zur Formschätzung je Balken 50 gleichabständige Teilpunkte. Lage und Streuung nach Tab. A1.",
+    "verbleib":{"n":52711,"mittel":5.120,"sd":19.534,"pixel":[0,1,0,1,1,1,1,2,3,5,6,10,15,22,34,48,80,124,191,335,264,191,124,82,59,40,32,24,16,13,11,8,7,5,4,4,3,3,4]},
+    "wechsel":{"n":3772,"mittel":11.058,"sd":28.152,"pixel":[1,0,0,2,2,2,4,6,15,9,17,20,27,40,55,69,85,139,140,175,156,159,108,91,80,64,47,44,45,37,27,26,15,11,15,12,9,12,4]}
+  },
+  "wdn":{
+    "quelle":"https://www.ecb.europa.eu/home/pdf/research/wdn/WDN_country_Report_DE.pdf#page=14",
+    "beleg":"WDN Deutschland, Tabelle 10, Häufigkeit von Grundlohnänderungen. Firmenanteile in Prozent. In der Gegenprobe angenommene jährliche Änderungswahrscheinlichkeiten bei höchstens einem Termin.",
+    "anteile":[3.1,35.6,29.5,10.6,15.0,6.2],
+    "wahrscheinlichkeit":[1,1,0.6666666666666666,0.5,0.3333333333333333,0]
+  },
+  "kontrolle":{
+    "quelle":"https://ftp.iza.org/report_pdfs/iza_report_83.pdf#page=146",
+    "beleg":"Bonin et al., Tab. 8.9, SOEP 2013 auf 2014, Jahreszeilen unter 8,50 und 8,50 bis unter 10. Werte aus bevoelkerung.json. Bedingt auf abhängige Beschäftigung am Ende, einschließlich Minijobs und Wechseln."
+  },
+  "varianten":{"K":"Referenz K.1","intern":"Neue Jahresverteilung bei Verbleib, bisherige externe Angebote","L":"Beide Jahresverteilungen","mittel":"Konstante Erhöhung bei Verbleib","wdn":"Teil ohne Anpassung, Rest mit angepassten Momenten","halb":"Halbe Streuung bei Verbleib","mini":"Verbleibsverteilung auch für bestehende Minijobs","betrieb":"Verbleibsprobe 2022 aus K.1 mit L.1"}
+}

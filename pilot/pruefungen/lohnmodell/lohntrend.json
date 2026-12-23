@@ -1,0 +1,33 @@
+{
+  "fassung":"N.1",
+  "zeit":"Juli 2022 bis Oktober 2023, Juli bereits nach der Erhöhung von 9,82 auf 10,45 Euro. Quartalsindex dem ersten Monat zugeordnet, zwischen den Quartalen geometrisch interpoliert.",
+  "tarif":{
+    "quelle":"https://www.destatis.de/DE/Themen/Arbeit/Verdienste/Tarifverdienste-Tarifbindung/Tabellen/std-ohne-sonderzahlungen-nach-leistungen-gesamtwirtschaft-quartal.html",
+    "beleg":"Destatis, tarifliche Bruttostundenverdienste ohne Sonderzahlungen, 2020=100, Gesamtwirtschaft, Q2 2022 bis Q4 2023.",
+    "fach":[103.2,103.5,103.8,104.6,105.2,106.0,106.2],
+    "angelernt":[103.9,104.3,105.6,106.4,107.3,108.2,108.5],
+    "ungelernt":[104.8,105.2,110.2,110.8,111.8,112.6,112.9]
+  },
+  "stunden":{
+    "quelle":"https://www.destatis.de/DE/Themen/Arbeit/Verdienste/Mindestloehne/Tabellen/lohnspreizung-bruttostundenverdienste.html?nn=206632",
+    "beleg":"Destatis, Stundenverdienste ohne Sonderzahlungen ohne Auszubildende, April 2022 und April 2023 in Euro.",
+    "p10":[10.90,12.25],"median":[18.75,19.56],"p90":[35.80,36.48]
+  },
+  "vpi":{
+    "quelle":"https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/Tabellen/Verbraucherpreise-12Kategorien.html",
+    "beleg":"Destatis Verbraucherpreisindex Deutschland, Juli 2022 bis Oktober 2023, 2020=100.",
+    "werte":[110.3,110.7,112.7,113.5,113.7,113.2,114.3,115.2,116.1,116.6,116.5,116.8,117.1,117.5,117.8,117.8]
+  },
+  "vorlauf":{
+    "quelle":"https://docs.iza.org/dp17575.pdf#page=39",
+    "beleg":"Bossler, Chittka und Schank, Tabelle B1 Spalte 1. Differenz der Logänderungen 10,45 bis 11,99 gegenüber 12 bis 12,99 bei Verbleib über drei Monate, Endmonate April bis Juni 2022.",
+    "log":[0.0085,0.0080,0.0064]
+  },
+  "bachmann":{
+    "quelle":"https://www.degruyterbrill.com/document/doi/10.1515/ger-2025-0099/html",
+    "beleg":"Bachmann et al. (2026), Abschnitt 3.1 und Abb. 1. Gerundete Angaben für unter 12 und 12 bis 13 Euro. April 2022 bis April 2023 mit beiden Reformen, abzüglich Nettoeffekt nur als Näherung für SOEP-Vortrend 2017 bis 2020.",
+    "beobachtet":[19,10],"netto":[6,4]
+  },
+  "varianten":{"N":"Stundenmedian, Tarifverlauf und ein Dreimonatsabstand","tarif":"Nur Fachkräftetarif ohne Lohnabstand","vier":"Lohnabstand je Quartal","soep":"Gerundeter Vortrend nach Bachmann et al.","starr":"Keine Lohnsenkung bei Verbleib","gleich":"Gleichmäßige Termine bis Juli 2023","halb":"Halbe Streuung vor Untergrenze","mini":"Minijobs wie bisher","sockel":"Zusätzlich alter Tarifsockel","ohne":"Median und Tarifverlauf ohne Lohnabstand"},
+  "grenzen":{"2015":[850,1000],"2022":[1200,1300]}
+}

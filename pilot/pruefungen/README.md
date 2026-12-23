@@ -1,5 +1,35 @@
 # Was lässt sich ohne eigene Personenverläufe überprüfen?
 
+**[Kausale Bestandsaufnahme des Mindestlohnmodells](lohnmodell/Kausalitaet.md)** · Was der Vergleich tatsächlich misst und welche Wirkungen das Modell ausschließt.
+
+**[Wie stark niedrige Löhne steigen oder sinken](lohnmodell/Hoehe.md)** · Bedingte Beträge nach Ausgangslohn und Folgen für beide Mindestlohnreformen.
+
+**[Wie häufig niedrige Löhne sinken, gleich bleiben oder steigen](lohnmodell/Starrheit.md)** · Verdienständerungen im selben Betrieb und der Vergleich beider Reformen.
+
+**[Reguläre Lohnentwicklung 2022 und 2023](lohnmodell/Trend.md)** · Was der zeitgenössische Lohntrend, die Streuung und der Anpassungsmonat für beide Reformen bedeuten.
+
+**[Auf- und Abstiege nach Ausgangslohn](lohnmodell/Mobilitaet.md)** · Jahreswechsel, Rückkehr in niedrige Löhne und beide Reformen mit und ohne Berücksichtigung des Vorjahreslohns.
+
+**[Individuelle Lohnänderungen im selben Betrieb](lohnmodell/Wachstum.md)** · Wie die Streuung der jährlichen Stundenlohnänderungen beide Reformrechnungen beeinflusst.
+
+**[Ausgangslohn und Arbeitgeberwechsel](lohnmodell/Lohnwechsel.md)** · Jahresübergänge nach Lohnband, Stundenlöhne nach Wechseln und beide Reformen mit einer Gegenprobe für 2022.
+
+**[Vollzeit und Teilzeit im selben oder in einem anderen Betrieb](lohnmodell/Teilzeit.md)** · Jahresübergänge, Stunden nach dem Wechsel und beide Reformen neu gerechnet.
+
+**[Arbeitszeit und Beschäftigungswechsel](lohnmodell/Interaktion.md)** · Was sich bei gleichbleibenden Jobs, Umwandlungen und zusätzlichen Wechseln in Teilzeit jeweils ändert.
+
+**[Arbeitszeit auf den neuen Erwerbsverläufen](lohnmodell/Stundenneu.md)** · Neue Stundenfaktoren für beide Reformen, Gegenproben mit vereinbarten und tatsächlichen Stunden und Vergleich der Monatsverdienste.
+
+**[Beschäftigungswechsel ohne Reform](lohnmodell/Normal.md)** · Übergänge aus dem SOEP vor 2015, langjähriger Vergleich mit IEB-Daten und beide Reformen neu gerechnet.
+
+**[Wechsel zwischen Beschäftigungsformen](lohnmodell/Wechsel.md)** · Umwandlungen von Minijobs, Abgänge und die Folgen für den Monatsverdienst 2015 und 2022.
+
+**[Arbeitszeit bei Minijobs, Teilzeit und Vollzeit](lohnmodell/Arbeitszeit.md)** · Getrennte Reaktionen in beiden Reformen und Gegenprobe zur Minijobgrenze.
+
+**[Wie schnell passen sich die Löhne an?](lohnmodell/Tempo.md)** · Neue Rechnung für beide Reformen mit Erhebungsmonaten, Gegenproben und Szenarien nach zwölf Monaten.
+
+**[Gemeinsame Verhaltensregel für 2015 und 2022](lohnmodell/README.md)** · Lohnlücke, Minijobgrenze, zeitlicher Verlauf und Übertragung auf die jeweils andere Reform.
+
 Ergänzung vom 20. Dezember 2026 zum [Entwicklungsfall 2015](../f1/README.md), den [beiden Schritten 2022](../f6/README.md) und dem [Messplan](../../forschung/p07/README.md). Die vier Nachrechnungen prüfen publizierte Tabellen. Die ursprünglichen Rechenstände und die Pakete für externe Prüfende bleiben unverändert.
 
 | Frage | Was die Gegenprobe prüft | Was fehlt |

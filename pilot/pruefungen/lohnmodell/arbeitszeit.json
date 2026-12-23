@@ -1,0 +1,29 @@
+{
+  "fassung": "E.1 · Arbeitszeit, 22.12.2026",
+  "status": "Nachträgliche Entwicklung mit bekannten Ergebnissen. Keine unabhängige Validierung.",
+  "d": {
+    "2015": {"art": "aufbau", "wert": 0.06907680000000001},
+    "2022": {"art": "sofort", "wert": 0.95541024}
+  },
+  "gruppen": "Nach Ausgangsform berichten, auf die Form im jeweiligen Monat ohne Reform reagieren. kurz = Minijob. 30 Wochenstunden trennen Teilzeit und Vollzeit bei der Ziehung.",
+  "ohlert": {
+    "quelle": "https://doi.org/10.1515/jbnst-2024-0025",
+    "stelle": "Tabelle 6 A und C. Reihen je Spalte 100 × Koeffizient der Behandlung und Interaktionen. Reihenfolge Vollzeit, Zusatz Teilzeit, Zusatz Minijob. Monatsstunden ohne bezahlte Überstunden.",
+    "niedrig": {"lohn": [10.8, 2.4, 6.3], "zeit": [-6.0, 4.9, -2.7]},
+    "alle": {"lohn": [4.8, -0.5, 6.3], "zeit": [-3.4, 2.3, -1.0]}
+  },
+  "soep": {
+    "quelle": "https://doi.org/10.1515/jbnst-2018-0081",
+    "stelle": "Tabellen 10 und 11. Vertragliche Arbeitszeit, Einjahreswerte und Standardfehler. Minijobs aus dem längeren Panel.",
+    "voll": [-5.49, 1.44], "teil": [-6.27, 4.10], "kurz": [-3.05, 6.89]
+  },
+  "bossler": {
+    "quelle": "https://doi.org/10.1515/ger-2025-0062",
+    "tabelle": "https://docs.iza.org/dp17575.pdf#page=39",
+    "stelle": "Abschnitt 6, Abbildung 7. Rund 2 Prozent im Minijob als Näherung in Logpunkten für Oktober. Gesamtwert aus B1 wie D. Alternative Werte sind Szenarien.",
+    "mini": -2.0, "alternativen": [-1.5, -2.5]
+  },
+  "bachmann": "https://doi.org/10.1515/ger-2025-0099",
+  "verfahren": "April 2015 relativer Stundenrückgang je Logpunkt Stundenlohnanstieg nach Ohlert für Niedriglöhne. Oktober 2022 nur Gesamt und Minijob. Für reguläre Stellen relatives Verhältnis Teilzeit zu Vollzeit aus der Niedriglohnspalte. Quadratischer Verlust je Profil und Ziel gleich gewichtet. Keine Monatsbruttoziele.",
+  "gegenproben": "D, ein Faktor je Reform, zwei Faktoren je Reform, E mit drei Gruppen, Transfer der Zeitfaktoren von 2015, andere Ohlert-Spalte, Band um Minijobziel und 450-Euro-Grenze ohne Neuschätzung."
+}

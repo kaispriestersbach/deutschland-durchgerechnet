@@ -1,0 +1,19 @@
+{
+  "fassung":"P.1",
+  "2015":{
+    "quelle":"https://www.degruyterbrill.com/document/doi/10.1515/jbnst-2018-0077/html",
+    "beleg":"Burauel et al., Tab. 6, Sp. 1. Einjahrespanel, vertraglicher Stundenlohn. Konstante und Abstand unter 8,50 in 100 mal Logdifferenzen, Referenz 2013/14.",
+    "basis":6.62,"abstand":10.83,
+    "alternative":"https://www.iaw.edu/files/dokumente/ab_04_2021/Bericht-2022-Mindestlohn-Loehne-Arbeitszeiten.pdf#page=62",
+    "beleg_alt":"MLK015, Tab. 3.8, Sp. 1. Referenz 2013/14. Konstante und Abstände je Ausgangslohn in Logpunkten.",
+    "kanten":[850,884,919,1000],"konstante":5.69,"differenzen":[14.35,2.04,5.93,0]
+  },
+  "2022":{"plan":"lohntrend.json","haupt":"N","alternative":"soep"},
+  "de":{"plan":"lohnstarrheit.json","verteilung":"O"},
+  "es":{
+    "quelle":"https://www.oecd.org/content/dam/oecd/en/publications/reports/2014/09/oecd-employment-outlook-2014_g1g441e0/empl_outlook-2014-en.pdf#page=63",
+    "sha256":"3a6d689bcbdb04a8218ad58425b0d1da7c908a8d9f0d34e2bcaf4e8a85f1daac",
+    "beleg":"OECD Employment Outlook 2014, Box 2.3, S. 61, Panel A. Spanien, 2012, Vollzeit im selben Betrieb, unteres Drittel. Sichtbare negative Klassen links der Nullsäule. Prozentmitten in Schritten von 0,5."
+  },
+  "varianten":{"O":"Referenz O.1","P":"Deutsche Kürzungen nach Zielklasse und gruppenspezifisches Wachstum","sockel":"2015 nur Sockel für das Kürzungsziel","spanien":"Wie P mit Kürzungen nach OECD","alternativ":"Wie P mit anderen Wachstumszielen"}
+}
