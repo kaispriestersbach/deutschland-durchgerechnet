@@ -4,6 +4,8 @@
 
 **Im obersten Zehntel sinkt der mittlere absolute Abstand zum ifo von 1.538 auf 979 € je Jahr (−36,4 %). Bei den sieben Gesamtwerten steigt er von 377 auf 402 € (+6,8 %).** Den größten Unterschied macht die Entwicklung der Gewinne seit 2022. Sie steigen in der verwendeten Fortschreibung deutlich langsamer als die Löhne. Das verringert die simulierte Belastung hoher Einkommen bei der Linken. Im obersten Zehntel rückt ihr Ergebnis damit näher an das ifo. Über alle Familien vergrößert sich der Abstand.
 
+Die [anschließenden Einzelrechnungen für Die Linke, AfD und BSW](../lesarten/README.md) halten die Bevölkerung dieses Laufs fest und trennen den Einfluss der strittigen Maßnahmen.
+
 ## Sieben Programme mit denselben Ausgangsfällen
 
 Die Tabelle zeigt die Änderung des verfügbaren Einkommens im Modelljahr 2025, in Euro pro Kernfamilie einschließlich Alleinstehender. Positive Wirkungen sind Entlastungen. Ein positiver Abstand bedeutet mehr Entlastung oder weniger Belastung als in der [statischen Rechnung des ifo, Tabellen 3–9](https://www.ifo.de/DocDL/sd-2025-digital-02-bloemer-etal-bundestagswahl-2025-wahlprogramme-ZEIT.pdf). Die Pfeile vergleichen die Abstände von Lauf 3 und 4. Wir rechnen vor Beschäftigungsreaktionen und zusätzlicher Gegenfinanzierung. Alle Zahlen sind einzeln gerundet.

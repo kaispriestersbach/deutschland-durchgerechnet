@@ -101,9 +101,39 @@ class Paket:
     def p(self, block):
         return self.partei if block in self.aktiv else ""
 
+    def kinderwerte(self, n, k):
+        kg, frei_k, _, _ = familie(n, k, self.p("familie"), self.quelle("familie"))
+        return kg, frei_k, (6 if n == 1 else 12)*kg
+
+    def rentenabzug(self, a, rente, lohn):
+        if self.p("rente") == "bsw" and not (a.lohn or a.kapital):
+            return min(rente, 2400000)
+        return 1200000 if self.p("rente") == "afd" else 0
+
+    def steuer(self, x):
+        return tarif(x, self.p("tarif"), self.quelle("tarif"), self.gerade)
+
+    def hoechstbetraege(self, alter):
+        return (37900 if self.p("hilfe") == "linke" else 29700,)*len(alter)
+
+    def gutschrift(self, kredit, steuer):
+        return min(steuer, kredit)
+
+    def mindestunterhalt(self, satz, kindergeld):
+        return cent(satz*kindergeld, 25500)
+
+    def uv_anrechnung(self, kg):
+        return cent(kg, 2) if self.p("familie") in ("gruene", "linke") else kg
+
+    def parallel(self, f):
+        return self.p("hilfe") == "afd" and self.quelle("hilfe") == IFO
+
+    def beitraege(self, a, k):
+        return sozial(a, k, self.p("sv"), self.mini_regel(), self.kapital_sv_frei)
+
 
 @lru_cache(120000)
-def sozial(a, k, sv, mini, kapital_sv_frei=-1):
+def sozial(a, k, sv, mini, kapital_sv_frei=-1, *, rente_frei=False):
     """AN, Vorsorge, AG (ohne interne Transfers RV an KV), pauschalierter Minilohn."""
     rv, kv, gesund, frei_sv = 9660000, 6615000, 855, 0
     if sv == "bsw":
@@ -136,6 +166,9 @@ def sozial(a, k, sv, mini, kapital_sv_frei=-1):
     mindest = 0 if sv == "fdp" else 1497996
     freiwillig = min(kv, max(mindest, selbst+a.kapital)) if selbst else 0
     rente = min(max(0, kv-x), a.rente)
+    if rente_frei:
+        fordere(sv == "bsw", "Beitragsfreibetrag auf Renten")
+        rente = max(0, rente-max(0, frei_sv-an))
     mehr = a.kapital if sv == "linke" and not selbst else 0
     if sv == "gruene" and kapital_sv_frei >= 0 and not selbst:
         # Nur Arbeitnehmerseite, vorhandene Deckel und bereits verbeitragte
@@ -157,7 +190,7 @@ def veranlagen(f, m):
     fam, kap, zus = m.p("familie"), m.p("kapital"), m.p("soli")
     _, _, allein, kredit = familie(n, k, fam, m.quelle("familie"))
     kinder = k+f.volljaehrig
-    kg, frei_k, _, _ = familie(n, kinder, fam, m.quelle("familie"))
+    kg, frei_k, ansetzen = m.kinderwerte(n, kinder)
     wk = 150000 if fam == "gruene" else 123000
     deckel = {"gruene": 900000, "fdp": 750000}.get(fam, 600000)
     betreuung = anteil(min(deckel, f.betreuung), 8000)*sum(j < 14 for j in f.alter)
@@ -167,19 +200,16 @@ def veranlagen(f, m):
     spar = {"afd": 667200, "fdp": 150000}.get(kap, 100000)
     basis, kapital, sv, ag = [], [], 0, 0
     for a in f.erw:
-        an, vorsorge, traeger, mini = sozial(a, k+f.volljaehrig, m.p("sv"), m.mini_regel(), m.kapital_sv_frei)
+        an, vorsorge, traeger, mini = m.beitraege(a, k+f.volljaehrig)
         sv += an
         ag += traeger
         lohn = a.lohn-mini
         rent = max(0, anteil(a.rente, m.rentenquote)-10200)
-        if a.rente:
-            if m.p("rente") == "union":
-                lohn = max(0, lohn-2400000)
-            if m.p("rente") == "bsw" and not (a.lohn or a.kapital):
-                rent = max(0, rent-2400000)
+        if a.rente and m.p("rente") == "union":
+            lohn = max(0, lohn-2400000)
         x = max(0, lohn-wk)+a.gewinn+rent-vorsorge-3600
-        if a.rente and m.p("rente") == "afd":
-            x -= 1200000
+        if a.rente:
+            x -= m.rentenabzug(a, rent, max(0, lohn-wk)+a.gewinn)
         basis.append(x)
         kapital.append(a.kapital)
     if n == 1 and kinder:
@@ -195,16 +225,16 @@ def veranlagen(f, m):
     teile = len(basis)
     faktor = n+k if fam == "afd" and k else n if gemeinsam else 1
     frei_k = cent(frei_k, teile)
-    hinzu = (6 if n == 1 else 12)*kg//teile
+    hinzu = ansetzen//teile
     kredit = cent(kredit, teile)
     ertrag = [max(0, x-spar*(n if gemeinsam else 1)) for x in kapital]
     def steuer(x):
-        return faktor*tarif(x//faktor, m.p("tarif"), m.quelle("tarif"), m.gerade)
+        return faktor*m.steuer(x//faktor)
     def weg(x, pauschal):
         t = steuer(x)
         kinder = steuer(x-frei_k)
         est = min(t, kinder+hinzu)
-        g = min(est, kredit)
+        g = m.gutschrift(kredit, est)
         soli = 0
         if zus not in ("union", "fdp", "afd", "gruene"):
             schuld = max(0, kinder-g)
@@ -236,15 +266,14 @@ def veranlagen(f, m):
 def unterhalt(f, m, kg):
     if len(f.erw) > 1 or not f.vorschuss:
         return (0,)*len(f.alter)
-    p = m.p("familie")
     anteilig = kg//max(1, 12*(len(f.alter)+f.volljaehrig))
-    anrechnung = cent(anteilig, 2) if p in ("gruene", "linke") else anteilig
+    anrechnung = m.uv_anrechnung(anteilig)
     # Folgeanpassung als Annahme. Antrag und fehlender privater Unterhalt vorausgesetzt.
     def betrag(j):
         if j >= 12 and f.erw[0].lohn+f.erw[0].gewinn < 720000:
             return 0
         satz = 48200 if j < 6 else 55400 if j < 12 else 64900
-        return max(0, cent(satz*anteilig, 25500)-anrechnung)
+        return max(0, m.mindestunterhalt(satz, anteilig)-anrechnung)
     return tuple(map(betrag, f.alter))
 
 
@@ -258,7 +287,7 @@ def wohngeld_sechs(kalt, y, stufe, p):
     return 100*euro if euro >= 10 else 0
 
 
-def ansprueche(f, m, konto, uv):
+def ansprueche(f, m, konto, uv, *, vor_vorrang=False):
     """Monatliche Werte. BG oder Grundsicherung, Wohngeld und Kinderzuschlag."""
     n, k = len(f.erw), len(f.alter)
     if m.zugang == "ohne":
@@ -296,7 +325,7 @@ def ansprueche(f, m, konto, uv):
         einkommen = 0
         for a in f.erw:
             abz = 1000*int(konto["est"]+konto["gutschrift"] < 0)
-            _, _, _, mini = sozial(a, k+f.volljaehrig, m.p("sv"), m.mini_regel(), m.kapital_sv_frei)
+            _, _, _, mini = m.beitraege(a, k+f.volljaehrig)
             abz += 1000*int(bool(a.rente or a.gewinn or a.lohn > mini))
             abz += 1000*int(a.lohn > mini and not a.rente)
             wert = max(0, a.lohn-(150000 if m.p("familie") == "gruene" else 123000))
@@ -308,20 +337,20 @@ def ansprueche(f, m, konto, uv):
         else:
             wg = wohngeld(n+k, kalt, max(0, y), IFO, p, stufe=f.stufe)
     if k and f.geld <= 4000000+1500000*(n+k-1):
-        maximum = 37900 if p == "linke" else 29700
+        maxima = m.hoechstbetraege(f.alter)
         if k == 4:
             if cent(f.brutto, 12) >= (60000 if n == 1 else 90000):
                 anteil_miete = anteil(h.wohnen, 4600 if n == 1 else 5500)
                 eltern = bedarf(h)-sum(map(kindersatz, h.alter))-h.wohnen+anteil_miete
                 abzug = eltern_minderung(arbeit(""), sonst, eltern)
-                betrag = sum(max(0, maximum-anteil(x, 4500)) for x in uv)
+                betrag = sum(max(0, grenze-anteil(x, 4500)) for grenze, x in zip(maxima, uv))
                 kiz = max(0, cent(betrag-abzug, 100)*100)
         else:
-            kiz = zuschlag(h, cent(f.brutto, 12), arbeit(""), sonst, maximum, uv)
+            kiz = zuschlag(h, cent(f.brutto, 12), arbeit(""), sonst, maxima, uv)
         if kiz_zugang(luecke, wg, kiz, abzug=sum(frei(x, k) for x in lohn),
                       sgb_bezug_oder_antrag=bool(bg)) == "nein":
             kiz = 0
-    if alt and p == "afd" and m.quelle("hilfe") == IFO and bg:
+    if alt and bg and (vor_vorrang or m.parallel(f)):
         return 0, bg, wg, 0
     bg, wg, kiz = auswahl(bg, wg, kiz)
     return (0, bg, wg, kiz) if alt else (bg, 0, wg, kiz)

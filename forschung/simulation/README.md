@@ -24,7 +24,7 @@
 
 **Interner Simulationsstand 0.4 · 23. Dezember 2026** · [Projektziel](../../konzept/Entwicklungsplan-0.4.md) · [Daten, Gleichungen und Modellgrenzen](Methode.md) · [Jahresergebnisse](ergebnisse/jahre.csv) · [Kalibrierung](ergebnisse/abgleich.csv) · [Zweite Rechnung](ergebnisse/kontrolle.csv)
 
-**Aktueller Vergleich für Steuern und Transfers** · Der [vierte Lauf](steuer/ueberleitung/README.md) gleicht hohe Einkommen aus Steuerstatistik und EU-SILC ab. Gegenüber dem [dritten Lauf](steuer/spitze/README.md) sinkt der mittlere absolute Abstand zum ifo oben um 559 € und steigt bei den sieben Gesamtwerten um 26 € pro Jahr. Die folgenden Tabellen dokumentieren den ersten Lauf mit übernommenen Studienwerten.
+**Aktueller Vergleich für Steuern und Transfers** · Die [Einzelrechnungen für Die Linke, AfD und BSW](steuer/lesarten/README.md) zeigen die Abstände zum ifo bei sieben gezielten Regeländerungen, ihren Kombinationen und 16 weiteren Varianten. Der [vierte Lauf](steuer/ueberleitung/README.md) gleicht hohe Einkommen aus Steuerstatistik und EU-SILC ab. Gegenüber dem [dritten Lauf](steuer/spitze/README.md) sinkt der mittlere absolute Abstand zum ifo oben um 559 € und steigt bei den sieben Gesamtwerten um 26 € pro Jahr. Die folgenden Tabellen dokumentieren den ersten Lauf mit übernommenen Studienwerten.
 
 Wir rechnen ausgewählte Entscheidungen der sieben Programme über vier Jahre gemeinsam durch. Eine Steueränderung kann das verfügbare Einkommen erhöhen. Wie viel davon übrig bleibt, hängt auch von den Maßnahmen für Betriebe und von der Finanzierung ab. Für jedes Paket lassen sich diese Zusammenhänge in der lokalen Ansicht einzeln prüfen.
 
