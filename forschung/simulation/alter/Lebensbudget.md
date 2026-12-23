@@ -2,6 +2,8 @@
 
 **#82 mit #80 und #84 · Interne Modellrechnung vom 23. Dezember 2026** · [Annahmen und Reproduktion](Lebensbudget-Methode.md) · [Vergleich](ergebnisse/budgetvergleich.csv) · [Eigenzahlungen](ergebnisse/lebensbudget.csv) · [Staatskonten](ergebnisse/ausgabenkonten.csv)
 
+[Folgerechnung mit verzögerten Investitionserträgen](Investitionen.md)
+
 **Bei Grünen und Linken schneidet das untere Vermögensfünftel in allen 47 untersuchten Jahrgängen besser ab als das obere Zehntel, bei der SPD in 44.** Bei AfD, BSW, Union und FDP hängt diese Reihenfolge in jedem Jahrgang von den gewählten Bedingungen ab. Der relative Vorteil bleibt viel häufiger bestehen als ein eigener Gewinn. Bei den Grünen hat das untere Fünftel in vier Jahrgängen durchgehend mehr Geld zur Verfügung, bei der Linken in 39 und bei der SPD in keinem.
 
 Das gilt für die Jahrgänge 1959 bis 2005 und die hier erfassten Programmausschnitte. Der Vergleich misst Geld und ersparte private Ausgaben. Für viele öffentliche Leistungen ist der Nutzen noch offen.

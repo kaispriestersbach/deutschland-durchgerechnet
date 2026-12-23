@@ -65,7 +65,7 @@ def sozialpfad(p, schnitte, weg):
         yield dict(d, m=m, privat82=privat, firma82=firma, rest82=rest)
 
 
-def konten(p, dauer, weg, schnitte, daten, ref, jahre, *, deckung=None, steuerwege=STEUER):
+def konten(p, dauer, weg, schnitte, daten, ref, jahre, *, deckung=None, steuerwege=STEUER, folge=None):
     bis = None if dauer == 'dauerhaft' else START+DAUER[SPALTEN.index(dauer)]
     pfad = list(sozialpfad(p, schnitte, weg))
     wechsel = (bis, ref) if bis else None
@@ -78,6 +78,10 @@ def konten(p, dauer, weg, schnitte, daten, ref, jahre, *, deckung=None, steuerwe
         extern = 0.
         if deckung is not None and (bis is None or j <= bis):
             zellen, extern = deckung(j, zellen)
+        # Investitionen können noch nach dem letzten Ausgabenjahr wirken.
+        if folge is not None:
+            zellen, zusatz = folge(j, zellen)
+            extern += zusatz
         kinder(p, d, alt)
         for _, i, g, _, bw, _, zahlung, *_ in zellen:
             if g in GEBURTEN:

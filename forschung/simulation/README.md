@@ -8,6 +8,8 @@
 
 **#80 · [Wie viel tragen die konkreten Gegenfinanzierungen?](deckung/README.md)** 50 Programmstellen, acht zusätzlich modellierte Vorschläge und neue Restlücken für 2026 bis 2029. Die folgenden Stände dienen dem Vergleich.
 
+**#82 · [Wie verändern öffentliche Investitionen die Lebenssalden?](alter/Investitionen.md)** Mietentlastung, spätere Erwerbseinkommen, Infrastruktur und Forschung in sieben Programmausschnitten. [Methode und Offline-Ansicht](alter/Investitionen-Methode.md#reproduktion).
+
 **#82, #80 und #84 · [Was bleibt nach den Programmausgaben?](alter/Lebensbudget.md)** Finanzierung, direkte Zahlungen und ersparte private Rechnungen im Lebensverlauf. [Interaktive Ansicht](alter/Lebensbudget-Methode.md#reproduktion).
 
 **#82 und #80 · [Wie viel ändern die vorgeschlagenen Gegenfinanzierungen?](alter/Restfinanzierung.md)** Acht Maßnahmen, 16 Finanzierungswege für die Restlücken und eine Gegenprobe zur Weitergabe der Transaktionssteuer. [Offline-Vergleich](alter/Restfinanzierung-Methode.md#reproduktion).

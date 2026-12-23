@@ -114,7 +114,8 @@ def main():
                    cwd=HERE.parent, check=True)
     subprocess.run([sys.executable, "-B", "-m", "forschung.simulation.alter.restvergleich"],
                    cwd=HERE.parent, check=True)
-    for modul in ("ausgabenpfad", "lebensbudget", "ausgabenband", "budgetvergleich"):
+    for modul in ("ausgabenpfad", "lebensbudget", "ausgabenband", "budgetvergleich",
+                  "investitionspfad", "investvergleich"):
         subprocess.run([sys.executable, "-B", "-m", "forschung.simulation.alter."+modul],
                        cwd=HERE.parent, check=True)
     subprocess.run([sys.executable, "-B", "-m", "forschung.simulation.steuer.bezug.pruefen"],

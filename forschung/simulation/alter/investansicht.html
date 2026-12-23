@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Investitionen und Lebensbudget · Deutschland durchgerechnet</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5f0;color:#163748;font:16px/1.48 system-ui,sans-serif}
+header{background:#12384b;color:white;padding:25px 0 17px}small{color:#ffd68b;font-weight:650;letter-spacing:.08em}
+header div,main{max-width:1180px;padding:0 24px;margin:auto}main{padding-bottom:44px}
+h1{font-size:clamp(28px,4vw,40px);margin:7px 0;line-height:1.16}h2{font-size:22px;margin:26px 0 6px}
+p{margin:6px 0 12px;max-width:96ch}header p{color:#e7f2f5}
+nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(204px,100%),1fr));gap:14px;margin:18px 0}
+label{font-weight:600}select{font:inherit;width:100%;display:block;padding:9px 5px;border:1px solid #90a4ae;border-radius:6px;color:inherit;background:white;margin-top:5px}
+.box{overflow:auto;border:1px solid #cfdcdb;border-radius:8px;margin:10px 0 15px}
+table{width:100%;border-spacing:0;font-variant-numeric:tabular-nums;background:white}
+th,td{text-align:right;white-space:nowrap;padding:9px 11px;border-bottom:1px solid #e6edec}
+th:first-child{text-align:left;position:sticky;left:0;background:inherit}
+thead tr{background:#dce9e7}tbody tr{background:white}tr.aktiv{background:#fff1cf}
+.plus{color:#006750}.minus{color:#9e342b}
+button{color:inherit;text-decoration:underline;font:inherit;background:none;border:0;cursor:pointer;padding:0}
+.skala{width:180px;height:13px;background:linear-gradient(to right,#e9edef 49.5%,#78919a 49.5% 50.5%,#e9edef 50.5%);position:relative}
+i{position:absolute;height:100%;background:#167d70}.neg{background:#b34e3a}summary{cursor:pointer;font-weight:650}
+@media(max-width:620px){main,header div{padding:0 14px}nav{grid-template-columns:1fr 1fr}td,th{padding:8px;font-size:14px}select{font-size:14px}label{min-width:0}}
+</style>
+<header><div><small>DEUTSCHLAND DURCHGERECHNET · #82</small>
+<h1>Was kommt von Investitionen an?</h1>
+<p>Wie verändern geringere Mieten und spätere Einkommen das Lebensbudget? Im Vergleich ohne Ertrag sind die Ausgaben bereits finanziert.</p></div></header>
+<main>
+<nav>
+<label>Geburtsjahr<select id="jahr"></select></label>
+<label>Vermögensgruppe<select id="gruppe"></select></label>
+<label>Laufzeit ab 2026<select id="dauer"></select></label>
+<label>Allgemeine Umlage<select id="steuer"></select></label>
+<label>Rente und Pflege<select id="sozial"></select></label>
+</nav>
+<p id="info"></p>
+<div class="box" tabindex="0"><table>
+<thead><tr><th>Programm</th><th>Ohne Ertrag</th><th>Mittlerer Ansatz</th><th>Änderung</th><th>Änderung um null</th><th>Über 16 Finanzierungen</th></tr></thead>
+<tbody id="liste"></tbody></table></div>
+<p>Der Balken zeigt nur die Änderung durch die Rückwirkungen. Die letzte Spalte prüft die Richtung des gesamten Saldos im mittleren Ansatz. Eine Partei anklicken, um ihre Rechnung zu sehen.</p>
+<h2 id="titel"></h2>
+<p id="beleg"></p>
+<div class="box" tabindex="0"><table><thead><tr><th>Änderung in €</th><th>Miete</th><th>Bildung</th><th>Infrastruktur</th><th>Forschung</th><th>Finanzierung und Kapital</th></tr></thead>
+<tbody id="teile"></tbody></table></div>
+<p id="test"></p><p id="probe"></p>
+<h2>Jährliche Wirkung für die gesamte Bevölkerung</h2>
+<p>Milliarden Euro von 2025 im mittleren Ansatz. Die letzte Spalte zeigt direkte öffentliche Rückflüsse abzüglich Betriebskosten. Die Spalten lassen sich wegen Überschneidungen nicht addieren.</p>
+<div class="box" tabindex="0"><table><thead><tr><th>Jahr</th><th>Mietvorteil</th><th>Bildungslohn brutto</th><th>Produktion aus Infrastruktur</th><th>Produktion aus Forschung</th><th>Staat direkt</th></tr></thead><tbody id="zeit"></tbody></table></div>
+<details open><summary>Grenzen der Rechnung</summary>
+<p>Die Zuordnung von Mitteln und Erträgen ist eine Modellannahme. Die AfD hat im erfassten Ausschnitt kein bezifferbares Zusatzvolumen für diese Kanäle. Auch bei anderen Parteien fehlen Beträge, etwa für Fonds und Schienen. Unbekannte Beträge bleiben offen. Steuer- und Beitragseffekte auf zusätzliche Löhne sind pauschalisiert.</p>
+<p>Synthetische Gruppenmittel bei festem Vermögensrang innerhalb eines Jahrgangs. Real mit 2 % auf 2025 oder das spätere Geburtsjahr abgezinst. Die Szenarien sind keine Prognosen. Tabellen sind horizontal verschiebbar.</p></details>
+</main>
+<script>
+const daten=__DATEN__;
+const el=k=>document.getElementById(k);
+let partei='linke';
+function wahl(id,werte,x){
+ for(const [k,v] of werte)el(id).add(new Option(v,k));
+ el(id).value=x;el(id).onchange=zeige;
+}
+wahl('jahr',daten.jahre.map(x=>[x,x]),2021);
+wahl('gruppe',daten.gruppen.map(x=>[x,x.includes('–')?x+' %':x]),'0–20');
+wahl('dauer',daten.dauer.map((x,i)=>[x,['4 Jahre','8 Jahre','20 Jahre','Dauerhaft'][i]]),'vier');
+wahl('steuer',[['netto','Nach Netto'],['kopf','Pro Kopf'],['frei','Mit Freibetrag'],['halb','Halber Kredit']],'netto');
+wahl('sozial',[['mix','Mix'],['umlage','Netto'],['lohn','Lohn'],['kredit','Kredit']],'mix');
+function fmt(x,n=0){
+ if(Math.abs(x)<=(n===0 ? .005 : 0))return '0';
+ if(Math.abs(x)<.5*10**(-n))return (x<0?'−':'+')+(n===0?'unter 1':'unter 0,001');
+ return x.toLocaleString('de-DE',{maximumFractionDigits:n,minimumFractionDigits:n,signDisplay:'exceptZero'});
+}
+const zelle=x=>'<td class="'+(x>.005?'plus':x<-.005?'minus':'')+'">'+fmt(x)+'</td>';
+function zeige(){
+ const j=el('jahr').value,b=el('gruppe').value,d=el('dauer').value,ab=b==='Oben minus unten';
+ const i=daten.wege.indexOf(el('steuer').value+'_'+el('sozial').value);
+ const s=p=>daten.salden[[p,j,b,d].join('/')];
+ el('info').textContent=ab?'Oben minus unten in Euro je Person. Ein negativer Abstand bedeutet, dass das untere Fünftel besser abschneidet.':'Lebensbudget gegenüber der Referenz in Euro je Person. Ein Plus bedeutet einen Gewinn, ein Minus einen Verlust.';
+ const max=Math.max(.01,...Object.keys(daten.parteien).map(p=>Math.abs(s(p)[16+i]-s(p)[i])));
+ el('liste').replaceChildren();
+ for(const [p,name] of Object.entries(daten.parteien)){
+  const a=s(p),diff=a[16+i]-a[i],breite=Math.abs(diff)*50/max;
+  const r=el('liste').insertRow(),v=a.slice(16,32);
+  if(p===partei)r.className='aktiv';
+  const lage=Math.min(...v)>.005?(ab?'Oben vorn':'Immer +'):Math.max(...v)<-.005?(ab?'Unten vorn':'Immer −'):Math.min(...v)<-.005&&Math.max(...v)>.005?'Wechsel':'Nahe null';
+  r.innerHTML='<th><button>'+name+'</button></th>'+zelle(a[i])+zelle(a[16+i])+zelle(diff)+
+   '<td><div class="skala"><i class="'+(diff<0?'neg':'')+'" style="left:'+(diff<0?50-breite:50)+'%;width:'+breite+'%"></i></div></td><td>'+lage+'</td>';
+  r.querySelector('button').onclick=()=>{partei=p;zeige();el('titel').scrollIntoView({block:'center'});};
+ }
+ const a=s(partei);
+ el('titel').textContent=daten.parteien[partei]+' · Jahrgang '+j;
+ el('beleg').textContent='Miete und Nettolöhne fallen unabhängig von der Finanzierung an. Die letzte Spalte enthält die Änderung der Umlagen und Folgen für Vermögen, Erträge und Abgaben.';
+ const r=a.slice(34,38);
+ el('teile').innerHTML='<tr><th>Gewählte Variante</th>'+r.map(zelle).join('')+zelle(a[16+i]-a[i]-r.reduce((x,y)=>x+y,0))+'</tr>';
+ el('test').textContent='Nur mit Nettoumlage und bisherigem Finanzierungsmix ergeben sich bei schwacher, mittlerer und starker Wirkung Salden von '+[a[32],a[16],a[33]].map(x=>fmt(x)+' €').join(' / ')+'.';
+ el('probe').textContent=d==='vier'?'Unabhängige Gegenproben mit je einer zusätzlichen Milliarde Euro 2026, einschließlich ihrer Finanzierung im Hauptlauf. '+['Wohnungsbau','Schulbau','Infrastruktur'].map((k,i)=>k+' '+fmt(a[39+i])+' €').join(' · ')+'. Das sind Änderungen gegenüber dem mittleren Ansatz, keine Programmzusagen.':'Die drei Gegenproben mit je einer zusätzlichen Milliarde stehen bei vier Jahren Laufzeit zur Verfügung.';
+ el('zeit').innerHTML=daten.verlauf[partei+'/'+d].map(([j,...v])=>'<tr><th>'+j+'</th>'+v.map(x=>'<td>'+fmt(x,3)+'</td>').join('')+'</tr>').join('');
+}
+zeige();
+</script>
+</html>
