@@ -26,8 +26,14 @@ class Zeile:
     dezil: str = ""
 
 
-def teilen(h, m, rechnung, modus, unten=0., oben=1.):
+def teilen(h, m, rechnung, modus, unten=0., oben=1., bezugsmodell=None):
     """Erwartungswerte exakt über gemeinsamen Antragsrang integrieren."""
+    if bezugsmodell is not None:
+        for a, b, bezug in bezugsmodell(h.fall, m, rechnung[1]):
+            if min(b, oben) > max(a, unten):
+                konto, ag = auszahlen(h.fall, m, rechnung, bezug)
+                yield max(a, unten), min(b, oben), konto, ag
+        return
     q = schwellen(rechnung[1], modus)
     grenzen = sorted({unten, oben, *(x for x in q if unten < x < oben)})
     for a, b in zip(grenzen, grenzen[1:]):
@@ -35,9 +41,9 @@ def teilen(h, m, rechnung, modus, unten=0., oben=1.):
         yield a, b, konto, ag
 
 
-def referenzzeilen(daten):
+def referenzzeilen(daten, bezugsmodell=None):
     for h in daten:
-        for a, b, konto, ag in teilen(h, NULL, referenz(h.fall), "standard"):
+        for a, b, konto, ag in teilen(h, NULL, referenz(h.fall), "standard", bezugsmodell=bezugsmodell):
             netto = h.fall.brutto+sum(konto)
             # Restschuld bei Nichtbezug bleibt sichtbar, keine künstliche Nullgrenze.
             yield Zeile(h, h.w*(b-a), a, b, konto, ag, netto)
@@ -55,6 +61,13 @@ def raenge(zeilen, personen=True):
     a = 0.
     for _, g in sorted(gruppen.items()):
         b = a+sum(map(anzahl, g))/dezil
+        # Auch sehr kleine Gewichte behalten, wenn der kumulierte Rang schon
+        # auf die nächste Grenze rundet. Alle Fälle dieser Bindung bleiben zusammen.
+        if b-a <= 1e-12:
+            for z in g:
+                yield replace(z, dezil=DEZILE[min(9, int(a))])
+            a = b
+            continue
         for j, d in enumerate(DEZILE):
             teil = min(b, j+1)-max(a, j)
             if teil > 1e-12:
@@ -86,7 +99,7 @@ def norm(zeilen, netto):
     return [gewichte[i] for i in range(len(zeilen))]
 
 
-def lauf(zeilen, m, verteilung=None):
+def lauf(zeilen, m, verteilung=None, bezugsmodell=None):
     """Kein ifo-Ergebnis in dieser Rechnung. Budgetgegenkonto Arbeitgeber separat."""
     cache = {}
     for z in zeilen:
@@ -95,7 +108,7 @@ def lauf(zeilen, m, verteilung=None):
             cache[h.id] = rechnen(h.fall, m)
         delta = [0.]*len(FELDER)
         plus = minus = 0.
-        for a, b, konto, ag in teilen(h, m, cache[h.id], "standard", z.unten, z.oben):
+        for a, b, konto, ag in teilen(h, m, cache[h.id], "standard", z.unten, z.oben, bezugsmodell):
             q = (b-a)/(z.oben-z.unten)
             diff = sum(konto)-sum(z.konto)
             fordere(z.netto+diff >= -22032, f"Lücke über Rundfunkbeitrag {h.id}")
@@ -128,13 +141,13 @@ def summen(zeilen, werte, gewichte=None):
             for g, d in konten.items()}
 
 
-def vergleich(daten):
+def vergleich(daten, bezugsmodell=None):
     """Zwei eigene Lesarten, dann Tabelle 1 und 3–9 nur als Maßstab."""
-    zeilen = list(raenge(list(referenzzeilen(daten))))
+    zeilen = list(raenge(list(referenzzeilen(daten, bezugsmodell))))
     modell, einzel, tabelle, zerlegung, budget = {}, [], [], [], []
     for p in PARTEIEN:
         for lesart in (PROGRAMM, IFO):
-            werte = list(lauf(zeilen, Paket(p, lesart)))
+            werte = list(lauf(zeilen, Paket(p, lesart), bezugsmodell=bezugsmodell))
             modell[p, lesart] = summen(zeilen, werte)
             if lesart == IFO:
                 studienwerte = werte
