@@ -78,6 +78,11 @@ class TestVersionierung(unittest.TestCase):
         self.versionen = lade("p04/versionen.json")
         self.register = lade("register.json")
 
+    def test_urspruenglicher_hash_bleibt_erhalten(self):
+        self.versionen["fassungen"][0]["sha256"]["messung.py"] = lade("p04/technik.json")["nachher"]
+        with self.assertRaisesRegex(ValueError, "Versionsnachweis"):
+            pruefe(self.versionen, self.register)
+
     def test_geaenderter_nachweis(self):
         self.versionen["fassungen"][0]["sha256"]["betreuung.md"] = ""
         with self.assertRaisesRegex(ValueError, "Versionsnachweis"):

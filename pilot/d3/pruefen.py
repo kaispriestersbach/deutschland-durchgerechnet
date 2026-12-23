@@ -15,8 +15,8 @@ from pilot.d1 import pruefen as d1
 from pilot.d2 import pruefen as d2
 from pilot.dp import pruefen as dp
 
-BELEGE = "0580491db76cd80d74264192cea9897c87f2af684a229559b6c331e76779ec85"
-PAKET = "20b524a57f2cdb9be1bcdfdf3855445c7510d06ffd9e91b96f8a12da67fcec66"
+BELEGE = "69694791c376ff7249ffda0696e9a5c8c508d62906588ddd5ea02f04d53cec8a"
+PAKET = "f447c9d847abc2d64d65791760e3d12362c26d4853905a9fcb297b6e05523dc5"
 
 
 def check(ok, text):

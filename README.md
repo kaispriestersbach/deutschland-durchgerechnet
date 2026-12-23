@@ -34,7 +34,13 @@ Der Pro-Kopf-Ausgleich ist ein eigenes Gedankenexperiment. Er stammt weder aus d
 
 Die zentrale Übersicht zum [**aktuellen Projektstand (Issue #72)**](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/72) zeigt Dir für jeden Meilenstein, welche Aufgaben noch offen sind und wovon sie abhängen. Über die Checkliste gelangst Du zu den einzelnen Issues und den zugehörigen Prüfunterlagen.
 
-**Arbeitsfassung 0.3 · Phase −1** — Die [Auswertung der sieben Wahlprogramme](forschung/programmauftrag/README.md) verbindet 644 PDF-Seiten mit 35 Themen, Datenbedarf und Gegenproben. Der [Vergleich nach Themen](forschung/programmauftrag/themen.md) führt von der Fundstelle zur Aufgabe auf GitHub. Eine unabhängige Prüfung und die eigene bundesweite Simulation stehen aus.
+**Arbeitsstand 0.3.1 · [Zwölfwochenplan](konzept/Entwicklungsplan-0.3.1.md)**
+
+Was spart ein Haushalt, wenn die Umsatzsteuer auf bestimmte Lebensmittel von sieben auf fünf Prozent sinkt? Bei einem Einkauf für 107 € sind es bei voller Weitergabe 2 €. Bleibt der Preis gleich, spart er nichts. Die [erste Fallstudie](forschung/machbarkeit/Studie.md) zeigt an drei künstlichen Haushalten auch, wer nach einer Umlage draufzahlt.
+
+Im [Meilenstein zur Machbarkeit](https://github.com/kaispriestersbach/deutschland-durchgerechnet/milestone/11) haben die [Haushaltsdaten](forschung/machbarkeit/Bevoelkerung.md) und die [unabhängige Prüfung](forschung/p11/Auftrag-0.3.1.md) Vorrang. Die bundesweite Verteilung bleibt offen. Der Mindestlohn dient vorerst als dokumentierter Entwicklungsfall.
+
+**Konzept 0.3 · Phase −1** · Die [Auswertung der sieben Wahlprogramme](forschung/programmauftrag/README.md) verbindet 644 PDF-Seiten mit 35 Themen, Datenbedarf und Gegenproben. Der [Vergleich nach Themen](forschung/programmauftrag/themen.md) führt von der Fundstelle zur Aufgabe auf GitHub. Eine unabhängige Prüfung und die eigene bundesweite Simulation stehen aus.
 
 **[AI Peer Review zur Arbeitsfassung 0.3](forschung/ai-peer-review/0.3/README.md)** · Wer die Zusatzsteuer trägt, entscheidet in 11 von 84 künstlichen Haushaltsvergleichen darüber, ob ein Gewinn oder ein Verlust entsteht. Das [KI-Gutachten](forschung/ai-peer-review/0.3/Gutachten.md) zeigt auch, wie Annahmen zum Mindestlohn und fehlende Kita-Daten die Ergebnisse verändern. [PDF mit 9 Seiten](forschung/ai-peer-review/0.3/Peer-Review-0.3.pdf)
 
@@ -42,7 +48,7 @@ Die zentrale Übersicht zum [**aktuellen Projektstand (Issue #72)**](https://git
 | --- | --- |
 | [Programmauftrag](https://github.com/kaispriestersbach/deutschland-durchgerechnet/milestone/10) · R0–R9 | Welche Unterschiede entscheiden über Verteilung, Finanzierung, Wirtschaft und gesellschaftliche Teilhabe? |
 | [Methodenpilot](konzept/Phase-0.md) · 12 Wochen Grundlagen und 17 Pilotwochen | Tragen Daten und Studien die Aussagen zu Lohn, Wohngeld und Betreuung? |
-| [Entwicklungsplan](konzept/Entwicklungsplan-0.3.md) · Umfang nach R9 | Welche Teilvergleiche halten einer unabhängigen Prüfung stand? Wo würde eine Lücke das Ergebnis verändern? |
+| [Gesamtplan 0.3](konzept/Entwicklungsplan-0.3.md) · Umfang nach R9 | Welche Teilvergleiche halten einer unabhängigen Prüfung stand? Wo würde eine Lücke das Ergebnis verändern? |
 
 Die [fünf Beispiele und 48 bisherigen Aufgaben](pilot/stand/README.md) dokumentieren den früheren Plan. Die Zeitangaben gelten nur für diesen Pilot und schließen seine unabhängige Prüfung ein.
 

@@ -1,0 +1,14 @@
+{
+  "quelle": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Konsumausgaben-Lebenshaltungskosten/Tabellen/privater-konsum-EVS-dezil-eur.html",
+  "tabellenstand": "2026-03-30",
+  "stand_geprüft": "2026-12-23",
+  "erhebungsjahr": 2023,
+  "einheit": "Euro je Privathaushalt und Monat",
+  "rang": "Haushaltsnettoeinkommen, aufsteigend, ohne Bedarfsgewichtung",
+  "gruppe": "Nahrungsmittel, Getränke und Tabakwaren",
+  "insgesamt": 436,
+  "dezile": [217, 262, 306, 348, 396, 444, 502, 556, 623, 706],
+  "rolle": "öffentliche Orientierung, kein zurückgehaltener Prüfwert",
+  "begünstigter_teil": null,
+  "historische_verfügbarkeit": false
+}

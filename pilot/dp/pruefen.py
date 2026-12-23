@@ -13,7 +13,7 @@ ROOT = HERE.parents[1]
 D2 = ROOT / "pilot/d2/bestand.json"
 TEILE = ("D2", "L1", "K1", "B2", "C1", "B3", "C2", "C3")
 SCHWERE = ("kritisch", "erheblich", "hinweis")
-KANDIDAT = "7ff7ac7e5c1d18ec93013d765853d545861a33e9"
+KANDIDAT = "10fa69ad86354eedc069ea5fcc1d4b1e7b173637"
 
 
 def fordere(ok, grund):
@@ -42,10 +42,10 @@ def datum(wert):
 
 
 def stand():
-    plan = lesen(HERE / "auftrag.json")
+    plan = lesen(HERE / "auftrag-0.3.1.json")
     d2 = lesen(D2)
     p11 = lesen(ROOT / "forschung/p11/paket.json")
-    fordere(plan["gegenstand"] == "Implementierung" and plan["fassung"] == "DP.1", "Prüfart")
+    fordere(plan["gegenstand"] == "Implementierung" and plan["fassung"] == "DP.2", "Prüfart")
     fordere(plan["externe_prueftage_geplant"] == 8 and plan["pilotwochen"] == [14, 15]
             and [(t["tag"], t["teil"]) for t in plan["tage"]] == list(enumerate(TEILE, 1)),
             "Acht separate externe Prüftage")
@@ -77,7 +77,7 @@ def version(uebergabe):
     for k, n in (("revision", 40), ("paket_sha256", 64), ("bestand_sha256", 64)):
         fordere(re.fullmatch("[0-9a-f]{%d}" % n, uebergabe[k]), f"Ungültig · {k}")
     fordere(uebergabe["d2_freigabe"] is True and uebergabe["revision"] not in (
-                KANDIDAT, "4c78a4371dfcb99709c71abc7e18928196e52eca",
+                KANDIDAT, "7ff7ac7e5c1d18ec93013d765853d545861a33e9", "4c78a4371dfcb99709c71abc7e18928196e52eca",
                 "35334628a1290466aa95bd1e2aa0ab74f1a53140"),
             "D2-Übergabe fehlt oder technischer Kandidat statt Prüffassung")
     return uebergabe["revision"] + "/" + uebergabe["paket_sha256"]

@@ -1,5 +1,7 @@
 # Sieben Wahlprogramme als Auftrag an die Simulation
 
+**Aktueller Arbeitsauftrag 0.3.1** · Für die [Lebensmittelsteuer](../machbarkeit/Studie.md) die Fundstelle, die Eingangsgrößen der Haushalte und die Rechnung bis zum Staatshaushalt prüfen. Der [Zwölfwochenplan](../../konzept/Entwicklungsplan-0.3.1.md) stellt die breite Umsetzung von R3 bis R8 zurück.
+
 **Konsolidiertes Regelregister · Bundestagswahl 2025 · 22. Dezember 2026**
 
 **Steuern, Vermögen, Erbschaften und Transfers** · [Wer gewinnt oder verliert in zwölf Testhaushalten?](r2/README.md) · [Annahmen und Grenzen](r2/Methode.md) · [Programmbelege](r2/ergebnisse/quellen.csv)
@@ -18,7 +20,7 @@ Welche Politik verändert das verfügbare Einkommen, wer bezahlt sie und was ver
 
 [35 Themen mit PDF-Fundstellen](themen.md) · [105 Antworten auf 15 Vergleichsfragen](vergleich.csv) · [34 Prüffälle](prueffaelle.csv) · [Entwicklungsplan 0.3](../../konzept/Entwicklungsplan-0.3.md) · [Aufgaben auf GitHub](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/72)
 
-## Was zuerst gebaut werden sollte
+## Ausbau nach dem Machbarkeitsnachweis
 
 Für die erste gemeinsame Rechenprobe brauchen wir einen Haushalt mit Erwerbs- und Kapitaleinkommen, einen Betrieb mit ausgewiesener Eigentümerschaft und eine öffentliche Kasse. Dieselben Personen altern, können ein Kind bekommen, zuziehen, ausreisen oder in Rente gehen. Für jeden Eingriff führen wir den Weg über die Beteiligten bis zum Budget und zum tatsächlichen Zugang zu Leistungen nach.
 

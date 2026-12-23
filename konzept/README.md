@@ -1,6 +1,8 @@
 # Konzept und Entwicklungsplan
 
-**Aktuell ist Arbeitsfassung 0.3 vom 22. Dezember 2026.** Der [Entwicklungsplan](Entwicklungsplan-0.3.md) beginnt mit den Anforderungen aus den sieben Wahlprogrammen. Der [Themenvergleich](../forschung/programmauftrag/themen.md) erschließt die Quellen.
+**Arbeitsplan 0.3.1 vom 23. Dezember 2026** · Der [Nachtrag für die nächsten zwölf Wochen](Entwicklungsplan-0.3.1.md) zieht die [Fallstudie](../forschung/machbarkeit/README.md), den Aufbau der Ausgangsbevölkerung und die externe Prüfung vor. Lesefassung und PDF dokumentieren weiterhin die unveränderte Grundlage 0.3.
+
+**Konzept 0.3 vom 22. Dezember 2026.** Der [Entwicklungsplan](Entwicklungsplan-0.3.md) beginnt mit den Anforderungen aus den sieben Wahlprogrammen. Der [Themenvergleich](../forschung/programmauftrag/themen.md) erschließt die Quellen.
 
 Die [Lesefassung](Deutschland-durchgerechnet.html) und das [PDF](Deutschland-durchgerechnet.pdf) beruhen auf [Konzept 0.3](Konzept-0.3.md), den [zwölf Forschungsaufträgen](Phase-0.md), dem [Entwicklungsplan 0.3](Entwicklungsplan-0.3.md) und dem [Quellenverzeichnis](quellen.json). Zum Erzeugen zuerst `python3 konzept/werkzeuge/bauen.py` mit Pandoc und anschließend `node konzept/werkzeuge/druck.cjs` mit Playwright und Chrome aus dem Projektstamm ausführen.
 

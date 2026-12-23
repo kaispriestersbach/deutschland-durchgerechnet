@@ -33,6 +33,9 @@ def pruefe(verzeichnis, register):
         raise ValueError("Protokollbestand unvollständig")
     # Das vorab festgelegte Protokoll behält den Hash der damaligen Implementierung.
     korrektur = json.loads((HERE / "technik.json").read_text(encoding="utf-8"))
+    if (korrektur["protokollfassung"] != 1 or
+            versionen[0]["sha256"]["messung.py"] != korrektur["vorher"]):
+        raise ValueError("Versionsnachweis der ursprünglichen Messung fehlt")
     for datei, erwartet in aktuell["sha256"].items():
         if datei == "messung.py" and erwartet == korrektur["vorher"]:
             erwartet = korrektur["nachher"]

@@ -1,6 +1,6 @@
 {
-  "fassung": "D2.1",
-  "quellstand": "7ff7ac7e5c1d18ec93013d765853d545861a33e9",
+  "fassung": "D2.2",
+  "quellstand": "10fa69ad86354eedc069ea5fcc1d4b1e7b173637",
   "status": "technische Vorfassung",
   "d1_abgeschlossen": false,
   "dp_freigabe": false,
@@ -14,7 +14,7 @@
     "forschung/p04/README.md": "d207fb9103a1327f2cf7aec5668babe0451addcb4d5a9eef0e80184df897e0a5",
     "forschung/p04/betreuung.md": "6a55da43c5b227f536817c4e7b429661e255b747bc6dcbca8614527ff963f01c",
     "forschung/p04/lohn.md": "52b85ad3d2e9ae3b053f6eee52f4a9d7f2c8d9466dfd4e8bd79583c998007b16",
-    "forschung/p04/messung.py": "cb76b14e1b72ada0b8b4d1d1b11a1602fd41e648a3890a2cf0c89b69977d8572",
+    "forschung/p04/messung.py": "cf27b09d5f4b0a18b0e9854f304c56b95b64dbf6fc390b649a24666394d436d1",
     "forschung/p04/versionen.json": "7cb49b320cbe2649c7d60481e35313b073e17054290ea2a7ceb031a6c000f9e6",
     "forschung/p05/betreuung.json": "3f080a5cd1d7636836bf20a31d9d649d2d8c698167854e8bfd05c15a41ec83d7",
     "forschung/p05/lohn.json": "8e909e699fbf9195c6b842502968aaa47abedb60bf732b5b4373c9227ce0e4d6",
@@ -146,7 +146,7 @@
     "ergebnisse/c4.json": "e3c76759a4928b2e11643a4dce74c1f4b122bfb973103b52fe172e9b907808cd"
   },
   "sha256_begleitdateien": {
-    "pilot/d2/README.md": "ebf16ad89ae80a36d4cc5a7dd0d2ebddcb853fa535cc72dfa67897d9740a91fd",
+    "pilot/d2/README.md": "f0f22b23d1e9a9ada3353e5ca168e8729ed05f9e1b52b5a0b2e2bb2f44ccef5e",
     "pilot/test_d2.py": "8e5e581391b205025b8c2196f8fb44fa9c15b36bb8867bd513f7d3b7bdb6a329"
   }
 }

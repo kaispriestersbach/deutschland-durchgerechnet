@@ -2,15 +2,15 @@
 
 [Auftrag #16](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/16) · [Grundlage 800641f](https://github.com/kaispriestersbach/deutschland-durchgerechnet/commit/800641f2474024fda9fbd84f6af094bb3bc19899) · [Vollständige Entscheidungsmatrix](entscheidung.json) · [Belegstand](belegstand.json)
 
-**D3.1 vom 20.12.2026 · Vorschlag an die Forschungsleitung für Woche 16–17.** Nacharbeit. Zwei künstliche Fallrechnungen sind technisch nachvollziehbar. Eine öffentliche Wirkungsbewertung und der Einstieg in M5 bleiben gesperrt. Kein Beschluss liegt vor.
+**D3.1 mit aktualisiertem technischem Belegstand vom 23.12.2026 · Vorschlag an die Forschungsleitung für Woche 16–17.** Nacharbeit. Zwei künstliche Fallrechnungen sind technisch nachvollziehbar. Eine öffentliche Wirkungsbewertung und der Einstieg in M5 bleiben gesperrt. Kein Beschluss liegt vor.
 
 ## Welche Prüfungen gehören zusammen?
 
 | Arbeit | Gegenstand | Ergebnis und Grenze |
 |---|---|---|
 | [D1](../d1/plan.json) | D1-01 mit C3.2 und Zusatzkarte | [Keine Runde](../d1/erhebung.json). Verständlichkeit unbekannt, auch bei der Unterscheidung von Szenario und Wahrscheinlichkeit oder Verfahren und Lohnbetrag. |
-| [D2](../reproduktionsbericht.md) | D2.1, [Quellstand 7ff7ac7](https://github.com/kaispriestersbach/deutschland-durchgerechnet/commit/7ff7ac7e5c1d18ec93013d765853d545861a33e9) | Intern wiederholt. 114 Tests im isolierten Bestand, 24 konstruierte Haushalte, vier identische Exporte. Browserprüfung und dokumentierte Korrekturen an Fokus, Druck, Zeilenlinks und Versionsangabe gelten für C3.2. |
-| [D-P](../dp/auftrag.json) | DP.1 verweist auf denselben D2-Bestand | Weder Übergabe noch unabhängige Replikation oder Votum. Schwere und Vollständigkeit etwaiger Befunde offen. Auch die separate [P11-Entwurfsprüfung](../../forschung/p11/README.md) steht aus. |
+| [D2](../reproduktionsbericht.md) | D2.2, [Quellstand 10fa69a](https://github.com/kaispriestersbach/deutschland-durchgerechnet/commit/10fa69ad86354eedc069ea5fcc1d4b1e7b173637) | Intern wiederholt. 114 Tests im isolierten Bestand, 24 konstruierte Haushalte, vier identische Exporte. Browserprüfung und dokumentierte Korrekturen an Fokus, Druck, Zeilenlinks und Versionsangabe gelten für C3.2. |
+| [D-P](../dp/auftrag-0.3.1.json) | DP.2 verweist auf denselben D2-Bestand | Weder Übergabe noch unabhängige Replikation oder Votum. Schwere und Vollständigkeit etwaiger Befunde offen. Auch die separate [P11-Entwurfsprüfung](../../forschung/p11/README.md) steht aus. |
 
 Der Prüfer gleicht den Hash der D1-Oberfläche mit D2 ab, baut das interne ZIP neu und vergleicht Quellstand und Manifest mit D-P. Die vollständigen SHA-256-Werte stehen in der JSON-Ausgabe unter `pruefstand`. Der Wiederaufbau wiederholt die isolierten Pakettests. Die Browser-, Datenschutz- und Rechtsprüfungen müssen am neuen Stand eigens wiederholt werden.
 
