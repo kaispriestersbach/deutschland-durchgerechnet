@@ -1,5 +1,7 @@
 # Was lässt sich ohne eigene Personenverläufe überprüfen?
 
+**[Kausale Bestandsaufnahme des Mindestlohnmodells](lohnmodell/Kausalitaet.md)** · Was der Vergleich tatsächlich misst und welche Wirkungen das Modell ausschließt.
+
 **[Wie stark niedrige Löhne steigen oder sinken](lohnmodell/Hoehe.md)** · Bedingte Beträge nach Ausgangslohn und Folgen für beide Mindestlohnreformen.
 
 **[Wie häufig niedrige Löhne sinken, gleich bleiben oder steigen](lohnmodell/Starrheit.md)** · Verdienständerungen im selben Betrieb und der Vergleich beider Reformen.

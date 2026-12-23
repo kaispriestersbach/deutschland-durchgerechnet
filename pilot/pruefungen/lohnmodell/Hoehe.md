@@ -2,6 +2,8 @@
 
 **Deutschland durchgerechnet · Entwicklungsrechnung P.1 · 23. Dezember 2026**
 
+[Einordnung der Wirkungen und Grenzen von P.1](Kausalitaet.md) · [Regeln, Quellen und Gegenproben](Regelregister.md)
+
 Zwölf Monate nach der Einführung von 8,50 € ergibt das Modell **21,64 €** zusätzliches Monatsbrutto je anfangs betroffener Person. Für die Erhöhung auf 12 € sind es **31,37 €**. Gegenüber [O.1](Starrheit.md) sinken die Effekte um 5,10 € und 1,23 €. Die Differenzen sind vor Rundung berechnet.
 
 **Für 2015 bleibt P.1 eine Sensitivitätsrechnung.** Das Modell trifft zwar die mittlere Lohnentwicklung vor der Einführung besser, produziert aber sehr hohe einzelne Zuwächse und verfehlt die längerfristigen Vergleichswerte stärker. Für 2022 liegen die kurzfristigen Monatsverdienstwirkungen etwas näher an den Studienwerten. Die öffentlich zugänglichen Studien bestimmen die Höhe der Kürzungen und Erhöhungen für die deutschen Zielgruppen nur indirekt.

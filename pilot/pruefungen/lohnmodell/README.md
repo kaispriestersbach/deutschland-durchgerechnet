@@ -2,6 +2,8 @@
 
 **Deutschland durchgerechnet · Entwicklungsrechnung C.1 vom 22.12.2026**
 
+Die [kausale Bestandsaufnahme zu P.1](Kausalitaet.md) zeigt, welche Ergebnisse die Regeln vorgeben. Im [Regelregister](Regelregister.md) stehen Annahmen und Gegenproben.
+
 Die [Auswertung P.1](Hoehe.md) schätzt die Höhe einzelner Lohnsteigerungen und Kürzungen nach Ausgangslohn und rechnet beide Reformen neu.
 
 Die [Auswertung O.1](Starrheit.md) untersucht sinkende, unveränderte und steigende Nominallöhne im selben Betrieb und prüft beide Reformen.
