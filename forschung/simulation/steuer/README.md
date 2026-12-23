@@ -1,6 +1,10 @@
 # Wie weit liegen wir bei Steuern und Transfers vom ifo entfernt?
 
-> **Aktueller Stand** · Der [dritte Lauf](spitze/README.md) verbindet die Einkommensspitze mit der Vermögensverteilung und vergleicht Steuerstatistik und EU-SILC. Der [zweite Lauf](bezug/README.md) bildet geringe Familieneinkommen und den Leistungsbezug genauer ab und stellt alle 119 Vergleiche gegenüber. Die folgenden Werte bleiben als Ausgangsrechnung erhalten.
+> **Aktueller Stand** · Der [sechste Lauf](versicherung/README.md) vergleicht Beiträge für Selbständige und auf Kapitalerträge bei allen sieben Parteien. 71 Varianten und 27 Gegenproben zeigen getrennt, wie sich die geänderte Beitragsrechnung und die zusätzlich einbezogenen Reformen auswirken.
+
+> Der [fünfte Lauf](bandbreiten/README.md) rechnet alle sieben Programme mit Bandbreiten und neuen Hauptannahmen für Die Linke, AfD und BSW. Im Vergleich zum vierten Lauf sinkt der mittlere absolute Abstand zum ifo von 402 auf 333 € insgesamt und von 979 auf 847 € im obersten Zehntel.
+>
+> Der [Vergleich einzelner Auslegungen](lesarten/README.md) prüft für Die Linke, AfD und BSW auf dem Stand des vierten Laufs, wie sich die Abstände zum ifo insgesamt und im obersten Zehntel verändern. Der [vierte Lauf](ueberleitung/README.md) gleicht Steuerfälle mit der Einkommensverteilung in EU-SILC ab und zeigt die Änderungen im obersten Zehntel sowie insgesamt. Der [dritte Lauf](spitze/README.md) verbindet die Einkommensspitze mit der Vermögensverteilung und vergleicht Steuerstatistik und EU-SILC. Der [zweite Lauf](bezug/README.md) bildet geringe Familieneinkommen und den Leistungsbezug genauer ab und stellt alle 119 Vergleiche gegenüber. Die folgenden Werte bleiben als Ausgangsrechnung erhalten.
 
 **Erste eigene Rechnung vom 23. Dezember 2026** · [Rechenweg und Quellen](Methode.md) · [119 Gruppenvergleiche](ergebnisse/vergleich.csv) · [Staat und Arbeitgeber](ergebnisse/staat.csv) · [Zuordnung zum Programmregister](zuordnung.csv) · [Gesamtprojekt](../../../konzept/Entwicklungsplan-0.4.md)
 

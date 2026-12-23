@@ -70,20 +70,26 @@ def obere(index=INDEX, konstant=False):
     """Lohnanteil in der Klasse als Anteilsziel über beide Erwachsenen, einschließlich Zweitlohn."""
     for r in STEUER:
         n = r["Faktor"]
-        lohn = r["Lohn"]/r["Summe"]
-        for j, (betrag, teil) in enumerate(stuetzstellen(r, konstant)):
-            ziel = round(betrag*index*100)
-            for k, kinder in enumerate((.95, .03, .02) if n == 1 else (.56, .20, .24)):
-                a, b = (fall(n, k, ziel, mode) for mode in (True, False))
-                # Fälle nur mit Lohn und Gewinnfälle mit etwaigem Zweitlohn.
-                plus = a.brutto*(1-lohn)
-                minus = b.brutto*lohn-sum(t.lohn for t in b.erw)
-                p = minus/(plus+minus)
-                fordere(0 < p < 1, "Unmögliche Lohnquote")
-                for t, (f, quote) in enumerate(((a, p), (b, 1-p))):
-                    w = r["Fälle"]/1e6*teil*kinder*quote
-                    yield Profil(f"S{klasse(r)}-{j}-{k}-{t}", f, w, klasse(r), ziel,
-                                 4800*n+1200*k, 53000*n, spitze=True)
+        kinder = (.95, .03, .02) if n == 1 else (.56, .20, .24)
+        yield from aufteilen(r, index, konstant, r["Lohn"]/r["Summe"], kinder)
+
+
+def aufteilen(r, index, konstant, lohn, kindergewichte):
+    """Einen Klassenbetrag erhalten und auf Lohn- und Gewinnfälle verteilen."""
+    n = r["Faktor"]
+    for j, (betrag, teil) in enumerate(stuetzstellen(r, konstant)):
+        ziel = round(betrag*index*100)
+        for k, kinder in enumerate(kindergewichte):
+            a, b = (fall(n, k, ziel, mode) for mode in (True, False))
+            # Fälle nur mit Lohn und Gewinnfälle mit etwaigem Zweitlohn.
+            plus = a.brutto*(1-lohn)
+            minus = b.brutto*lohn-sum(t.lohn for t in b.erw)
+            p = minus/(plus+minus)
+            fordere(0 < p < 1, "Unmögliche Lohnquote")
+            for t, (f, quote) in enumerate(((a, p), (b, 1-p))):
+                w = r["Fälle"]/1e6*teil*kinder*quote
+                yield Profil(f"S{klasse(r)}-{j}-{k}-{t}", f, w, klasse(r), ziel,
+                             4800*n+1200*k, 53000*n, spitze=True)
 
 
 def kapital(f):

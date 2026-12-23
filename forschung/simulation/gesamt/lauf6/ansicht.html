@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wer gewinnt nach der Gegenfinanzierung? · Deutschland durchgerechnet</title>
+<link rel="icon" href="data:,">
+<style>
+:root{--ink:#112f40;--blue:#126883;--muted:#465f6c;--rule:#d3dfe2;--pale:#eaf3f6;--gold:#ffca73;--plus:#076c60;--minus:#a33d2b}
+*{box-sizing:border-box}
+body{margin:0;background:#f3f6f7;color:var(--ink);font:16px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.frame{max-width:1310px;margin:auto;padding:23px clamp(14px,3vw,40px)}
+header{background:var(--ink);color:white;border-bottom:4px solid var(--gold)}
+h1,h2,p{margin:0}
+header .frame{padding-top:27px;padding-bottom:24px}
+header .tag{font-weight:750;color:var(--gold);text-transform:uppercase;letter-spacing:.11em;font-size:.78rem}
+h1{font-size:clamp(1.9rem,3.8vw,2.85rem);line-height:1.13;letter-spacing:-.04em;margin:.23em 0}
+header p{max-width:94ch;color:#dbebf1}
+.filters{display:grid;grid-template-columns:1fr 2fr 1.8fr;gap:14px}
+label{display:block;color:var(--muted);font-size:.82rem;font-weight:650;min-width:0}
+select,button{font:inherit;background:white;color:var(--ink);cursor:pointer}
+select{appearance:auto;width:100%;margin-top:5px;border:1px solid #8aabb7;border-radius:6px;padding:9px 10px;font-size:1rem}
+:focus-visible{outline:3px solid #c46b10;outline-offset:3px}
+#regel{margin:.65rem 0 1.1rem;color:var(--muted);font-size:.94rem}
+section{background:white;border:1px solid var(--rule);border-radius:11px;padding:19px 22px;margin-bottom:19px}
+h2{font-size:1.32rem;line-height:1.23;letter-spacing:-.023em}
+section p,.foot{font-size:.9rem;color:var(--muted);margin-top:6px}
+.sub{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.chip{display:inline-block;background:var(--pale);color:var(--blue);font-size:.87rem;font-weight:690;padding:.28rem .7rem;border-radius:6px}
+.cols,.zeile{display:grid;grid-template-columns:1.15fr 1.06fr 1fr 1.1fr 1.03fr 2.45fr 1.07fr;align-items:center;gap:12px;text-align:right}
+.cols{color:var(--muted);font-weight:620;font-size:.8rem;margin:14px 0 1px}
+.cols span:first-child,.zeile strong:first-child{text-align:left}
+.zeile{width:100%;padding:10px 0;border:0;border-top:1px solid var(--rule);font-size:1rem}
+.zeile:hover,.zeile[aria-pressed=true]{background:#edf5f7;box-shadow:-10px 0 #edf5f7,10px 0 #edf5f7}
+.zeile[aria-pressed=true] strong:first-child{text-decoration:underline;text-decoration-color:var(--blue);text-decoration-thickness:2px;text-underline-offset:4px}
+.zeile .haupt{font-weight:780;font-size:1.08rem}
+.teil{display:grid;grid-template-columns:3.85em 1fr 3.85em;align-items:center;gap:8px;font-size:.91rem;font-weight:640}
+.balken{height:10px;display:flex;background:#d4dfe3;border-radius:2px;overflow:hidden;justify-content:space-between}
+.balken i{background:var(--plus)}
+.balken b{background:#c0563e}
+.plus{color:var(--plus)}
+.minus{color:var(--minus)}
+.teil .minus{text-align:left}
+.cols .legende{display:flex;justify-content:space-between;gap:5px}
+.foot{border-top:1px solid var(--rule);padding-top:11px;margin-top:3px;font-size:.86rem}
+.mob{display:none}
+.scroll{overflow:auto;margin-top:13px}
+table{width:100%;border-spacing:0;border-collapse:separate;white-space:nowrap;font-size:.94rem;text-align:right}
+td,th{padding:9px 10px;border-bottom:1px solid #e3eaed}
+th{font-size:.85rem}
+thead th{color:var(--muted);font-weight:620}
+td:first-child,th:first-child{text-align:left;position:sticky;left:0;background:white;z-index:1}
+#dezile{border-spacing:3px;font-size:.87rem}
+#dezile td{border-radius:4px;padding:0;border:0;font-weight:660}
+#dezile button{display:block;width:100%;padding:11px 8px;text-align:right;border:none;background:transparent}
+#dezile button:hover,#dezile button:focus-visible{outline:2px solid #126883;outline-offset:-3px;border-radius:4px}
+.anzeige{display:flex;gap:12px;flex-wrap:wrap}
+.anzeige label{flex:1 1 auto}
+.anzeige select{font-size:.92rem}
+#dezile th{border:0}
+#dezile td.aktiv{outline:2px solid var(--ink);outline-offset:-2px}
+#details .sub label{min-width:170px}
+#details .daten{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:17px 0}
+.daten div{background:#f1f5f6;padding:12px 14px;border-radius:7px;font-size:.85rem;color:var(--muted)}
+.daten strong{display:block;font-size:1.3rem;color:var(--ink)}
+tr.aktiv th,tr.aktiv td{background:var(--pale)}
+details{margin-top:15px}
+summary{font-size:.97rem;font-weight:680;cursor:pointer}
+footer{padding-bottom:20px}
+footer p{max-width:105ch;font-size:.92rem;color:var(--muted)}
+nav{display:flex;flex-wrap:wrap;gap:6px 19px;margin:15px 0 0}
+a{color:var(--blue);text-underline-offset:3px;font-size:.9rem}
+@media(max-width:1030px){
+.cols,.zeile{gap:7px;grid-template-columns:1fr 1fr .95fr 1.08fr 1fr 1.7fr .9fr;font-size:.88rem}
+.cols{font-size:.75rem}
+.teil{grid-template-columns:3.8em 1fr 3.8em;font-size:.8rem;gap:4px}
+.zeile .haupt{font-size:.94rem}
+}
+@media(max-width:850px){
+.filters{grid-template-columns:1fr 2fr}
+.filters label:last-child{grid-column:span 2}
+.cols{display:none}
+#vergleich{margin-top:12px}
+.zeile{grid-template-columns:1fr 1fr 1fr;gap:8px 12px;text-align:left;padding:14px 0}
+.zeile strong:first-child{grid-row:1;grid-column:1/3;font-size:1.05rem}
+.zeile .haupt{grid-row:1;grid-column:3;text-align:right;font-size:1.1rem}
+.mob{display:block;font-size:.7rem;line-height:1.25;color:var(--muted);font-weight:500;white-space:normal}
+.teil{grid-column:1/3;font-size:.83rem;grid-template-columns:auto 1fr auto;gap:6px}
+.zeile>span:last-child,.zeile>span:nth-child(5){text-align:right}
+.teil .mob{display:inline;font-size:inherit;color:inherit}
+#details .daten{grid-template-columns:1fr 1fr}
+section{padding:16px}
+}
+@media(max-width:530px){
+.filters{display:flex;flex-direction:column;gap:9px}
+header p{font-size:.9rem}
+h2{font-size:1.14rem}
+.frame{padding-top:16px}
+#details .sub label{width:100%}
+.daten div{padding:8px;font-size:.76rem}
+.daten strong{font-size:1.02rem}
+.sub{gap:7px}
+}
+@media print{body{font-size:12px}header{background:white;color:var(--ink)}header p,header .tag{color:var(--muted)}nav{display:none}section{break-inside:avoid}.frame{max-width:none;padding:7px}.scroll{overflow:visible}#dezile td{padding:4px;font-size:10px}*{print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header><div class="frame">
+<div class="tag">Deutschland durchgerechnet · Gesamtbilanz · Lauf 6</div>
+<h1>Wer gewinnt nach der Gegenfinanzierung?</h1>
+<p>Sieben Programmausschnitte auf derselben synthetischen Bevölkerung. Die Beträge zeigen die Änderung des Familienbudgets gegenüber dem Ausgangsrecht in Euro von 2025. Alleinstehende zählen als eigene Kernfamilie.</p>
+</div></header>
+<main class="frame">
+<div class="filters">
+<label>Zeitraum<select id="jahr"><option>2026</option><option>2027</option><option>2028</option><option>2029</option><option value="alle">Summe 2026–29</option></select></label>
+<label>Gruppe<select id="gruppe"></select></label>
+<label>Finanzierung der Restlücke<select id="weg"></select></label>
+</div>
+<p id="regel"></p>
+<section>
+<div class="sub"><h2 id="titel"></h2><span id="umfang" class="chip"></span></div>
+<p>Im Mittel je Kernfamilie und als Anteil der Familien in der Gruppe. Wähle eine Partei für den Vergleich der Finanzierungen weiter unten.</p>
+<div class="cols" aria-hidden="true"><span>Partei</span><span>Vor Umlage</span><span>Umlage</span><span>Danach</span><span>Median</span><span class="legende"><b class="plus">Gewinn</b><b class="minus">Verlust</b></span><span>Plus → Minus</span></div>
+<div id="vergleich" aria-live="polite"></div>
+<p class="foot">„Plus → Minus“ zählt alle Familien der Gruppe, die vor der Umlage im Plus und danach im Minus liegen. Grau bleibt der Anteil ohne Änderung. Der Median teilt die Familien nach Höhe der Budgetänderung in zwei Hälften.</p>
+</section>
+<section>
+<div class="sub"><h2 id="matrixtitel">Vom niedrigsten zum höchsten Einkommen</h2>
+<div class="anzeige">
+<label>Vergleichen nach<select id="gliederung"><option value="dezile">Einkommenszehnteln</option><option value="finanzierung">Finanzierungswegen</option></select></label>
+<label>Ergebnis<select id="messung"><option value="nach">Durchschnitt je Familie in €</option><option value="median">Median je Familie in €</option><option value="gewinn">Anteil mit Gewinn in %</option><option value="verlust">Anteil mit Verlust in %</option></select></label>
+</div></div>
+<p id="deziltext"></p>
+<div class="scroll" tabindex="0" role="region" aria-labelledby="matrixtitel"><table id="dezile"></table></div>
+<p class="foot" id="matrixinfo"></p>
+</section>
+<section id="details">
+<div class="sub"><h2 id="wahl"></h2><label>Partei<select id="partei"></select></label></div>
+<p id="info"></p>
+<div id="konten" class="daten"></div>
+<p id="sozial"></p>
+<div class="scroll" tabindex="0" role="region" aria-label="Vergleich der sechs Finanzierungswege"><table id="wege"></table></div>
+<p class="foot" id="erklaerung"></p>
+<details id="robust"><summary>Wie viele Familien gewinnen oder verlieren bei allen drei Vollfinanzierungen?</summary><p id="stabil"></p></details>
+<details id="sens"><summary>Was ändern Gewichte, Wechselkosten und Rücklagen im ersten Jahr?</summary><p>Jeweils eine Annahme wird verändert, die Umlage wird neu bestimmt. Die Beträge gelten für die gewählte Gruppe, die Lücke für die ganze Bevölkerung.</p><div class="scroll" tabindex="0" role="region" aria-label="Gegenproben"><table id="proben"></table></div></details>
+</section>
+<footer>
+<p><strong>Interne Modellrechnung.</strong> Die Finanzierungsregeln sind vergleichbare Annahmen des Projekts. Darin enthalten sind modellierte Zahlungen, Preiseffekte, ersparte Eigenzahlungen und Abgaben auf Vermögen. Neue Rentenansprüche, Verhaltensänderungen und der volle Nutzen öffentlicher Leistungen bleiben offen. Die drei vollständigen Umlagen verteilen denselben Betrag unterschiedlich. Kredite verschieben Kosten über den betrachteten Zeitraum hinaus.</p>
+<nav><a href="Ergebnisse.md">Ergebnisse</a><a href="Methode.md">Methode und Quellen</a><a href="gruppen.csv" download>Alle Gruppen · CSV</a><a href="jahre.csv" download>Jahreskonten · CSV</a><a href="bausteine.csv" download>Bausteine · CSV</a><a href="vierjahre.csv" download>Vier Jahre · CSV</a><a href="stabil.csv" download>Stabilität · CSV</a><a href="proben.csv" download>Gegenproben · CSV</a><a href="gewichte.csv" download>Gewichte · CSV</a></nav>
+</footer>
+</main>
+<script>
+"use strict";
+const roh=/*DATEN*/;
+const $=id=>document.getElementById(id);
+const daten={};
+for(const [k,v] of Object.entries(roh)){
+  if(k==="parteien") continue;
+  const [titel,...zeilen]=v;
+  daten[k]=zeilen.map(row=>Object.fromEntries(titel.map((s,i)=>[s,row[i]])));
+}
+const parteien=Object.keys(roh.parteien);
+const wege={
+ netto:"Proportional zum Netto",schutz:"Netto über Freibetrag",est:"Zuschlag auf Einkommensteuer",
+ mix:"Halb Netto, halb Kredit",kopf:"Pauschale je Erwachsenem",kredit:"Kredit ohne Umlage"
+};
+const regeln={
+ netto:"Alle tragen denselben Prozentsatz ihres positiven Ausgangsnettos. Bei jedem Programm wird der Satz so bestimmt, dass die Lücke geschlossen wird.",
+ schutz:"Nur der Teil des Ausgangsnettos oberhalb von 17.334 € je Bedarfsgewicht wird herangezogen. Auch nach der Reform bleibt dieser Betrag bei der Umlage geschützt.",
+ est:"Alle tragen einen Zuschlag auf ihre bisherige Einkommensteuer einschließlich Abgeltungsteuer. Wer keine solche Steuer zahlt, bleibt von der Umlage befreit.",
+ mix:"Die Hälfte der Lücke wird proportional zum positiven Ausgangsnetto erhoben. Den Rest und eventuelle Ausfälle decken Kredite.",
+ kopf:"Belastungsprobe mit einem gleichen Betrag pro erwachsener Person. Was das verfügbare Geld übersteigt, wird über Kredite finanziert.",
+ kredit:"Vergleich ohne aktuelle Umlage. Der Staat nimmt die gesamte Lücke samt Zinsen auf Kredit. Die spätere Tilgung bleibt offen."
+};
+const typen={Gesamt:"Alle Kernfamilien",Single:"Alleinstehende",Eineltern12:"Alleinerziehende · 1–2 Kinder",Eineltern3:"Alleinerziehende · ab 3 Kindern",
+ Paar:"Paare ohne Kinder",Familie12:"Paare · 1–2 Kinder",Familie3:"Paare · ab 3 Kindern",
+ Rentenbezug:"Mit Rentenbezug",Transferbezug:"Mit Transferbezug","Ohne Transferbezug":"Ohne Transferbezug",
+ "Selbständige":"Mit selbständigem Einkommen","Kapitalerträge":"Mit Kapitalerträgen",Privatversichert:"Mit privat Versicherten"};
+const dezile=Array.from({length:10},(_,i)=>"D"+(i+1));
+const name=g=>typen[g]|| (dezile.includes(g)?g+" · "+(g==="D1"?"Unterste 10 %":g==="D10"?"Oberste 10 %":g.slice(1)+". Einkommenszehntel"):
+ g.startsWith("V")?"Vermögen · "+g.slice(1).replace("-","–")+" %":g);
+const opt=(k,v)=>'<option value="'+k+'">'+v+'</option>';
+const optionen=obj=>Object.entries(obj).map(([k,v])=>opt(k,v)).join("");
+const liste=[...new Set(daten.gruppen.map(r=>r.gruppe))];
+$("gruppe").innerHTML=["Gesamt",...dezile,...liste.filter(k=>k!=="Gesamt"&&!dezile.includes(k))].map(k=>opt(k,name(k))).join("");
+$("weg").innerHTML='<optgroup label="Vollfinanzierung">'+optionen(Object.fromEntries(Object.entries(wege).slice(0,3)))+'</optgroup><optgroup label="Weitere Vergleiche">'+optionen(Object.fromEntries(Object.entries(wege).slice(3)))+'</optgroup>';
+$("partei").innerHTML=optionen(roh.parteien);
+const fmt=[0,1,2,3].map(d=>new Intl.NumberFormat("de-DE",{minimumFractionDigits:d,maximumFractionDigits:d}));
+const zahl=(x,d=0)=>fmt[d].format(Math.abs(x));
+const geld=(x,sign=true)=>Math.abs(x)<.005?"0 €":(x<0?"−":sign?"+":"")+(Math.abs(x)<.5?"<1":zahl(x))+" €";
+const anteil=x=>zahl(x,1)+" %";
+const mrd=x=>(x<-.04999?"−":"")+zahl(x,1)+" Mrd. €";
+const klasse=x=>x>=.005?"plus":x<=-.005?"minus":"";
+const mark=x=>'<span class="'+klasse(x)+'">'+geld(x)+'</span>';
+const mob=s=>'<small class="mob">'+s+'</small>';
+const kopf=sp=>'<thead><tr>'+sp.map(x=>'<th scope="col">'+x+'</th>').join("")+'</tr></thead>';
+const zellen=z=>z.map(x=>'<td>'+x+'</td>').join("");
+const beschriftung={gewichte:"Neu gewichtete Fälle",kosten70:"Wechselkosten −30 %",kosten130:"Wechselkosten +30 %",vorsorge:"Rentenbeiträge gebunden"};
+function matrix(rows,gruppe,zeit,g,w){
+ const quer=$("gliederung").value==="finanzierung";
+ const feld=$("messung").value,prozent=["gewinn","verlust"].includes(feld);
+ const text=$("messung").selectedOptions[0].textContent;
+ const spalten=quer?Object.keys(wege):dezile;
+ const namen=quer?["Netto","Freibetrag","Steuer","Mix","Pauschale","Kredit"]:dezile;
+ const werte=quer?gruppe:rows.filter(r=>r.weg===w&&dezile.includes(r.gruppe));
+ const masstab=prozent?50:Math.log1p(Math.max(1,...werte.map(r=>Math.abs(r[feld]))));
+ $("matrixtitel").textContent=quer?"Wer trägt die Restlücke?":"Vom niedrigsten zum höchsten Einkommen";
+ $("deziltext").textContent=text+" · "+(quer?name(g):wege[w])+" · "+zeit+". Wähle eine Zelle für den Vergleich oben.";
+ $("matrixinfo").textContent=(quer?"Netto, Freibetrag und Steuer decken die Lücke vollständig. Mix, Pauschale und Kredit lassen eine Restschuld. ":
+   "Jedes Zehntel enthält gleich viele Personen, geordnet nach dem bedarfsgewichteten Ausgangsnetto. ")+
+   (prozent?"Grün zeigt eine Mehrheit mit Gewinn, Rot eine Mehrheit mit Verlust. Bei genau 50 % oder ohne Mehrheit bleibt die Zelle weiß.":
+   "Grün zeigt ein Plus, Rot ein Minus. Die Farbstärke folgt dem Betrag auf einer logarithmischen Skala. Mittelwerte können einzelne Verluste oder Gewinne verdecken.");
+ $("dezile").innerHTML=kopf(["Partei",...namen])+"<tbody>"+parteien.map(q=>{
+   const zellen=spalten.map(k=>{
+     const x=werte.find(r=>r.partei===q&&(quer?r.weg:r.gruppe)===k);
+     const wert=prozent?Math.max(0,x.gewinn-50)-Math.max(0,x.verlust-50):x[feld];
+     const bg=wert<0?"192,76,45":"0,140,119",a=.35*(prozent?Math.abs(wert):Math.log1p(Math.abs(wert)))/masstab;
+     const info=roh.parteien[q]+" · "+name(x.gruppe)+" · "+wege[x.weg]+" · Mittel "+geld(x.nach)+" · Median "+geld(x.median)+" · Gewinn "+anteil(x.gewinn)+" · Verlust "+anteil(x.verlust);
+     const aktiv=quer?w===k:g===k;
+     return '<td class="'+(aktiv?"aktiv":"")+'" style="background:rgba('+bg+','+a+')">'+
+       '<button type="button" data-partei="'+q+'" data-weg="'+x.weg+'" data-gruppe="'+x.gruppe+'" title="'+info+'" aria-label="'+info+'">'+
+       (prozent?anteil(x[feld]):geld(x[feld]).replace(" €",""))+'</button></td>';
+   });
+   return '<tr><th scope="row">'+roh.parteien[q]+'</th>'+zellen.join("")+'</tr>';
+ }).join("")+"</tbody>";
+}
+function zeige(){
+ const j=$("jahr").value,g=$("gruppe").value,w=$("weg").value,p=$("partei").value;
+ const kum=j==="alle",zeit=kum?"Summe 2026–29":j,partei=roh.parteien[p];
+ const rows=kum?daten.vierjahre:daten.gruppen.filter(r=>r.jahr===Number(j));
+ const gruppe=rows.filter(r=>r.gruppe===g),auswahl=gruppe.filter(r=>r.weg===w);
+ $("titel").textContent=name(g)+" · "+zeit;
+ $("regel").textContent=regeln[w];
+ $("umfang").textContent=zahl(auswahl[0].mio,3)+" Mio. Kernfamilien";
+ $("vergleich").innerHTML=auswahl.map(r=>{
+   const titel=roh.parteien[r.partei];
+   const hinweis=titel+", vorher "+geld(r.vor)+", Umlage "+geld(r.last,false)+", danach "+geld(r.nach)+", Median "+geld(r.median)+", Gewinn "+anteil(r.gewinn)+", Verlust "+anteil(r.verlust)+", Wechsel ins Minus "+anteil(r.kippt);
+   return '<button class="zeile" data-partei="'+r.partei+'" aria-pressed="'+(p===r.partei)+'" aria-label="'+hinweis+'">'+
+     '<strong>'+titel+'</strong><span>'+mob("Vor Umlage")+geld(r.vor)+'</span><span>'+mob("Umlage")+geld(r.last,false)+'</span>'+
+     '<span class="haupt '+klasse(r.nach)+'">'+mob("Danach")+geld(r.nach)+'</span><span>'+mob("Median")+geld(r.median)+'</span>'+
+     '<span class="teil" title="Unverändert '+anteil(r.gleich)+'"><span class="plus"><span class="mob">+ </span>'+anteil(r.gewinn)+'</span>'+
+     '<span class="balken"><i style="width:'+r.gewinn+'%"></i><b style="width:'+r.verlust+'%"></b></span>'+
+     '<span class="minus"><span class="mob">− </span>'+anteil(r.verlust)+'</span></span><span>'+mob("Plus → Minus")+anteil(r.kippt)+'</span></button>';
+ }).join("");
+ matrix(rows,gruppe,zeit,g,w);
+ $("wahl").textContent=partei+" · "+name(g);
+ $("info").textContent=zeit+" · Öffentliche Konten für die gesamte Bevölkerung in Milliarden Euro. Darunter die gewählte Familiengruppe.";
+ const etat=daten.jahre.filter(r=>r.partei===p&&(kum||r.jahr===Number(j)));
+ const reihe=etat.filter(r=>r.weg===w);
+ const sum=(rows,k)=>rows.reduce((s,r)=>s+r[k],0);
+ const box=(k,v)=>"<div>"+k+"<strong>"+v+"</strong></div>";
+ $("konten").innerHTML=box("Bedarf inkl. Zins",mrd(sum(reihe,"luecke")))+box("Umlage",mrd(sum(reihe,"umlage")))+
+   box("Zusatzschuld Ende "+(kum?2029:j),mrd(reihe.at(-1).schuld))+
+   box(kum?"Zinsen 2026–29":"Finanzierungssatz",kum?mrd(sum(reihe,"zins")):w==="kopf"?geld(reihe[0].satz,false):w==="kredit"?"–":zahl(100*reihe[0].satz,2)+" %");
+ $("sozial").hidden=kum;
+ if(!kum){
+   const z=reihe[0],pp=x=>(Math.abs(x)<.005?"0":(x>0?"+":"−")+zahl(x,2));
+   $("sozial").textContent="Deutschlandweit ändert sich der Anteil unter der festen Modellgrenze von "+geld(z.schwelle,false)+" je Bedarfsgewicht und Jahr um "+pp(z.arm_fix)+" Prozentpunkte, bei Kindern um "+pp(z.kinder_fix)+" Prozentpunkte. Hier zählt das Geldeinkommen ohne Preiseffekte und Vermögensteuer.";
+ }
+ $("wege").innerHTML=kopf(["Finanzierung","Umlage","Danach","Median","Gewinn","Verlust","Unverändert","Plus → Minus"])+"<tbody>"+
+   gruppe.filter(r=>r.partei===p).map(r=>'<tr class="'+(r.weg===w?"aktiv":"")+'"><th scope="row">'+wege[r.weg]+'</th>'+
+     zellen([geld(r.last,false),mark(r.nach),geld(r.median),anteil(r.gewinn),anteil(r.verlust),anteil(r.gleich),anteil(r.kippt)])+"</tr>").join("")+"</tbody>";
+ $("erklaerung").textContent=(kum?"Die Summe folgt denselben Familien über vier Jahre. Anteile und Median werden aus ihren kumulierten Änderungen berechnet. ":"Der Satz bezieht sich auf die jeweilige Bemessungsgrundlage. ")+
+   "Kredit zeigt den Ausgangspunkt vor der Restfinanzierung. Die modellierte Programmdeckung ist bereits abgezogen.";
+ $("robust").hidden=kum;
+ if(!kum){
+   const z=daten.stabil.find(r=>r.partei===p&&r.gruppe===g&&r.jahr===Number(j));
+   $("stabil").textContent="Bei allen drei Umlagen gewinnen "+anteil(z.immer_plus)+" und verlieren "+anteil(z.immer_minus)+". Bei "+anteil(z.beide_zeichen)+" kommen je nach Weg sowohl Gewinne als auch Verluste vor."+(z.mit_null>=.05?" Die übrigen "+anteil(z.mit_null)+" bleiben bei mindestens einem Weg unverändert.":"");
+ }
+ const proben=daten.proben.filter(r=>r.partei===p&&r.weg===w&&r.gruppe===g);
+ $("sens").hidden=j!=="2026"||!proben.length;
+ if(!$("sens").hidden){
+   const ref=auswahl.find(r=>r.partei===p);
+   $("proben").innerHTML=kopf(["Annahme","Lücke","Danach","Gewinn","Verlust"])+"<tbody>"+
+    [{...ref,luecke:reihe[0].luecke},...proben].map(r=>'<tr><th scope="row">'+(beschriftung[r.probe]||"Hauptrechnung")+'</th>'+
+     zellen([mrd(r.luecke),mark(r.nach),anteil(r.gewinn),anteil(r.verlust)])+"</tr>").join("")+"</tbody>";
+ }
+}
+for(const id of ["jahr","gruppe","weg","partei","gliederung","messung"])$(id).addEventListener("change",zeige);
+$("dezile").addEventListener("click",event=>{
+ const row=event.target.closest("button");
+ if(!row)return;
+ for(const id of ["gruppe","weg","partei"])$(id).value=row.dataset[id];
+ zeige();
+ $("vergleich").querySelector('[aria-pressed="true"]').focus({preventScroll:true});
+ document.querySelector(".filters").scrollIntoView({block:"start"});
+});
+$("vergleich").addEventListener("click",event=>{
+ const row=event.target.closest("button");
+ if(row){$("partei").value=row.dataset.partei;zeige();$("vergleich").querySelector('[aria-pressed="true"]').focus({preventScroll:true});}
+});
+zeige();
+</script>
+</body>
+</html>
