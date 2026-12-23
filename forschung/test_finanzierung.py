@@ -5,6 +5,8 @@ from collections import defaultdict
 from pathlib import Path
 
 from forschung.simulation.finanzierung.ansicht import schreiben
+from forschung.simulation.finanzierung.faelle import steuerkonto
+from forschung.simulation.steuer.regeln import FELDER, PROGRAMM
 from forschung.simulation.finanzierung.pruefen import ERGEBNIS, lesen
 from forschung.simulation.finanzierung.rechnung import EBENEN, grenze
 from forschung.simulation.modell import WEGE
@@ -16,6 +18,14 @@ def daten(name):
 
 
 class Finanzierung(unittest.TestCase):
+    def test_steuerkonto_trennt_arbeitgeber_vom_netto(self):
+        zeile = tuple(range(1, len(FELDER)+1)) + (-20,)
+        netto, posten = steuerkonto([{"w": 2}], {("spd", PROGRAMM): [zeile]}, "spd", PROGRAMM)
+        self.assertEqual(netto, [sum(zeile[:-1])])
+        self.assertEqual(tuple(posten), (*FELDER, "ag"))
+        self.assertEqual(posten["ag"], -0.04)
+        self.assertEqual(posten["est"], 0.002)
+
     def test_schuld_und_gegenkonten(self):
         konten = defaultdict(float)
         for z in daten("konten"):

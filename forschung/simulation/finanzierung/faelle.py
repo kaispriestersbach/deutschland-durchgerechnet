@@ -9,7 +9,7 @@ from ..bestand import tarifwerte, uebertragen
 from ..modell import summe
 from ..steuer.bestand import bestand, schwellen
 from ..steuer.kopplung import haushalte
-from ..steuer.regeln import IFO, PROGRAMM, Paket, auszahlen, fordere, rechnen
+from ..steuer.regeln import FELDER, IFO, PROGRAMM, Paket, auszahlen, fordere, rechnen
 from ..steuer.vergleich import PARTEIEN, raenge, referenzzeilen
 
 SPITZEN = ("mittel", "flach", "konzentriert")
