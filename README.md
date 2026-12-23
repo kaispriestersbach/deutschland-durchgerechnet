@@ -36,6 +36,8 @@ Die zentrale Übersicht zum [**aktuellen Projektstand (Issue #72)**](https://git
 
 **Arbeitsfassung 0.3 · Phase −1** — Die [Auswertung der sieben Wahlprogramme](forschung/programmauftrag/README.md) verbindet 644 PDF-Seiten mit 35 Themen, Datenbedarf und Gegenproben. Der [Vergleich nach Themen](forschung/programmauftrag/themen.md) führt von der Fundstelle zur Aufgabe auf GitHub. Eine unabhängige Prüfung und die eigene bundesweite Simulation stehen aus.
 
+**[AI Peer Review zur Arbeitsfassung 0.3](forschung/ai-peer-review/0.3/README.md)** · Wer die Zusatzsteuer trägt, entscheidet in 11 von 84 künstlichen Haushaltsvergleichen darüber, ob ein Gewinn oder ein Verlust entsteht. Das [KI-Gutachten](forschung/ai-peer-review/0.3/Gutachten.md) zeigt auch, wie Annahmen zum Mindestlohn und fehlende Kita-Daten die Ergebnisse verändern. [PDF mit 9 Seiten](forschung/ai-peer-review/0.3/Peer-Review-0.3.pdf)
+
 | Etappe | Was wir prüfen wollen |
 | --- | --- |
 | [Programmauftrag](https://github.com/kaispriestersbach/deutschland-durchgerechnet/milestone/10) · R0–R9 | Welche Unterschiede entscheiden über Verteilung, Finanzierung, Wirtschaft und gesellschaftliche Teilhabe? |

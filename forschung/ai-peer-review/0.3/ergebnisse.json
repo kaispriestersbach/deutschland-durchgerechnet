@@ -1,0 +1,899 @@
+{
+  "M1": {
+    "mae_logpunkte": {
+      "L": {
+        "je_reform": {
+          "2015": 0.8189775196511414,
+          "2022": 0.22474946216536593
+        },
+        "kombiniert": 0.5218634909082537,
+        "ohne_welle16": 0.687380997585723
+      },
+      "dauer": {
+        "je_reform": {
+          "2015": 0.6348451755131437,
+          "2022": 0.3229447074491687
+        },
+        "kombiniert": 0.4788949414811562,
+        "ohne_welle16": 0.7745559017188766
+      }
+    },
+    "persistenz": {
+      "rueckgang": {
+        "fenster_identisch": true,
+        "gewicht_monat_13": 0.47770512,
+        "gewicht_monat_3": 0.95541024,
+        "logpunkte": {
+          "dez": 4.204827105271436,
+          "nov": 4.146559822792728,
+          "okt": 4.062898595173786
+        },
+        "mittel_euro": 12.876177312327494,
+        "profile_euro": {
+          "bonin": 12.729238131426438,
+          "burauel": 13.02311649322855
+        }
+      },
+      "sofort": {
+        "fenster_identisch": true,
+        "gewicht_monat_13": 0.95541024,
+        "gewicht_monat_3": 0.95541024,
+        "logpunkte": {
+          "dez": 4.204827105271436,
+          "nov": 4.146559822792728,
+          "okt": 4.062898595173786
+        },
+        "mittel_euro": 25.752354624654988,
+        "profile_euro": {
+          "bonin": 25.458476262852876,
+          "burauel": 26.0462329864571
+        }
+      }
+    }
+  },
+  "demo": {
+    "basis_euro": -32,
+    "fall": "Single, 80000 Euro, Grüne, 70 Prozent",
+    "leer": 7,
+    "nenner": 83577140,
+    "rundungsprobe": [
+      {
+        "anzeige_euro": -2,
+        "euro": -1.8482144758722292,
+        "mrd": 3.6
+      },
+      {
+        "anzeige_euro": 2,
+        "euro": 1.5019839156975223,
+        "mrd": 4.0
+      },
+      {
+        "anzeige_euro": 5,
+        "euro": 4.852182307267277,
+        "mrd": 4.4
+      }
+    ],
+    "zellen": 175
+  },
+  "messung": {
+    "K1_minuten": {
+      "ersatz": [
+        420,
+        420
+      ],
+      "geschlossen": [
+        660,
+        660
+      ],
+      "regulaer": [
+        300,
+        300
+      ],
+      "unbekannt": [
+        240,
+        660
+      ],
+      "unbekannt_minus_regulaer": [
+        -60,
+        360
+      ]
+    },
+    "L1": [
+      {
+        "iterator_cent": 0,
+        "jobs_cent": [
+          150000,
+          20000
+        ],
+        "liste_cent": 170000
+      },
+      {
+        "iterator_cent": 0,
+        "jobs_cent": [
+          150000,
+          null
+        ],
+        "liste_cent": null
+      },
+      {
+        "iterator_cent": 0,
+        "jobs_cent": [],
+        "liste_cent": null
+      }
+    ],
+    "P09_zusatz_minuten": [
+      {
+        "K1_aenderung": [
+          -180.0,
+          -180.0
+        ],
+        "ort_summe": [
+          -3600,
+          -3600
+        ],
+        "unbekannte_mittwoche": 0,
+        "verbund_summe": [
+          -2400,
+          -2400
+        ]
+      },
+      {
+        "K1_aenderung": [
+          -180.0,
+          -159.0
+        ],
+        "ort_summe": [
+          -3600,
+          -3180
+        ],
+        "unbekannte_mittwoche": 1,
+        "verbund_summe": [
+          -2400,
+          -1980
+        ]
+      },
+      {
+        "K1_aenderung": [
+          -180.0,
+          -138.0
+        ],
+        "ort_summe": [
+          -3600,
+          -2760
+        ],
+        "unbekannte_mittwoche": 2,
+        "verbund_summe": [
+          -2400,
+          -1560
+        ]
+      },
+      {
+        "K1_aenderung": [
+          -180.0,
+          -117.0
+        ],
+        "ort_summe": [
+          -3600,
+          -2340
+        ],
+        "unbekannte_mittwoche": 3,
+        "verbund_summe": [
+          -2400,
+          -1140
+        ]
+      },
+      {
+        "K1_aenderung": [
+          -180.0,
+          -96.0
+        ],
+        "ort_summe": [
+          -3600,
+          -1920
+        ],
+        "unbekannte_mittwoche": 4,
+        "verbund_summe": [
+          -2400,
+          -720
+        ]
+      },
+      {
+        "K1_aenderung": [
+          -180.0,
+          -75.0
+        ],
+        "ort_summe": [
+          -3600,
+          -1500
+        ],
+        "unbekannte_mittwoche": 5,
+        "verbund_summe": [
+          -2400,
+          -300
+        ]
+      },
+      {
+        "K1_aenderung": [
+          -180.0,
+          -54.0
+        ],
+        "ort_summe": [
+          -3600,
+          -1080
+        ],
+        "unbekannte_mittwoche": 6,
+        "verbund_summe": [
+          -2400,
+          120
+        ]
+      },
+      {
+        "K1_aenderung": [
+          -180.0,
+          -33.0
+        ],
+        "ort_summe": [
+          -3600,
+          -660
+        ],
+        "unbekannte_mittwoche": 7,
+        "verbund_summe": [
+          -2400,
+          540
+        ]
+      },
+      {
+        "K1_aenderung": [
+          -180.0,
+          -12.0
+        ],
+        "ort_summe": [
+          -3600,
+          -240
+        ],
+        "unbekannte_mittwoche": 8,
+        "verbund_summe": [
+          -2400,
+          960
+        ]
+      },
+      {
+        "K1_aenderung": [
+          -180.0,
+          9.0
+        ],
+        "ort_summe": [
+          -3600,
+          180
+        ],
+        "unbekannte_mittwoche": 9,
+        "verbund_summe": [
+          -2400,
+          1380
+        ]
+      },
+      {
+        "K1_aenderung": [
+          -180.0,
+          30.0
+        ],
+        "ort_summe": [
+          -3600,
+          600
+        ],
+        "unbekannte_mittwoche": 10,
+        "verbund_summe": [
+          -2400,
+          1800
+        ]
+      },
+      {
+        "K1_aenderung": [
+          -180.0,
+          51.0
+        ],
+        "ort_summe": [
+          -3600,
+          1020
+        ],
+        "unbekannte_mittwoche": 11,
+        "verbund_summe": [
+          -2400,
+          2220
+        ]
+      },
+      {
+        "K1_aenderung": [
+          -180.0,
+          72.0
+        ],
+        "ort_summe": [
+          -3600,
+          1440
+        ],
+        "unbekannte_mittwoche": 12,
+        "verbund_summe": [
+          -2400,
+          2640
+        ]
+      }
+    ]
+  },
+  "quellenprobe": {
+    "bonin_tab_8_9": {
+      "aufstieg_beschaeftigt_pct": 36.65453767123288,
+      "aufstieg_gesamt_pct": 34.25
+    },
+    "bossler_tab_B1_spalte_2_logpunkte": [
+      4.54,
+      4.13,
+      4.68
+    ]
+  },
+  "r2": {
+    "einheit": "Euro, 2026",
+    "finanzierung": {
+      "afd": {
+        "haushalte": {
+          "H1": {
+            "mit_kapital": -57.48,
+            "nur_lohn": -304.64,
+            "vor_finanzierung": 357.08,
+            "wechsel": false
+          },
+          "H10": {
+            "mit_kapital": -235.0,
+            "nur_lohn": -1335.87,
+            "vor_finanzierung": 1718.2,
+            "wechsel": false
+          },
+          "H11": {
+            "mit_kapital": -2414.13,
+            "nur_lohn": 4702.57,
+            "vor_finanzierung": 6993.13,
+            "wechsel": true
+          },
+          "H12": {
+            "mit_kapital": 54.64,
+            "nur_lohn": -211.54,
+            "vor_finanzierung": 501.08,
+            "wechsel": true
+          },
+          "H2": {
+            "mit_kapital": 231.06,
+            "nur_lohn": -499.01,
+            "vor_finanzierung": 1455.6,
+            "wechsel": true
+          },
+          "H3": {
+            "mit_kapital": 37.08,
+            "nur_lohn": 37.08,
+            "vor_finanzierung": 37.08,
+            "wechsel": false
+          },
+          "H4": {
+            "mit_kapital": 950.9,
+            "nur_lohn": -653.9,
+            "vor_finanzierung": 3927.21,
+            "wechsel": true
+          },
+          "H5": {
+            "mit_kapital": 330.5,
+            "nur_lohn": -49.93,
+            "vor_finanzierung": 968.6,
+            "wechsel": true
+          },
+          "H6": {
+            "mit_kapital": 77.48,
+            "nur_lohn": -333.19,
+            "vor_finanzierung": 766.28,
+            "wechsel": true
+          },
+          "H7": {
+            "mit_kapital": 0.0,
+            "nur_lohn": 0.0,
+            "vor_finanzierung": 0.0,
+            "wechsel": false
+          },
+          "H8": {
+            "mit_kapital": 297.91,
+            "nur_lohn": -2078.61,
+            "vor_finanzierung": 4284.04,
+            "wechsel": true
+          },
+          "H9": {
+            "mit_kapital": 727.16,
+            "nur_lohn": 727.16,
+            "vor_finanzierung": 727.16,
+            "wechsel": false
+          }
+        },
+        "wechsel": 7,
+        "zu_decken": 21735.34
+      },
+      "bsw": {
+        "haushalte": {
+          "H1": {
+            "mit_kapital": 265.56,
+            "nur_lohn": 265.56,
+            "vor_finanzierung": 265.56,
+            "wechsel": false
+          },
+          "H10": {
+            "mit_kapital": 456.84,
+            "nur_lohn": 456.84,
+            "vor_finanzierung": 456.84,
+            "wechsel": false
+          },
+          "H11": {
+            "mit_kapital": -55066.34,
+            "nur_lohn": -55066.34,
+            "vor_finanzierung": -55066.34,
+            "wechsel": false
+          },
+          "H12": {
+            "mit_kapital": 177.36,
+            "nur_lohn": 177.36,
+            "vor_finanzierung": 177.36,
+            "wechsel": false
+          },
+          "H2": {
+            "mit_kapital": 448.2,
+            "nur_lohn": 448.2,
+            "vor_finanzierung": 448.2,
+            "wechsel": false
+          },
+          "H3": {
+            "mit_kapital": 197.4,
+            "nur_lohn": 197.4,
+            "vor_finanzierung": 197.4,
+            "wechsel": false
+          },
+          "H4": {
+            "mit_kapital": -1149881.65,
+            "nur_lohn": -1149881.65,
+            "vor_finanzierung": -1149881.65,
+            "wechsel": false
+          },
+          "H5": {
+            "mit_kapital": 364.08,
+            "nur_lohn": 364.08,
+            "vor_finanzierung": 364.08,
+            "wechsel": false
+          },
+          "H6": {
+            "mit_kapital": 220.56,
+            "nur_lohn": 220.56,
+            "vor_finanzierung": 220.56,
+            "wechsel": false
+          },
+          "H7": {
+            "mit_kapital": 164.28,
+            "nur_lohn": 164.28,
+            "vor_finanzierung": 164.28,
+            "wechsel": false
+          },
+          "H8": {
+            "mit_kapital": 602.4,
+            "nur_lohn": 602.4,
+            "vor_finanzierung": 602.4,
+            "wechsel": false
+          },
+          "H9": {
+            "mit_kapital": 2101.6,
+            "nur_lohn": 2101.6,
+            "vor_finanzierung": 2101.6,
+            "wechsel": false
+          }
+        },
+        "wechsel": 0,
+        "zu_decken": 0.0
+      },
+      "fdp": {
+        "haushalte": {
+          "H1": {
+            "mit_kapital": -175.91,
+            "nur_lohn": -403.05,
+            "vor_finanzierung": 205.08,
+            "wechsel": false
+          },
+          "H10": {
+            "mit_kapital": -734.84,
+            "nur_lohn": -1746.57,
+            "vor_finanzierung": 1060.2,
+            "wechsel": false
+          },
+          "H11": {
+            "mit_kapital": -2995.39,
+            "nur_lohn": 3545.05,
+            "vor_finanzierung": 5650.13,
+            "wechsel": true
+          },
+          "H12": {
+            "mit_kapital": -183.22,
+            "nur_lohn": -427.83,
+            "vor_finanzierung": 227.08,
+            "wechsel": false
+          },
+          "H2": {
+            "mit_kapital": -479.78,
+            "nur_lohn": -1150.74,
+            "vor_finanzierung": 645.6,
+            "wechsel": false
+          },
+          "H3": {
+            "mit_kapital": 37.08,
+            "nur_lohn": 37.08,
+            "vor_finanzierung": 37.08,
+            "wechsel": false
+          },
+          "H4": {
+            "mit_kapital": 2066.91,
+            "nur_lohn": 592.05,
+            "vor_finanzierung": 4802.21,
+            "wechsel": false
+          },
+          "H5": {
+            "mit_kapital": 166.17,
+            "nur_lohn": -183.46,
+            "vor_finanzierung": 752.6,
+            "wechsel": true
+          },
+          "H6": {
+            "mit_kapital": -271.75,
+            "nur_lohn": -649.16,
+            "vor_finanzierung": 361.28,
+            "wechsel": false
+          },
+          "H7": {
+            "mit_kapital": 0.0,
+            "nur_lohn": 0.0,
+            "vor_finanzierung": 0.0,
+            "wechsel": false
+          },
+          "H8": {
+            "mit_kapital": 2245.69,
+            "nur_lohn": 61.59,
+            "vor_finanzierung": 5909.04,
+            "wechsel": false
+          },
+          "H9": {
+            "mit_kapital": 325.16,
+            "nur_lohn": 325.16,
+            "vor_finanzierung": 325.16,
+            "wechsel": false
+          }
+        },
+        "wechsel": 2,
+        "zu_decken": 19975.34
+      },
+      "gruene": {
+        "haushalte": {
+          "H1": {
+            "mit_kapital": 43.44,
+            "nur_lohn": 41.32,
+            "vor_finanzierung": 47.0,
+            "wechsel": false
+          },
+          "H10": {
+            "mit_kapital": 63.23,
+            "nur_lohn": 53.77,
+            "vor_finanzierung": 80.0,
+            "wechsel": false
+          },
+          "H11": {
+            "mit_kapital": 16.21,
+            "nur_lohn": 77.33,
+            "vor_finanzierung": 97.0,
+            "wechsel": false
+          },
+          "H12": {
+            "mit_kapital": 50.17,
+            "nur_lohn": 47.88,
+            "vor_finanzierung": 54.0,
+            "wechsel": false
+          },
+          "H2": {
+            "mit_kapital": -505.52,
+            "nur_lohn": -511.79,
+            "vor_finanzierung": -495.0,
+            "wechsel": false
+          },
+          "H3": {
+            "mit_kapital": 0.0,
+            "nur_lohn": 0.0,
+            "vor_finanzierung": 0.0,
+            "wechsel": false
+          },
+          "H4": {
+            "mit_kapital": 100.89,
+            "nur_lohn": 87.11,
+            "vor_finanzierung": 126.45,
+            "wechsel": false
+          },
+          "H5": {
+            "mit_kapital": 81.52,
+            "nur_lohn": 78.25,
+            "vor_finanzierung": 87.0,
+            "wechsel": false
+          },
+          "H6": {
+            "mit_kapital": 65.08,
+            "nur_lohn": 61.56,
+            "vor_finanzierung": 71.0,
+            "wechsel": false
+          },
+          "H7": {
+            "mit_kapital": 0.0,
+            "nur_lohn": 0.0,
+            "vor_finanzierung": 0.0,
+            "wechsel": false
+          },
+          "H8": {
+            "mit_kapital": 84.98,
+            "nur_lohn": 64.57,
+            "vor_finanzierung": 119.21,
+            "wechsel": false
+          },
+          "H9": {
+            "mit_kapital": 0.0,
+            "nur_lohn": 0.0,
+            "vor_finanzierung": 0.0,
+            "wechsel": false
+          }
+        },
+        "wechsel": 0,
+        "zu_decken": 186.66
+      },
+      "linke": {
+        "haushalte": {
+          "H1": {
+            "mit_kapital": 548.48,
+            "nur_lohn": 548.48,
+            "vor_finanzierung": 548.48,
+            "wechsel": false
+          },
+          "H10": {
+            "mit_kapital": 1499.64,
+            "nur_lohn": 1499.64,
+            "vor_finanzierung": 1499.64,
+            "wechsel": false
+          },
+          "H11": {
+            "mit_kapital": -227847.14,
+            "nur_lohn": -227847.14,
+            "vor_finanzierung": -227847.14,
+            "wechsel": false
+          },
+          "H12": {
+            "mit_kapital": 686.28,
+            "nur_lohn": 686.28,
+            "vor_finanzierung": 686.28,
+            "wechsel": false
+          },
+          "H2": {
+            "mit_kapital": 2201.6,
+            "nur_lohn": 2201.6,
+            "vor_finanzierung": 2201.6,
+            "wechsel": false
+          },
+          "H3": {
+            "mit_kapital": 1660.32,
+            "nur_lohn": 1660.32,
+            "vor_finanzierung": 1660.32,
+            "wechsel": false
+          },
+          "H4": {
+            "mit_kapital": -4721270.87,
+            "nur_lohn": -4721270.87,
+            "vor_finanzierung": -4721270.87,
+            "wechsel": false
+          },
+          "H5": {
+            "mit_kapital": 1645.48,
+            "nur_lohn": 1645.48,
+            "vor_finanzierung": 1645.48,
+            "wechsel": false
+          },
+          "H6": {
+            "mit_kapital": 2527.28,
+            "nur_lohn": 2527.28,
+            "vor_finanzierung": 2527.28,
+            "wechsel": false
+          },
+          "H7": {
+            "mit_kapital": 2564.28,
+            "nur_lohn": 2564.28,
+            "vor_finanzierung": 2564.28,
+            "wechsel": false
+          },
+          "H8": {
+            "mit_kapital": -5171.54,
+            "nur_lohn": -5171.54,
+            "vor_finanzierung": -5171.54,
+            "wechsel": false
+          },
+          "H9": {
+            "mit_kapital": -11342.26,
+            "nur_lohn": -11342.26,
+            "vor_finanzierung": -11342.26,
+            "wechsel": false
+          }
+        },
+        "wechsel": 0,
+        "zu_decken": 0.0
+      },
+      "spd": {
+        "haushalte": {
+          "H1": {
+            "mit_kapital": 65.28,
+            "nur_lohn": 65.28,
+            "vor_finanzierung": 65.28,
+            "wechsel": false
+          },
+          "H10": {
+            "mit_kapital": 88.2,
+            "nur_lohn": 88.2,
+            "vor_finanzierung": 88.2,
+            "wechsel": false
+          },
+          "H11": {
+            "mit_kapital": -55928.78,
+            "nur_lohn": -55928.78,
+            "vor_finanzierung": -55928.78,
+            "wechsel": false
+          },
+          "H12": {
+            "mit_kapital": 40.08,
+            "nur_lohn": 40.08,
+            "vor_finanzierung": 40.08,
+            "wechsel": false
+          },
+          "H2": {
+            "mit_kapital": 92.76,
+            "nur_lohn": 92.76,
+            "vor_finanzierung": 92.76,
+            "wechsel": false
+          },
+          "H3": {
+            "mit_kapital": 45.84,
+            "nur_lohn": 45.84,
+            "vor_finanzierung": 45.84,
+            "wechsel": false
+          },
+          "H4": {
+            "mit_kapital": -531.69,
+            "nur_lohn": -531.69,
+            "vor_finanzierung": -531.69,
+            "wechsel": false
+          },
+          "H5": {
+            "mit_kapital": 68.76,
+            "nur_lohn": 68.76,
+            "vor_finanzierung": 68.76,
+            "wechsel": false
+          },
+          "H6": {
+            "mit_kapital": 40.08,
+            "nur_lohn": 40.08,
+            "vor_finanzierung": 40.08,
+            "wechsel": false
+          },
+          "H7": {
+            "mit_kapital": 46.92,
+            "nur_lohn": 46.92,
+            "vor_finanzierung": 46.92,
+            "wechsel": false
+          },
+          "H8": {
+            "mit_kapital": 73.32,
+            "nur_lohn": 73.32,
+            "vor_finanzierung": 73.32,
+            "wechsel": false
+          },
+          "H9": {
+            "mit_kapital": 59.52,
+            "nur_lohn": 59.52,
+            "vor_finanzierung": 59.52,
+            "wechsel": false
+          }
+        },
+        "wechsel": 0,
+        "zu_decken": 0.0
+      },
+      "union": {
+        "haushalte": {
+          "H1": {
+            "mit_kapital": -287.03,
+            "nur_lohn": -480.27,
+            "vor_finanzierung": 37.08,
+            "wechsel": false
+          },
+          "H10": {
+            "mit_kapital": -1378.87,
+            "nur_lohn": -2239.57,
+            "vor_finanzierung": 148.2,
+            "wechsel": false
+          },
+          "H11": {
+            "mit_kapital": -2724.75,
+            "nur_lohn": 2839.31,
+            "vor_finanzierung": 4630.13,
+            "wechsel": true
+          },
+          "H12": {
+            "mit_kapital": -311.96,
+            "nur_lohn": -520.07,
+            "vor_finanzierung": 37.08,
+            "wechsel": false
+          },
+          "H2": {
+            "mit_kapital": -833.78,
+            "nur_lohn": -1404.57,
+            "vor_finanzierung": 123.6,
+            "wechsel": false
+          },
+          "H3": {
+            "mit_kapital": 37.08,
+            "nur_lohn": 37.08,
+            "vor_finanzierung": 37.08,
+            "wechsel": false
+          },
+          "H4": {
+            "mit_kapital": -263.76,
+            "nur_lohn": -1518.44,
+            "vor_finanzierung": 2063.21,
+            "wechsel": false
+          },
+          "H5": {
+            "mit_kapital": 6093.71,
+            "nur_lohn": 5796.28,
+            "vor_finanzierung": 6592.6,
+            "wechsel": false
+          },
+          "H6": {
+            "mit_kapital": -458.25,
+            "nur_lohn": -779.32,
+            "vor_finanzierung": 80.28,
+            "wechsel": false
+          },
+          "H7": {
+            "mit_kapital": 0.0,
+            "nur_lohn": 0.0,
+            "vor_finanzierung": 0.0,
+            "wechsel": false
+          },
+          "H8": {
+            "mit_kapital": 53.57,
+            "nur_lohn": -1804.47,
+            "vor_finanzierung": 3170.04,
+            "wechsel": true
+          },
+          "H9": {
+            "mit_kapital": 74.16,
+            "nur_lohn": 74.16,
+            "vor_finanzierung": 74.16,
+            "wechsel": false
+          }
+        },
+        "wechsel": 2,
+        "zu_decken": 16993.34
+      }
+    },
+    "referenzfall": {
+      "passend": {
+        "bedarf": 1686.66,
+        "referenz": 1967.2,
+        "reform": 3514.2,
+        "vorteil": 1547.0
+      },
+      "unpassend": {
+        "bedarf": -5153.34,
+        "referenz": 8807.2,
+        "reform": 3514.2,
+        "vorteil": -5293.0
+      }
+    },
+    "vorzeichenwechsel": 11
+  }
+}
