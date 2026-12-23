@@ -1,5 +1,7 @@
 # Wer trägt Rente und Pflege bis 2045?
 
+**#82 und #81 · [Lebenssalden mit Steuern, Transfers und Vermögensaufbau](Lebenskonten.md)** Sechs Vermögensgruppen, drei Erbfälle und die jährliche Gegenfinanzierung für sieben Programme.
+
 **#82 und #81 · [Wer gewinnt innerhalb desselben Jahrgangs?](Vermoegen.md)** Sechs Vermögensgruppen, relative Einkommensbelastung und zehn Gegenproben für alle Geburtsjahrgänge.
 
 **#82 · [Welche Generation finanziert Rente und Pflege?](Generationen.md)** Die Jahrgänge 1925 bis 2110 im Vergleich mit früherer oder späterer Rückzahlung zusätzlicher Schulden.
