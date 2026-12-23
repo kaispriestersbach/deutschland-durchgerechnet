@@ -62,7 +62,10 @@ def berechnen():
         z.update(luecke_kinder=gruppen["Kinder"]["luecke"],
                  gs_monat=konto["Grundsicherung je Person"])
     abgabe = list(verteilung(daten))
-    jahre = list(folge(daten, einzel, abgaben(daten)))
+    lasten = abgaben(daten)
+    for r in einzel:
+        r["abgabe_folge_euro"] = lasten[r["partei"]][r["id"]]
+    jahre = list(folge(daten, einzel))
     for r in jahre:
         p = r["partei"]
         betrag = next((t["mrd"] for t in abgabe if t["partei"] == p and t["variante"] == "mittel"), 0.)

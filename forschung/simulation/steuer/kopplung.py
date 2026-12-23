@@ -7,7 +7,7 @@ from .regeln import PROGRAMM, Paket, fordere
 from .vergleich import PARTEIEN, lauf, referenzzeilen
 
 
-def folge(daten, einzel, abgaben=None):
+def folge(daten, einzel):
     profile = {h.id: h for h in daten}
     hh = []
     # Mehrere Zeilen an Antrags- oder Ranggrenzen. Nur der Umlageschlüssel
@@ -38,8 +38,12 @@ def folge(daten, einzel, abgaben=None):
         steuer = [r["saldo"] for r in gruppe]
         etat = summe(hh, [r["staat"] for r in gruppe])
         ag = -summe(hh, [r["ag"] for r in gruppe])
-        lasten = ([-v for v in uebertragen(p, "mittel", hh)] if abgaben is None else
-                  [-abgaben[p][h["id"]] for h in hh])
+        # Abgaben auf den Bestand betreffen nur die Folgejahre. Ältere
+        # Modellstände übertragen die Last aus dem separaten Vermögensraster.
+        if any("abgabe_folge_euro" in r for r in gruppe):
+            lasten = [-r["abgabe_folge_euro"] for r in gruppe]
+        else:
+            lasten = [-v for v in uebertragen(p, "mittel", hh)]
         schuld = defaultdict(float)
         for jahr in JAHRE:
             e = weitere(p, jahr, m, hh, steuer, etat, 0., ag, lasten)
