@@ -65,7 +65,7 @@ def sozialpfad(p, schnitte, weg):
         yield dict(d, m=m, privat82=privat, firma82=firma, rest82=rest)
 
 
-def konten(p, dauer, weg, schnitte, daten, ref, jahre):
+def konten(p, dauer, weg, schnitte, daten, ref, jahre, *, deckung=None):
     bis = None if dauer == 'dauerhaft' else START+DAUER[SPALTEN.index(dauer)]
     pfad = list(sozialpfad(p, schnitte, weg))
     wechsel = (bis, ref) if bis else None
@@ -75,6 +75,9 @@ def konten(p, dauer, weg, schnitte, daten, ref, jahre):
     kredit = Teilkredit()
     verlauf = jahresdaten(p, daten, pfad=pfad, wechsel=wechsel)
     for d, (j, skala, zellen) in zip(pfad, verlauf):
+        extern = 0.
+        if deckung is not None and (bis is None or j <= bis):
+            zellen, extern = deckung(j, zellen)
         kinder(p, d, alt)
         for _, i, g, _, bw, _, zahlung, *_ in zellen:
             if g in GEBURTEN:
@@ -82,10 +85,10 @@ def konten(p, dauer, weg, schnitte, daten, ref, jahre):
         for s in STEUER:
             teil = kredit if s == 'halb' else None
             bestand[s], z = jahr(p, s, j, skala, zellen, bestand[s], salden[s], None,
-                                 bis=bis, kredit=teil)
+                                 bis=bis, kredit=teil, extern=extern)
             if j in STICHTAGE:
                 jahre.append(dict(partei=p, dauer=dauer, steuer=s, sozial=weg, jahr=j,
-                                  luecke81=z['haushalte_mrd']-z['beitrag_ag_mrd'],
+                                  luecke81=z['haushalte_mrd']-z['beitrag_ag_mrd']-extern,
                                   umlage81=z['umlage_mrd'], schuld81=teil.rest if teil else 0.,
                                   primaer82=d['primaer'], privat82=d['privat82'],
                                   firma82=d['firma82'], schuld82=d['rest82']))

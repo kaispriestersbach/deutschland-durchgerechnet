@@ -133,7 +133,7 @@ def zweige(g, a, i, probe):
 FREIBETRAG = 15000
 
 
-def jahr(p, probe, j, skala, zellen, bestand, konten, bedingt, *, bis=None, kredit=None):
+def jahr(p, probe, j, skala, zellen, bestand, konten, bedingt, *, bis=None, kredit=None, extern=0.):
     zins = 0 if probe == 'zins0' else 4 if probe == 'zins4' else 2
     zeilen = []
     haushalt = arbeitgeber = basis = 0.
@@ -162,7 +162,8 @@ def jahr(p, probe, j, skala, zellen, bestand, konten, bedingt, *, bis=None, kred
                            k0, k1, abgabe, erbschaft, rate0, rate1, rest0, rest1))
     # Eine einheitliche Zusatzumlage für die gesamte Bevölkerung des Kalenderjahrs.
     # Vorzeichen des Arbeitgeberbeitrags wie in #81. Überschüsse werden erstattet.
-    bedarf = haushalt-arbeitgeber
+    # Nur Mittel von außerhalb der Haushalte zusätzlich abziehen (Mrd. → Mio.).
+    bedarf = haushalt-arbeitgeber-1000*extern
     if kredit is not None:
         bedarf = kredit(j, bedarf/1000)*1000
     fordere(basis > 0, 'Leere Umlagebasis')

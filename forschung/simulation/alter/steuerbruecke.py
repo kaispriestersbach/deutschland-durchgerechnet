@@ -44,6 +44,29 @@ def doppelt(a, kinder):
     return (rv if not rente else 0.)+pv*x+(pv+.018)*r+pv*mehr+(.018*mehr if a.gewinn else 0.), rv+.018*x
 
 
+def bandwerte(zeilen, q, paket):
+    p = paket.partei
+    gruppen = [defaultdict(lambda: defaultdict(float)) for _ in PHASEN]
+    for z, r in zip(zeilen, lauf(zeilen, paket, bezugsmodell=q)):
+        f, punkt = z.h.fall, RASTER[z.h.rang]
+        n = len(f.erw)
+        for a in f.erw:
+            b = gruppen[int(a.rente > 0)][z.h.rang]
+            b['mio'] += z.w
+            for k in (*FELDER, 'ag'):
+                b[k] += z.w*r[k]/n
+            an, ag = doppelt(a, len(f.alter)+f.volljaehrig) if p == 'linke' else (0., 0.)
+            b['korrektur_an'] += z.w*an
+            b['korrektur_ag'] += z.w*ag
+            b['abgabe'] += z.w*betrag(p, punkt)*NORM/n
+    band = []
+    for phase, gruppe in zip(PHASEN, gruppen):
+        for name, z in zip(BAENDER, aufteilen(gruppe)):
+            band.append(dict(partei=p, rentenbezug=phase, band=name, mio=z['mio'],
+                             **{k: v/z['mio'] for k, v in z.items() if k != 'mio'}))
+    return band
+
+
 @lru_cache(None)
 def direkt():
     q = antragsmodell()
@@ -52,24 +75,7 @@ def direkt():
     steuern = {z['partei']: float(z['mrd']) for z in quelle('abgabe') if z['variante'] == 'mittel'}
     ergebnis = []
     for p in PARTEIEN:
-        gruppen = [defaultdict(lambda: defaultdict(float)) for _ in PHASEN]
-        for z, r in zip(zeilen, lauf(zeilen, Paket(p, PROGRAMM), bezugsmodell=q)):
-            f, punkt = z.h.fall, RASTER[z.h.rang]
-            n = len(f.erw)
-            for a in f.erw:
-                b = gruppen[int(a.rente > 0)][z.h.rang]
-                b['mio'] += z.w
-                for k in (*FELDER, 'ag'):
-                    b[k] += z.w*r[k]/n
-                an, ag = doppelt(a, len(f.alter)+f.volljaehrig) if p == 'linke' else (0., 0.)
-                b['korrektur_an'] += z.w*an
-                b['korrektur_ag'] += z.w*ag
-                b['abgabe'] += z.w*betrag(p, punkt)*NORM/n
-        band = []
-        for phase, gruppe in zip(PHASEN, gruppen):
-            for name, z in zip(BAENDER, aufteilen(gruppe)):
-                band.append(dict(partei=p, rentenbezug=phase, band=name, mio=z['mio'],
-                                 **{k: v/z['mio'] for k, v in z.items() if k != 'mio'}))
+        band = bandwerte(zeilen, q, Paket(p, PROGRAMM))
         for k in (*FELDER, 'ag', 'abgabe'):
             wert = sum(z['mio']*z[k] for z in band)
             soll = steuern.get(p, 0.)*1000 if k == 'abgabe' else float(ziel[p][k])*MASSE
@@ -120,9 +126,9 @@ def steuerwert(f, m, rente=False):
     return netto
 
 
-def reaktion(p, phase, i, art, n=48):
+def reaktion(p, phase, i, art, n=48, *, paket=None):
     """Zusatzwirkung in Euro je Person. Keine zweite Buchung der Ausgangserträge."""
-    m = Paket(p if p != 'referenz' else '', PROGRAMM)
+    m = paket or Paket(p if p != 'referenz' else '', PROGRAMM)
     rente = art == 'rente'
     punkte = RENTEN if rente else PUNKTE
     werte = [0.]*len(punkte)

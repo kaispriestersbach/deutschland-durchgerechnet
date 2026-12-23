@@ -2,6 +2,8 @@
 
 **#82 · 23. Dezember 2026** · [Annahmen und Reproduktion](Gegenfinanzierung-Methode.md) · [Alle Gruppen](ergebnisse/gegenfinanzierung.csv) · [Stabilität über alle Laufzeiten](ergebnisse/finanzstabilitaet.csv) · [Kassenkonten](ergebnisse/gegenkonten.csv)
 
+[Folgerechnung mit den acht zusätzlichen Maßnahmen aus #80](Restfinanzierung.md)
+
 **Die Finanzierung kann umkehren, wer innerhalb eines Jahrgangs besser abschneidet.** Im [Laufzeitvergleich](Laufzeiten.md) blieb die Reihenfolge zwischen oberem Vermögenszehntel und unterem Fünftel bei 309 von 329 Vergleichen gleich. Wenn zusätzlich die Finanzierung variiert, bleiben **138 von 329** stabil. In diesen 138 Fällen schneidet das untere Fünftel besser ab. Das kann auch bedeuten, dass es weniger verliert.
 
 Wir betrachten zunächst die 47 Jahrgänge 1959 bis 2005, die im Ausgangsjahr 2025 zwischen 20 und 66 Jahre alt waren. Wir vergleichen die Wirkung relativ zur Referenz. „Oben“ und „unten“ bezeichnen Vermögensränge innerhalb desselben Jahrgangs. Die Ergebnisse sind Gruppenmittel aus synthetischen Haushalten. Die gewählten Umlagen und Kreditquoten sind gemeinsame Rechenannahmen.

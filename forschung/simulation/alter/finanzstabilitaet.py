@@ -34,9 +34,9 @@ def vergleich(lauf):
                 maximum=max(alle.values()), hoechster=max(alle, key=alle.get))
 
 
-def ausgabe():
+def ausgabe(name='gegenfinanzierung'):
     daten = defaultdict(dict)
-    for z in lesen('ergebnisse/gegenfinanzierung'):
+    for z in lesen('ergebnisse/'+name):
         gruppe = daten[z['partei'], int(z['geburt']), z['band']]
         fordere(z['dauer'] not in gruppe, 'Doppelte Laufzeit')
         gruppe[z['dauer']] = z

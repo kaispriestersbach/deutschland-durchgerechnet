@@ -15,7 +15,7 @@ h1,h2,p{margin:0 0 .4em}h1{font-size:clamp(29px,5vw,45px);letter-spacing:-.03em;
 h2{font-size:22px;line-height:1.2;margin-top:24px}header p{max-width:83ch;color:#e3edf2}
 small{font-size:13px;font-weight:650;letter-spacing:.07em;color:#f5ca82}main{padding-bottom:38px}
 p{max-width:98ch}main p,summary{color:var(--mid)}.wahl{display:grid;grid-template-columns:1fr 1.4fr 2fr 1.4fr;gap:14px;margin:20px 0 12px}
-label,summary{font-weight:600}select{display:block;width:100%;margin-top:5px;border:1px solid #92a4ab;border-radius:6px;padding:10px;background:white;color:var(--ink);font:inherit}
+section select{margin-bottom:8px}section{margin-bottom:14px}label,summary{font-weight:600}select{display:block;width:100%;margin-top:5px;border:1px solid #92a4ab;border-radius:6px;padding:10px;background:white;color:var(--ink);font:inherit}
 .box{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:white;margin:13px 0}
 table{width:100%;border-collapse:collapse;white-space:nowrap}th,td{text-align:right;padding:8px 12px;border-bottom:1px solid var(--line)}
 th{font-size:15px}th:first-child{text-align:left;position:sticky;left:0;background:white;z-index:1}
@@ -28,7 +28,7 @@ button,select,summary{cursor:pointer}details{margin-top:20px}li{margin:8px 0}
 .spur{position:relative;height:18px;min-width:120px}.spur i{position:absolute;background:var(--mid);width:1px;height:18px}
 .spur b{position:absolute;top:6px;background:#7692a2;height:6px;border-radius:4px;min-width:1px}
 .spur span{position:absolute;transform:translateX(-50%);top:3px;height:12px;width:12px;border-radius:50%;background:var(--ink);border:1px solid white}
-@media(max-width:780px){.wahl{grid-template-columns:1fr 1fr;gap:9px}label:nth-child(3),label:nth-child(4){grid-column:span 2}th,td{font-size:14px;padding:8px}.box{font-size:14px}select{padding:8px}.spur{min-width:100px}}
+@media(max-width:780px){.wahl{grid-template-columns:1fr 1fr;gap:9px}label{min-width:0}label:nth-child(3),label:nth-child(4){grid-column:span 2}th,td{font-size:14px;padding:8px}.box{font-size:14px}select{padding:8px}.spur{min-width:100px}}
 </style>
 </head>
 <body>
@@ -44,17 +44,23 @@ button,select,summary{cursor:pointer}details{margin-top:20px}li{margin:8px 0}
 <label>Vermögensgruppe<select id="band"></select></label>
 <label>Detailansicht<select id="partei"></select></label>
 </div>
+<section id="vergleich80" hidden>
+<label>Zusätzliche Maßnahmen aus #80<select id="modus"></select></label>
+<p>Bei BSW, Linken und SPD lässt sich ändern, wer die Finanztransaktionssteuer trägt. Die Änderung im Hauptlauf vergleicht dieselbe Finanzierung mit dem Stand ohne Zusatzmaßnahmen.</p>
+<p id="weg"></p>
+</section>
 <p id="info"></p>
 <h2>Spannweite je Programm</h2>
-<p>Der Punkt zeigt den bisherigen Hauptlauf. Der Balken reicht vom kleinsten bis zum größten Ergebnis. Die senkrechte Linie markiert null. Ein Klick auf eine Partei öffnet ihre 16 Werte.</p>
+<p>Der Punkt zeigt den Hauptlauf mit Nettoumlage und Finanzierungsmix. Der Balken reicht vom kleinsten bis zum größten Ergebnis. Die senkrechte Linie markiert null. Ein Klick auf eine Partei öffnet ihre 16 Werte.</p>
 <div class="box" tabindex="0" role="region" aria-label="Alle Parteien"><table>
-<thead><tr><th>Programm</th><th>Minimum</th><th>Hauptlauf</th><th>Maximum</th><th style="width:28%">Spannweite</th><th>Richtung</th></tr></thead>
+<thead><tr><th>Programm</th><th>Minimum</th><th>Hauptlauf</th><th>Maximum</th><th id="delta" hidden>Änderung im Hauptlauf</th><th style="width:24%">Spannweite</th><th>Richtung</th></tr></thead>
 <tbody id="vergleich"></tbody></table></div>
 <h2 id="titel"></h2>
 <p>Zeilen variieren die Finanzierung von Steuern und Transfers. Spalten variieren die Finanzierung von Rente und Pflege. Der Rahmen markiert den Hauptlauf.</p>
 <div class="box" tabindex="0" role="region" aria-label="Alle Finanzierungswege"><table>
 <thead><tr id="kopf"><th scope="col">Steuern und Transfers</th></tr></thead>
 <tbody id="matrix"></tbody></table></div>
+<p id="vorher" hidden></p>
 <p id="befund" aria-live="polite"></p>
 <details><summary>Wie wird finanziert?</summary>
 <ul>
@@ -79,7 +85,17 @@ function auswahl(id,werte,wert,text){
 auswahl('jahr',daten.jahre,1990,String);
 auswahl('dauer',daten.dauer,'vier',k=>namen[k]);
 auswahl('band',daten.gruppen,'0–20',k=>k==='Mittel'?'Jahrgangsmittel':k.includes('–')?k+' %':k);
-auswahl('partei',Object.keys(daten.parteien),'union',k=>daten.parteien[k]);
+auswahl('partei',Object.keys(daten.parteien),daten.rest?'gruene':'union',k=>daten.parteien[k]);
+const massnahmen={afd:'Weniger Werbung und bilaterale Zuschüsse',union:'Personalabbau in Ministerien und Bundestagsverwaltung',
+ fdp:'Stellenabbau in ausgewählten Ressorts',gruene:'Kapitalerträge im Einkommensteuertarif'};
+if(daten.rest){
+ el('vergleich80').hidden=false;
+ const modi={rest:'Mit Maßnahmen · Steuer bei Finanzdienstleistern',
+ weitergabe:'Mit Maßnahmen · Steuer bei Anlegern',
+ salden:'Ohne zusätzliche Maßnahmen · bisheriger Vergleich'};
+ auswahl('modus',Object.keys(modi),'rest',k=>modi[k]);
+ el('band').value='Oben minus unten';
+}
 for(const weg of daten.sozial) el('kopf').insertAdjacentHTML('beforeend','<th scope="col">'+namen[weg]+'</th>');
 const euro=new Intl.NumberFormat('de-DE',{maximumFractionDigits:0});
 const fmt=x=>Math.abs(x)<=.005?'0':(x<0?'−':'+')+(Math.abs(x)<.5?'unter 1':euro.format(Math.abs(x)));
@@ -88,7 +104,22 @@ function zelle(x,mark=false){
 }
 function anzeigen(){
  const p=el('partei').value,band=el('band').value,abstand=band==='Oben minus unten';
- const wert=k=>daten.salden[[k,el('jahr').value,el('dauer').value,band].join('/')];
+ const key=k=>[k,el('jahr').value,el('dauer').value,band].join('/');
+ const modus=el('modus').value||'salden';
+ const wert=k=>daten[modus][key(k)]||daten.rest[key(k)];
+ if(daten.rest){
+  const aktiv=modus!=='salden';
+  el('delta').hidden=!aktiv;
+  const [alt,beitrag,rest]=daten.bedarf[p].map(x=>x.toLocaleString('de-DE',{minimumFractionDigits:3,maximumFractionDigits:3}));
+  const art=massnahmen[p]||'Finanztransaktionssteuer auf einen Teilmarkt';
+  el('weg').textContent=daten.parteien[p]+' · '+art+(aktiv?'':' (ausgeschaltet)')+
+   '. Bedarf für Steuern und Transfers 2026 in Mrd. € vor den Maßnahmen '+alt+
+   (aktiv?', zusätzlicher Beitrag '+beitrag+', Restbedarf '+rest:'')+'. Negative Bedarfe sind Überschüsse.';
+  el('vorher').hidden=!aktiv;
+  const diff=wert(p).map((x,i)=>x-daten.salden[key(p)][i]);
+  el('vorher').textContent='Bei gleicher Finanzierung verändert sich '+(abstand?'der Abstand':'der Lebenssaldo')+
+   ' durch die Maßnahmen um '+fmt(Math.min(...diff))+' bis '+fmt(Math.max(...diff))+' € je Person.';
+ }
  el('info').textContent=abstand?'Abstand in Euro je Person. Ein Plus bedeutet, dass das obere Zehntel besser abschneidet als das untere Fünftel. Beide können dabei verlieren.':'Lebenssaldo in Euro je Person gegenüber der Referenz. Ein Plus bedeutet einen Gewinn, ein Minus einen Verlust.';
  const alle=Object.keys(daten.parteien).flatMap(wert);
  const min=Math.min(0,...alle),max=Math.max(0,...alle);
@@ -101,6 +132,7 @@ function anzeigen(){
   const tr=vergleich.insertRow();
   if(p===k) tr.className='aktiv';
   tr.innerHTML='<th scope="row"><button>'+name+'</button></th>'+zelle(lo)+zelle(r[0])+zelle(hi)+
+   (modus==='salden'?'':zelle(r[0]-daten.salden[key(k)][0]))+
    '<td><div class="spur" aria-hidden="true"><b style="left:'+pos(lo)+';width:'+94*(hi-lo)/(max-min||1)+'%"></b><i style="left:'+pos(0)+'"></i><span style="left:'+pos(r[0])+'"></span></div></td><td>'+lage+'</td>';
   tr.querySelector('button').onclick=()=>{el('partei').value=k;anzeigen();el('titel').scrollIntoView({block:'center'});};
  }

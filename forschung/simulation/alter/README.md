@@ -1,5 +1,7 @@
 # Wer trägt Rente und Pflege bis 2045?
 
+**#82 und #80 · [Wie viel ändern die vorgeschlagenen Gegenfinanzierungen?](Restfinanzierung.md)** Acht Maßnahmen, 16 Finanzierungswege für die Restlücken und eine Gegenprobe zur Weitergabe der Transaktionssteuer. [Offline-Vergleich](Restfinanzierung-Methode.md#reproduktion).
+
 **#82 · [Welche Ergebnisse hängen von der Finanzierung ab?](Gegenfinanzierung.md)** Alle 16 Kombinationen bei vier Laufzeiten, mit [interaktiver Offline-Ansicht](Gegenfinanzierung-Methode.md#reproduktion).
 
 **#82 · [Welche Verteilungswirkungen überdauern einen Regierungswechsel?](Laufzeiten.md)** Vier, acht und zwanzig Jahre im Vergleich zur dauerhaften Umsetzung, einschließlich späterer Zahlungen.
