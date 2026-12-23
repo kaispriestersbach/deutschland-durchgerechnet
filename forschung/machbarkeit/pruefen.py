@@ -12,12 +12,14 @@ ROOT = ORT.parents[1]
 if not __package__:
     sys.path.insert(0, str(ORT.parent))
 
+from machbarkeit.evs2023.pruefen import pruefen as pruefe_evs
 from machbarkeit.studie import kunstfaelle, probe, verteilung
 from programmauftrag.r1.konten import fordere
 from programmauftrag.r1.pruefen import csv_bytes
 
 
 def pruefen():
+    pruefe_evs()
     pfad = ORT.parent / "programmauftrag/r2/ergebnisse/quellen.csv"
     with pfad.open(encoding="utf-8") as quelle:
         regeln = [z for z in csv.DictReader(quelle, delimiter=";") if z["Regel"] == "spd-29.4"]

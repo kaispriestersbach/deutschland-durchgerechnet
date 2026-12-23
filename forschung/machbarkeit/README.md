@@ -4,7 +4,7 @@
 
 Bei einem Einkauf für 107 € entfallen unter der Modellannahme 7 € auf die Steuer. Bleibt der Nettoerlös bei 100 €, kostet derselbe Einkauf nach der Senkung 105 €. Behält der Laden den bisherigen Endpreis bei, spart der Haushalt nichts. Die **zwei Euro** hängen also davon ab, welche Produkte zur Reform gehören und wie sich ihre Preise ändern.
 
-Der erste Schritt ist ein Rechentest. Für die Verteilung in Deutschland fehlen die passenden Haushaltsdaten, die fachliche Gegenrechnung und ein Beleg dafür, wie die Händler reagieren. Die Arbeitsfassung lässt alle drei Fragen offen.
+Die [Feinanschreibung 2023](evs2023/README.md) liefert [monatliche Ausgaben nach Einkommen und Haushaltstyp](evs2023/Profile.md). Der [erste Rechtsabgleich](evs2023/waren.csv) und [sieben Studiengruppen zur Preisweitergabe](evs2023/Preisstudien.md) zeigen, welche Annahmen offenbleiben. Die Steuerbeträge sind Rechenproben. Für die Verteilung in Deutschland fehlen die passenden Haushaltsdaten, die fachliche Gegenrechnung und ein Beleg dafür, wie die Händler reagieren. Die Arbeitsfassung lässt alle drei Fragen offen.
 
 ## Was zuerst fertig werden soll
 

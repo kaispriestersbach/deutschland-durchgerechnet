@@ -1,0 +1,37 @@
+zeile;merkmal;n;tausend;tausend_csv;quellenkonflikt;personen_zehntel
+5;Haushalte insgesamt;9965;40836;40836;False;20
+6;Haushaltsgröße: Einpersonenhaushalte;3953;17006;17006;False;10
+7;Haushaltsgröße: Zweipersonenhaushalte;3693;13560;13560;False;20
+8;Haushaltsgröße: Dreipersonenhaushalte;1237;4828;4828;False;30
+9;Haushaltsgröße: Vierpersonenhaushalte;807;3870;3870;False;40
+10;Haushaltsgröße: Haushalte mit fünf und mehr Personen;275;1572;1572;False;52
+11;Monatliches Haushaltsnettoeinkommen: unter 1 000 Euro;280;1770;1770;False;11
+12;Monatliches Haushaltsnettoeinkommen: 1 000 bis unter 1 300 Euro;423;2341;3241;True;11
+13;Monatliches Haushaltsnettoeinkommen: 1 300 bis unter 1 500 Euro;274;1493;1493;False;12
+14;Monatliches Haushaltsnettoeinkommen: 1 500 bis unter 2 000 Euro;804;4083;4083;False;12
+15;Monatliches Haushaltsnettoeinkommen: 2 000 bis unter 2 600 Euro;1084;4845;4845;False;15
+16;Monatliches Haushaltsnettoeinkommen: 2 600 bis unter 3 600 Euro;1818;7218;7218;False;18
+17;Monatliches Haushaltsnettoeinkommen: 3 600 bis unter 5 000 Euro;1897;6939;6939;False;22
+18;Monatliches Haushaltsnettoeinkommen: 5 000 und mehr Euro;3385;12148;12148;False;29
+19;Haushaltstyp: Alleinlebende zusammen;3953;17006;17006;False;10
+20;Haushaltstyp: Alleinlebende Männer;1657;6820;6820;False;10
+21;Haushaltstyp: Alleinlebende Frauen;2296;10185;10185;False;10
+22;Haushaltstyp: Alleinerziehende;348;1366;1366;False;26
+23;Haushaltstyp: Paare;4859;17193;17193;False;26
+24;Haushaltstyp: Paare ohne Kind;3231;11184;11184;False;20
+25;Haushaltstyp: Paare mit Kind(ern);1628;6010;6010;False;38
+26;Haushaltstyp: Sonstige Haushalte;805;5271;5271;False;31
+27;Alleinerziehende und Paare mit Kind(ern) zusammen;1976;7375;7375;False;36
+28;Alleinerziehende mit Kind(ern);348;1366;1366;False;26
+29;Alleinerziehende mit einem Kind;214;809;809;False;20
+30;Alleinerziehende mit zwei und mehr Kind(ern);134;557;557;False;35
+31;Paare mit Kind(ern);1628;6010;6010;False;38
+32;Paare mit einem Kind;785;2333;2333;False;30
+33;Paare mit zwei Kindern;641;2679;2679;False;40
+34;Paare mit drei und mehr Kindern;202;997;997;False;52
+35;Soziale Stellung der Haupteinkommenspersonen: Selbstständige;592;2464;2464;False;24
+36;Soziale Stellung der Haupteinkommenspersonen: Arbeitnehmer/Arbeitnehmerinnen;5481;22790;22790;False;23
+37;Soziale Stellung der Haupteinkommenspersonen: Arbeitslose;298;1615;1615;False;16
+38;Soziale Stellung der Haupteinkommenspersonen: Nichterwerbstätige: insgesamt;3594;13967;13967;False;16
+39;Soziale Stellung der Haupteinkommenspersonen: Nichterwerbstätige: Studierende;325;1013;1013;False;14
+40;Soziale Stellung der Haupteinkommenspersonen: Nichterwerbstätige: im Ruhestand;2932;11709;11709;False;16

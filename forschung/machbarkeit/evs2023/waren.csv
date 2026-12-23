@@ -1,0 +1,192 @@
+zeile;csv_zeile;ware;cent;status;prozent_zehntel;status_anteil;einheit;einheit_csv;menge_zehntel;status_menge;satz_prozent;anlage_2_nr;reform;begruendung
+4;2;Nahrungsmittel, Getränke und Tabakwaren;42984;;1000;;X;X;;-;;;offen;Sammelposten mit unterschiedlichen Waren
+5;3;Nahrungsmittel und alkoholfreie Getränke;37583;;874;;X;X;;-;;;offen;Sammelposten mit unterschiedlichen Waren
+6;4;darunter Nahrungsmittel;33377;;776;;X;X;;-;;;offen;Sammelposten mit unterschiedlichen Waren
+7;5;alkoholische Getränke, Tabakwaren;5400;;126;;X;X;;-;19;;ausgeschlossen;Alkohol und Tabak außerhalb der Reform
+8;6;Getreide und Getreideerzeugnisse;5704;;133;;X;X;;-;7;13 14 31;Kandidat;Getreide und typische Back- und Teigwaren
+9;7;Getreide;119;;3;;g;g;3360;;7;13;Kandidat;Getreide einschließlich Reis
+10;8;darunter Reis;97;;2;;g;g;2830;;7;13;Kandidat;Getreide einschließlich Reis
+11;9;Mehl aus Getreide;101;;2;;g;g;7400;;7;14;Kandidat;Getreidemehl
+12;10;darunter Weizenmehl;73;;2;;g;g;6010;;7;14;Kandidat;Getreidemehl
+13;11;Brot und Backwaren;4604;;107;;X;X;;-;7;31;Kandidat;Backwaren und Getreidezubereitungen
+14;12;Brot (inklusive Brot ohne nähere Bezeichnung);1250;;29;;g;g;28540;;7;31;Kandidat;Backwaren und Getreidezubereitungen
+16;13;Weißbrot (ohne Toastbrot);207;;5;;g;g;4450;;7;31;Kandidat;Backwaren und Getreidezubereitungen
+17;14;Roggen- und Mischbrot (ohne Knäckebrot);549;;13;;g;g;13490;;7;31;Kandidat;Backwaren und Getreidezubereitungen
+18;15;Schrot- und Vollkornbrot (einschließlich Pumpernickel);289;;7;;g;g;6230;;7;31;Kandidat;Backwaren und Getreidezubereitungen
+19;16;Brötchen und Ähnliches, z. B. Mohn- oder Kürbiskernbrötchen, Croissants;1515;;35;;St;St;240;;7;31;Kandidat;Backwaren und Getreidezubereitungen
+20;17;Frühstücksgebäck;203;;5;;St;St;20;;7;31;Kandidat;Backwaren und Getreidezubereitungen
+21;18;Kuchen, Torten und ähnliches Gebäck;767;;18;;g;g;6820;;7;31;Kandidat;Backwaren und Getreidezubereitungen
+22;19;Keks, Waffeln und Lebkuchen;534;;12;;g;g;6120;;7;31;Kandidat;Backwaren und Getreidezubereitungen
+23;20;Knäckebrot, Toastbrot, Zwieback;224;;5;;g;g;6510;;7;31;Kandidat;Backwaren und Getreidezubereitungen
+25;21;Knäckebrot;40;;1;;g;g;580;;7;31;Kandidat;Backwaren und Getreidezubereitungen
+26;22;Toastbrot;173;;4;;g;g;5750;;7;31;Kandidat;Backwaren und Getreidezubereitungen
+27;23;Salzgebäck (Knabbergebäck);110;;3;;g;g;1450;;7;31;Kandidat;Backwaren und Getreidezubereitungen
+28;24;Frühstückszubereitungen;315;;7;;g;g;6780;;7;31;Kandidat;Backwaren und Getreidezubereitungen
+29;25;Teigwaren, Nudeln, Couscous und Ähnliches (ohne Bulgur);392;;9;;g;g;12490;;7;31;Kandidat;Backwaren und Getreidezubereitungen
+30;26;andere Cerealien und Mahl- und Schälmühlenerzeugnisse;174;;4;;g;g;2700;;;13 14 31;offen;Restgruppe ohne vollständige Zusammensetzung
+31;27;Lebende Tiere, Fleisch und andere Teile geschlachteter Landtiere;6220;;145;;g;g;53940;;;1 2 28;offen;Tierart und Abgrenzung lebender Tiere prüfen
+32;28;lebende Landtiere;;-;;-;g;g;;-;;1 2 28;offen;Tierart und Abgrenzung lebender Tiere prüfen
+33;29;Fleisch, Fleischwaren, frisch, gekühlt oder tiefgefroren;2437;;57;;g;g;22030;;7;2;Kandidat;Fleisch für den Verzehr
+34;30;Fleisch, Fleischwaren ohne nähere Bezeichnung - frisch oder tiefgefroren;546;;13;;g;g;4620;;7;2;Kandidat;Fleisch für den Verzehr
+35;31;Rind- und Kalbfleisch (ohne Innereien);596;;14;;g;g;4270;;7;2;Kandidat;Fleisch für den Verzehr
+36;32;dar. Kalbfleisch;34;;1;;g;g;180;;7;2;Kandidat;Fleisch für den Verzehr
+37;33;Schweinefleisch (ohne Innereien, einschließlich Hackfleisch);448;;10;;g;g;4910;;7;2;Kandidat;Fleisch für den Verzehr
+38;34;Lamm-, Schaf- und Ziegenfleisch (einschließlich Hackfleisch);48;;1;;g;g;250;;7;2;Kandidat;Fleisch für den Verzehr
+39;35;Geflügelfleisch (ohne Straußenfleisch);738;;17;;g;g;7570;;7;2;Kandidat;Fleisch für den Verzehr
+40;36;andere Fleischprodukte (ohne Innereien, einschließlich Hackfleisch);61;;1;;g;g;410;;7;2;Kandidat;Fleisch für den Verzehr
+41;37;getrocknete, gesalzene, in Salzlake oder geräucherte Fleisch- und Wurstwaren (z. B. Salami, Speck, Schinken);1399;;33;;g;g;9500;;7;2 28;Kandidat;Fleisch und Zubereitungen
+42;38;Schlachtnebenerzeugnisse, Blut und andere Teile geschlachteter Tiere (Innereien), frisch oder tiefgefroren, getrocknet, gesalzen, in Salzlake oder geräuchert;27;;1;;g;g;370;;7;2 28;Kandidat;Fleisch und Zubereitungen
+43;39;Fleisch, Schlachtnebenerzeugnisse, Blut und andere Teile geschlachteter Tiere, zubereitet;833;;19;;g;g;8860;;7;2 28;Kandidat;Fleisch und Zubereitungen
+44;40;Wurstwaren, anderweitig nicht genannt (auch Wurstkonserven);1523;;35;;g;g;13180;;7;2 28;Kandidat;Fleisch und Zubereitungen
+45;41;Fisch, Fischwaren und andere Meeresfrüchte;1143;;27;;g;g;7850;;;3 28;offen;Unter anderem Ausnahmen für Hummer, Austern oder Kaviar prüfen
+46;42;Fische, lebend, frisch, gekühlt oder tiefgefroren, auch zerkleinert;463;;11;;g;g;2620;;7;3;Kandidat;Speisefisch, keine Zierfische
+47;43;Fisch getrocknet, gesalzen, in Salzlake oder geräuchert;185;;4;;g;g;840;;7;3;Kandidat;Speisefisch, keine Zierfische
+48;44;Zubereitungen aus Fisch (auch Fischkonserven);371;;9;;g;g;3690;;;28;offen;Fischkonserven und mögliche Ausnahmen bei Zubereitungen
+49;45;andere Meeresfrüchte, lebend, frisch, gekühlt oder tiefgefroren;90;;2;;g;g;500;;;3 28;offen;Unter anderem Ausnahmen für Hummer, Austern oder Kaviar prüfen
+50;46;andere Meeresfrüchte, getrocknet, gesalzen, in Salzlake oder geräuchert;;/;;/;g;g;;/;;3 28;offen;Unter anderem Ausnahmen für Hummer, Austern oder Kaviar prüfen
+51;47;Zubereitungen aus anderen Meeresfrüchten (auch Konserven von Krebs- und Weichtieren);28;;1;;g;g;170;;;3 28;offen;Unter anderem Ausnahmen für Hummer, Austern oder Kaviar prüfen
+52;48;Fischlebern, Fischrogen, Flossen, Fischblase, Fischmehl und andere Schlachtnebenerzeugnisse sowohl frisch, gekühlt, tiefgefroren, getrocknet, gesalzen, in Salzlake oder geräuchert, zubereitet oder haltbar gemacht;;/;;/;g;g;;/;;3 28;offen;Unter anderem Ausnahmen für Hummer, Austern oder Kaviar prüfen
+53;49;Milch, andere Molkereiprodukte und Eier;5583;;130;;X;X;;-;;4 33 35;offen;Milcherzeugnis, Pflanzenerzeugnis oder Getränk unterscheiden
+54;50;Roh- und Vollmilch, entrahmte Milch (Magermilch);794;;18;;l;l;66;;7;4;Kandidat;Milch, Milchprodukte und Speiseeier
+55;51;andere Milch und Sahne;276;;6;;X;X;;-;7;4;Kandidat;Milch, Milchprodukte und Speiseeier
+56;52;Dauermilch (z. B. Kondensmilch, Milchpulver);62;;1;;X;X;;-;7;4;Kandidat;Milch, Milchprodukte und Speiseeier
+57;53;Sahne (auch Schlagrahm) - ohne saure Sahne -;214;;5;;g;g;3840;;7;4;Kandidat;Milch, Milchprodukte und Speiseeier
+58;54;Pflanzlicher Milchersatz, auch Drinks aus Gemüse, Nüssen oder Getreiden;142;;3;;l;l;9;;;33 35;offen;Pflanzendrink und feste Zubereitung unterscheiden
+59;55;Käse, einschließlich Quark;2757;;64;;g;g;28800;;7;4;Kandidat;Milch, Milchprodukte und Speiseeier
+60;56;Käse;2034;;47;;g;g;16840;;7;4;Kandidat;Milch, Milchprodukte und Speiseeier
+61;57;Frischkäse und -zubereitungen (ohne Quarksüßspeisen), z. B. Quark;635;;15;;g;g;11200;;7;4;Kandidat;Milch, Milchprodukte und Speiseeier
+62;58;Käse, be- und verarbeitet (z. B. panierter Camembert);88;;2;;g;g;750;;7;4 31;Kandidat;Käse und typische panierte Erzeugnisse
+63;59;Joghurt und ähnliche Produkte;716;;17;;X;X;;-;;4 33 35;offen;Milcherzeugnis, Pflanzenerzeugnis oder Getränk unterscheiden
+64;60;"Joghurt, auch mit Fruchtzusätzen, Zucker, Kakao oder Aromastoffen; Kefir und Trinkjoghurt (auch Dickmilch); auch aus pflanzlichem Milchersatz";599;;14;;g;g;18620;;;4 33 35;offen;Milcherzeugnis, Pflanzenerzeugnis oder Getränk unterscheiden
+65;61;saure Sahne;92;;2;;g;g;1850;;7;4;Kandidat;Milch, Milchprodukte und Speiseeier
+66;62;Buttermilch;26;;1;;l;l;2;;7;4;Kandidat;Milch, Milchprodukte und Speiseeier
+67;63;Desserts und Getränke auf der Grundlage von Milch;241;;6;;X;X;;-;;4 33 35;offen;Milcherzeugnis, Pflanzenerzeugnis oder Getränk unterscheiden
+68;64;Eier und Eierzeugnisse;640;;15;;X;X;;-;7;4;Kandidat;Milch, Milchprodukte und Speiseeier
+69;65;dar. Eier, frisch;616;;14;;St;St;220;;7;4;Kandidat;Milch, Milchprodukte und Speiseeier
+70;66;andere Milchprodukte;17;;0;;X;X;;-;;4 33 35;offen;Milcherzeugnis, Pflanzenerzeugnis oder Getränk unterscheiden
+71;67;Speisefette und Speiseöle;873;;20;;g;g;14150;;;4 26;offen;Butter und Fette, Teilpositionen prüfen
+72;68;Pflanzliche Öle;285;;7;;g;g;4720;;7;26;Kandidat;Speiseöle und Speisefette für den Verzehr
+73;69;Olivenöl;141;;3;;g;g;1500;;7;26;Kandidat;Speiseöle und Speisefette für den Verzehr
+74;70;andere Speiseöle pflanzlichen Ursprungs;144;;3;;g;g;3220;;7;26;Kandidat;Speiseöle und Speisefette für den Verzehr
+75;71;Butter;451;;10;;g;g;6290;;7;4;Kandidat;Butter
+76;72;Margarine und ähnliche Zubereitungen (ohne Öle);122;;3;;g;g;2950;;7;26;Kandidat;Speiseöle und Speisefette für den Verzehr
+77;73;andere tierische Speisefette und -öle;7;;0;;g;g;80;;;26;offen;Fettart und Verarbeitung prüfen
+78;74;Öl ohne nähere Bezeichnung;7;();0;();g;g;100;();;26;offen;Fettart und Verarbeitung prüfen
+79;75;Obst und Nüsse;3164;;74;;X;X;;-;;11 32;offen;Früchte und Zubereitungen, Grenzfälle und Säfte prüfen
+80;76;Obst und Nüsse ohne nähere Bezeichnung;314;;7;;g;g;5280;;;11 32;offen;Früchte und Zubereitungen, Grenzfälle und Säfte prüfen
+81;77;Obst, frisch oder gekühlt;2129;;50;;X;X;;-;;11 32;offen;Früchte und Zubereitungen, Grenzfälle und Säfte prüfen
+82;78;Datteln, Feigen und tropische Früchte;407;;9;;X;X;;-;7;11;Kandidat;Essbare Früchte und Nüsse
+83;79;Bananen;235;;5;;g;g;13650;;7;11;Kandidat;Essbare Früchte und Nüsse
+84;80;andere tropische Früchte;172;;4;;St;St;10;;7;11;Kandidat;Essbare Früchte und Nüsse
+85;81;Zitrusfrüchte;321;;7;;g;g;12740;;7;11;Kandidat;Essbare Früchte und Nüsse
+86;82;Orangen, Mandarinen und Clementinen;225;;5;;g;g;9930;;7;11;Kandidat;Essbare Früchte und Nüsse
+87;83;Pampelmusen und Grapefruits;17;;0;;g;g;570;;7;11;Kandidat;Essbare Früchte und Nüsse
+88;84;Zitronen und andere Zitrusfrüchte (z. B. Limetten);80;;2;;g;g;2240;;7;11;Kandidat;Essbare Früchte und Nüsse
+89;85;Stein- und Kernobst;619;;14;;g;g;23130;;7;11;Kandidat;Essbare Früchte und Nüsse
+90;86;Äpfel;341;;8;;g;g;15080;;7;11;Kandidat;Essbare Früchte und Nüsse
+91;87;Birnen;69;;2;;g;g;2540;;7;11;Kandidat;Essbare Früchte und Nüsse
+92;88;anderes Stein- und anderes Kernobst, z. B. Schlehen, Pfirsiche;209;;5;;g;g;5520;;7;11;Kandidat;Essbare Früchte und Nüsse
+93;89;Beeren;447;;10;;g;g;6460;;7;11;Kandidat;Essbare Früchte und Nüsse
+94;90;Erdbeeren;210;;5;;g;g;3620;;7;11;Kandidat;Essbare Früchte und Nüsse
+95;91;andere Beeren;237;;6;;g;g;2850;;7;11;Kandidat;Essbare Früchte und Nüsse
+96;92;anderes Obst;334;;8;;X;X;;-;7;11;Kandidat;Essbare Früchte und Nüsse
+97;93;Weintrauben;162;;4;;g;g;4000;;7;11;Kandidat;Essbare Früchte und Nüsse
+98;94;anderes Obst, z. B. Kiwis, Melonen;168;;4;;St;St;20;;7;11;Kandidat;Essbare Früchte und Nüsse
+99;95;Obstsalat, Früchtemix ohne nähere Bezeichnung;5;();0;();g;g;40;();;11 32;offen;Früchte und Zubereitungen, Grenzfälle und Säfte prüfen
+100;96;tiefgefrorenes Obst;51;;1;;g;g;770;;7;11;Kandidat;Essbare Früchte und Nüsse
+101;97;Trockenobst, z. B. Rosinen, Pflaumen;101;;2;;g;g;1060;;7;11;Kandidat;Essbare Früchte und Nüsse
+102;98;Nüsse, in der Schale oder geschält;217;;5;;g;g;1790;;7;11;Kandidat;Essbare Früchte und Nüsse
+103;99;Wal- und Haselnüsse;90;;2;;g;g;850;;7;11;Kandidat;Essbare Früchte und Nüsse
+104;100;andere Nüsse;127;;3;;g;g;930;;7;11;Kandidat;Essbare Früchte und Nüsse
+105;101;Obst und Nüsse, gemahlen oder anders zubereitet;352;;8;;g;g;5110;;;11 32;offen;Früchte und Zubereitungen, Grenzfälle und Säfte prüfen
+106;102;Gesalzenes oder geröstetes Schalenobst, z. B. geröstete Erdnüsse mit oder ohne Schale;193;;4;;g;g;1960;;;11 32;offen;Früchte und Zubereitungen, Grenzfälle und Säfte prüfen
+107;103;Obstkonserven und Küchenzutaten, die ausschließlich auf Obst, Nüssen und Ähnlichem basieren;159;;4;;g;g;3150;;;11 32;offen;Früchte und Zubereitungen, Grenzfälle und Säfte prüfen
+108;104;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte;4642;;108;;g;g;132520;;;10 11 15 32;offen;Gemüse, Kochbananen oder verarbeitete Mischung
+109;105;Gemüse ohne nähere Bezeichnung;291;;7;;g;g;6890;;;10 11 15 32;offen;Gemüse, Kochbananen oder verarbeitete Mischung
+110;106;Blatt- oder Stängelgemüse, Speisekohl, frisch oder gekühlt;679;;16;;g;g;15980;;7;10;Kandidat;Essbares Gemüse, Speisekartoffeln und Hülsenfrüchte
+111;107;darunter Kopfsalat;159;;4;;g;g;4040;;7;10;Kandidat;Essbares Gemüse, Speisekartoffeln und Hülsenfrüchte
+112;108;Speisekohl;193;;4;;g;g;7140;;7;10;Kandidat;Essbares Gemüse, Speisekartoffeln und Hülsenfrüchte
+113;109;darunter Blumenkohl;38;;1;;g;g;1290;;7;10;Kandidat;Essbares Gemüse, Speisekartoffeln und Hülsenfrüchte
+114;110;Fruchtgemüse, frisch oder gekühlt;1019;;24;;g;g;28290;;7;10;Kandidat;Essbares Gemüse, Speisekartoffeln und Hülsenfrüchte
+115;111;Tomaten;452;;11;;g;g;10770;;7;10;Kandidat;Essbares Gemüse, Speisekartoffeln und Hülsenfrüchte
+116;112;Paprika;266;;6;;g;g;5830;;7;10;Kandidat;Essbares Gemüse, Speisekartoffeln und Hülsenfrüchte
+117;113;Gurken;193;;4;;g;g;8030;;7;10;Kandidat;Essbares Gemüse, Speisekartoffeln und Hülsenfrüchte
+118;114;anderes Fruchtgemüse, z. B. Auberginen, Kürbisse;108;;3;;g;g;3650;;7;10;Kandidat;Essbares Gemüse, Speisekartoffeln und Hülsenfrüchte
+119;115;Grüne Hülsenfrüchte, frisch oder gekühlt, z. B. Bohnen, Erbsen;39;;1;;g;g;720;;7;10;Kandidat;Essbares Gemüse, Speisekartoffeln und Hülsenfrüchte
+120;116;anderes Gemüse, frisch oder gekühlt;586;;14;;g;g;20880;;7;10;Kandidat;Essbares Gemüse, Speisekartoffeln und Hülsenfrüchte
+121;117;Zwiebelgemüse (auch Knoblauch, Schalotten);173;;4;;g;g;7260;;7;10;Kandidat;Essbares Gemüse, Speisekartoffeln und Hülsenfrüchte
+122;118;Pilze;128;;3;;g;g;1970;;7;10;Kandidat;Essbares Gemüse, Speisekartoffeln und Hülsenfrüchte
+123;119;Speisemöhren und Karotten;138;;3;;g;g;7290;;7;10;Kandidat;Essbares Gemüse, Speisekartoffeln und Hülsenfrüchte
+124;120;sonstiges Gemüse;147;;3;;g;g;4360;;7;10;Kandidat;Essbares Gemüse, Speisekartoffeln und Hülsenfrüchte
+125;121;Knollengewächse und Kochbananen;419;;10;;g;g;29430;;;10 11 15 32;offen;Gemüse, Kochbananen oder verarbeitete Mischung
+126;122;Kartoffeln;403;;9;;g;g;28920;;7;10;Kandidat;Essbares Gemüse, Speisekartoffeln und Hülsenfrüchte
+127;123;Maniok und ähnliche Wurzeln und Knollen, z. B. Süßkartoffeln;16;;0;;g;g;510;;;10;offen;Position 0714 nur teilweise erfasst, etwa Topinambur
+128;124;Hülsenfrüchte - getrocknet, z. B. Erbsen, Linsen, Bohnen (auch zerkleinert oder geschält);23;;1;;g;g;530;;7;10;Kandidat;Essbares Gemüse, Speisekartoffeln und Hülsenfrüchte
+129;125;anderes Gemüse, Knollengewächse und Kochbananen, getrocknet, z. B. getrocknete Pilze, Zwiebeln;18;;0;;g;g;210;;;10 11 15 32;offen;Gemüse, Kochbananen oder verarbeitete Mischung
+130;126;Gemüse, Knollengewächse und Kochbananen, tiefgefroren;278;;6;;g;g;8340;;;10 11 15 32;offen;Gemüse, Kochbananen oder verarbeitete Mischung
+131;127;Kartoffelerzeugnisse, tiefgefroren (z. B. Pommes frites, Kroketten, Knödel);121;;3;;g;g;4000;;7;15 32;Kandidat;Typische Kartoffelzubereitungen
+132;128;Spinat, tiefgefroren;39;;1;;g;g;1310;;7;10;Kandidat;Essbares Gemüse, Speisekartoffeln und Hülsenfrüchte
+133;129;anderes Gemüse, tiefgefroren;118;;3;;g;g;3030;;7;10;Kandidat;Essbares Gemüse, Speisekartoffeln und Hülsenfrüchte
+134;130;Gemüse, Knollengewächse, Kochbananen und Hülsenfrüchte, gemahlen oder andere Zubereitungen;1291;;30;;g;g;21250;;;10 11 15 32;offen;Gemüse, Kochbananen oder verarbeitete Mischung
+135;131;Gemüsekonserven;487;;11;;g;g;11250;;;10 11 15 32;offen;Gemüse, Kochbananen oder verarbeitete Mischung
+136;132;andere Erzeugnisse aus Gemüse, Knollengewächsen, Kochbananen und Hülsenfrüchten;804;;19;;g;g;10000;;;10 11 15 32;offen;Gemüse, Kochbananen oder verarbeitete Mischung
+137;133;Zucker, Süßwaren und Desserts;2628;;61;;X;X;;-;;29 33 41 43;offen;Rezeptur und Art des Süßungsmittels prüfen
+138;134;Zucker (Rüben- und Rohrzucker);99;;2;;g;g;5010;;7;29;Kandidat;Zucker und typische Zuckersirupe
+139;135;andere Zucker und Zuckerersatzstoffe;42;;1;;X;X;;-;;29 33 41 43;offen;Rezeptur und Art des Süßungsmittels prüfen
+140;136;Rübensirup, Ahornsirup und Ähnliches;22;;1;;l;l;0;;7;29;Kandidat;Zucker und typische Zuckersirupe
+141;137;Süßstoffe, Zuckerersatzstoffe und Steviaprodukte;14;;0;;g;g;140;;;29 33 41 43;offen;Rezeptur und Art des Süßungsmittels prüfen
+142;138;Malz-, Trauben-, Isoglukose und andere Stärkezucker, auch Milchzucker;6;;0;;g;g;70;;7;29;Kandidat;Zucker und typische Zuckersirupe
+143;139;Konfitüren, Fruchtgelees, Marmeladen, Fruchtmuse- und Fruchtpasten, Honig;246;;6;;g;g;3330;;7;4 32;Kandidat;Honig und Fruchtzubereitungen
+144;140;Nussmuse, Nussbutter und Nusspasten, z. B. Erdnussbutter;30;;1;;g;g;270;;7;32;Kandidat;Nusszubereitungen
+145;141;Schokolade, Kakao und Lebensmittel auf der Grundlage von Kakao;1287;;30;;g;g;10880;;7;30;Kandidat;Kakaohaltige Lebensmittel
+147;142;Brotaufstrich mit Kakaoanteil, z. B. Nussnougatcreme;100;;2;;g;g;1490;;7;30;Kandidat;Kakaohaltige Lebensmittel
+148;143;Schokoladen und andere Schokoladenerzeugnisse;939;;22;;g;g;7790;;7;30;Kandidat;Kakaohaltige Lebensmittel
+149;144;Eis, Eiscreme und Sorbet für den Hausverbrauch;460;;11;;l;l;10;;7;33;Kandidat;Speiseeis als Ware
+150;145;andere Süßwaren und Desserts, anderweitig nicht genannt;465;;11;;g;g;5220;;;29 33 41 43;offen;Rezeptur und Art des Süßungsmittels prüfen
+151;146;Fertiggerichte und andere Nahrungsmittel, anderweitig nicht genannt;3122;;73;;X;X;;-;;12 18 21 28 31 33 36 39;offen;Zutaten, Darreichung und Warenposition fehlen
+152;147;Fertiggerichte;1429;;33;;X;X;;-;;12 18 21 28 31 33 36 39;offen;Zutaten, Darreichung und Warenposition fehlen
+153;148;Fertiggerichte ohne nähere Bezeichnung;33;;1;;g;g;420;;;12 18 21 28 31 33 36 39;offen;Zutaten, Darreichung und Warenposition fehlen
+154;149;Fertiggerichte und Zubereitungen aus Teigwaren;269;;6;;g;g;4180;;;12 18 21 28 31 33 36 39;offen;Zutaten, Darreichung und Warenposition fehlen
+155;150;Fertiggerichte, anderweitig nicht genannt;426;;10;;g;g;5040;;;12 18 21 28 31 33 36 39;offen;Zutaten, Darreichung und Warenposition fehlen
+156;151;Suppen;152;;4;;g;g;2880;;7;33;Kandidat;Suppen als Ware
+157;152;Pizza, Quiches und Ähnliches;360;;8;;g;g;4500;;7;31;Kandidat;Pizza und Quiche als Backware
+158;153;Sandwichs, z. B. Baguette, Weißbrot, Hörnchen belegt mit Schinken, Käse, Wurst, Thunfisch, Salat, Gemüse;189;;4;;St;St;10;;;12 18 21 28 31 33 36 39;offen;Zutaten, Darreichung und Warenposition fehlen
+159;154;Säuglings- und Kleinkindernahrung;115;;3;;g;g;1200;;;12 18 21 28 31 33 36 39;offen;Zutaten, Darreichung und Warenposition fehlen
+160;155;Salz, Würzmittel und Soßen;598;;14;;X;X;;-;;12 18 21 28 31 33 36 39;offen;Zutaten, Darreichung und Warenposition fehlen
+161;156;Gewürze, Küchenkräuter und genießbare Samen;315;;7;;g;g;1710;;;12 18 21 28 31 33 36 39;offen;Zutaten, Darreichung und Warenposition fehlen
+162;157;andere Nahrungsmittel, anderweitig nicht genannt;664;;15;;g;g;2980;;;12 18 21 28 31 33 36 39;offen;Zutaten, Darreichung und Warenposition fehlen
+163;158;Nahrungsmittel ohne nähere Bezeichnung;297;;7;;X;X;;-;;;offen;Ware nicht näher bezeichnet
+164;159;Alkoholfreie Getränke;4207;;98;;X;X;;-;;4 33 35;offen;Zusammensetzung und Milchanteil fehlen
+165;160;Frucht- und Gemüsesäfte;583;;14;;l;l;35;;19;32;ausgeschlossen;Frucht- und Gemüsesäfte ausdrücklich ausgenommen
+166;161;Kaffee, Kaffeemittel, Kaffee-Extrakte und -Essenzen;1107;;26;;g;X;9350;;;12 21 33;offen;Abgrenzung von Zubereitungen und Fertiggetränken
+167;162;"Kaffee, auch entkoffeiniert, geröstet oder gemahlen; Kaffeepads und -kapseln";987;;23;;g;g;8510;;7;12;Reformumfang offen;Kaffee oder Tee zur Zubereitung
+168;163;Kaffee-Extrakte, -Essenzen und -Konzentrate;84;;2;;g;g;480;;7;33;Reformumfang offen;Extrakte und Ersatzkaffee zur Zubereitung
+169;164;Kaffeemittel (z. B. Getreidekaffee, Kaffeemittelmischungen);36;;1;;g;g;360;;7;33;Reformumfang offen;Extrakte und Ersatzkaffee zur Zubereitung
+170;165;Tee, Mate und andere Pflanzenprodukte für Tees;352;;8;;g;g;1400;;;12 21 33;offen;Abgrenzung von Zubereitungen und Fertiggetränken
+171;166;Tee (z. B. grüner und schwarzer Tee);174;;4;;g;g;680;;7;12;Reformumfang offen;Kaffee oder Tee zur Zubereitung
+172;167;teeähnliche Erzeugnisse (z. B. Früchtetees, lösliche Tees dieser Art);178;;4;;g;g;720;;;12 21 33;offen;Abgrenzung von Zubereitungen und Fertiggetränken
+173;168;Kakaogetränke;;-;;-;l;l;;-;;4 33 35;offen;Zusammensetzung und Milchanteil fehlen
+174;169;Mineralwasser und Quellwasser aus Behältern, still oder mit Kohlensäure, ohne aromatisiertes Wasser;878;;20;;l;l;169;;19;34;ausgeschlossen;Abgepacktes Trinkwasser für Endverbraucher
+175;170;Erfrischungsgetränke (ohne Mineralwasser);987;;23;;X;X;;-;;33 35;offen;Auch Pulver oder Tabletten enthalten
+176;171;koffeinhaltige Erfrischungsgetränke mit Kohlensäure;464;;11;;l;l;41;;19;35;ausgeschlossen;Typische Erfrischungsgetränke ohne begünstigten Milchanteil
+177;172;andere Erfrischungsgetränke mit Kohlensäure;505;;12;;l;l;41;;19;35;ausgeschlossen;Typische Erfrischungsgetränke ohne begünstigten Milchanteil
+178;173;Erfrischungsgetränke ohne Kohlensäure (z. B. Limonaden);15;;0;;l;l;1;;19;35;ausgeschlossen;Typische Erfrischungsgetränke ohne begünstigten Milchanteil
+179;174;andere Erfrischungsgetränke, einschließlich Pulver oder Tabletten für deren Zubereitung;3;();0;();g;g;40;();;33 35;offen;Auch Pulver oder Tabletten enthalten
+180;175;andere alkoholfreie Getränke;299;;7;;l;l;13;;;4 33 35;offen;Zusammensetzung und Milchanteil fehlen
+181;176;Energy-Drinks;117;;3;;l;l;4;;19;35;ausgeschlossen;Typische Erfrischungsgetränke ohne begünstigten Milchanteil
+182;177;andere alkoholfreie Getränke, z. B. Sirupe und Konzentrate für die Zubereitung von Getränken;182;;4;;l;l;10;;;4 33 35;offen;Zusammensetzung und Milchanteil fehlen
+183;178;Alkoholische Getränke, Tabakwaren;5400;;126;;X;X;;-;19;;ausgeschlossen;Alkohol und Tabak außerhalb der Reform
+184;179;alkoholische Getränke;3464;;81;;l;l;106;;19;;ausgeschlossen;Alkohol und Tabak außerhalb der Reform
+185;180;Liköre und andere Spirituosen;588;;14;;l;l;5;;19;;ausgeschlossen;Alkohol und Tabak außerhalb der Reform
+186;181;Weine;1557;;36;;l;l;27;;19;;ausgeschlossen;Alkohol und Tabak außerhalb der Reform
+187;182;Wein ohne nähere Bezeichnung;292;;7;;l;l;4;;19;;ausgeschlossen;Alkohol und Tabak außerhalb der Reform
+188;183;Traubenwein;1237;;29;;l;l;22;;19;;ausgeschlossen;Alkohol und Tabak außerhalb der Reform
+189;184;Wein aus anderen Früchten;27;;1;;l;l;1;;19;;ausgeschlossen;Alkohol und Tabak außerhalb der Reform
+190;185;Bier - ohne alkoholfreies Bier, ohne Bier mit wenig Alkohol, ohne Malzbier/Malztrunk;1049;;24;;l;l;60;;19;;ausgeschlossen;Alkohol und Tabak außerhalb der Reform
+191;186;alkoholfreies Bier, Bier mit wenig Alkohol (unter 0,5 %) und Malzbier/Malztrunk;155;;4;;l;l;9;;19;;ausgeschlossen;Bier und Malztrunk außerhalb der modellierten Lebensmittelregel
+192;187;andere alkoholische Getränke;115;;3;;l;l;6;;19;;ausgeschlossen;Alkohol und Tabak außerhalb der Reform
+193;188;Tabakwaren;1936;;45;;X;X;;-;19;;ausgeschlossen;Alkohol und Tabak außerhalb der Reform
+194;189;Zigaretten;1284;;30;;St;St;370;;19;;ausgeschlossen;Alkohol und Tabak außerhalb der Reform
+195;190;Zigarren, Zigarillos und Stumpen;44;();1;();St;St;10;();19;;ausgeschlossen;Alkohol und Tabak außerhalb der Reform
+196;191;andere Tabakwaren und Zigarettenpapier;608;;14;;X;X;;-;19;;ausgeschlossen;Alkohol und Tabak außerhalb der Reform
+197;192;Nachrichtlich: Käufe im Ausland;601;;14;;X;X;;-;;;ausgeschlossen;Nachrichtlich über alle Warengruppen, kein inländischer Umsatz

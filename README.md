@@ -38,7 +38,7 @@ Die zentrale Übersicht zum [**aktuellen Projektstand (Issue #72)**](https://git
 
 Was spart ein Haushalt, wenn die Umsatzsteuer auf bestimmte Lebensmittel von sieben auf fünf Prozent sinkt? Bei einem Einkauf für 107 € sind es bei voller Weitergabe 2 €. Bleibt der Preis gleich, spart er nichts. Die [erste Fallstudie](forschung/machbarkeit/Studie.md) zeigt an drei künstlichen Haushalten auch, wer nach einer Umlage draufzahlt.
 
-Im [Meilenstein zur Machbarkeit](https://github.com/kaispriestersbach/deutschland-durchgerechnet/milestone/11) haben die [Haushaltsdaten](forschung/machbarkeit/Bevoelkerung.md) und die [unabhängige Prüfung](forschung/p11/Auftrag-0.3.1.md) Vorrang. Die bundesweite Verteilung bleibt offen. Der Mindestlohn dient vorerst als dokumentierter Entwicklungsfall.
+Im [Meilenstein zur Machbarkeit](https://github.com/kaispriestersbach/deutschland-durchgerechnet/milestone/11) haben die [Haushaltsdaten](forschung/machbarkeit/Bevoelkerung.md) und die [unabhängige Prüfung](forschung/p11/Auftrag-0.3.1.md) Vorrang. Die [EVS-Ausgabenprofile](forschung/machbarkeit/evs2023/Profile.md) und die [Sichtung der Preisstudien](forschung/machbarkeit/evs2023/Preisstudien.md) liegen vor. Die bundesweite Verteilung bleibt offen. Der Mindestlohn dient vorerst als dokumentierter Entwicklungsfall.
 
 **Konzept 0.3 · Phase −1** · Die [Auswertung der sieben Wahlprogramme](forschung/programmauftrag/README.md) verbindet 644 PDF-Seiten mit 35 Themen, Datenbedarf und Gegenproben. Der [Vergleich nach Themen](forschung/programmauftrag/themen.md) führt von der Fundstelle zur Aufgabe auf GitHub. Eine unabhängige Prüfung und die eigene bundesweite Simulation stehen aus.
 

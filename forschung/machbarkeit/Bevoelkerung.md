@@ -6,6 +6,8 @@
 
 Laut [Destatis, EVS 2023, Tabellenstand 30.03.2026](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Konsumausgaben-Lebenshaltungskosten/Tabellen/privater-konsum-EVS-dezil-eur.html) gaben Haushalte im untersten Zehntel der Haushaltsnettoeinkommen monatlich 217 € für Nahrungsmittel, Getränke und Tabakwaren aus. Im obersten Zehntel waren es 706 €, im Mittel aller Haushalte 436 €. Die [zehn Werte](evs.json) dienen der späteren Plausibilitätskontrolle. Diese Tabellenfassung liegt nach dem Informationsschluss der Wahlrechnung. Ihr Sammelposten lässt sich keinem einheitlichen Steuersatz zuordnen.
 
+Die [Feinanschreibung 2023](evs2023/README.md) liefert getrennte [Profile](evs2023/Profile.md) nach Einkommensklasse, Haushaltstyp und Kinderzahl. Die Klassen sind unterschiedlich groß. Ein Widerspruch bei der Haushaltszahl verhindert eine ungeprüfte Übernahme.
+
 Die bereits gesehenen Zahlen eignen sich weder als verdeckte Prüfwerte noch als Ersatz für den begünstigten Teilkorb. Ein Monat mit belegtem Nullkonsum und ein fehlender Kaufnachweis bleiben getrennt. Es liegen hier keine zugelassenen Einzeldaten oder Hochrechnungsgewichte vor.
 
 ## Welche Daten wir brauchen

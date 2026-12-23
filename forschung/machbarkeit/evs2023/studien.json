@@ -1,0 +1,119 @@
+[
+  {
+    "id": "DE1",
+    "autoren": "Fuest, Neumeier und Stöhlker",
+    "ereignis": "DE-2020",
+    "quellen": [
+      "https://link.springer.com/article/10.1007/s10797-023-09824-7",
+      "https://www.ifo.de/DocDL/cesifo1_wp9149.pdf#page=17",
+      "https://www.ifo.de/DocDL/wp-2020-341-fuest-neumeier-stoehlker-temporary-vat-rate-cuts.pdf"
+    ],
+    "sichtung": "Artikel und Vorversionen",
+    "befund": "Rund 70 % über das Sortiment",
+    "grenze": "Befristet, beide Sätze geändert",
+    "parameter": null,
+    "unabhaengige_voten": [
+      null,
+      null
+    ]
+  },
+  {
+    "id": "DE2",
+    "autoren": "Scharnhop und Loy",
+    "ereignis": "DE-2020",
+    "quellen": [
+      "https://buel.bmel.de/index.php/buel/article/view/496",
+      "https://www.econstor.eu/bitstream/10419/313709/1/EUCH_EUCH12435.pdf"
+    ],
+    "sichtung": "Zusammenfassung 2023 und Artikel 2024",
+    "befund": "15,5 bis 134 % zwischen Händlern",
+    "grenze": "Keine zeitgleiche unbehandelte Gruppe",
+    "parameter": null,
+    "unabhaengige_voten": [
+      null,
+      null
+    ]
+  },
+  {
+    "id": "DE3",
+    "autoren": "Fedoseeva und Van Droogenbroeck",
+    "ereignis": "DE-2020",
+    "quellen": [
+      "https://doi.org/10.1016/j.jretconser.2023.103693"
+    ],
+    "sichtung": "Zusammenfassung und Einleitung",
+    "befund": "Nahezu vollständig bei Anbietern mit Filialen",
+    "grenze": "Änderungshäufigkeit ist kein Preisbetrag",
+    "parameter": null,
+    "unabhaengige_voten": [
+      null,
+      null
+    ]
+  },
+  {
+    "id": "ES1",
+    "autoren": "Forteza, Prades und Roca",
+    "ereignis": "ES-2023",
+    "quellen": [
+      "https://link.springer.com/article/10.1007/s13209-025-00309-w",
+      "https://www.banque-france.fr/index.php/system/files/2024-07/WP951_1.pdf"
+    ],
+    "sichtung": "Artikel und Arbeitspapier",
+    "befund": "Nach einer Woche fast vollständig",
+    "grenze": "Ein Anbieter, andere Steuerschritte",
+    "parameter": null,
+    "unabhaengige_voten": [
+      null,
+      null
+    ]
+  },
+  {
+    "id": "ES2",
+    "autoren": "Baquero-Pérez und weitere",
+    "ereignis": "ES-2023",
+    "quellen": [
+      "https://doi.org/10.1016/j.iref.2025.104757"
+    ],
+    "sichtung": "Artikel, Abschnitte 3 und 4",
+    "befund": "Anfangs bis rund 90 %, nach drei Monaten kein anhaltender Nachweis",
+    "grenze": "Indexdaten, Portugal später ebenfalls behandelt",
+    "parameter": null,
+    "unabhaengige_voten": [
+      null,
+      null
+    ]
+  },
+  {
+    "id": "PL1",
+    "autoren": "Jaworski und Olipra",
+    "ereignis": "PL-2022",
+    "quellen": [
+      "https://doi.org/10.1016/j.foodpol.2025.102816"
+    ],
+    "sichtung": "Artikel, Tabelle 3 und Abschnitte 3 und 4",
+    "befund": "Anfangs 44,0 bis 58,2 %, binnen fünf Monaten bis zu 94,6 %",
+    "grenze": "Unterschiede in Vorperioden und zeitgleiche Schocks",
+    "parameter": null,
+    "unabhaengige_voten": [
+      null,
+      null
+    ]
+  },
+  {
+    "id": "PT1",
+    "autoren": "Bernardino, Gabriel, Quelhas und Silva-Pereira",
+    "ereignis": "PT-2023",
+    "quellen": [
+      "https://doi.org/10.1016/j.jpubeco.2025.105416",
+      "https://novaresearch.unl.pt/en/publications/the-full-persistent-and-symmetric-pass-through-of-a-temporary-vat/"
+    ],
+    "sichtung": "Publikationsauszüge",
+    "befund": "Sofort vollständig und weitgehend anhaltend",
+    "grenze": "Sichtbarkeit und Kostenentwicklung, Präzision offen",
+    "parameter": null,
+    "unabhaengige_voten": [
+      null,
+      null
+    ]
+  }
+]

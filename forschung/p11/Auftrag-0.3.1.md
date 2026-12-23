@@ -1,6 +1,10 @@
 # Prüfauftrag für die Arbeitsfassung 0.3.1
 
-**P11 · Paketfassung 2 vom 23.12.2026 · Offen.** Die Forschungsleitung bittet um getrennte Befunde je Aussage. Besetzung, Unabhängigkeit, Auftragserteilung, Übergabe, Rückmeldungen und Entscheidung stehen aus. Das [bisherige Verfahren](README.md) gilt für die fünf Grundproben. Dieser Zusatz erweitert den Gegenstand auf Konzept 0.3, ausgewählte Regeln aus R0, die Rechnungen R1 und R2 sowie die Lebensmittelsteuer. Der frühere Aufwand umfasst diese Erweiterung noch nicht.
+**P11 · Paketfassung 3 vom 23.12.2026 · Offen.** Die Forschungsleitung bittet um getrennte Befunde je Aussage. Besetzung, Unabhängigkeit, Auftragserteilung, Übergabe, Rückmeldungen und Entscheidung stehen aus. Das [bisherige Verfahren](README.md) gilt für die fünf Grundproben. Dieser Zusatz erweitert den Gegenstand auf Konzept 0.3, ausgewählte Regeln aus R0, die Rechnungen R1 und R2 sowie die Lebensmittelsteuer. Der frühere Aufwand umfasst diese Erweiterung noch nicht.
+
+## Ergänzende Prüfungen zu Fassung 3
+
+Vor Einsicht in die Zuordnung die [EVS-Originaltabellen](../machbarkeit/evs2023/EVS-2023.xlsx) getrennt auswerten. Haushaltszahlen und Einheiten in beiden Darstellungen abgleichen. Je eine plausible und eine gemischte Warenposition unabhängig am historischen Recht und am Programm prüfen. Danach mit den [Befunden](../machbarkeit/evs2023/README.md) vergleichen. Für die [Preisstudien](../machbarkeit/evs2023/Preisstudien.md) zwei getrennte Volltextsichten und dokumentierte Gegenbefunde verlangen. Rechenproben und bundesweite Verteilung getrennt beurteilen.
 
 ## Vor der Einsicht
 

@@ -1,6 +1,6 @@
 # Arbeitsunterlagen zu Phase 0
 
-**Aktuell · 0.3.1** · Die [Fallstudie zur Lebensmittelsteuer](machbarkeit/README.md) verbindet Programmauslegung, Haushaltsdaten, Preisweitergabe und Finanzierung. Der [Zwölfwochenplan](../konzept/Entwicklungsplan-0.3.1.md) regelt die Reihenfolge. Das [Prüfpaket P11, Fassung 2](p11/Auftrag-0.3.1.md) steht zur internen Vorbereitung bereit.
+**Aktuell · 0.3.1** · Die [Fallstudie zur Lebensmittelsteuer](machbarkeit/README.md) verbindet Programmauslegung, Haushaltsdaten, Preisweitergabe und Finanzierung. Die [Auswertung der EVS 2023](machbarkeit/evs2023/README.md) dokumentiert zwei Widersprüche im Original und die Grenzen der Rechnung. Der [Zwölfwochenplan](../konzept/Entwicklungsplan-0.3.1.md) regelt die Reihenfolge. Das [Prüfpaket P11, Fassung 3](p11/Auftrag-0.3.1.md) steht zur internen Vorbereitung bereit.
 
 **Vorgelagerte Phase −1** · Der [Programmvergleich](programmauftrag/README.md) bestimmt den Bedarf für die gesamte Simulation. Der hier dokumentierte Methodenpilot hat einen engeren Umfang.
 

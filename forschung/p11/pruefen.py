@@ -153,7 +153,7 @@ def manifest(root=ROOT):
         fordere(datei.resolve() == datei and datei.is_file() and datei.stat().st_size,
                 f"Unterlage fehlt, ist leer oder verlinkt · {pfad}")
         dateien[pfad] = {"rolle": rollen, "sha256": sha256(datei.read_bytes()).hexdigest()}
-    daten = {"fassung": 2, "stand": "2026-12-23", "status": "ungeprüft",
+    daten = {"fassung": 3, "stand": "2026-12-23", "status": "ungeprüft",
              "externes_votum": None, "freigabe": False, "dateien": dateien}
     return {**daten, "paket_sha256": sha256(kanonisch(daten)).hexdigest()}
 

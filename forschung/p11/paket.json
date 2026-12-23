@@ -1,5 +1,5 @@
 {
-  "fassung": 2,
+  "fassung": 3,
   "stand": "2026-12-23",
   "status": "ungeprüft",
   "externes_votum": null,
@@ -19,7 +19,7 @@
     },
     "forschung/machbarkeit/Bevoelkerung.md": {
       "rolle": "A",
-      "sha256": "4b3f34ce587d87faefa2ca9aae346811c4a1c077be4012563394f6ed5eb0a661"
+      "sha256": "54240373b4c2d75ccedbdf689f45b17cf28dc14732b6bb61b82d2f234d24a55e"
     },
     "forschung/machbarkeit/M1.sha256": {
       "rolle": "T",
@@ -27,15 +27,75 @@
     },
     "forschung/machbarkeit/README.md": {
       "rolle": "A",
-      "sha256": "7452d533c991305ae487147488b8b7e23109c524eb1e18a8af26d215421532b8"
+      "sha256": "9d8206319b949ab0eac56cfb4236baa73798d65a8ba0d63b82e0cdd93f481f7e"
     },
     "forschung/machbarkeit/Studie.md": {
       "rolle": "A",
-      "sha256": "7789b18cd507a58dbeeae8d0f86fd762a14b0f68e07025cf428f182d7e5d122e"
+      "sha256": "45262c612c452c39990963f714bacb412b6952043761e16ea4c9301975b3cef2"
     },
     "forschung/machbarkeit/evs.json": {
       "rolle": "Z",
       "sha256": "33e9c47a9b8ba011ea44aefb001221a5224fa7f2586c084b55301baa7c210e9d"
+    },
+    "forschung/machbarkeit/evs2023/EVS-2023.xlsx": {
+      "rolle": "Z",
+      "sha256": "7511a6c997cadbd66b03119d4fc096f05c3b92e32720c17f9cbff804f83910f4"
+    },
+    "forschung/machbarkeit/evs2023/Preisstudien.md": {
+      "rolle": "A",
+      "sha256": "c058b5d6ccb0f484c53a7447e12c99f3074713762c8fd56dde698cc9b7bba03b"
+    },
+    "forschung/machbarkeit/evs2023/Profile.md": {
+      "rolle": "A",
+      "sha256": "07f5be5a072e6742b79623e5bb01a677b64c42ddf9900a839c79b9547b9fe9c8"
+    },
+    "forschung/machbarkeit/evs2023/README.md": {
+      "rolle": "A",
+      "sha256": "041788f2a5b77abdf04f13b14e028e573064229209df7c1c0438e56a9546cb1b"
+    },
+    "forschung/machbarkeit/evs2023/basis.csv": {
+      "rolle": "T",
+      "sha256": "f44f863fdf0170555ed30f0bb056c788a8e164875d51d8a98a1c463ac7ef150d"
+    },
+    "forschung/machbarkeit/evs2023/gruppen.csv": {
+      "rolle": "T",
+      "sha256": "192d2ddec6e3cdfb721b67dcea9dcc7122b8c210dcf9f1e2d6e9052fa0ee4830"
+    },
+    "forschung/machbarkeit/evs2023/modell.py": {
+      "rolle": "T",
+      "sha256": "555003a2d9c2fa53f48835a420421b69a244090af1bcf4dc5bdb960d28d2216c"
+    },
+    "forschung/machbarkeit/evs2023/profile.csv": {
+      "rolle": "T",
+      "sha256": "8e8ae0b661f05baeae629c10941f9f5e18a9ed18b1526b5dc602fa7408f4fee1"
+    },
+    "forschung/machbarkeit/evs2023/pruefen.py": {
+      "rolle": "T",
+      "sha256": "6dae814b1383a19c715b604a14f58f86274a4e8a502c27dea40fb786206deae3"
+    },
+    "forschung/machbarkeit/evs2023/quelle.py": {
+      "rolle": "T",
+      "sha256": "16ead2e81bf7a7d07835981b80a55e1fa1ac3ea23ed7a7e70a34e483169480ff"
+    },
+    "forschung/machbarkeit/evs2023/steuer.py": {
+      "rolle": "T",
+      "sha256": "9cf8011da8aa0c9175e5c28c26f2e51735672b09f8d1f1238770e84785cc5813"
+    },
+    "forschung/machbarkeit/evs2023/studien.json": {
+      "rolle": "A",
+      "sha256": "d7af6f3a3ad2ce5375b4449a0a7873248adc4cdd1215ba0b32de7b512e3c5e74"
+    },
+    "forschung/machbarkeit/evs2023/suche.txt": {
+      "rolle": "A",
+      "sha256": "64913747ddff634f551d40336f9fd4ff62dae7c7bc1caafd9f50d736e0766114"
+    },
+    "forschung/machbarkeit/evs2023/szenarien.csv": {
+      "rolle": "T",
+      "sha256": "3734a7615576e3683f4ea2df7a7c12dd27fd7ebfedb9a25140f900cd78ca26b3"
+    },
+    "forschung/machbarkeit/evs2023/waren.csv": {
+      "rolle": "T",
+      "sha256": "438de67960357c25d4f238ef871541a60f764c8fe88de586785682c6d5bf1b92"
     },
     "forschung/machbarkeit/kunstfaelle.csv": {
       "rolle": "T",
@@ -43,7 +103,7 @@
     },
     "forschung/machbarkeit/pruefen.py": {
       "rolle": "T",
-      "sha256": "6cef819a21500a6ab11f820a62431f83fcfd0abf4c704aefe7735a37c0f57ff0"
+      "sha256": "47db11d8759f6f00bcbc02a226c6df3cf8b5aa1d6a6c04063938feeef5b360cb"
     },
     "forschung/machbarkeit/studie.py": {
       "rolle": "T",
@@ -267,7 +327,7 @@
     },
     "forschung/p11/Auftrag-0.3.1.md": {
       "rolle": "A",
-      "sha256": "e08d48d937b3313b5c425647220933f630298929b45bf0e1b04816fc57f489d2"
+      "sha256": "8eb1d229be87677a4b0d06021a5953d2cfd16340306a4edb94ddb3cfd74446b9"
     },
     "forschung/p11/README.md": {
       "rolle": "T",
@@ -279,15 +339,15 @@
     },
     "forschung/p11/pruefen.py": {
       "rolle": "T",
-      "sha256": "83638e81b2ad3e6b7525cf7ff388d1aaf589869fd897f00d2d90ff2cdc922ee3"
+      "sha256": "4464003afd22008a2e156dc7aedfacff9d05159d49ca7d50c251e15011b2ec60"
     },
     "forschung/p11/votum.md": {
       "rolle": "T",
-      "sha256": "87b09204a153cd9f6fd3202edb982f643975a891b8849babe85d86d29d97fd12"
+      "sha256": "94f58977b0689badd390ef6097920da69ad3add9f07acb78ee4ee43ab077dded"
     },
     "forschung/p11/zusatz.txt": {
       "rolle": "T",
-      "sha256": "7b4c65478310477ac6fb8a26dcec91a7c25096afd59f528afe3c6890c824935c"
+      "sha256": "72bbd322cc68eecd8502638eca87f63127736861b9b7881ccf6071947b02bbc7"
     },
     "forschung/programmauftrag/r0/fallproben.py": {
       "rolle": "T",
@@ -485,6 +545,10 @@
       "rolle": "T",
       "sha256": "cd2e92930c05b04543f51b90cfc53cda2a58e6d224f3d5716228fa1daf39e4ac"
     },
+    "forschung/test_evs2023.py": {
+      "rolle": "T",
+      "sha256": "a22d930038b0cfc2e788fb74c1c19948876a6c711a0655c813d35a0b309383fb"
+    },
     "forschung/test_machbarkeit.py": {
       "rolle": "T",
       "sha256": "afd5ff8ca05765867c32484b41ed898e9a7d0c100d272158cac03abddffb2f89"
@@ -582,5 +646,5 @@
       "sha256": "d6c71880f62ac3097ba8d7c0c4c7fb4060e9c98b305db62b9e36cc93d49c2a32"
     }
   },
-  "paket_sha256": "21248123ab39f56a71b466ee775ee2e0e58573b6dfd01f2e8438a985a271636e"
+  "paket_sha256": "29b5bdabd154fc9e02f63dac83c3cd89a157e28aee52e8d330c58ca279d15f1d"
 }
