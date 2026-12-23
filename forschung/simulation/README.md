@@ -1,5 +1,7 @@
 # Was ändert sich für wen?
 
+**[Gesamtbilanz mit Steuerlauf 6](gesamt/lauf6/README.md)** · Die neue Fassung zeigt die Wirkung nach Gegenfinanzierung auf 26.061 Versicherungsprofilen. Drei Umlagen schließen die jeweilige Lücke vollständig. Hinzu kommen Mischung, Kopfpauschale und Kredit. [Konten, Quellen und Grenzen](gesamt/lauf6/Methode.md) · [Alle Gruppen](gesamt/lauf6/ergebnisse/gruppen.csv)
+
 **#72 · [Eingefrorene Gesamtbilanz vom 23. Dezember 2026](gesamt/README.md)** · [PDF](gesamt/Gesamtbilanz.pdf) · [Reproduktion](gesamt/Reproduktion.md). Der gemeinsame Lauf vergleicht beide Bevölkerungsstände unter vier Finanzierungen. Die Zusatzrechnungen zur [Einkommensspitze](steuer/ueberleitung/README.md) und zur [Finanzierung von Rente und Pflege](alter/Finanzierung.md) sind getrennt ausgewiesen. Die fünf Ergebnistabellen der Gesamtbilanz bleiben unverändert.
 
 **#80 und #84 · [Welche Eigenzahlungen sparen Familien?](nutzen/README.md)** Vergleich der sieben Ausschnitte bei identischer Finanzierung, mit bisherigen Essensbeiträgen, Standardtickets und Stromrechnungen.
