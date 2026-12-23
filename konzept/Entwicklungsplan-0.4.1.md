@@ -6,6 +6,8 @@ Wir wollen für alle sieben Programme zeigen, was sich für Haushalte, Betriebe,
 
 ## Die nächste Lieferung
 
+**Stand nach #102.** Die [vier Finanzierungswege](../forschung/simulation/finanzierung/README.md) und die [Gegenprobe über beide Modellstände](../forschung/bevoelkerung/bilanz/README.md) liegen vor. Vorrang hat jetzt die Zuordnung konkreter Deckungsvorschläge zu den öffentlichen Konten und betroffenen Gruppen.
+
 **#80 führt mit #84, #92 und #88.** Für dasselbe Ausgangsjahr 2026 und dieselben Fälle eine nachrechenbare Tabelle für sieben Programmausschnitte vorlegen. Erst wenn die Jahresrechnung stimmt, die Folgen bis 2029 fortschreiben. Die bestehende Vierjahresrechnung bleibt als Vergleich erhalten.
 
 1. **Was wird verglichen?** Modellierung und Daten (#79, #92) fixieren Programmfassung, Rechtsstand, Preise, Einheit, Gewichte und Gruppen. Ausgewählte eigene Regeln aus #100 und das ifo-Paket als zwei getrennte Rechnungen zeigen. Die vorhandenen Fälle aus #81 dürfen unverändert als Gegenprobe dienen. Bei verschiedenen Populationen nur den gemeinsamen Ausschnitt gegenüberstellen und fehlendes Gewicht ausweisen. Keine Addition beider Steuerblöcke.
@@ -32,7 +34,7 @@ Die Reihenfolge gilt für die Integration. Rechte und Teilhabe werden bereits be
 
 ## Was bis dahin ruht
 
-**#81 und [Entwurf #98](https://github.com/kaispriestersbach/deutschland-durchgerechnet/pull/98) sind bei `0461e683e4df433669ce93888b79cd8f61aac4c1` vorläufig eingefroren.** Offen halten. Keine weiteren Tarifoptimierungen, Beispielserien, Antragsarbeiten oder Anpassungen an einzelne Studienwerte. Die Anbindung vorhandener Regeln in #100 ist Integrationsarbeit. Eine Änderung der eingefrorenen Annahmen gehört separat begründet.
+**#81 bleibt pausiert.** Die Inventur verwendet `0461e68` als Bezugspunkt. Für die EVS-Haushalte gilt der [eingefrorene Paarlauf aus #98](../forschung/bevoelkerung/bilanz/README.md) bei `3473c50`. Die Integration in main ändert den fachlichen Prüfstand nicht. Keine weiteren Tarifoptimierungen, Beispielserien, Antragsarbeiten oder Anpassungen an einzelne Studienwerte. Die Anbindung vorhandener Regeln in #100 ist Integrationsarbeit. Eine Änderung der eingefrorenen Annahmen gehört separat begründet.
 
 * Einen belegten Rechenfehler mit reproduzierbarem Minimalfall, Quelle, Korrektur und Vorher-nachher-Ergebnis gesondert beheben. Der Bezugspunkt bleibt erhalten.
 * Eine Vertiefung erneut priorisieren, wenn neue nutzbare Daten eine konkrete offene Annahme entscheiden können oder der gemeinsame Lauf eine wesentliche ungeklärte Abweichung auf denselben Fällen zeigt. Vorher betroffene Gruppe, fragliche Regel, plausible Alternativen und entscheidende Ergebnisänderung benennen. Beispiel wäre ein Wechsel zwischen Gewinn und Verlust unter sonst gleichen Bedingungen.

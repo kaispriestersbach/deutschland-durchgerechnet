@@ -1,5 +1,7 @@
 # Gemeinsame Ausgangshaushalte für #92
 
+[**Robustheitsbilanz und eingefrorener Stand**](bilanz/README.md) · Paarlöhne, Transfers, ifo, ZEW und Finanzierung im Vergleich.
+
 [**Verteilungsprüfung und Paarlöhne 2025**](paare/README.md) · Mikrozensus, EVS-Lohnanteile und Steuer- und Transfervergleich bei unverändertem Haushaltsbrutto.
 
 [**Fortschreibung auf 2025 und neue Steuer- und Transferrechnung**](jahr2025/README.md) · Vergleich auf denselben Profilen und mit aktualisierten Gewichten. Die folgenden Beispiele bleiben auf dem Ausgangsstand 2018.
