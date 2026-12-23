@@ -1,0 +1,62 @@
+partei;id;feld;pdf;art;lesart
+afd;afd-72.2;MI;104;Maßnahme;Bei illegaler Einreise an der Grenze zurückweisen
+afd;afd-72.9;MI;104;Maßnahme;Asylverfahren außerhalb Deutschlands bearbeiten
+afd;afd-72.18;MI;105;Maßnahme;Grundsätzlichen Familiennachzugsanspruch bei subsidiärem Schutz streichen
+afd;afd-72.19;MI;105;Maßnahme;Asylgründe jährlich prüfen
+afd;afd-72.21;MI;105;Maßnahme;Keine Arbeitserlaubnis für Antragsteller und Abgelehnte außer verpflichtender gemeinnütziger Arbeit
+afd;afd-74.1;MI;108;Maßnahme;Bleiberechtsregelungen für Ausreisepflichtige abschaffen
+afd;afd-74.2;MI;108;Maßnahme;Duldung durch Bescheinigung der Ausreisepflicht ersetzen
+afd;afd-74.8;MI;109;Maßnahme;Widerrufsverfahren für subsidiär geschützte Syrer einleiten
+afd;N05;MI;109;Maßnahme;Rückführung im Syrien-Abschnitt für Straftäter, Gefährder und nicht mehr Schutzberechtigte einleiten
+afd;N72;MI;102;Maßnahme;Vollziehbar Ausreisepflichtige abschieben
+afd;N73;MI;102;Ziel;Anreize zur freiwilligen Rückkehr stärken
+afd;afd-19.1;ZI;21;Maßnahme;Zuwanderung auf qualifizierte Arbeitskräfte begrenzen
+afd;afd-77.2;ZI;114;Maßnahme;Blaue Karte insbesondere für MINT-Fachkräfte einsetzen
+afd;afd-75.3;ZI;111;Maßnahme;Einbürgerung frühestens nach zehn Jahren bei bester Integration
+afd;afd-73.6;SO;106;Maßnahme;Leistungen für Ausreisepflichtige auf Existenzminimum absenken
+bsw;bsw-z036028.1;MI;36;Ziel;Mehrjährige Atempause bei Zuwanderung
+bsw;bsw-50.1;MI;36;Maßnahme;Aufenthaltsrecht bei Einreise aus sicherem Drittstaat ausschließen
+bsw;bsw-50.2;MI;37;Ziel;Abschiebungen durchsetzen
+bsw;bsw-50.3;MI;37;Maßnahme;Asylverfahren im Normalfall binnen drei Monaten abschließen
+bsw;bsw-50.4;MI;38;Maßnahme;Asylverfahren möglichst außerhalb der EU durchführen
+bsw;bsw-z037009.2;MI;37;Maßnahme;Nötigenfalls Abschiebung vollziehen
+bsw;bsw-z037013.1;MI;37;Ziel;Rasche Ausreise der im vorigen Satz beschriebenen Gruppe anstreben
+union;N55;MI;42;Maßnahme;Grenzkontrollen durchführen
+union;union-30.2;MI;42;Maßnahme;Asylsuchende bei Einreise aus EU- oder Schengenstaaten zurückweisen
+union;union-31.1;MI;43;Maßnahme;Familiennachzug zu subsidiär Schutzberechtigten aussetzen
+union;N38;MI;43;Maßnahme;Beschleunigte Asylverfahren zentral organisieren
+union;union-z043019.1;MI;43;Ziel;Rückführungszahl steigern
+union;union-z043024.2;MI;43;Maßnahme;Bundeshilfe für Rückführungen ausbauen
+union;union-6.1;ZI;15;Maßnahme;Digitale Bundesagentur für Einwanderung schaffen
+union;union-36.3;ZI;57;Ablehnung;Beschleunigte Einbürgerung nach drei Jahren
+union;union-z043009.1;MI;43;Maßnahme;Leistungen für Ausreisepflichtige auf elementare Versorgung ausrichten
+fdp;fdp-z028020.1;MI;28;Prüfung;Zurückweisungen an deutschen Außengrenzen modellhaft erproben
+fdp;fdp-z027023.1;ZI;27;Maßnahme;Eine Anlaufstelle für Arbeitsmigration schaffen
+fdp;fdp-z027026.1;ZI;27;Maßnahme;Blue Card weiteren nichtakademischen Kräften öffnen
+fdp;fdp-27.10;ZI;28;Maßnahme;Spurwechsel für gut integrierte und hinreichend qualifizierte Schutzsuchende bei eigenem Familienunterhalt ermöglichen
+fdp;fdp-27.11;MI;28;Maßnahme;Abschiebungen beim Bund zentralisieren
+fdp;fdp-z028016.1;MI;28;Ziel;Asylverfahren beschleunigen
+fdp;fdp-z028019.1;MI;28;Maßnahme;Nachzug zu subsidiär Geschützten aussetzen
+fdp;fdp-28.2;ZI;28;Maßnahme;Schutzsuchenden mit Bleiberecht rasch Arbeitsmarktzugang geben
+fdp;fdp-29.2;ZI;29;Ziel;Einbürgerung an erfolgreiche Integration knüpfen
+fdp;fdp-27.8;SO;28;Maßnahme;Unterstützung bei rechtskräftiger vollziehbarer Ausreisepflicht und zumutbarer Ausreise in der Regel beenden
+gruene;gruene-9.1;ZI;20;Maßnahme;Einwanderungsagentur schaffen
+gruene;gruene-39.1;MI;67;Maßnahme;Arbeitsverbote abschaffen
+gruene;gruene-77.1;MI;130;Maßnahme;Bestehende Einschränkungen beim Familiennachzug aufheben
+gruene;gruene-77.2;MI;130;Maßnahme;Freiwilliger Rückkehr Vorrang einräumen
+gruene;gruene-77.3;MI;130;Ablehnung;Abschiebungen in Kriegs- und Krisengebiete
+gruene;gruene-77.4;MI;130;Maßnahme;Zügige Ausreise bei fehlendem Aufenthaltsrecht nach Einzelprüfung und ausgeschöpften Rechtsmitteln ohne Abschiebungshindernisse
+gruene;gruene-z128026.1;ZI;128;Ziel;Arbeitsmarktintegration Geflüchteter priorisieren
+gruene;gruene-z127007.1;ZI;127;Ziel;Einbürgerungszugang bei Alleinerziehung, Pflege, Behinderung und schwerer Krankheit erleichtern
+linke;linke-73.1;MI;52;Maßnahme;Arbeitserlaubnis ab Ankunft erteilen
+linke;linke-73.4;MI;53;Maßnahme;Bleiberechte stärken
+linke;linke-73.5;MI;53;Ablehnung;Abschiebungen
+linke;linke-74.2;ZI;54;Ziel;Familiennachzug erleichtern
+linke;linke-z053020.1;ZI;53;Maßnahme;Anspruch auf Einbürgerung nach fünf Jahren Aufenthalt
+spd;spd-53.4;ZI;54;Ziel;Fachkräfteeinwanderung vereinfachen
+spd;spd-z054025.1;ZI;54;Maßnahme;Bei fehlendem Schutzstatus, Integration in Arbeit und Gesellschaft sowie Straffreiheit Spurwechsel in Fachkräftezuwanderung ermöglichen
+spd;spd-z055025.1;MI;55;Ziel;Asylverfahren beim BAMF deutlich beschleunigen
+spd;spd-z055025.2;MI;55;Ziel;Asylverfahren an Verwaltungsgerichten deutlich beschleunigen
+spd;spd-z055027.1;MI;55;Erhalt;Familiennachzug zu subsidiär Geschützten
+spd;spd-55.1;MI;56;Ziel;Freiwillige Ausreise priorisieren
+spd;spd-55.2;MI;56;Maßnahme;Bei Verweigerung rasch abschieben insbesondere bei Straftätern

@@ -1,0 +1,9 @@
+partei;schutz;arbeit;nachzug;monate;pruefung;wechsel;frei;plaetze;zugang;integration;belege
+referenz;0;0;normal;9;50000;0.05;1;22787;normal;0;
+afd;-0.25;0;pause;9;100000;0;1.5;34180;verbot;0;afd-72.2 afd-72.9 afd-72.18 afd-72.19 afd-72.21 afd-74.1 afd-74.2 afd-74.8 N05 N72 N73 afd-19.1 afd-77.2 afd-75.3 afd-73.6
+bsw;-0.25;0;normal;3;50000;0.05;1;28484;normal;0;bsw-z036028.1 bsw-50.1 bsw-50.2 bsw-50.3 bsw-50.4 bsw-z037009.2 bsw-z037013.1
+union;-0.25;0.15;pause;6;50000;0.05;1;34180;normal;0;N55 union-30.2 union-31.1 N38 union-z043019.1 union-z043024.2 union-6.1 union-36.3 union-z043009.1
+fdp;-0.05;0.15;pause;6;50000;0.10;1;28484;normal;0.05;fdp-z028020.1 fdp-z027023.1 fdp-z027026.1 fdp-27.10 fdp-27.11 fdp-z028016.1 fdp-z028019.1 fdp-28.2 fdp-29.2 fdp-27.8
+gruene;0;0.15;offen;9;50000;0.05;1.25;22787;sofort;0.05;gruene-9.1 gruene-39.1 gruene-77.1 gruene-77.2 gruene-77.3 gruene-77.4 gruene-z128026.1 gruene-z127007.1
+linke;0;0;offen;9;50000;0.15;1;0;sofort;0;linke-73.1 linke-73.4 linke-73.5 linke-74.2 linke-z053020.1
+spd;0;0.15;offen;6;50000;0.10;1.25;22787;normal;0;spd-53.4 spd-z054025.1 spd-z055025.1 spd-z055025.2 spd-z055027.1 spd-55.1 spd-55.2
