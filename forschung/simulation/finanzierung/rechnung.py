@@ -117,7 +117,8 @@ def nach_finanzierung(hh, p, jahr, e, weg, schuld, basis):
     f = finanzieren(hh, e, STANDARD, weg, zins)
     direkt = sum(e["staat"].values())
     haushalt = summe(hh, f["ende"])
-    nahe(haushalt+e["firma"]+f["saldo"]+zins, 0, "Sektoren mit Zins")
+    empfaenger = e["firma"]+e.get("ausland", 0.)+e.get("sonstige", 0.)
+    nahe(haushalt+empfaenger+f["saldo"]+zins, 0, "Sektoren mit Zins")
     nahe(direkt-zins+f["umlage"], f["saldo"], "Staat")
     geld = [x-y for x, y in zip(e["geld"], f["last"])]
     sozial = verteilung(hh, geld)

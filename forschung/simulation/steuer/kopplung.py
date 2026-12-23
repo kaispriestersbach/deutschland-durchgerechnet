@@ -42,7 +42,12 @@ def folge(daten, einzel):
         steuer = [r["saldo"] for r in gruppe]
         etat = summe(hh, [r["staat"] for r in gruppe])
         ag = -summe(hh, [r["ag"] for r in gruppe])
-        lasten = [-v for v in uebertragen(p, "mittel", hh)]
+        # Abgaben auf den Bestand betreffen nur die Folgejahre. Ältere
+        # Modellstände übertragen die Last aus dem separaten Vermögensraster.
+        if any("abgabe_folge_euro" in r for r in gruppe):
+            lasten = [-r["abgabe_folge_euro"] for r in gruppe]
+        else:
+            lasten = [-v for v in uebertragen(p, "mittel", hh)]
         schuld = defaultdict(float)
         for jahr in JAHRE:
             e = weitere(p, jahr, m, hh, steuer, etat, 0., ag, lasten)
@@ -62,12 +67,12 @@ def folge(daten, einzel):
                            staat_gesamt=sum(e["staat"].values()), firmen=e["firma"], zins=zins,
                            saldo=f["saldo"], schuld=schuld[weg])
 
-def sozialwirkung(daten, gruppen):
+def sozialwirkung(daten, gruppen, bezugsmodell=None):
     """Feste und bewegliche Schwelle. Exakte gemeinsame Aufteilung beim Bezug."""
-    basis = list(referenzzeilen(daten))
+    basis = list(referenzzeilen(daten, bezugsmodell))
     for p in ("", *PARTEIEN):
         teile = []
-        list(lauf(basis, Paket(p, PROGRAMM), teile))
+        list(lauf(basis, Paket(p, PROGRAMM), teile, bezugsmodell))
         hh, betraege = zip(*teile)
         jahresmittel = summe(hh, betraege)*1000/sum(h["w"] for h in hh)
         ziel = next(r["saldo"] for r in gruppen if r["partei"] == p and r["gruppe"] == "Gesamt") if p else 0

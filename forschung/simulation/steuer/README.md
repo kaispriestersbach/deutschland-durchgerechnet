@@ -1,6 +1,8 @@
 # Wie weit liegen wir bei Steuern und Transfers vom ifo entfernt?
 
-**Interner Rechenstand vom 23. Dezember 2026** · [Rechenweg und Quellen](Methode.md) · [119 Gruppenvergleiche](ergebnisse/vergleich.csv) · [Staat und Arbeitgeber](ergebnisse/staat.csv) · [Zuordnung zum Programmregister](zuordnung.csv) · [Gesamtprojekt](../../../konzept/Entwicklungsplan-0.4.md)
+> **Aktueller Stand** · Der [dritte Lauf](spitze/README.md) verbindet die Einkommensspitze mit der Vermögensverteilung und vergleicht Steuerstatistik und EU-SILC. Der [zweite Lauf](bezug/README.md) bildet geringe Familieneinkommen und den Leistungsbezug genauer ab und stellt alle 119 Vergleiche gegenüber. Die folgenden Werte bleiben als Ausgangsrechnung erhalten.
+
+**Erste eigene Rechnung vom 23. Dezember 2026** · [Rechenweg und Quellen](Methode.md) · [119 Gruppenvergleiche](ergebnisse/vergleich.csv) · [Staat und Arbeitgeber](ergebnisse/staat.csv) · [Zuordnung zum Programmregister](zuordnung.csv) · [Gesamtprojekt](../../../konzept/Entwicklungsplan-0.4.md)
 
 Die größten Unterschiede im Jahresnetto finden wir bei der Linken, der AfD und dem BSW. **Bei der Linken und den Grünen kehrt sich die Richtung um.** Bei der FDP liegt das Mittel sehr nah am ifo-Wert, obwohl wir für manche Familien sogar die entgegengesetzte Richtung erhalten.
 

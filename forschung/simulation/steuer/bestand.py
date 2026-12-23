@@ -3,7 +3,7 @@ import csv
 from collections import defaultdict
 from dataclasses import dataclass, replace
 from functools import lru_cache
-from math import exp
+from math import exp, fsum
 from pathlib import Path
 
 from ...programmauftrag.r2.abgleich.transfers import KDU
@@ -19,13 +19,15 @@ PAARE, EHEN, MENSCHEN = 20.389, 17.124, 83.513
 KG = 17.565810
 VOLL = sum((664220, 612826, 548386, 475466, 397707, 335684, 282990, 10926, 10553, 9765, 201508))/1e6
 KINDER = KG-VOLL
-VIER = KINDER-sum(k*sum(z) for k, z in MIT_KIND.items())
-MIT_KIND[4] = tuple(x*VIER/sum(MIT_KIND[3]) for x in MIT_KIND[3])
+# Stabile Summen über alle Python-Versionen. Selbst sehr kleine Änderungen
+# der Startgewichte verschieben die Ranggrenzen bei extremen Einkommen.
+VIER = KINDER-fsum(k*fsum(z) for k, z in MIT_KIND.items())
+MIT_KIND[4] = tuple(x*VIER/fsum(MIT_KIND[3]) for x in MIT_KIND[3])
 MIT_KIND[3] = tuple(x-y for x, y in zip(MIT_KIND[3], MIT_KIND[4]))
-ALLEIN_VOLL = 10.422283-sum(sum(z) for z in MIT_KIND.values())
-FAMILIEN = {(1, 0, False): MENSCHEN-KINDER-2*PAARE-sum(v[0] for v in MIT_KIND.values()),
-            (2, 0, True): EHEN-sum(v[1] for v in MIT_KIND.values()),
-            (2, 0, False): PAARE-EHEN-sum(v[2] for v in MIT_KIND.values())}
+ALLEIN_VOLL = 10.422283-fsum(fsum(z) for z in MIT_KIND.values())
+FAMILIEN = {(1, 0, False): MENSCHEN-KINDER-2*PAARE-fsum(v[0] for v in MIT_KIND.values()),
+            (2, 0, True): EHEN-fsum(v[1] for v in MIT_KIND.values()),
+            (2, 0, False): PAARE-EHEN-fsum(v[2] for v in MIT_KIND.values())}
 for anzahl, werte in MIT_KIND.items():
     for (n, ehe), masse in zip(((1, False), (2, True), (2, False)), werte):
         FAMILIEN[n, anzahl, ehe] = masse
@@ -174,7 +176,7 @@ def spitzen(index=1.25):
                              ziel, 4800*n+1200*k, 53000*n, spitze=True)
 
 
-def zellen(stufen=36):
+def zellen(stufen=36, *, summieren=fsum):
     kinder = defaultdict(float)
     for r in lesen("bevoelkerung/kinder.csv"):
         kinder[r["Typ"], r["Ab"], min(3, int(r["Kinder"][0]))] += wert(r["Tausend"])
@@ -188,7 +190,7 @@ def zellen(stufen=36):
             # Ein Anteil des Elterngewichts hält auch nicht ausgewiesene Kinderzellen offen.
             w = wert(r["Tausend"])
             if k:
-                w = .85*kinder[typ, r["Ab"], min(3, k)]+.15*w*masse/sum(
+                w = .85*kinder[typ, r["Ab"], min(3, k)]+.15*w*masse/summieren(
                     v for (nn, kk, e), v in FAMILIEN.items() if nn == n and kk and e == ehe)
             umfang = stufen*(6 if n == 1 and not k else 3 if n == 2 and not k and ehe else 1)
             for _ in range(umfang):
@@ -295,7 +297,7 @@ def normieren(daten, rest):
     return [h if h.spitze else replace(h, w=h.w*rest[h.gruppe]/summen[h.gruppe]) for h in daten]
 
 
-def anpassen(daten, rest, silc, tiefe):
+def anpassen(daten, rest, silc, tiefe, *, summieren=fsum):
     """Entropieprojektion auf feste Familienzahlen und lineare Ausgangsmomente."""
     ziele = {**ZIELE, **(SILC if silc else {})}
     if tiefe:
@@ -310,19 +312,19 @@ def anpassen(daten, rest, silc, tiefe):
             indizes[h.gruppe].append(i)
     for durchgang in range(400):
         for spalte, ziel in zip(spalten, ziele.values()):
-            ist = sum(a*b for a, b in zip(w, spalte))
+            ist = summieren(a*b for a, b in zip(w, spalte))
             if abs(ist-ziel) < 1e-10:
                 continue
-            nenner = sum(w[i]*spalte[i]**2 for ids in indizes.values() for i in ids)
+            nenner = summieren(w[i]*spalte[i]**2 for ids in indizes.values() for i in ids)
             schritt = (ziel-ist)/nenner
             for ids in indizes.values():
                 for i in ids:
                     w[i] *= exp(min(2, max(-2, schritt*spalte[i])))
         for key, ids in indizes.items():
-            faktor = rest[key]/sum(w[i] for i in ids)
+            faktor = rest[key]/summieren(w[i] for i in ids)
             for i in ids:
                 w[i] *= faktor
-        fehler = max(abs(sum(a*b for a, b in zip(w, g))/z-1)
+        fehler = max(abs(summieren(a*b for a, b in zip(w, g))/z-1)
                      for g, z in zip(spalten, ziele.values()))
         if fehler < 1e-8:
             return [replace(h, w=v) for h, v in zip(daten, w)]
@@ -330,13 +332,13 @@ def anpassen(daten, rest, silc, tiefe):
 
 
 @lru_cache(None)
-def bestand(stufen=36, kalibriert=True, silc=True, tiefe=False):
+def bestand(stufen=36, kalibriert=True, silc=True, tiefe=False, *, summieren=fsum):
     spitze = list(spitzen())
     rest = dict(FAMILIEN)
     for h in spitze:
         rest[h.gruppe] -= h.w
-    daten = list(liquide(normieren(list(zellen(stufen))+spitze, rest)))
+    daten = list(liquide(normieren(list(zellen(stufen, summieren=summieren))+spitze, rest)))
     if kalibriert:
-        daten = anpassen(daten, rest, silc, tiefe)
+        daten = anpassen(daten, rest, silc, tiefe, summieren=summieren)
     fordere(len(set(h.id for h in daten)) == len(daten) and min(h.w for h in daten) > 0, "Gewichte")
     return tuple(daten)

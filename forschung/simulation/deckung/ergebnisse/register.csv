@@ -1,0 +1,51 @@
+partei;regel;status;posten;vorschlag;abgrenzung;pdf;textteil
+afd;afd-z057001.1;variante;werbung;Regierungswerbung kürzen;Nur Aufwendungen über Mediaagenturen, Quote offen;57;afd-057-001
+afd;afd-70.4;variante;zuschuss;Entwicklungsmittel deutlich senken;Nur bilaterale Zuschüsse, keine Darlehen oder zusätzliche Länderkürzung;97;afd-097-007
+afd;afd-45.2;offen;;Klimaschutzausgaben kürzen;Kein Anteil an laufenden Verpflichtungen bestimmt;55;afd-055-011
+afd;afd-z055012.1;offen;;EU-Beiträge reduzieren;Verhandlungsergebnis und entfallende Rückflüsse fehlen;55;afd-055-012
+afd;afd-45.3;offen;;NGO-Zuwendungen kürzen;Titel und Überschneidung mit Entwicklung offen;56;afd-056-005
+afd;afd-35.5;enthalten;klima;Nationalen CO2-Preis abschaffen;Einnahmeausfall berücksichtigt;37;afd-037-008
+afd;afd-45.1;rahmen;;Schuldenbremse einhalten;Kredit als Vergleich;55;afd-055-007
+bsw;bsw-z017027.1;variante;ftt;Finanztransaktionssteuer auf Wertpapiergeschäfte;Satz und Gebiet offen;17;bsw-017-027
+bsw;bsw-z017027.2;offen;;Auch Derivate erfassen;Keine unbereinigten Nominalwerte addieren;17;bsw-017-027
+bsw;bsw-23.1;offen;;Aktienrückkäufe besteuern;Satz und Wechselwirkung mit Umsatzsteuer auf Börsengeschäfte offen;17;bsw-017-013
+bsw;bsw-20.6;offen;;Share Deals erfassen;Steuerbasis nach Reform und Entlastung Ersterwerb offen;17;bsw-017-005
+bsw;bsw-21.4;offen;;Erbschaften oberhalb Freibeträgen gleich besteuern;Tarif und effektive Basis offen;17;bsw-017-023
+bsw;bsw-21.1;enthalten;vermoegen;Vermögensteuer ab 25 Mio.;Stufentarif schon gebucht;17;bsw-017-024
+bsw;bsw-20.3;enthalten;est;Kapitaleinkommen im Tarif;Gemeinsam mit wegfallender separater Kapitalsteuer;17;bsw-017-008
+bsw;bsw-18.1;rahmen;;Investitionsausnahme;Kein laufender Ertrag;15;bsw-015-022
+union;union-57.2;variante;personal;Mindestens zehn Prozent weniger Personal;Ministerialverwaltung und Bundestagsverwaltung, Quote auf ausgewählte Bezüge übertragen;79;union-079-021
+union;union-z010022.2;doppelt;;Erneute Personalvorgabe;Identisch mit union-57.2;10;union-010-022
+union;union-z077032.1;offen;;Ausgaben und Subventionen überprüfen;Prüfung ohne Kürzungsbetrag;77;union-077-032
+union;union-z078002.1;offen;;Unwirksame Ausgaben beenden;Keine Titelliste;78;union-078-002
+union;union-14.3;enthalten;klima;CO2-Mittel verwenden;Keine zweite Gutschrift der Rückgabe;24;union-024-014
+union;union-53.2;rahmen;;Schuldenbremse beibehalten;Kredit als Vergleich;77;union-077-025
+fdp;fdp-z037012.1;variante;personal;Bundesstellen außerhalb Sicherheitsbehörden reduzieren;Vergleichsquote nur auf Teilmenge;37;fdp-037-012
+fdp;fdp-36.2;offen;;Subventionen zurückfahren;Keine Einzelbeträge, alternative Verwendung etwa für Bildung;36;fdp-036-009
+fdp;fdp-16.5;offen;;EEG-Förderung für Neuanlagen beenden;Nur künftige Kohorten, bestehende Zusagen bleiben;18;fdp-018-007
+fdp;fdp-36.3;bestand;;Staatsbeteiligungen verkaufen;Einmaliger Vermögenstausch, entgehende Dividenden und Erlöse offen;36;fdp-036-012
+fdp;fdp-40.2;enthalten;klima;CO2-Einnahmen zurückgeben;Bereits für Klimadividende verwendet;40;fdp-040-013
+fdp;fdp-36.1;rahmen;;Schuldenbremse einhalten;Kredit als Vergleich;35;fdp-035-027
+gruene;gruene-z074001.2;variante;kapital;Besteuerung von Arbeit und Kapital angleichen;Volle Tarifintegration als Lesart;74;gruene-074-001
+gruene;gruene-z074003.1;offen;;Erweiterte Kürzung für Grundstücksunternehmen streichen;Zusätzlicher Gewerbeertrag und Hebesätze fehlen;74;gruene-074-003
+gruene;gruene-z071022.1;offen;;Share Deals erfassen;Aktuelle steuerbare Transaktionsbasis fehlt;71;gruene-071-022
+gruene;gruene-z040020.1;gebunden;;Dienstwagenregel klimafreundlich gestalten;Umgestaltung und Gegenverwendung offen;40;gruene-040-020
+gruene;gruene-z040017.1;gebunden;;Subventionsabbau für sozialen Ausgleich, Klima und Umwelt verwenden;Keine freie Deckung unterstellt;40;gruene-040-017
+gruene;gruene-43.4;offen;;Nationale Vermögensteuer als Option;Kein festgelegter Tarif;73;gruene-073-018
+gruene;gruene-44.3;enthalten;est;Soli in den Tarif integrieren;Wegfall separat berücksichtigt;74;gruene-074-015
+gruene;gruene-23.1;rahmen;;Schuldenbremse reformieren;Keine laufende Einnahme;36;gruene-036-009
+linke;linke-18.1;variante;ftt;0,1 Prozent auf Finanztransaktionen;Eigene Teilbasis und Parteischätzung alternativ;12;linke-012-036
+linke;linke-z025015.2;doppelt;;Steuer auch bei globaler Gerechtigkeit gefordert;Kein zweiter Zufluss, weitere Mittelverwendung offen;25;linke-025-015
+linke;linke-11.3;offen;;Erbschaftsteuerprivilegien abbauen;Parteischätzung für Gesamtänderung 17 Mrd., Stundung und Sachleistung offen;11;linke-011-038
+linke;linke-19.1;offen;;Gewerbesteuer ausweiten;18 Mrd. Parteischätzung für Reform, Anrechnung und Binnenverteilung klären;12;linke-012-032
+linke;linke-z013024.5;offen;;Rüstungsausgaben senken;Kein gesicherter Auszahlungsweg;13;linke-013-024
+linke;linke-14.1;enthalten;betrieb;Körperschaftsteuer erhöhen;Kein zusätzlicher Pauschalertrag für dasselbe Paket;12;linke-012-012
+linke;linke-9.1;enthalten;vermoegen;Vermögensteuer erheben;PHF-basiertes Modell bereits enthalten;10;linke-010-028
+linke;linke-16.1;rahmen;;Schuldenbremse abschaffen;Kein Ertrag;13;linke-013-021
+spd;spd-z019027.1;variante;ftt;Finanztransaktionssteuer möglichst europäisch abstimmen;Satz und Verteilung der Einnahmen offen;19;spd-019-027
+spd;spd-22.2;offen;;Große Betriebsvermögen bei Übertragung mindestens besteuern;Freibeträge und Übergänge offen;19;spd-019-017
+spd;spd-22.1;offen;;Sehr hohe Vermögen wieder besteuern;Kein eindeutiger Tarif;19;spd-019-020
+spd;spd-z019029.1;offen;;Steuerfreiheit bei privaten Immobilienverkäufen ändern;Realisierte Gewinne und Verhaltensänderung offen;19;spd-019-029
+spd;spd-21.2;enthalten;est;Kapitaleinkommen im Tarif;Teil der Steuerrechnung;19;spd-019-025
+spd;spd-5.1;bestand;;Deutschlandfonds mit 100 Mrd. Startkapital;Keine wiederkehrende Einnahme;8;spd-008-013
+spd;spd-17.1;rahmen;;Schuldenbremse für Investitionen reformieren;Kein dauerhafter Ertrag;17;spd-017-016

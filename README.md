@@ -2,13 +2,15 @@
 
 [**Kai Spriestersbach**](https://github.com/kaispriestersbach) · Forscher hinter »Deutschland durchgerechnet«
 
+**Eingefrorener Forschungsstand vom 23. Dezember 2026** · [Wissenschaftliche Gesamtbilanz](forschung/simulation/gesamt/README.md) · [PDF](forschung/simulation/gesamt/Gesamtbilanz.pdf) · [Tabellen und Reproduktion](forschung/simulation/gesamt/Reproduktion.md)
+
 **Was kommt von einer Reform im Alltag an?** Wie viel Geld bleibt einer Familie am Monatsende? Wer gewinnt Zeit, wer gerät unter Druck?
 
 Mit »Deutschland durchgerechnet« wollen wir die wirtschaftlichen und sozialen Folgen deutscher Wahlprogramme vergleichbar machen. Der öffentliche Szenariorechner soll zeigen, was sich für Haushalte, Unternehmen und Staat ändert und wie sicher sich das jeweils sagen lässt.
 
 [**Startseite ↗**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/) · [**Projektstand ↗**](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/72) · [**Demo starten ↗**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/demo.html) · [**Forschungskonzept interaktiv lesen ↗**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/konzept/Deutschland-durchgerechnet.html) · [**PDF (46 S.)**](konzept/Deutschland-durchgerechnet.pdf) · [**Mitforschen**](#mitforschen)
 
-**Oberstes Ziel der aktuellen Phase ist die vollständige interne Simulation der sieben Programme.** Wir übersetzen die Entscheidungen in begründete Regeln, kalibrieren die Modelle, rechnen die Folgen gemeinsam durch und vergleichen die Ergebnisse. [Eigene Steuer- und Transferrechnung im Vergleich zum ifo](forschung/simulation/steuer/README.md) · [Erste Ergebnisse und lokale Ansicht](forschung/simulation/README.md) · [Arbeitsplan 0.4](konzept/Entwicklungsplan-0.4.md)
+**Oberstes Ziel der aktuellen Phase ist die vollständige interne Simulation der sieben Programme.** Wir übersetzen die Entscheidungen in begründete Regeln, kalibrieren die Modelle, rechnen die Folgen gemeinsam durch und vergleichen die Ergebnisse. [Einkommensspitze und Vergleich mit dem ifo](forschung/simulation/steuer/spitze/README.md) · [Erste Ergebnisse und lokale Ansicht](forschung/simulation/README.md) · [Arbeitsplan 0.4](konzept/Entwicklungsplan-0.4.md)
 
 Die [Projektentscheidung](konzept/Projektentscheidung.md) hält externe Anfragen ausgesetzt. Für die internen Läufe verwenden wir verfügbare Daten. Ein Paper steht erst nach dieser Phase zur Entscheidung.
 
@@ -40,7 +42,15 @@ Der Pro-Kopf-Ausgleich ist ein eigenes Gedankenexperiment. Er stammt weder aus d
 
 Die zentrale Übersicht zum [**aktuellen Projektstand (Issue #72)**](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/72) zeigt Dir für jeden Meilenstein, welche Aufgaben noch offen sind und wovon sie abhängen. Über die Checkliste gelangst Du zu den einzelnen Issues und den zugehörigen Prüfunterlagen.
 
-**Arbeitsstand 0.4 · [Eigene Steuern und Transfers für sieben Programme](forschung/simulation/steuer/README.md)**
+**Arbeitsstand 0.4 · [Gemeinsame Verteilung von Einkommen und Vermögen](forschung/simulation/steuer/spitze/README.md)**
+
+Die [sieben Programme](forschung/simulation/steuer/spitze/ergebnisse/aenderung.csv) treffen jetzt auf dieselben 20.100 synthetischen Profile. Der mittlere absolute Abstand zum ifo sinkt über die sieben Jahresmittel von 425 auf 377 €. Im obersten Einkommenszehntel steigt er von 602 auf 1.538 €. Eine [Gegenrechnung](forschung/simulation/steuer/spitze/ergebnisse/befragung.csv) zeigt, wie viel von der Gewichtung hoher Einkommen nach Steuerstatistik oder EU-SILC abhängt.
+
+**Arbeitsstand 0.4 · [Niedrige Familieneinkommen und Leistungsbezug](forschung/simulation/steuer/bezug/README.md)**
+
+Die [neue Rechnung](forschung/simulation/steuer/bezug/ergebnisse/aenderung.csv) verwendet 8.239 synthetische Profile und 52 Vorgaben. Die Armutslücke der Minderjährigen kommt dem amtlichen Vergleichswert näher. Der mittlere absolute Abstand zum ifo über die sieben Programme steigt von 387 auf 425 € je Recheneinheit und Jahr. Die [Methode](forschung/simulation/steuer/bezug/Methode.md) trennt erfasste Empfängerzahlen von Annahmen über Berechtigte ohne Bezug.
+
+**Arbeitsstand 0.4 · [Erste eigene Steuer- und Transferrechnung](forschung/simulation/steuer/README.md)**
 
 Was ändert die Auslegung einer einzelnen Forderung? Bei der Linken steigt das mittlere Jahresnetto in unserer Rechnung um 421 € allein dadurch, dass der Grenzsteuersatz von 53 % erst ab 85.000 € gilt. Wir zeigen die [Abstände zum ifo](forschung/simulation/steuer/ergebnisse/vergleich.csv) für dieselben 5.243 gewichteten Profile, die Teilbeträge und den ungeklärten Rest. [Annahmen und Grenzen](forschung/simulation/steuer/Methode.md) gehören zu diesen Zwischenwerten.
 
@@ -77,6 +87,8 @@ Offen sind unter anderem die [getrennte Sichtung der Studien](forschung/p05/READ
 
 Für die Offline-Nutzung das [Projekt als ZIP herunterladen](https://github.com/kaispriestersbach/deutschland-durchgerechnet/archive/refs/heads/main.zip) und entpacken. Die [Startseite](index.html), die Demo und die Lesefassung lassen sich direkt im Browser öffnen.
 
+- `python3 -B -m forschung.simulation.steuer.spitze.pruefen --lokal` erzeugt die [Vergleiche zur Einkommensspitze](forschung/simulation/steuer/spitze/README.md) in `output/forschung/simulation/steuer/spitze/index.html`.
+- `python3 -B -m forschung.simulation.steuer.bezug.pruefen --lokal` zeigt den [Vergleich beider Modellstände](forschung/simulation/steuer/bezug/README.md) mit der neuen Bevölkerung in `output/forschung/simulation/steuer/bezug/index.html`.
 - `python3 -B -m forschung.simulation.steuer.pruefen --lokal` berechnet die [eigenen Steuern und Transfers](forschung/simulation/steuer/README.md) samt ifo-Vergleich und Folgerechnung. Die Ansicht liegt in `output/forschung/simulation/steuer/index.html`.
 - `python3 -B -m forschung.simulation.pruefen --lokal` erzeugt die [interne Simulation](forschung/simulation/README.md) mit interaktiver Auswertung und sieben CSV-Dateien im Ordner `output/forschung/simulation`. Dazu genügt Python ab 3.9.
 - [demo.html](demo.html) enthält die Wahldemo. Für den optionalen lokalen Quellenlink das [Originalgutachten des ZEW](https://www.zew.de/fileadmin/FTP/gutachten/Bundestagswahlprogramme_ZEW_2025.pdf) unter `quellen/ZEW-2025.pdf` ablegen.
