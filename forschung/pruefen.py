@@ -100,6 +100,24 @@ def main():
                    cwd=HERE.parent, check=True)
     subprocess.run([sys.executable, "-B", "-m", "forschung.simulation.alter.pruefen"],
                    cwd=HERE.parent, check=True)
+    subprocess.run([sys.executable, "-B", "-m", "forschung.simulation.alter.lebenskonten"],
+                   cwd=HERE.parent, check=True)
+    subprocess.run([sys.executable, "-B", "-m", "forschung.simulation.alter.stuetzprobe"],
+                   cwd=HERE.parent, check=True)
+    subprocess.run([sys.executable, "-B", "-m", "forschung.simulation.alter.laufzeiten"],
+                   cwd=HERE.parent, check=True)
+    subprocess.run([sys.executable, "-B", "-m", "forschung.simulation.alter.gegenfinanzierung"],
+                   cwd=HERE.parent, check=True)
+    subprocess.run([sys.executable, "-B", "-m", "forschung.simulation.alter.finanzstabilitaet"],
+                   cwd=HERE.parent, check=True)
+    subprocess.run([sys.executable, "-B", "-m", "forschung.simulation.alter.restfinanzierung"],
+                   cwd=HERE.parent, check=True)
+    subprocess.run([sys.executable, "-B", "-m", "forschung.simulation.alter.restvergleich"],
+                   cwd=HERE.parent, check=True)
+    for modul in ("ausgabenpfad", "lebensbudget", "ausgabenband", "budgetvergleich",
+                  "investitionspfad", "investvergleich"):
+        subprocess.run([sys.executable, "-B", "-m", "forschung.simulation.alter."+modul],
+                       cwd=HERE.parent, check=True)
     subprocess.run([sys.executable, "-B", "-m", "forschung.simulation.steuer.bezug.pruefen"],
                    cwd=HERE.parent, check=True)
     subprocess.run([sys.executable, "-B", "-m", "forschung.simulation.steuer.spitze.pruefen"],

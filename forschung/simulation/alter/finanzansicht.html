@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wer trägt die Finanzierung? · Deutschland durchgerechnet</title>
+<link rel="icon" href="data:,">
+<style>
+:root{--ink:#112f40;--mid:#425966;--paper:#f4f4ef;--line:#d5deda;--plus:#076658;--minus:#a73e23}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+header{background:#102e41;color:white;border-bottom:5px solid #e6ad58}
+main,header>div{width:min(1110px,93%);margin:auto}header>div{padding:24px 0}
+h1,h2,p{margin:0 0 .4em}h1{font-size:clamp(29px,5vw,45px);letter-spacing:-.03em;line-height:1.13}
+h2{font-size:22px;line-height:1.2;margin-top:24px}header p{max-width:83ch;color:#e3edf2}
+small{font-size:13px;font-weight:650;letter-spacing:.07em;color:#f5ca82}main{padding-bottom:38px}
+p{max-width:98ch}main p,summary{color:var(--mid)}.wahl{display:grid;grid-template-columns:1fr 1.4fr 2fr 1.4fr;gap:14px;margin:20px 0 12px}
+#haushalt .wahl{grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));margin-top:0}section select{margin-bottom:8px}section{margin-bottom:14px}label,summary{font-weight:600}select{display:block;width:100%;margin-top:5px;border:1px solid #92a4ab;border-radius:6px;padding:10px;background:white;color:var(--ink);font:inherit}
+.box{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:white;margin:13px 0}
+table{width:100%;border-collapse:collapse;white-space:nowrap}th,td{text-align:right;padding:8px 12px;border-bottom:1px solid var(--line)}
+th{font-size:15px}th:first-child{text-align:left;position:sticky;left:0;background:white;z-index:1}
+thead th,thead th:first-child{background:#e5ebe9}tbody tr:last-child>*{border-bottom:0}
+.pos{color:var(--plus)}.neg{color:var(--minus)}#matrix .pos{background:#eaf6f0}#matrix .neg{background:#fcf0ea}
+.mark{box-shadow:inset 0 0 0 2px var(--ink);font-weight:bold}
+.aktiv th,.aktiv td{background:#fff5da!important}
+button{color:inherit;font:inherit;border:0;background:transparent;padding:2px 0;text-decoration:underline;text-underline-offset:3px}
+button,select,summary{cursor:pointer}details{margin-top:20px}li{margin:8px 0}
+.spur{position:relative;height:18px;min-width:120px}.spur i{position:absolute;background:var(--mid);width:1px;height:18px}
+.spur b{position:absolute;top:6px;background:#7692a2;height:6px;border-radius:4px;min-width:1px}
+.spur span{position:absolute;transform:translateX(-50%);top:3px;height:12px;width:12px;border-radius:50%;background:var(--ink);border:1px solid white}
+@media(max-width:780px){.wahl{grid-template-columns:1fr 1fr;gap:9px}label{min-width:0}label:nth-child(3),label:nth-child(4){grid-column:span 2}th,td{font-size:14px;padding:8px}.box{font-size:14px}select{padding:8px}.spur{min-width:100px}}
+</style>
+</head>
+<body>
+<header><div>
+<small>DEUTSCHLAND DURCHGERECHNET · #82</small>
+<h1>Wer trägt die Finanzierung?</h1>
+<p>Wie verändert sich der Lebenssaldo, wenn Steuern, Transfers, Rente und Pflege anders finanziert werden? Sieben Programmausschnitte und 16 Finanzierungswege im Vergleich.</p>
+</div></header>
+<main>
+<div class="wahl">
+<label>Geburtsjahr<select id="jahr"></select></label>
+<label>Laufzeit ab 2026<select id="dauer"></select></label>
+<label>Vermögensgruppe<select id="band"></select></label>
+<label>Detailansicht<select id="partei"></select></label>
+</div>
+<section id="vergleich80" hidden>
+<label>Zusätzliche Maßnahmen aus #80<select id="modus"></select></label>
+<p>Bei BSW, Linken und SPD lässt sich ändern, wer die Finanztransaktionssteuer trägt. Die Änderung im Hauptlauf vergleicht dieselbe Finanzierung mit dem Stand ohne Zusatzmaßnahmen.</p>
+<p id="weg"></p>
+</section>
+<section id="haushalt" hidden>
+<div class="wahl">
+<label>Ausgaben und Entlastung<select id="leistung"></select></label>
+<label>Wer trägt die Finanztransaktionssteuer?<select id="last"></select></label>
+</div>
+<p id="fall"></p>
+</section>
+<p id="info"></p>
+<h2>Spannweite je Programm</h2>
+<p>Der Punkt zeigt den Hauptlauf mit Nettoumlage und Finanzierungsmix. Der Balken reicht vom kleinsten bis zum größten Ergebnis. Die senkrechte Linie markiert null. Ein Klick auf eine Partei öffnet ihre 16 Werte.</p>
+<div class="box" tabindex="0" role="region" aria-label="Alle Parteien"><table>
+<thead><tr><th>Programm</th><th>Minimum</th><th>Hauptlauf</th><th>Maximum</th><th id="delta" hidden>Änderung im Hauptlauf</th><th style="width:24%">Spannweite</th><th>Richtung</th></tr></thead>
+<tbody id="vergleich"></tbody></table></div>
+<h2 id="titel"></h2>
+<section id="zusatz" hidden>
+<div class="box" tabindex="0" role="region" aria-label="Schritte zum Lebensbudget"><table>
+<thead><tr><th>Hauptlauf</th><th>Vorher</th><th>Mit Ausgaben</th><th>Ersparnis</th><th>Mit Ersparnis</th></tr></thead>
+<tbody id="schritte"></tbody></table></div>
+<p id="anteile"></p>
+<p id="kosten"></p>
+</section>
+<p>Zeilen variieren die Finanzierung von Steuern und Transfers. Spalten variieren die Finanzierung von Rente und Pflege. Der Rahmen markiert den Hauptlauf.</p>
+<div class="box" tabindex="0" role="region" aria-label="Alle Finanzierungswege"><table>
+<thead><tr id="kopf"><th scope="col">Steuern und Transfers</th></tr></thead>
+<tbody id="matrix"></tbody></table></div>
+<p id="vorher" hidden></p>
+<p id="befund" aria-live="polite"></p>
+<details><summary>Wie wird finanziert?</summary>
+<ul>
+<li><strong>Zeilen.</strong> Die Umlage richtet sich nach dem Referenznetto, ist für alle Erwachsenen gleich oder erfasst nur das Netto über einem mit den Löhnen wachsenden Freibetrag von 15.000 Euro. Die vierte Variante verteilt bis 2070 die Hälfte über das Netto und verschiebt die andere Hälfte auf das Schuldenkonto.</li>
+<li><strong>Spalten.</strong> Der Mix deckt positive Lücken bis 2070 zu je einem Viertel aus Netto- und Lohnumlage und zur Hälfte über Kredite. Die übrigen Wege decken sie jeweils aus einer einzigen Quelle. Private Arbeitgeber beteiligen sich an der Lohnumlage. Überschüsse verringern den relativen Schuldenstand.</li>
+<li><strong>Schulden.</strong> Der Realzins beträgt 1 %. Zwischen 2071 und 2100 tragen die Haushalte den Schuldendienst über ihre Nettoeinkommen. Guthaben werden entsprechend angerechnet.</li>
+</ul></details>
+<h2>Was die Rechnung zeigt</h2>
+<p id="grenzen" hidden>Eine geringere Rechnung lässt mehr Geld für anderen Konsum. Wir rechnen diese Ersparnis einmal an und unterstellen daraus keinen Vermögensaufbau. Der Nutzen neuer Angebote, spätere Depotleistungen und die Erträge öffentlicher Investitionen bleiben offen. Die drei Ausgabenhöhen vergleichen wir nur bei Nettoumlage und Finanzierungsmix, ohne Weitergabe der Transaktionssteuer an Anleger.</p>
+<p>Erwartete Beträge je Person in Euro von 2025, mit 2 % real auf 2025 oder das spätere Geburtsjahr abgezinst. Die Vermögensränge gelten innerhalb eines Jahrgangs. Ab Programmende gelten die Referenzregeln. Erworbene Rentenansprüche, Sparvermögen, Steuerraten und Schulden wirken weiter.</p>
+<p>Synthetische Modellrechnung mit angenommenen Finanzierungswegen. Sie zeigt Gruppenmittel, keine individuellen Prognosen oder Anteile der Bevölkerung. Die 16 Kombinationen sind keine Wahrscheinlichkeiten. Kleine Vorzeichenwechsel können von Näherungen abhängen. Tabellen lassen sich seitlich verschieben.</p>
+</main>
+<script>
+const daten=__DATEN__;
+const el=id=>document.getElementById(id);
+const namen={netto:'Nach Netto',kopf:'Pro Kopf',frei:'Mit Freibetrag',halb:'Halber Kredit',
+ mix:'Mix',umlage:'Netto',lohn:'Lohn',kredit:'Kredit',vier:'4 Jahre',acht:'8 Jahre',zwanzig:'20 Jahre',dauerhaft:'Dauerhaft'};
+function auswahl(id,werte,wert,text){
+ for(const k of werte) el(id).add(new Option(text(k),k));
+ el(id).value=wert;
+ el(id).addEventListener('change',anzeigen);
+}
+auswahl('jahr',daten.jahre,1990,String);
+auswahl('dauer',daten.dauer,'vier',k=>namen[k]);
+auswahl('band',daten.gruppen,'0–20',k=>k==='Mittel'?'Jahrgangsmittel':k.includes('–')?k+' %':k);
+auswahl('partei',Object.keys(daten.parteien),daten.rest?'gruene':'union',k=>daten.parteien[k]);
+const massnahmen={afd:'Weniger Werbung und bilaterale Zuschüsse',union:'Personalabbau in Ministerien und Bundestagsverwaltung',
+ fdp:'Stellenabbau in ausgewählten Ressorts',gruene:'Kapitalerträge im Einkommensteuertarif'};
+if(daten.rest){
+ el('vergleich80').hidden=false;
+ const modi={rest:'Mit Maßnahmen · Steuer bei Finanzdienstleistern',
+ weitergabe:'Mit Maßnahmen · Steuer bei Anlegern',
+ salden:'Ohne zusätzliche Maßnahmen · bisheriger Vergleich'};
+ auswahl('modus',Object.keys(modi),'rest',k=>modi[k]);
+ el('band').value='Oben minus unten';
+}
+const annahmen={
+ erspart:'Bisher gezahlte Beiträge für Kita- und Schulessen, Standardtickets und 60 % Weitergabe beim Strom.',
+ eng:'Nur tägliches Schulessen und keine Weitergabe beim Strom. Kita und Tickets bleiben unverändert.',
+ weit:'Volle Weitergabe beim Strom und bei der Ticketförderung.',
+ anders:'Tickets nach Personenzahl, Schulessen zusätzlich nach Einkommen verteilt.',
+ frueh:'Das angenommene Elternalter bei Geburt für Essensbeiträge sinkt von 31 auf 27 Jahre.',
+ spaet:'Das angenommene Elternalter bei Geburt für Essensbeiträge steigt von 31 auf 35 Jahre.',
+ geld:'Die privaten Kostenersparnisse bleiben ausgeblendet. Direkte Nettozahlungen zählen mit.',
+ alt:'Stand vor den zusätzlichen Ausgaben. Die bisherigen Gegenfinanzierungen bleiben enthalten.'};
+if(daten.geld){
+ document.title='Lebensbudget · Deutschland durchgerechnet';
+ document.querySelector('h1').textContent='Was bleibt nach den Ausgaben?';
+ document.querySelector('header p').textContent='Wie verändern neue Leistungen und geringere private Rechnungen das Lebensbudget? Sieben Programmausschnitte und 16 Finanzierungen im Vergleich.';
+ el('haushalt').hidden=false;
+ el('grenzen').hidden=false;
+ el('partei').value='linke';
+ const modi={erspart:'Mit ersparten Eigenzahlungen',geld:'Nur Geldsaldo mit Ausgaben',alt:'Vor den neuen Ausgaben',
+ eng:'Geringe Ersparnis',weit:'Hohe Ersparnis',anders:'Andere Nutzung',frueh:'Jüngere Eltern',spaet:'Ältere Eltern'};
+ auswahl('leistung',Object.keys(modi),'erspart',k=>modi[k]);
+ auswahl('last',['firma','anleger'],'firma',k=>k==='firma'?'Finanzdienstleister':'Anleger bei BSW, Linken und SPD');
+}
+for(const weg of daten.sozial) el('kopf').insertAdjacentHTML('beforeend','<th scope="col">'+namen[weg]+'</th>');
+const euro=new Intl.NumberFormat('de-DE',{maximumFractionDigits:0});
+const fmt=x=>Math.abs(x)<=.005?'0':(x<0?'−':'+')+(Math.abs(x)<.5?'unter 1':euro.format(Math.abs(x)));
+function zelle(x,mark=false){
+ return '<td class="'+(mark?'mark ':'')+(x<-.005?'neg':x>.005?'pos':'')+'">'+fmt(x)+'</td>';
+}
+function anzeigen(){
+ const p=el('partei').value,band=el('band').value,abstand=band==='Oben minus unten';
+ const key=k=>[k,el('jahr').value,el('dauer').value,band].join('/');
+ const modus=el('modus').value||'salden';
+ const privat=el('last').value==='anleger', probe=el('leistung').value;
+ const vorher=k=>(privat&&daten.altanleger[key(k)])||daten.salden[key(k)];
+ const bezahlt=k=>(privat&&daten.anleger[key(k)])||daten.geld[key(k)];
+ const erspart=k=>daten.ersparnis[key(k)][daten.proben.indexOf(probe)]||0;
+ function wert(k){
+  if(!daten.geld) return daten[modus][key(k)]||daten.rest[key(k)];
+  return probe==='alt'?vorher(k):bezahlt(k).map(x=>x+erspart(k));
+ }
+ const delta=daten.geld?probe!=='alt':modus!=='salden';
+ el('delta').hidden=!delta;
+ if(daten.geld){
+  el('fall').textContent=annahmen[probe]+' Die Änderung bezieht sich auf den Stand vor den neuen Ausgaben.';
+  el('zusatz').hidden=probe==='alt'||probe==='geld';
+  el('schritte').innerHTML='<tr><th scope="row">'+(abstand?'Abstand in €':'Je Person in €')+'</th>'+
+   zelle(vorher(p)[0])+zelle(bezahlt(p)[0])+zelle(erspart(p))+zelle(wert(p)[0],true)+'</tr>';
+  const teile=daten.ersparnis[key(p)].slice(-4);
+  el('anteile').textContent=probe==='erspart'?'Anteile in Euro · '+['Kita','Schule','Ticket','Strom'].map((k,i)=>k+' '+fmt(teile[i])).join(' · '):'';
+  el('kosten').textContent=probe==='erspart'&&!privat?'Bei anderer Höhe der Programmausgaben im Hauptlauf · '+
+   ['Eng','Mittel','Weit'].map((k,i)=>k+' '+fmt(daten.bandbreite[key(p)][i])+' €').join(' · '):'';
+ }
+ if(daten.rest){
+  const aktiv=modus!=='salden';
+  const [alt,beitrag,rest]=daten.bedarf[p].map(x=>x.toLocaleString('de-DE',{minimumFractionDigits:3,maximumFractionDigits:3}));
+  const art=massnahmen[p]||'Finanztransaktionssteuer auf einen Teilmarkt';
+  el('weg').textContent=daten.parteien[p]+' · '+art+(aktiv?'':' (ausgeschaltet)')+
+   '. Bedarf für Steuern und Transfers 2026 in Mrd. € vor den Maßnahmen '+alt+
+   (aktiv?', zusätzlicher Beitrag '+beitrag+', Restbedarf '+rest:'')+'. Negative Bedarfe sind Überschüsse.';
+  el('vorher').hidden=!aktiv;
+  const diff=wert(p).map((x,i)=>x-daten.salden[key(p)][i]);
+  el('vorher').textContent='Bei gleicher Finanzierung verändert sich '+(abstand?'der Abstand':'der Lebenssaldo')+
+   ' durch die Maßnahmen um '+fmt(Math.min(...diff))+' bis '+fmt(Math.max(...diff))+' € je Person.';
+ }
+ el('info').textContent=abstand?'Abstand in Euro je Person. Ein Plus bedeutet, dass das obere Zehntel besser abschneidet als das untere Fünftel. Beide können dabei verlieren.':'Lebenssaldo in Euro je Person gegenüber der Referenz. Ein Plus bedeutet einen Gewinn, ein Minus einen Verlust.';
+ const alle=Object.keys(daten.parteien).flatMap(wert);
+ const min=Math.min(0,...alle),max=Math.max(0,...alle);
+ const pos=x=>3+94*(x-min)/(max-min||1)+'%';
+ const vergleich=el('vergleich');
+ vergleich.replaceChildren();
+ for(const [k,name] of Object.entries(daten.parteien)){
+  const r=wert(k),lo=Math.min(...r),hi=Math.max(...r);
+  const lage=lo>.005?(abstand?'Oben besser':'Immer +'):hi<-.005?(abstand?'Unten besser':'Immer −'):lo<-.005&&hi>.005?'Wechsel':'Nahe null';
+  const tr=vergleich.insertRow();
+  if(p===k) tr.className='aktiv';
+  tr.innerHTML='<th scope="row"><button>'+name+'</button></th>'+zelle(lo)+zelle(r[0])+zelle(hi)+
+   (delta?zelle(r[0]-vorher(k)[0]):'')+
+   '<td><div class="spur" aria-hidden="true"><b style="left:'+pos(lo)+';width:'+94*(hi-lo)/(max-min||1)+'%"></b><i style="left:'+pos(0)+'"></i><span style="left:'+pos(r[0])+'"></span></div></td><td>'+lage+'</td>';
+  tr.querySelector('button').onclick=()=>{el('partei').value=k;anzeigen();el('titel').scrollIntoView({block:'center'});};
+ }
+ el('titel').textContent=daten.parteien[p]+' · '+el('jahr').value+' · '+namen[el('dauer').value];
+ const r=wert(p);
+ el('matrix').innerHTML=daten.steuer.map((k,i)=>'<tr><th scope="row">'+namen[k]+'</th>'+
+ r.slice(i*4,i*4+4).map((x,j)=>zelle(x,i===0&&j===0)).join('')+'</tr>').join('');
+ const a=r.filter(x=>x>.005).length,b=r.filter(x=>x<-.005).length;
+ el('befund').textContent=abstand?'Oben besser in '+a+' Varianten, unten besser in '+b+' Varianten.':a+' Varianten im Plus, '+b+' im Minus und '+(16-a-b)+' bei null.';
+}
+anzeigen();
+</script>
+</body>
+</html>

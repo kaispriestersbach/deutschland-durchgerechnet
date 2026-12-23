@@ -1,5 +1,19 @@
 # Wer trägt Rente und Pflege bis 2045?
 
+**#82 · [Wie verändern öffentliche Investitionen die Lebenssalden?](Investitionen.md)** Mietentlastung, spätere Erwerbseinkommen, Infrastruktur und Forschung in sieben Programmausschnitten. [Methode und Offline-Ansicht](Investitionen-Methode.md#reproduktion).
+
+**#82, #80 und #84 · [Was bleibt nach den Programmausgaben?](Lebensbudget.md)** Finanzierung, direkte Zahlungen und ersparte private Rechnungen im Lebensverlauf. [Interaktive Ansicht](Lebensbudget-Methode.md#reproduktion).
+
+**#82 und #80 · [Wie viel ändern die vorgeschlagenen Gegenfinanzierungen?](Restfinanzierung.md)** Acht Maßnahmen, 16 Finanzierungswege für die Restlücken und eine Gegenprobe zur Weitergabe der Transaktionssteuer. [Offline-Vergleich](Restfinanzierung-Methode.md#reproduktion).
+
+**#82 · [Welche Ergebnisse hängen von der Finanzierung ab?](Gegenfinanzierung.md)** Alle 16 Kombinationen bei vier Laufzeiten, mit [interaktiver Offline-Ansicht](Gegenfinanzierung-Methode.md#reproduktion).
+
+**#82 · [Welche Verteilungswirkungen überdauern einen Regierungswechsel?](Laufzeiten.md)** Vier, acht und zwanzig Jahre im Vergleich zur dauerhaften Umsetzung, einschließlich späterer Zahlungen.
+
+**#82 und #81 · [Lebenssalden mit Steuern, Transfers und Vermögensaufbau](Lebenskonten.md)** Sechs Vermögensgruppen, drei Erbfälle und die jährliche Gegenfinanzierung für sieben Programme.
+
+**#82 und #81 · [Wer gewinnt innerhalb desselben Jahrgangs?](Vermoegen.md)** Sechs Vermögensgruppen, relative Einkommensbelastung und zehn Gegenproben für alle Geburtsjahrgänge.
+
 **#82 · [Welche Generation finanziert Rente und Pflege?](Generationen.md)** Die Jahrgänge 1925 bis 2110 im Vergleich mit früherer oder späterer Rückzahlung zusätzlicher Schulden.
 
 **#82 · [Welche Haushalte gewinnen über ihre verbleibende Lebenszeit?](Lebensbilanz.md)** Die Folgerechnung verbindet Rentenzahlungen und Pflegevorteile mit der Finanzierung und prüft, wann die Bilanz kippt.

@@ -1,0 +1,25 @@
+partei;bereich;posten;regeln;abgrenzung
+afd;Wohnen;;afd-38.1 afd-z038011.1;Erwerb aus öffentlichem Bestand und Wohngeld ergeben keinen bezifferten zusätzlichen Mietwohnungsbau.
+afd;Bildung;;afd-98.4 afd-98.5;Teilnahme und Mehrkosten von Vorschulklassen offen.
+afd;Infrastruktur;;afd-7.2 afd-43.1;Sanierungsvolumen und Wirkung einer Umschichtung offen.
+bsw;Wohnen;;bsw-z028008.1;Großes gemeinnütziges und kommunales Programm ohne gebuchten Jahresbetrag.
+bsw;Bildung;sprache;bsw-32.3 bsw-32.6 bsw-32.7 bsw-z025024.2;Ein Förderjahr bei Sprachbedarf. Hochschulbau offen.
+bsw;Infrastruktur;;bsw-z011010.2;Zusätzliche öffentliche Netzinvestitionen und Eigentumsmodell offen.
+bsw;Forschung;forschung;bsw-14.1;Öffentlicher Anteil am Aufwuchs bis 2030 wie in #80.
+union;Wohnen;;union-z010007.1;Kein gebuchter zusätzlicher Betrag für Sozialwohnungen.
+union;Bildung;sprache digital;union-45.1 union-45.2;Ein Förderjahr bei Sprachbedarf und Digitalpakt.
+union;Infrastruktur;sport;union-z061003.1 union-z074036.1;Anteil Sportstätten als Szenario. Weitere Straßenmittel offen.
+union;Forschung;forschung;union-16.1;Öffentlicher Anteil am Aufwuchs bis 2030 wie in #80.
+fdp;Wohnen;;fdp-45.1 fdp-z044007.1;Abschreibung und Bauoffensive ergeben keinen bezifferten öffentlichen Bauzuschuss.
+fdp;Bildung;sprache digital;fdp-z007027.1 fdp-z008024.1 fdp-z008023.1;Zwei Förderjahre bei Sprachbedarf und Digitalpakt. Zusätzliche Gebäudesanierung offen.
+fdp;Infrastruktur;;fdp-42.1;Zweckbindung allein bestimmt keine zusätzliche Investition.
+gruene;Wohnen;;gruene-z011013.2 gruene-z070020.3;Sozialwohnungen und Leerstandsumbau ohne gebuchten Jahresbetrag.
+gruene;Bildung;;gruene-47.1 gruene-z078009.1;Volumen für Gebäude und Sprachförderung offen.
+gruene;Infrastruktur;;gruene-23.2 gruene-31.2 gruene-z017010.1;Fonds und Schienenausbau offen. Übernahme von Netzentgelten ist bereits gebucht.
+gruene;Forschung;forschung;gruene-12.1;Schwelle und Frist des Aufwuchses wie in #80 angenommen.
+linke;Wohnen;wohnen;linke-7.1;Jährliches Zusatzvolumen nach pauschalem Abzug für Überschneidungen.
+linke;Bildung;bildung lehre;linke-57.1 linke-z039035.1;Bauten und zusätzliche Berufsschullehrkräfte getrennt.
+linke;Infrastruktur;ktf sport;linke-46.1 linke-78.1 linke-z036011.2;Anteile von Klimafonds und Sportstätten als Szenario. Schienenausbau nicht separat addiert.
+spd;Wohnen;;spd-z021024.1 spd-z021027.1;Sozialwohnungen ohne zusätzlichen Jahresbetrag. Eigenkapital ist kein Bauzuschuss.
+spd;Bildung;digital;spd-z015019.1 spd-z026024.1;Digitalpakt. Mittel für Kitas offen.
+spd;Infrastruktur;;spd-5.1 spd-z018013.1 spd-3.1 spd-3.2;Startkapital ohne Abrufpfad. Netzentgeltentlastung ist bereits gebucht.

@@ -44,15 +44,18 @@ class Probe:
     arbeit: float = 1.
     ueberleitung: bool = True
     steueranteil: float = .60
+    wanderung_bis: int = 2045
 
 
 @lru_cache(None)
-def wanderung(name, auslauf=False):
+def wanderung(name, auslauf=False, *, bis=2045):
     """Fortsetzung der Episoden aus #103. Nur Differenzen gehen in den Altersaufbau ein."""
+    if auslauf:  # bisherige Vierjahresprobe
+        bis = 2029
     p, t, b = PFADE[name], Test(), start()
     pfad = {}
     for j in JAHRE:
-        if auslauf and j > 2029:
+        if j > bis:
             p = PFADE["referenz"]
         b, _, _ = schritt(b, p, j, t, {})
         alter = [0.]*101
@@ -99,7 +102,7 @@ def kohorten(name, j, t):
         mengen, jobs, loehne = differenz(name, j, t)
         return tuple(x+y for x, y in zip(pop, mengen)), sum(jobs), sum(loehne)
     alt, jobs, lohn, _, _ = wanderung('referenz')[j]
-    neu, stellen, brutto, _, _ = wanderung(name if t.migration else 'referenz', t.auslauf)[j]
+    neu, stellen, brutto, _, _ = wanderung(name if t.migration else 'referenz', t.auslauf, bis=t.wanderung_bis)[j]
     return (tuple(x+y-z for x, y, z in zip(pop, neu, alt)), stellen-jobs, brutto-lohn)
 
 
@@ -140,7 +143,7 @@ for _ in range(10):
 def differenz(name, j, t):
     """Ab 2046 nur den bis 2045 entstandenen Unterschied altern lassen."""
     jahr = min(2045, j)
-    neu = wanderung(name if t.migration else 'referenz', t.auslauf)[jahr]
+    neu = wanderung(name if t.migration else 'referenz', t.auslauf, bis=t.wanderung_bis)[jahr]
     alt = wanderung('referenz')[jahr]
     personen, jobs, lohn = [0.]*101, [0.]*101, [0.]*101
     for a in range(63):

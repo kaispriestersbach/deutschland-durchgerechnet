@@ -63,7 +63,7 @@ def zugaenge(name, j, z):
     return rv, lohn
 
 
-def rentenrechte(name):
+def rentenrechte(name, *, bis=None, folgepfad=None, probe=HAUPT.pfad):
     """Anwartschaften nach Geburtsjahr statt nur nach Zahlungsjahr fortschreiben."""
     t = HAUPT.pfad
     szenario = jahrespfad(name, t)
@@ -72,11 +72,17 @@ def rentenrechte(name):
     punkte = defaultdict(float)
     for j in JAHRE:
         y = min(j, ENDE)
-        for art, a, ab, ep in eingang(y, name, szenario[y-2026], ref[y-2026], t):
+        aktiv = bis is None or j <= bis
+        z = szenario[y-2026] if aktiv else folgepfad[y-2026]
+        zufluss = eingang(y, name, z, ref[y-2026], probe) if aktiv or j <= ENDE else ()
+        for art, a, ab, ep in zufluss:
             # Die Wanderungsdifferenz wird ab 2046 bereits jahrgangsweise abgebaut.
             if ep and (j <= ENDE or art != 'wanderung'):
                 punkte[j-a, ab, art] += ep/LEBEN[a]
         auszahlung = [0.]*len(ALTERSJAHRE)
+        # Bei einer Aufteilung nach Vermögen müssen Beiträge und die jeweils
+        # daraus entstehenden Rechte demselben Personenkreis zugeordnet werden.
+        rechte = {k: [0.]*len(ALTERSJAHRE) for k in ('selbst', 'grenze', 'beamte', 'pflege')}
         brutto = ersatz = 0.
         for (geb, ab, art), ep in list(punkte.items()):
             a = j-geb
@@ -85,13 +91,14 @@ def rentenrechte(name):
             elif a >= ab:
                 menge = ep*LEBEN[a]
                 bestand = {art: menge, 'ersetzbar': menge if art == 'beamte' and a >= 67 else 0.}
-                rv, minder = zahlungen({j: bestand}, j, name, t)
+                rv, minder = zahlungen({j: bestand}, j, name if aktiv else 'referenz', t)
                 wert = rv['rente_'+art]
                 brutto += wert
                 ersatz += minder
                 if art != 'wanderung':
                     auszahlung[a] += wert-minder
-        yield j, brutto, ersatz, auszahlung
+                    rechte[art][a] += wert-minder
+        yield j, brutto, ersatz, auszahlung, rechte
 
 
 def querschnitte(name):
@@ -103,7 +110,7 @@ def querschnitte(name):
     faktor = 1+referenz(ENDE)['kv']/referenz(ENDE)['renten']
     if name != 'bsw':
         faktor -= 12.53/363.30335*(1+float(REGELN[name]['mehrbasis']))
-    for j, brutto, ersatz, neu in rentenrechte(name):
+    for j, brutto, ersatz, neu, rechte in rentenrechte(name):
         y = min(j, ENDE)
         i = y-2026
         m, z, r = mix[i], prog[i], referenz(y)
@@ -120,6 +127,7 @@ def querschnitte(name):
         primaer = m['primaer']*f+aenderung
         yield dict(jahr=j, m=m, teuer=teuer[i], anteil=anteil, f=f, niveau=niveau,
                    zugang=zugang, lohn=lohn, neu=neu, letzte=letzte, primaer=primaer,
+                   rechte=rechte, pauschal=z['pauschal'], mindest=z['mindest'],
                    reifung=aenderung, brutto=brutto, ersatz=ersatz,
                    heim=z['uebernahme'], ambulant=z['ambulant_extra']+z['pflegegeld'])
 
