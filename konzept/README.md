@@ -1,5 +1,7 @@
 # Konzept und Entwicklungsplan
 
+**KI-Experiment · Stand vor der Feiertagspause vom 23. Dezember 2026.** Die [Projektentscheidung](Projektentscheidung.md) hält Ziel, Arbeitsstand und offene Fragen fest. Der [aktuelle Modellvergleich](../forschung/simulation/gesamt/lauf6/README.md) reicht über die hier archivierte Lesefassung hinaus. Eine unabhängige Fachprüfung steht aus.
+
 **Aktuell · [Arbeitsplan 0.4](Entwicklungsplan-0.4.md)** · Die [Projektentscheidung](Projektentscheidung.md) gibt der vollständigen internen Simulation Vorrang. [Erster gemeinsamer Modelllauf](../forschung/simulation/README.md) mit den Ergebnissen und Lücken je Programm.
 
 Der [frühere Zwölfwochenplan 0.3.1](Entwicklungsplan-0.3.1.md) dokumentiert die [Fallstudie](../forschung/machbarkeit/README.md). Lesefassung und PDF dokumentieren weiterhin die unveränderte Grundlage 0.3.

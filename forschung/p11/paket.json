@@ -1,5 +1,5 @@
 {
-  "fassung": 4,
+  "fassung": 5,
   "stand": "2026-12-23",
   "status": "ungeprüft",
   "externes_votum": null,
@@ -11,11 +11,11 @@
     },
     "assets/projekt.css": {
       "rolle": "T",
-      "sha256": "fb44bb8599b63fc6eb221ef37495f643703c9bb5c538da311b2af36f59b1065a"
+      "sha256": "17f52c4d0e3ee75807880dbd812ba88cd15af56f986e915a850f2d08c4664291"
     },
     "demo.html": {
       "rolle": "T",
-      "sha256": "6dc3f44a77c194d1676b88c3d53e4fdb3e9d19f80c01e55e134e6bd02d9407ab"
+      "sha256": "20adc77d22fc77b3bf1a95687b0d7e490e48afe9ae21bdff95443a9fe7d3ef20"
     },
     "forschung/machbarkeit/Bevoelkerung.md": {
       "rolle": "A",
@@ -327,7 +327,7 @@
     },
     "forschung/p11/Auftrag-0.3.1.md": {
       "rolle": "A",
-      "sha256": "4df36a64e46a87b65ff6223eec028563d6a27348e40abfb24a82af9dce7a5b44"
+      "sha256": "7a65212dda5b75257069e59443845a2463325a9c2dddafdefa357e1d78f45a6b"
     },
     "forschung/p11/README.md": {
       "rolle": "T",
@@ -339,11 +339,11 @@
     },
     "forschung/p11/pruefen.py": {
       "rolle": "T",
-      "sha256": "5b937cafa076057ca2acd2008ea78171bde603826896044a6991b61e63eddb88"
+      "sha256": "74418ccb6632151de1abd55d97562b2db75f7e7d79e054acd05a13513e593109"
     },
     "forschung/p11/votum.md": {
       "rolle": "T",
-      "sha256": "e7ad9e4111089e0205f571200cedccc6d3fb84a04240728948561ba605180803"
+      "sha256": "61c394ca4793f1a0b54a2a58ca8a1e1670fca57a1d53dc3226abfc3b66b12359"
     },
     "forschung/p11/zusatz.txt": {
       "rolle": "T",
@@ -646,5 +646,5 @@
       "sha256": "d6c71880f62ac3097ba8d7c0c4c7fb4060e9c98b305db62b9e36cc93d49c2a32"
     }
   },
-  "paket_sha256": "2e4cb1d10f0b9173a6988f19a6cf69b07755ec0e3d3893d0869bae036b86894e"
+  "paket_sha256": "83257b0c9b0c24151a6c64e3c70f35775c2c5b97640017f840c2e15c5b2260dc"
 }

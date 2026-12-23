@@ -122,3 +122,49 @@ h3 { font-size: 1.6rem; letter-spacing: -.03em }
   .actions a { width: 100% }
   .actions .secondary { border-color: #537678 }
 }
+
+.phase, .pause { font-weight: 580; letter-spacing: .01em }
+.phase { font-size: .82rem; color: var(--orange); margin-bottom: 20px }
+.pause { font-size: .82rem; color: #b6d2ce; margin-top: 21px }
+#beispiel { border-top: 1px solid var(--line) }
+#simulation { align-items: start }
+.finanzierung { margin-top: 25px }
+#regel { color: #304849; margin-top: 14px; font-size: .93rem }
+.vergleich {
+  background: #e5f0e9;
+  padding: clamp(24px, 2.5vw, 38px);
+  border-radius: 10px;
+  min-width: 0;
+  font-variant-numeric: tabular-nums;
+}
+.vergleich h3 { font-size: 1.94rem; text-wrap: balance }
+.vergleich p { font-size: .9rem }
+.vergleich table { width: 100%; margin-top: 16px; border-collapse: collapse; white-space: nowrap; text-align: right }
+.vergleich caption { text-align: left; color: var(--teal); font-weight: 650; font-size: .84rem; padding: 0 0 6px }
+.vergleich th, .vergleich td { font-size: .9rem; padding: 8px 0 8px 14px; border-bottom: 1px solid #b5cfc4 }
+.vergleich th:first-child { padding-left: 0; text-align: left }
+.vergleich thead th { font-size: .8rem; color: #395655; font-weight: 570 }
+.vergleich td:nth-child(2) { width: 100% }
+.vergleich td:nth-child(3) { color: var(--teal); font-weight: 720; min-width: 72px }
+.vergleich td:nth-child(4) { min-width: 90px }
+.balken { background: linear-gradient(to right, #087267 var(--anteil), #c5dcd2 var(--anteil)); height: 12px; position: relative; border-radius: 2px }
+.balken::before { content: ''; position: absolute; background: var(--ink); width: 1px; top: -3px; bottom: -3px; left: 50% }
+.vergleich .hinweis, .quellen { font-size: .81rem; line-height: 1.48 }
+.quellen { margin-top: 15px; font-weight: 650 }
+@media (max-width: 1060px) {
+  .vergleich th, .vergleich td { font-size: .84rem; padding-left: 8px }
+  .vergleich td:nth-child(3), .vergleich td:nth-child(4) { min-width: auto }
+}
+@media (max-width: 890px) {
+  .pause { max-width: 44%; line-height: 1.45 }
+}
+@media (max-width: 680px) {
+  .pause { max-width: 100%; font-size: .76rem; margin-top: 16px }
+  .phase { font-size: .76rem; margin-bottom: 14px }
+  .vergleich { padding: 23px 16px }
+  .vergleich h3 { font-size: 1.7rem }
+}
+@media (max-width: 380px) {
+  .vergleich { padding-inline: 12px }
+  .vergleich td, .vergleich th, .vergleich thead th { font-size: .76rem; padding-left: 6px }
+}

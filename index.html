@@ -3,29 +3,29 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Deutschland durchgerechnet · Forschungsprojekt von Kai Spriestersbach</title>
+  <title>Deutschland durchgerechnet · KI-Experiment von Kai Spriestersbach</title>
   <meta name="author" content="Kai Spriestersbach">
-  <meta name="description" content="Was kommt von einer Reform im Alltag an? Vergleiche sieben Reformpakete, teste Kita-Zeiten und lies das interaktive Forschungskonzept von Kai Spriestersbach.">
+  <meta name="description" content="Kai Spriestersbach testet, wie weit er mit KI die Folgen von Wahlprogrammen durchrechnen kann. Prüfe Annahmen und vorläufige Modellergebnisse.">
   <meta name="theme-color" content="#102e36">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23102e36'/%3E%3Cpath fill='%238bd9bd' d='M6 20h7v12H6zM17 7h7v25h-7z'/%3E%3Cpath fill='%23ffb16b' d='M28 13h6v19h-6z'/%3E%3C/svg%3E">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="de_DE">
   <meta property="og:site_name" content="Deutschland durchgerechnet">
-  <meta property="og:title" content="Deutschland durchgerechnet – Was kommt von einer Reform im Alltag an?">
-  <meta property="og:description" content="Wie verändern politische Entscheidungen Einkommen, Zeit und Lebensqualität? Entdecke das Forschungsprojekt von Kai Spriestersbach und probiere die Wahldemo aus.">
+  <meta property="og:title" content="Deutschland durchgerechnet · Ein KI-Experiment">
+  <meta property="og:description" content="Kai Spriestersbach testet, wie weit er mit KI die Folgen von Wahlprogrammen durchrechnen kann. Prüfe Annahmen und vorläufige Modellergebnisse.">
   <meta property="og:url" content="https://kaispriestersbach.github.io/deutschland-durchgerechnet/">
   <meta property="og:image" content="https://kaispriestersbach.github.io/deutschland-durchgerechnet/assets/og/start.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="627">
-  <meta property="og:image:alt" content="Deutschland durchgerechnet. Forschungsprojekt von Kai Spriestersbach. Der Reichstag vor der Abendsonne.">
+  <meta property="og:image:alt" content="Deutschland durchgerechnet. KI-Experiment von Kai Spriestersbach. Der Reichstag vor der Abendsonne.">
   <link rel="stylesheet" href="assets/projekt.css">
   <link rel="stylesheet" href="assets/start.css">
 </head>
 <body id="oben">
 <nav class="site-nav" aria-label="Projekt">
   <div class="wrap">
-    <a class="brand" href="index.html">Forschungsprojekt <span class="byline">Kai Spriestersbach</span></a>
+    <a class="brand" href="index.html">KI-Experiment <span class="byline">Kai Spriestersbach</span></a>
     <div class="pages">
       <a href="index.html" aria-current="page">Startseite</a>
       <a href="demo.html">Wahldemo</a>
@@ -43,19 +43,48 @@
     <section class="hero" aria-labelledby="title">
       <div class="wrap">
         <div class="lead">
+          <div class="phase">Zwischenstand · 23. Dezember 2026</div>
           <h1 id="title">Deutschland <span>durchgerechnet</span></h1>
-          <p>Was kommt von einer Reform im Alltag an? Wie viel Geld bleibt einer Familie am Monatsende? Wer gewinnt Zeit, wer gerät unter Druck?</p>
+          <p>Kann ich als Einzelner mit KI herausfinden, was von einem Wahlprogramm im Alltag ankommt? Ich lege meine Quellen, Annahmen und Rechenwege offen, damit Du das selbst prüfen kannst.</p>
           <div class="actions">
-            <a class="primary" href="demo.html">Demo starten <span aria-hidden="true">→</span></a>
-            <a class="secondary" href="konzept/Deutschland-durchgerechnet.html">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.7" aria-hidden="true">
-                <path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/>
-              </svg>
-              Forschungskonzept lesen
-            </a>
+            <a class="primary" href="#simulation">Modellvergleich testen <span aria-hidden="true">↓</span></a>
+            <a class="secondary" href="#forschung">Über das KI-Experiment</a>
           </div>
+          <div class="pause">Pause über die Feiertage · Fachprüfung steht aus</div>
         </div>
         <div class="art" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section id="simulation" class="wrap spread" aria-labelledby="wer">
+      <div>
+        <p class="label">Eigene Modellrechnung · 2026</p>
+        <h2 id="wer">Wer trägt die Kosten?</h2>
+        <p>Angenommen, nach einer Reform fehlt Geld im öffentlichen Haushalt. Verteilst Du diese Lücke anders, kann aus dem Plus einer Familie ein Minus werden.</p>
+        <p>Hier bleibt die Lücke je Partei gleich. Du wählst, wer sie schließt. Die drei Regeln habe ich für den Vergleich gewählt. Sie sind keine zusätzlichen Parteivorschläge.</p>
+        <fieldset class="finanzierung" disabled>
+          <legend>Wie soll die Lücke verteilt werden?</legend>
+          <div class="choices">
+            <label><input type="radio" name="weg" value="netto" checked><span>Netto</span></label>
+            <label><input type="radio" name="weg" value="schutz"><span>Freibetrag</span></label>
+            <label><input type="radio" name="weg" value="est"><span>Steuer</span></label>
+          </div>
+          <div id="regel" aria-live="polite"></div>
+        </fieldset>
+        <a class="more" href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/8f45a8f450c1c6baa7e6e37c3384574c80c31a7f/forschung/simulation/gesamt/lauf6/README.md">Alle sechs Finanzierungswege <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="vergleich">
+        <h3>Wie viele Familien gewinnen?</h3>
+        <p id="modelltext">Anteil der Kernfamilien, die nach der Finanzierung mehr Geld zur Verfügung haben als im Ausgangsrecht. Alleinstehende zählen mit.</p>
+        <noscript><p>Die <a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/8f45a8f450c1c6baa7e6e37c3384574c80c31a7f/forschung/simulation/gesamt/lauf6/README.md">Ergebnistabelle</a> funktioniert auch ohne JavaScript.</p></noscript>
+        <table aria-describedby="modelltext" hidden>
+          <caption id="tabtitel"></caption>
+          <thead><tr><th scope="col">Partei</th><th scope="col" colspan="2">Mit Gewinn</th><th scope="col">Median</th></tr></thead>
+          <tbody id="vergleich"></tbody>
+        </table>
+        <p class="hinweis">Der Median teilt die Familien nach der jährlichen Budgetänderung in zwei Hälften. Beträge in Euro von 2025. Der Strich im Balken markiert 50 %.</p>
+        <p class="hinweis"><strong>Vorläufige Szenarien.</strong> Synthetische Bevölkerung, ausgewählte Maßnahmen und unverändertes Verhalten. Keine Prognose oder Wahlempfehlung.</p>
+        <div class="quellen"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/8f45a8f450c1c6baa7e6e37c3384574c80c31a7f/forschung/simulation/gesamt/lauf6/Methode.md">Annahmen und Grenzen</a> · <a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/8f45a8f450c1c6baa7e6e37c3384574c80c31a7f/forschung/simulation/gesamt/lauf6/ergebnisse/jahre.csv">Zahlen prüfen</a></div>
       </div>
     </section>
 
@@ -88,23 +117,29 @@
     <section id="forschung">
       <div class="wrap spread">
         <div>
-          <p class="label">Forschungsstand · Interne Simulation</p>
-          <h2>Wer profitiert von einer Reform?</h2>
-          <p>Das Forschungsprojekt von <a href="https://github.com/kaispriestersbach">Kai Spriestersbach</a> untersucht, wie sich politische Maßnahmen auf Einkommen, verfügbare Zeit und Lebensqualität auswirken. Ziel ist ein öffentlicher Szenariorechner für Deutschland.</p>
-          <p>Jetzt hat die interne Simulation der sieben Wahlprogramme in 35 Themenfeldern Vorrang. Erste Modellläufe verbinden ausgewählte Maßnahmen für Haushalte, Unternehmen und Staat. Die <a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/91">Lebensmittelsteuer</a> ist ein Testfall. Die vollständige Rechnung steht noch aus.</p>
+          <p class="label">KI-Experiment · Projektstand</p>
+          <h2>Woran erkenne ich, ob die Rechnung trägt?</h2>
+          <p>Ich bin <a href="https://github.com/kaispriestersbach">Kai Spriestersbach</a>. Die Fragen und die Verantwortung liegen bei mir. KI hilft mir, Programmstellen zu vergleichen, Regeln zu programmieren, Tests zu entwerfen und die Ergebnisse zu erklären.</p>
+          <p>Eine KI kann denselben Denkfehler in die Rechnung und den Test einbauen. Deshalb vergleiche ich die Ergebnisse mit veröffentlichten Studien, dokumentiere Abweichungen und ändere gezielt einzelne Annahmen.</p>
+          <p>Ein Beispiel aus dem sechsten Steuerlauf und der anschließenden Gesamtbilanz zeigt, wie viel davon abhängt. Bei 35 von 70 Kombinationen aus Partei und Einkommenszehntel ändert sich 2026 das Vorzeichen des durchschnittlichen Familieneffekts, wenn ich die Finanzierung wechsle.</p>
+          <p>Über die Feiertage pausiere ich. Eine vollständige Abbildung der sieben Wahlprogramme und die unabhängige fachliche Prüfung stehen aus.</p>
         </div>
         <div class="paths">
+          <a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/8f45a8f450c1c6baa7e6e37c3384574c80c31a7f/forschung/simulation/gesamt/lauf6/README.md">
+            <h3>Die eigene Simulation</h3>
+            <p>Sieben Programmausschnitte, sechs Finanzierungswege und 30 Gruppen. Sieh Dir die Jahresergebnisse 2026 bis 2029 und die Gegenproben für 2026 an.</p>
+          </a>
           <a href="demo.html">
-            <h3>Wahldemo 2025</h3>
-            <p>Vergleiche sieben Reformpakete aus der ZEW-Studie für fünf Haushaltstypen und teste einen eigenen Pro-Kopf-Ausgleich.</p>
+            <h3>Wahldemo mit ZEW-Daten</h3>
+            <p>Ein eigenes Beispiel mit veröffentlichten Zahlen der ZEW-Studie zur Bundestagswahl 2025. Wähle einen von fünf Haushaltstypen.</p>
           </a>
           <a href="konzept/Deutschland-durchgerechnet.html">
-            <h3>Interaktives Forschungskonzept</h3>
-            <p>Rechne Lohn und Betreuungszeit selbst nach. Auf 46 Seiten findest Du die Annahmen, offenen Fragen und Quellen.</p>
+            <h3>Das ursprüngliche Konzept</h3>
+            <p>Der Plan in Version 0.3 mit zwei interaktiven Beispielen, Quellen und offenen Fragen.</p>
           </a>
-          <a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet">
-            <h3>Projekt auf GitHub</h3>
-            <p>Sieh Dir den Code und die Forschungsaufträge an oder bring eine Datenquelle oder ein Gegenbeispiel ein.</p>
+          <a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/main/konzept/Projektentscheidung.md">
+            <h3>Stand vor der Pause</h3>
+            <p>Was ist gesichert? Was unterscheidet die Jahresrechnung vom Vergleich über den Lebensverlauf? Wo geht es nach der Pause weiter?</p>
           </a>
         </div>
       </div>
@@ -113,11 +148,157 @@
 <div class="site-end" role="contentinfo">
   <div class="wrap">
     <span>Deutschland durchgerechnet · Kai Spriestersbach</span>
-    <a href="#beispiel">Rechenbeispiel</a>
-    <a href="#forschung">Forschungsstand</a>
+    <a href="#simulation">Modellvergleich</a>
+    <a href="#forschung">Experiment</a>
     <a href="#oben">Nach oben ↑</a>
   </div>
 </div>
+  <script type="application/json" id="jahresdaten">
+{
+  "AfD": {
+    "netto": {
+      "gewinn": 16.35066,
+      "median": -852.817905
+    },
+    "schutz": {
+      "gewinn": 49.210044,
+      "median": -41.186615
+    },
+    "est": {
+      "gewinn": 67.82414,
+      "median": 305.376905
+    }
+  },
+  "BSW": {
+    "netto": {
+      "gewinn": 67.581227,
+      "median": 958.460979
+    },
+    "schutz": {
+      "gewinn": 80.175974,
+      "median": 1549.667097
+    },
+    "est": {
+      "gewinn": 84.832638,
+      "median": 2207.267145
+    }
+  },
+  "CDU/CSU": {
+    "netto": {
+      "gewinn": 23.748706,
+      "median": -360.073726
+    },
+    "schutz": {
+      "gewinn": 47.34054,
+      "median": -37.264634
+    },
+    "est": {
+      "gewinn": 69.849887,
+      "median": 106.943865
+    }
+  },
+  "FDP": {
+    "netto": {
+      "gewinn": 28.124443,
+      "median": -537.153181
+    },
+    "schutz": {
+      "gewinn": 56.350507,
+      "median": 167.110877
+    },
+    "est": {
+      "gewinn": 81.73527,
+      "median": 336.605175
+    }
+  },
+  "Grüne": {
+    "netto": {
+      "gewinn": 62.642952,
+      "median": 115.376434
+    },
+    "schutz": {
+      "gewinn": 64.964789,
+      "median": 224.25147
+    },
+    "est": {
+      "gewinn": 69.025437,
+      "median": 310.787924
+    }
+  },
+  "Die Linke": {
+    "netto": {
+      "gewinn": 83.499701,
+      "median": 2119.510054
+    },
+    "schutz": {
+      "gewinn": 83.476865,
+      "median": 2185.861082
+    },
+    "est": {
+      "gewinn": 83.467278,
+      "median": 2170.097079
+    }
+  },
+  "SPD": {
+    "netto": {
+      "gewinn": 55.636418,
+      "median": 51.712073
+    },
+    "schutz": {
+      "gewinn": 68.542475,
+      "median": 62.332868
+    },
+    "est": {
+      "gewinn": 81.280372,
+      "median": 149.105657
+    }
+  }
+}
+  </script>
+  <script>
+    // Eingebetteter Auszug aus Steuerlauf 6. Erzeugung und Prüfung mit konzept/werkzeuge/vergleich.py.
+    const jahresdaten = JSON.parse(document.getElementById('jahresdaten').textContent);
+    const finanzierung = document.querySelector('.finanzierung');
+    const tabelle = document.getElementById('vergleich');
+    const prozent = new Intl.NumberFormat('de-DE', {minimumFractionDigits: 1, maximumFractionDigits: 1});
+    const euro = new Intl.NumberFormat('de-DE', {maximumFractionDigits: 0, signDisplay: 'exceptZero'});
+    const regeln = {
+      netto: 'Alle zahlen denselben Prozentsatz ihres positiven Ausgangsnettos, einschließlich Renten und Transfers.',
+      schutz: 'Nur der Teil des Ausgangsnettos über 17.334 € je Bedarfsgewicht und Jahr wird belastet. Die Grenze berücksichtigt Größe und Zusammensetzung der Familie.',
+      est: 'Wer bisher Einkommensteuer zahlt, trägt die Kosten anteilig zur bisherigen Steuerschuld einschließlich Abgeltungsteuer.'
+    };
+    function zeigeVerteilung() {
+      const auswahl = finanzierung.querySelector('input:checked');
+      const weg = auswahl.value;
+      const zeilen = document.createDocumentFragment();
+      let anzahl = 0;
+      for (const [partei, daten] of Object.entries(jahresdaten)) {
+        const {gewinn, median} = daten[weg];
+        if (gewinn > 50) anzahl++;
+        const zeile = document.createElement('tr');
+        const name = document.createElement('th');
+        name.scope = 'row';
+        name.textContent = partei;
+        zeile.append(name);
+        const balken = document.createElement('div');
+        balken.className = 'balken';
+        balken.style.setProperty('--anteil', gewinn + '%');
+        balken.setAttribute('aria-hidden', 'true');
+        zeile.insertCell().append(balken);
+        zeile.insertCell().textContent = prozent.format(gewinn) + ' %';
+        zeile.insertCell().textContent = euro.format(median).replace('-', '−') + ' €';
+        zeilen.append(zeile);
+      }
+      tabelle.replaceChildren(zeilen);
+      document.getElementById('tabtitel').textContent = 'Modelljahr 2026 · ' + auswahl.nextElementSibling.textContent;
+      document.getElementById('regel').textContent = regeln[weg] + ' Bei ' + anzahl + ' von 7 Programmausschnitten gewinnt die Mehrheit der Familien.';
+      tabelle.closest('table').hidden = false;
+    }
+    finanzierung.disabled = false;
+    finanzierung.addEventListener('change', zeigeVerteilung);
+    window.addEventListener('pageshow', zeigeVerteilung);
+    zeigeVerteilung();
+  </script>
   <script>
     const example = document.querySelector('.example');
     const result = document.getElementById('result');

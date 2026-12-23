@@ -69,6 +69,7 @@ a { color: var(--teal); text-underline-offset: .22em }
   width: 34%;
   background: var(--illustration) bottom right / contain no-repeat;
 }
+.mast p a { color: var(--mint); font-weight: 580 }
 .mast h1 {
   margin: 14px 0;
   font: normal clamp(46px, 5.2vw, 76px)/1.04 var(--serif);

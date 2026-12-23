@@ -1,22 +1,43 @@
-# [![Deutschland durchgerechnet](assets/titel.svg)](https://kaispriestersbach.github.io/deutschland-durchgerechnet/)
+# [![Deutschland durchgerechnet · KI-Experiment](assets/titel.svg)](https://kaispriestersbach.github.io/deutschland-durchgerechnet/)
 
-[**Kai Spriestersbach**](https://github.com/kaispriestersbach) · Forscher hinter »Deutschland durchgerechnet«
+## Kann ich mit KI die Folgen von Wahlprogrammen durchrechnen?
 
-**Aktuelle interne [Gesamtbilanz mit Steuerlauf 6](forschung/simulation/gesamt/lauf6/README.md)** · Sieben Programme, drei vollständige Umlagen und drei weitere Finanzierungswege. Wir vergleichen die Familienbudgets 2026 bis 2029, die Gewinner und Verlierer und den öffentlichen Finanzierungsbedarf.
+Ich bin [Kai Spriestersbach](https://github.com/kaispriestersbach). Mit „Deutschland durchgerechnet“ probiere ich aus, wie weit ich als Einzelner mit KI bei einem solchen Projekt komme. Kann ich aus politischen Versprechen nachvollziehbare Rechenregeln machen? Kann ich prüfen, was sie für unterschiedliche Familien bedeuten? Und woran merke ich, dass eine plausibel klingende Antwort falsch ist?
 
-**Eingefrorener Forschungsstand vom 23. Dezember 2026** · [Wissenschaftliche Gesamtbilanz](forschung/simulation/gesamt/README.md) · [PDF](forschung/simulation/gesamt/Gesamtbilanz.pdf) · [Tabellen und Reproduktion](forschung/simulation/gesamt/Reproduktion.md)
+> **Öffentliches KI-Experiment · Stand 23. Dezember 2026 · Pause über die Feiertage**
+>
+> Die Zahlen sind vorläufige Modellrechnungen für ausgewählte Maßnahmen. Eine unabhängige fachliche Prüfung steht aus. Aus den Ergebnissen lässt sich keine Wahlempfehlung ableiten.
 
-**Was kommt von einer Reform im Alltag an?** Wie viel Geld bleibt einer Familie am Monatsende? Wer gewinnt Zeit, wer gerät unter Druck?
+[**Modellvergleich ausprobieren**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/#simulation) · [**Ergebnisse**](forschung/simulation/gesamt/lauf6/README.md) · [**Annahmen und Quellen**](forschung/simulation/gesamt/lauf6/Methode.md) · [**Stand und offene Fragen**](konzept/Projektentscheidung.md) · [**Aufgaben auf GitHub**](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/72)
 
-Mit »Deutschland durchgerechnet« wollen wir die wirtschaftlichen und sozialen Folgen deutscher Wahlprogramme vergleichbar machen. Der öffentliche Szenariorechner soll zeigen, was sich für Haushalte, Unternehmen und Staat ändert und wie sicher sich das jeweils sagen lässt.
+## Woran ich das Experiment messe
 
-[**Startseite ↗**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/) · [**Projektstand ↗**](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/72) · [**Demo starten ↗**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/demo.html) · [**Forschungskonzept interaktiv lesen ↗**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/konzept/Deutschland-durchgerechnet.html) · [**PDF (46 S.)**](konzept/Deutschland-durchgerechnet.pdf) · [**Mitforschen**](#mitforschen)
+Ich lege die Fragen fest und entscheide, welche Annahmen in die Rechnung eingehen. KI hilft mir, Programmstellen zu ordnen, Regeln in Code zu übersetzen, Tests zu schreiben und Ergebnisse zu erklären. Sie kann dabei auch dieselbe falsche Annahme in Code und Test übernehmen. Deshalb will ich drei Dinge getrennt prüfen.
 
-**Oberstes Ziel der aktuellen Phase ist die vollständige interne Simulation der sieben Programme.** Wir übersetzen die Entscheidungen in begründete Regeln, kalibrieren die Modelle, rechnen die Folgen gemeinsam durch und vergleichen die Ergebnisse. [Sozialversicherung und ifo-Vergleich für sieben Programme](forschung/simulation/steuer/versicherung/README.md) · [Einzelne Maßnahmen bei Linken, AfD und BSW](forschung/simulation/steuer/lesarten/README.md) · [Einkommensspitze und Vergleich mit dem ifo](forschung/simulation/steuer/ueberleitung/README.md) · [Erste Ergebnisse und lokale Ansicht](forschung/simulation/README.md) · [Arbeitsplan 0.4](konzept/Entwicklungsplan-0.4.md)
+1. **Ist die Regel begründet?** Lässt sie sich zu einer [Fundstelle im Programm](forschung/programmauftrag/themen.md) zurückverfolgen? Wo der Wortlaut Spielraum lässt, rechne ich [mehrere Auslegungen](forschung/simulation/steuer/lesarten/README.md).
+2. **Lässt sich die Rechnung wiederholen?** Eingaben, Code und Ergebnistabellen stehen im Repository. Der [sechste Steuerlauf](forschung/simulation/steuer/versicherung/README.md) zeigt auch die verbleibenden Abweichungen zur Vergleichsrechnung des ifo Instituts.
+3. **Was hält einer Gegenprobe stand?** Ich ändere einzelne Annahmen und prüfe, ob dieselben Familien noch im Plus liegen. Ein bestandener Softwaretest beantwortet die Frage nach der tatsächlichen Wirkung einer Reform noch nicht.
 
-Die [Projektentscheidung](konzept/Projektentscheidung.md) hält externe Anfragen ausgesetzt. Für die internen Läufe verwenden wir verfügbare Daten. Ein Paper steht erst nach dieser Phase zur Entscheidung.
+## Ein Beispiel aus der aktuellen Rechnung
 
-## 35 Stunden Kita. Reicht das?
+Eine Partei verspricht Entlastungen. Wer trägt die Kosten, wenn die im Programm bezifferten Mittel nicht reichen? Für die [Gesamtbilanz mit Steuerlauf 6](forschung/simulation/gesamt/lauf6/README.md) habe ich die erfassten Maßnahmen aller sieben Parteien auf dieselbe synthetische Bevölkerung angewandt. Die Verteilung ist an veröffentlichte Statistiken angepasst. Die einzelnen Familien sind Modellfälle.
+
+**Bei 35 von 70 Kombinationen aus Partei und Einkommenszehntel wechselt 2026 das Vorzeichen des durchschnittlichen Familieneffekts**, je nachdem, wie ich dieselbe Finanzierungslücke verteile. Ein Beispiel lässt sich [direkt auf der Projektseite ausprobieren](https://kaispriestersbach.github.io/deutschland-durchgerechnet/#simulation). Die zusätzlichen Finanzierungsregeln sind Annahmen des Experiments.
+
+| Was möchtest Du prüfen? | Hier findest Du es |
+|---|---|
+| Wer gewinnt oder verliert von 2026 bis 2029? | [Sieben Programmausschnitte, sechs Finanzierungswege, 30 Gruppen](forschung/simulation/gesamt/lauf6/README.md) · [Gruppentabelle](forschung/simulation/gesamt/lauf6/ergebnisse/gruppen.csv) |
+| Welche Annahmen ändern das Ergebnis? | [Gewichte, Versicherungsaufwand und Rücklagen](forschung/simulation/gesamt/lauf6/Methode.md) · [Gegenproben](forschung/simulation/gesamt/lauf6/ergebnisse/proben.csv) |
+| Wie hängen heutige Zahlungen mit späteren Ansprüchen zusammen? | [Gesonderte Langfristrechnung](forschung/simulation/alter/README.md) · [Lebenszeitkonten](forschung/simulation/alter/Lebenskonten.md) · [Investitionen](forschung/simulation/alter/Investitionen.md) |
+| Was wurde früher gerechnet? | [Eingefrorene Vergleichsfassung](forschung/simulation/gesamt/README.md) · [Damalige Druckfassung](forschung/simulation/gesamt/Gesamtbilanz.pdf) · [Reproduktion](forschung/simulation/gesamt/Reproduktion.md) |
+
+Die Rechnung erfasst Teile der Programme zur Bundestagswahl 2025. Verhaltensänderungen, der Wert vieler öffentlicher Leistungen und künftige Rentenansprüche bleiben in der Jahresbilanz offen. Das Ziel bleibt eine umfassendere Simulation. Über ein Paper entscheide ich später. [Wie es nach der Pause weitergehen kann](konzept/Projektentscheidung.md)
+
+## Zwei weitere Zugänge
+
+Die [Wahldemo](https://kaispriestersbach.github.io/deutschland-durchgerechnet/demo.html) verwendet veröffentlichte ZEW-Beispiele. Sie ist von der eigenen Simulation getrennt. Das [interaktive Forschungskonzept](https://kaispriestersbach.github.io/deutschland-durchgerechnet/konzept/Deutschland-durchgerechnet.html) und das [PDF mit 46 Seiten](konzept/Deutschland-durchgerechnet.pdf) dokumentieren den ursprünglichen Plan in Version 0.3.
+
+### 35 Stunden Kita. Reicht das?
 
 In unserem Rechenbeispiel braucht eine Mutter von Montag bis Freitag jeweils von 8 bis 15 Uhr Betreuung für ihr Kind. Der Arbeitsweg ist schon eingerechnet. Zwei Kitas bieten ihr je 35 Stunden pro Woche an.
 
@@ -28,7 +49,7 @@ Die Lücke lässt sich auf die Minute berechnen. Ob die Mutter mehr arbeitet, ei
 
 [Kita-Öffnungszeiten selbst verändern](https://kaispriestersbach.github.io/deutschland-durchgerechnet/konzept/Deutschland-durchgerechnet.html#s6) · [Was bringt derselben Familie ein höherer Stundenlohn?](https://kaispriestersbach.github.io/deutschland-durchgerechnet/konzept/Deutschland-durchgerechnet.html#s5)
 
-## Demo zur Bundestagswahl 2025
+### Demo zur Bundestagswahl 2025
 
 Wie viel Geld bleibt einem Haushalt, wenn er sich auch an der Finanzierung einer Reform beteiligt? Die Demo vergleicht **sieben Reformpakete für fünf Haushaltstypen** anhand ausgewählter Ergebnisse der [ZEW-Studie zur Bundestagswahl 2025](https://www.zew.de/publikationen/reformvorschlaege-der-parteien-zur-bundestagswahl-2025-finanzielle-auswirkungen).
 
@@ -38,11 +59,14 @@ Wie viel Geld bleibt einem Haushalt, wenn er sich auch an der Finanzierung einer
 
 Der Pro-Kopf-Ausgleich ist ein eigenes Gedankenexperiment. Er stammt weder aus der Studie noch aus den Wahlprogrammen. Die Beispiele erlauben keine Hochrechnung auf ganz Deutschland.
 
-## Stand der Forschung
+## Wie die Modelle entstanden sind
 
 **[Gesamtinventur der sieben Programme](forschung/inventur/README.md)** · [35 Themen je Partei](forschung/inventur/Felder.md) · [Prioritäten für die nächsten Modellläufe](konzept/Entwicklungsplan-0.4.1.md). Die gesonderte Vertiefung von #81 pausiert. Für den internen Vergleich kommt zuerst die Frage, wer die Kosten trägt.
 
 Die zentrale Übersicht zum [**aktuellen Projektstand (Issue #72)**](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/72) zeigt Dir für jeden Meilenstein, welche Aufgaben noch offen sind und wovon sie abhängen. Über die Checkliste gelangst Du zu den einzelnen Issues und den zugehörigen Prüfunterlagen.
+
+<details>
+<summary><strong>Entwicklung der sechs Steuerläufe, frühere Befunde und Prüfaufträge</strong></summary>
 
 **Arbeitsstand 0.4 · [Sozialbeiträge bei Selbständigen und Kapitalerträgen](forschung/simulation/steuer/versicherung/README.md)**
 
@@ -90,9 +114,11 @@ Der [Meilenstein zur Machbarkeit](https://github.com/kaispriestersbach/deutschla
 
 Die [fünf Beispiele und 48 bisherigen Aufgaben](pilot/stand/README.md) dokumentieren den früheren Plan. Die Zeitangaben gelten nur für diesen Pilot und schließen seine unabhängige Prüfung ein.
 
-## Mitforschen
+</details>
 
-Eine bessere Datenquelle, eine andere Erklärung oder ein Gegenbeispiel gefunden? Im [Arbeitsregister](forschung/README.md) stehen die vermuteten Zusammenhänge und die Tests, an denen sie scheitern können. Am hilfreichsten ist ein [Issue](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues) mit der betroffenen Aussage, einer Fundstelle und einem Vorschlag, wie sich der Einwand prüfen lässt.
+## Rückfragen und Korrekturen
+
+Ich pausiere über die Feiertage. Eine bessere Datenquelle, eine andere Erklärung oder ein Gegenbeispiel gefunden? Im [Arbeitsregister](forschung/README.md) stehen die vermuteten Zusammenhänge und die Tests, an denen sie scheitern können. Am hilfreichsten ist ein [Issue](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues) mit der betroffenen Aussage, einer Fundstelle und einem Vorschlag, wie sich der Einwand prüfen lässt.
 
 Offen sind unter anderem die [getrennte Sichtung der Studien](forschung/p05/README.md), die [Messung sozialer Folgen](forschung/p07/README.md) und die [unabhängige Prüfung des Forschungsdesigns](forschung/p11/README.md). Die [Vorarbeiten zum Pilotversuch](pilot/README.md) zeigen, welche Rechnungen schon funktionieren und wo eine fachliche Entscheidung fehlt.
 
@@ -122,6 +148,8 @@ python3 forschung/pruefen.py
 python3 konzept/werkzeuge/bauen.py
 node konzept/werkzeuge/druck.cjs
 ```
+
+Der Ausschnitt auf der Startseite lässt sich mit `python3 -B konzept/werkzeuge/vergleich.py` gegen die Jahreskonten prüfen. Mit `--schreiben` aktualisiert das Skript die eingebetteten Werte.
 
 Die drei Open-Graph-Bilder für geteilte Links lassen sich mit `node konzept/werkzeuge/vorschau.cjs` aus den Seitenmotiven neu erzeugen. Das Skript nutzt dieselbe Playwright- und Chrome-Installation wie der PDF-Export.
 
