@@ -1,5 +1,7 @@
 # Wer trägt die Finanzierung von Rente und Pflege?
 
+**#82 · [Welche Haushalte gewinnen über ihre verbleibende Lebenszeit?](Lebensbilanz.md)** Die Folgerechnung verbindet Rentenzahlungen und Pflegevorteile mit der Finanzierung und prüft, wann die Bilanz kippt.
+
 **#82 · Arbeitsstand 23. Dezember 2026** · [Öffentliche Konten](Langfrist.md) · [Jahresrechnung](ergebnisse/finanzwege.csv) · [Wege im Vergleich](ergebnisse/finanzvergleich.csv) · [Haushaltsgruppen](ergebnisse/finanzgruppen.csv) · [Methode](Finanzierung-Methode.md)
 
 **Eine Entlastung des Staates kann das verfügbare Einkommen einzelner Haushalte deutlich verringern.** Im Unionsszenario liegt die Staatsschuld 2045 rund 102 Milliarden Euro unter der Referenz. Die zusätzliche Finanzierung tragen vor allem Selbstständige. Bei der SPD ist der Unterschied zwischen einem mittleren Minus von 593 Euro und einem Median von 28 Euro ebenfalls groß.

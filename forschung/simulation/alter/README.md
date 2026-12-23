@@ -1,5 +1,7 @@
 # Wer trägt Rente und Pflege bis 2045?
 
+**#82 · [Welche Haushalte gewinnen über ihre verbleibende Lebenszeit?](Lebensbilanz.md)** Die Folgerechnung verbindet Rentenzahlungen und Pflegevorteile mit der Finanzierung und prüft, wann die Bilanz kippt.
+
 **#82 · [Wer bezahlt Rente und Pflege?](Finanzierung.md)** Neun Finanzierungswege zeigen, wie sich die Last bis 2070 auf Haushaltseinkommen, private Arbeitskosten und Staatsschulden verteilt.
 
 **[Folgerechnung bis 2070](Langfrist.md)** Die folgenden Zahlen beschreiben den Bedarf der Kassen. Der neue Vergleich ergänzt die öffentlichen Arbeitgeberkosten, die fortbestehenden Pensionen und die späteren Rentenansprüche. Für die Beurteilung einer Ersparnis ist diese Folgerechnung maßgeblich.
