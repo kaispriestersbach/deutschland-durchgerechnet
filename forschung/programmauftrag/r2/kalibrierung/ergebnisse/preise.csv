@@ -1,0 +1,169 @@
+Partei;Probe;Netto_ab;Preisvorteil_Monat;Anteil_Konsum_pct;Anteil_Vorteil_pct
+afd;voll;0;2.72;0.3019;1.084
+afd;voll;900;3.93;0.3411;2.6648
+afd;voll;1300;4.84;0.358;1.7462
+afd;voll;1500;6.25;0.3846;5.9638
+afd;voll;2000;8.77;0.435;9.5393
+afd;voll;2600;10.99;0.4308;15.8295
+afd;voll;3600;15.23;0.4682;20.8625
+afd;voll;5000;23.6;0.5068;42.31
+afd;halb;0;1.36;0.1509;1.0837
+afd;halb;900;1.97;0.171;2.6708
+afd;halb;1300;2.42;0.179;1.7457
+afd;halb;1500;3.13;0.1926;5.9717
+afd;halb;2000;4.39;0.2178;9.5475
+afd;halb;2600;5.5;0.2156;15.8395
+afd;halb;3600;7.61;0.2339;20.843
+afd;halb;5000;11.8;0.2534;42.2982
+afd;keine Weitergabe;0;0.0;0.0;
+afd;keine Weitergabe;900;0.0;0.0;
+afd;keine Weitergabe;1300;0.0;0.0;
+afd;keine Weitergabe;1500;0.0;0.0;
+afd;keine Weitergabe;2000;0.0;0.0;
+afd;keine Weitergabe;2600;0.0;0.0;
+afd;keine Weitergabe;3600;0.0;0.0;
+afd;keine Weitergabe;5000;0.0;0.0;
+bsw;voll;0;12.21;1.3552;1.8206
+bsw;voll;900;14.92;1.2951;3.785
+bsw;voll;1300;17.4;1.287;2.3487
+bsw;voll;1500;20.51;1.2622;7.3222
+bsw;voll;2000;25.65;1.2723;10.4385
+bsw;voll;2600;31.27;1.2258;16.8512
+bsw;voll;3600;40.16;1.2346;20.5823
+bsw;voll;5000;54.94;1.1797;36.8514
+bsw;halb;0;6.1;0.677;1.819
+bsw;halb;900;7.47;0.6484;3.7899
+bsw;halb;1300;8.7;0.6435;2.3486
+bsw;halb;1500;10.26;0.6314;7.3253
+bsw;halb;2000;12.83;0.6364;10.4419
+bsw;halb;2600;15.64;0.6131;16.8556
+bsw;halb;3600;20.07;0.617;20.5707
+bsw;halb;5000;27.47;0.5899;36.849
+bsw;keine Weitergabe;0;0.0;0.0;
+bsw;keine Weitergabe;900;0.0;0.0;
+bsw;keine Weitergabe;1300;0.0;0.0;
+bsw;keine Weitergabe;1500;0.0;0.0;
+bsw;keine Weitergabe;2000;0.0;0.0;
+bsw;keine Weitergabe;2600;0.0;0.0;
+bsw;keine Weitergabe;3600;0.0;0.0;
+bsw;keine Weitergabe;5000;0.0;0.0;
+fdp;voll;0;2.72;0.3019;1.084
+fdp;voll;900;3.93;0.3411;2.6648
+fdp;voll;1300;4.84;0.358;1.7462
+fdp;voll;1500;6.25;0.3846;5.9638
+fdp;voll;2000;8.77;0.435;9.5393
+fdp;voll;2600;10.99;0.4308;15.8295
+fdp;voll;3600;15.23;0.4682;20.8625
+fdp;voll;5000;23.6;0.5068;42.31
+fdp;halb;0;1.36;0.1509;1.0837
+fdp;halb;900;1.97;0.171;2.6708
+fdp;halb;1300;2.42;0.179;1.7457
+fdp;halb;1500;3.13;0.1926;5.9717
+fdp;halb;2000;4.39;0.2178;9.5475
+fdp;halb;2600;5.5;0.2156;15.8395
+fdp;halb;3600;7.61;0.2339;20.843
+fdp;halb;5000;11.8;0.2534;42.2982
+fdp;keine Weitergabe;0;0.0;0.0;
+fdp;keine Weitergabe;900;0.0;0.0;
+fdp;keine Weitergabe;1300;0.0;0.0;
+fdp;keine Weitergabe;1500;0.0;0.0;
+fdp;keine Weitergabe;2000;0.0;0.0;
+fdp;keine Weitergabe;2600;0.0;0.0;
+fdp;keine Weitergabe;3600;0.0;0.0;
+fdp;keine Weitergabe;5000;0.0;0.0;
+gruene;voll;0;0.0;0.0;
+gruene;voll;900;0.0;0.0;
+gruene;voll;1300;0.0;0.0;
+gruene;voll;1500;0.0;0.0;
+gruene;voll;2000;0.0;0.0;
+gruene;voll;2600;0.0;0.0;
+gruene;voll;3600;0.0;0.0;
+gruene;voll;5000;0.0;0.0;
+gruene;halb;0;0.0;0.0;
+gruene;halb;900;0.0;0.0;
+gruene;halb;1300;0.0;0.0;
+gruene;halb;1500;0.0;0.0;
+gruene;halb;2000;0.0;0.0;
+gruene;halb;2600;0.0;0.0;
+gruene;halb;3600;0.0;0.0;
+gruene;halb;5000;0.0;0.0;
+gruene;keine Weitergabe;0;0.0;0.0;
+gruene;keine Weitergabe;900;0.0;0.0;
+gruene;keine Weitergabe;1300;0.0;0.0;
+gruene;keine Weitergabe;1500;0.0;0.0;
+gruene;keine Weitergabe;2000;0.0;0.0;
+gruene;keine Weitergabe;2600;0.0;0.0;
+gruene;keine Weitergabe;3600;0.0;0.0;
+gruene;keine Weitergabe;5000;0.0;0.0;
+linke;voll;0;9.49;1.0533;2.2609
+linke;voll;900;10.99;0.954;4.4547
+linke;voll;1300;12.56;0.929;2.7089
+linke;voll;1500;14.26;0.8775;8.1343
+linke;voll;2000;16.88;0.8373;10.976
+linke;voll;2600;20.28;0.795;17.462
+linke;voll;3600;24.93;0.7664;20.4148
+linke;voll;5000;31.34;0.673;33.5882
+linke;halb;0;4.74;0.5261;2.2587
+linke;halb;900;5.5;0.4774;4.4591
+linke;halb;1300;6.28;0.4645;2.7091
+linke;halb;1500;7.13;0.4388;8.1348
+linke;halb;2000;8.44;0.4187;10.9768
+linke;halb;2600;10.14;0.3975;17.4632
+linke;halb;3600;12.46;0.383;20.408
+linke;halb;5000;15.67;0.3365;33.5904
+linke;keine Weitergabe;0;0.0;0.0;
+linke;keine Weitergabe;900;0.0;0.0;
+linke;keine Weitergabe;1300;0.0;0.0;
+linke;keine Weitergabe;1500;0.0;0.0;
+linke;keine Weitergabe;2000;0.0;0.0;
+linke;keine Weitergabe;2600;0.0;0.0;
+linke;keine Weitergabe;3600;0.0;0.0;
+linke;keine Weitergabe;5000;0.0;0.0;
+spd;voll;0;2.71;0.3008;2.2609
+spd;voll;900;3.14;0.2726;4.4571
+spd;voll;1300;3.59;0.2655;2.7114
+spd;voll;1500;4.07;0.2505;8.13
+spd;voll;2000;4.82;0.2391;10.9753
+spd;voll;2600;5.79;0.227;17.4583
+spd;voll;3600;7.12;0.2189;20.4173
+spd;voll;5000;8.95;0.1922;33.5897
+spd;halb;0;1.36;0.1509;2.2673
+spd;halb;900;1.57;0.1363;4.4531
+spd;halb;1300;1.79;0.1324;2.7015
+spd;halb;1500;2.04;0.1255;8.1428
+spd;halb;2000;2.41;0.1195;10.9656
+spd;halb;2600;2.9;0.1137;17.473
+spd;halb;3600;3.56;0.1094;20.3993
+spd;halb;5000;4.48;0.0962;33.5975
+spd;keine Weitergabe;0;0.0;0.0;
+spd;keine Weitergabe;900;0.0;0.0;
+spd;keine Weitergabe;1300;0.0;0.0;
+spd;keine Weitergabe;1500;0.0;0.0;
+spd;keine Weitergabe;2000;0.0;0.0;
+spd;keine Weitergabe;2600;0.0;0.0;
+spd;keine Weitergabe;3600;0.0;0.0;
+spd;keine Weitergabe;5000;0.0;0.0;
+union;voll;0;2.72;0.3019;1.084
+union;voll;900;3.93;0.3411;2.6648
+union;voll;1300;4.84;0.358;1.7462
+union;voll;1500;6.25;0.3846;5.9638
+union;voll;2000;8.77;0.435;9.5393
+union;voll;2600;10.99;0.4308;15.8295
+union;voll;3600;15.23;0.4682;20.8625
+union;voll;5000;23.6;0.5068;42.31
+union;halb;0;1.36;0.1509;1.0837
+union;halb;900;1.97;0.171;2.6708
+union;halb;1300;2.42;0.179;1.7457
+union;halb;1500;3.13;0.1926;5.9717
+union;halb;2000;4.39;0.2178;9.5475
+union;halb;2600;5.5;0.2156;15.8395
+union;halb;3600;7.61;0.2339;20.843
+union;halb;5000;11.8;0.2534;42.2982
+union;keine Weitergabe;0;0.0;0.0;
+union;keine Weitergabe;900;0.0;0.0;
+union;keine Weitergabe;1300;0.0;0.0;
+union;keine Weitergabe;1500;0.0;0.0;
+union;keine Weitergabe;2000;0.0;0.0;
+union;keine Weitergabe;2600;0.0;0.0;
+union;keine Weitergabe;3600;0.0;0.0;
+union;keine Weitergabe;5000;0.0;0.0;
