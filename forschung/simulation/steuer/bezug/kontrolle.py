@@ -135,11 +135,11 @@ def kontrolle(daten, modell, sozial):
                    vorher=alt[name], neu=neu[name], art=art)
 
 
-def vorgaben(daten, modell):
+def vorgaben(daten, modell, *, basis=NULL):
     for (n, k, e), ziel in FAMILIEN.items():
         wert = fsum(h.w for h in daten if h.gruppe == (n, k, e))
         yield dict(merkmal=f"{n} Erw. {k} Kinder {('Ehe' if e else 'ohne Ehe')} Mio.", ziel=ziel, wert=wert)
-    matrix = [merkmale(h, modell) for h in daten]
+    matrix = [merkmale(h, modell, basis=basis) for h in daten]
     for (name, ziel), spalte in zip({**GRUND, **TYPZIELE, **RAND, **TIEFE, **VOLUMEN}.items(), zip(*matrix)):
         if name not in TIEFE:
             yield dict(merkmal=name, ziel=ziel, wert=fsum(h.w*v for h, v in zip(daten, spalte)))

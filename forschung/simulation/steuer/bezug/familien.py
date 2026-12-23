@@ -5,7 +5,7 @@ from math import fsum
 
 from ..bestand import (FAMILIEN, GRENZE, KINDER, MENSCHEN, SILC, ZIELE, bestand,
                        momente, referenz, reihe)
-from ..regeln import auszahlen, fordere
+from ..regeln import auszahlen, fordere, rechnen
 from ..vergleich import NULL
 from .antrag import STANDARD
 from .gewichte import kalibrieren
@@ -71,17 +71,17 @@ def streuen(daten):
             yield replace(h, fall=neu, id=h.id+("a" if richtung < 0 else "b"), w=h.w*anteil)
 
 
-def merkmale(h, modell):
+def merkmale(h, modell, *, basis=NULL):
     """Nur Ausgangsrecht. Zahlungen von WG und KiZ können einzeln auftreten."""
     f = h.fall
     n, k = len(f.erw), len(f.alter)
-    rechnung = referenz(f)
-    bg, gs, wg, kiz = modell.quoten(f, NULL, rechnung[1])
+    rechnung = referenz(f) if basis is NULL else rechnen(f, basis)
+    bg, gs, wg, kiz = modell.quoten(f, basis, rechnung[1])
     typ = haushalt(n, k)
     median = TYPEN[typ][0] if typ else 0
     arm = kind = halb = tief = kind_tief = unter_typ = unter40 = unter50 = 0.
-    for a, b, bezug in modell(f, NULL, rechnung[1]):
-        netto = f.brutto+sum(auszahlen(f, NULL, rechnung, bezug)[0])
+    for a, b, bezug in modell(f, basis, rechnung[1]):
+        netto = f.brutto+sum(auszahlen(f, basis, rechnung, bezug)[0])
         def unter(schwelle):
             return b-a if netto < round(schwelle*100*f.skala) else 0.
         arm += (n+k)*unter(GRENZE)

@@ -78,3 +78,5 @@ python3 -B -m unittest forschung.test_steuer_bandbreiten
 ```
 
 Der erste Befehl erzeugt die Ansicht in `output/forschung/simulation/steuer/bandbreiten/index.html`. Ohne `--lokal` prüft er nur die versionierten Ergebnisse. Die [neuen Hauptregeln](modell.py) gelten für Lauf 5. Der [vierte Steuerlauf](../ueberleitung/README.md), der [Vergleich der Einzelregeln](../lesarten/README.md) und die [frühere Gesamtbilanz](../../gesamt/README.md) bleiben separat reproduzierbar.
+
+Der [sechste Steuerlauf](../versicherung/README.md) hält die Gewichte dieser Bevölkerung fest. Er trennt die Folgen der neuen Beitragsrechnung und der weitergehenden Versicherungsreformen.
