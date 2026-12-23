@@ -1,0 +1,8 @@
+Partei;Titel;Staat_fix;Staat_reaktion;Angebot_tsd;Teilnahme_tsd;Lohnziel;USt_Korb;CO2;Unternehmen
+afd;AfD;-154.6;-143.6;331;120;;7;entfall;
+bsw;BSW;-198.7;-181.2;772;617;15;0;entfall;
+union;CDU/CSU;-96.7;-87.3;309;189;;7;rest;einbehalten
+fdp;FDP;-141.7;-129.2;480;292;;7;kopf;senken
+gruene;Grüne;-2.5;-1.3;74;21;15;7;sozial;praemie
+linke;Die Linke;49.8;-1.7;-1139;-888;16;0;waerme;erhoehen
+spd;SPD;-8.4;-6.9;65;74;15;5;;praemie

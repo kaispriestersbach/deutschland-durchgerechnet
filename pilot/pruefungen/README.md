@@ -1,5 +1,17 @@
 # Was lässt sich ohne eigene Personenverläufe überprüfen?
 
+**[Wissenschaftlicher Abschlussbericht zum Mindestlohn](lohnmodell/Abschlussbericht.md)** · Die Modellentwicklung endet mit Q.4. Die Beträge gelten für synthetische Hauptjobs. Die tatsächliche Wirkung auf alle Jobs der Ausgangsgruppe bleibt offen.
+
+**[Einmalige Stundenanpassung und zeitliche Umsetzung](lohnmodell/Stufen.md)** · Q.4 rechnet beide Reformen mit vier Umsetzungsdauern und prüft die Minijobgrenze getrennt.
+
+**[Wissenschaftliche Zwischenbilanz und Sensitivitätsanalyse](lohnmodell/Zwischenbilanz.md)** · Welche Annahmen das Monatsbrutto nach zwölf Monaten bestimmen und wann die Richtung kippt.
+
+**[Wie lange bleiben niedrige Löhne niedrig?](lohnmodell/Persistenz.md)** · Q.3 untersucht fünf Jahre ohne Mindestlohnreform und unterscheidet durchgehende Niedriglohnphasen vom Verdienst am Stichtag.
+
+**[Erwerbsverläufe ohne Mindestlohnreform](lohnmodell/Basis.md)** · Q.2 kalibriert die Übergänge über ein Jahr und prüft, warum der Lohnaufstieg nach zwei Jahren überschätzt wird.
+
+**[Zwei Erwerbsverläufe pro Person](lohnmodell/Kern.md)** · Der Modellkern Q.1 prüft an synthetischen Fällen, wie Stellenverlust, Wiedereinstieg und Betriebswechsel nachwirken.
+
 **[Kausale Bestandsaufnahme des Mindestlohnmodells](lohnmodell/Kausalitaet.md)** · Was der Vergleich tatsächlich misst und welche Wirkungen das Modell ausschließt.
 
 **[Wie stark niedrige Löhne steigen oder sinken](lohnmodell/Hoehe.md)** · Bedingte Beträge nach Ausgangslohn und Folgen für beide Mindestlohnreformen.

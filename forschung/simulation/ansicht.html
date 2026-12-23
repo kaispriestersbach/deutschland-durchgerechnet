@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Was ändert sich für wen? · Deutschland durchgerechnet</title>
+<link rel="icon" href="data:,">
+<style>
+:root{--ink:#102e36;--paper:#fcfaf2;--sea:#09675e;--mint:#9ae2c8;--line:#cbd8d3;--sun:#ffb16b;--rust:#99451e;--muted:#496168;font:16px/1.5 system-ui,sans-serif;color:var(--ink);background:var(--paper);font-variant-numeric:tabular-nums}
+*{box-sizing:border-box}body,h1,h2,h3,p{margin:0}header,footer{background:var(--ink);color:var(--paper)}.wrap{width:min(92%,1130px);margin:auto}header .wrap{padding:21px 0 29px}.brand,.top,.sub{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.brand{border-bottom:1px solid #3e5e62;padding-bottom:14px;font-weight:650}.brand span:first-child:before{content:"";display:inline-block;width:6px;height:13px;margin:0 25px 0 1px;background:var(--mint);box-shadow:9px -5px var(--mint),18px 1px var(--sun)}.phase{color:var(--sun);font-size:.84rem;letter-spacing:.03em}h1,h2,h3{font:normal clamp(1.9rem,4vw,2.7rem)/1.12 Georgia,serif;letter-spacing:-.03em}h1{font-size:clamp(2.35rem,5vw,3.8rem);margin:24px 0 12px}h3{font-size:1.55rem;margin:18px 0 12px}header p{max-width:900px;color:#e1eee9}header strong{color:var(--mint)}section,details{margin:30px 0}label,.tag{font-size:.79rem;letter-spacing:.025em;font-weight:650;display:block;color:var(--sea)}select,button{background:white;color:var(--ink);border:1px solid #99b4ac;border-radius:6px;font:inherit;font-weight:550;cursor:pointer;padding:9px}select{font-size:.94rem;margin-top:5px;width:100%;text-overflow:ellipsis;min-width:0}button:hover,select:hover{border-color:var(--sea)}:focus-visible{outline:3px solid #df7720;outline-offset:3px}.controls{display:grid;grid-template-columns:1fr 2.4fr 3fr auto;align-items:end;gap:15px;margin-top:20px}.controls>*{min-width:0}.controls button{font-size:.91rem;padding:10px 14px;background:none}.hint,small{font-size:.87rem;color:var(--muted);max-width:95ch}.hint{margin:9px 0 15px}.top{margin:8px 0 14px}.top label{max-width:100%}.top select{max-width:100%}.tag{text-transform:uppercase;letter-spacing:.1em;margin-bottom:7px}.box{border:1px solid var(--line);border-radius:11px;background:#fff;overflow:hidden}.barrow{display:grid;width:100%;grid-template-columns:110px 1fr 132px;gap:14px;align-items:center;background:transparent;border:0;border-bottom:1px solid #e6ece9;border-radius:0;text-align:left;padding:11px 20px;font-size:1rem}.barrow:focus-visible{outline-offset:-3px}.barrow:last-child{border:0}.barrow:hover,.barrow[aria-pressed=true]{background:#e8f6f0}.barrow[aria-pressed=true]{box-shadow:inset 4px 0 var(--sea)}.barrow b:last-child{text-align:right}.track{position:relative;height:19px;display:block}.track:before{content:"";position:absolute;inset:-5px auto -5px 50%;background:#a5bbb5;width:1px}.beam{display:block;position:absolute;top:2px;height:15px;background:#14796d;border-radius:0 3px 3px 0}.beam.down{background:#d6763c;border-radius:3px 0 0 3px}.pos{color:#08665d}.neg{color:var(--rust)}.legend{text-align:right;font-size:.81rem;margin-bottom:8px;color:var(--muted)}.legend b{margin-left:14px}.scroll{overflow:auto;max-width:100%}table{width:100%;border-collapse:separate;border-spacing:0;font-size:.91rem}th,td{text-align:right;white-space:nowrap;padding:10px 14px;border-bottom:1px solid #e1eae6}th{font-weight:620;font-size:.82rem;background:#edf3ef}tbody tr:last-child>*{border-bottom:0}td:first-child,th:first-child{text-align:left;position:sticky;left:0;background:#fff;font-weight:600;box-shadow:1px 0 0 #e1eae6}th:first-child{background:#edf3ef}tr.mark td{background:#e8f6f0}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.cards div{padding:14px 16px}.cards b{font-size:clamp(1.18rem,2.5vw,1.65rem);display:block;letter-spacing:-.035em}.cards small{display:block}.cards .dark{background:var(--ink);color:var(--mint)}.dark small{color:white}.twocol{display:grid;grid-template-columns:1fr 1fr;gap:22px}.twocol>*{min-width:0}.twocol td,.twocol th{padding:9px 10px}.explain{margin-top:15px;padding:12px 18px;border-left:4px solid #d6763c;background:#fff3dc;max-width:100%;font-size:.94rem}.sep{border-top:1px solid var(--line);padding-top:27px}.sub{margin-top:22px}.sub h3{margin:0}.sub select{width:auto}.sub label{max-width:100%}summary{cursor:pointer;font-size:1.22rem;font-weight:600}li{margin:5px 0}details p{margin:12px 0}footer{padding:25px 0;font-size:.9rem}footer a{color:var(--mint);margin-right:15px;display:inline-block;padding-top:10px}.text td{text-align:left;white-space:normal;vertical-align:top;min-width:150px}.text td:nth-child(2){min-width:180px}.text td:first-child{position:static}.text th{text-align:left}.info{margin:10px 0;font-size:.92rem;color:var(--muted)}a{color:var(--sea)}
+@media(max-width:850px){.controls{grid-template-columns:1fr 2fr}.controls label:nth-child(3){grid-column:span 2}.controls button{grid-column:span 2;padding:6px}.cards{grid-template-columns:1fr 1fr}.twocol{grid-template-columns:1fr;gap:0}.top label,.top select,.sub label,.sub select{width:100%}.barrow{grid-template-columns:82px 1fr 105px;font-size:.89rem;gap:5px;padding:11px}.brand{gap:4px}.hint{font-size:.84rem}h2{font-size:1.85rem}th,td{font-size:.83rem;padding:8px}.cards div{padding:12px}.cards small{font-size:.8rem}section{margin:24px 0}}
+@media(max-width:420px){.barrow{grid-template-columns:69px 1fr 90px;padding:11px 8px;font-size:.82rem}.controls{gap:10px}select{font-size:.86rem}.brand{font-size:.94rem}.legend{font-size:.75rem}.cards{gap:6px}.cards div{padding:9px}}
+@media(max-width:520px){.controls{grid-template-columns:1fr 1.3fr}.controls label:nth-child(2){grid-column:span 2}.controls label:first-child{grid-row:1}.controls button{grid-row:1;grid-column:2;padding:10px}.controls label:nth-child(3){grid-row:3}header .wrap{padding-bottom:18px}h1{margin-top:16px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="brand"><span>Deutschland durchgerechnet</span><span class="phase">Interner Modellstand 0.4 · Bundestagswahl 2025</span></div>
+<h1>Was ändert sich für wen?</h1>
+<p>Sieben Programmausschnitte, eine gemeinsame Ausgangslage. Vergleiche die jährlichen Änderungen bis 2029 und prüfe, wer die Rechnung trägt. <strong>Alle Beträge sind Szenarien.</strong> Teile der Programme fehlen. Die Abdeckung unterscheidet sich.</p></div></header>
+<main class="wrap">
+<div class="controls">
+<label>Modelljahr<select id="jahr"><option>2026</option><option>2027</option><option>2028</option><option>2029</option></select></label>
+<label>Finanzierung<select id="weg"></select></label>
+<label>Modellannahmen<select id="modell"></select></label>
+<button id="reset">Zurücksetzen</button></div>
+<p class="hint" id="annahme"></p>
+<section><span class="tag">01 · Programmvergleich</span>
+<div class="top"><h2 id="titel">Haushalte im Vergleich</h2><label>Ergebnis wählen<select id="mass"></select></label></div>
+<p class="hint" id="erklaerung"></p>
+<div class="legend">Balken zum Auswählen <b class="neg">− Rückgang</b><b class="pos">+ Anstieg</b></div>
+<div class="box" id="chart" aria-live="polite"></div>
+<p class="explain" id="befund"></p>
+<h3>Haushalte und Verteilung</h3><div id="vergleich"></div>
+<p class="hint">Euro pro Modellhaushalt und Jahr. Unten und oben stehen für die Haushalte im untersten und obersten Zehntel der Personen nach bedarfsgewichtetem Ausgangseinkommen. Die Quoten beziehen sich auf Personen. PP bedeutet Prozentpunkte.</p>
+<h3>Wirtschaft und Staat</h3><div id="wirtschaft"></div>
+<p class="hint">Milliarden Euro gegenüber der Referenz. Die letzte Spalte zeigt die Veränderung des Arbeitsangebots aus dem ifo-Baustein in Tausend Vollzeitäquivalenten. Wie viele zusätzliche Stellen entstehen, bleibt offen. Der Betriebsimpuls erfasst die direkten Kassenwirkungen der eigenen Bausteine.</p></section>
+<section class="sep"><span class="tag">02 · Einzelansicht</span><div class="top"><h2 id="detail"></h2><label>Programm<select id="partei"></select></label></div>
+<div class="cards" id="karten"></div><p class="hint" id="hinweis"></p>
+<div class="twocol"><div><h3>Woher kommt der Betrag?</h3><div id="posten"></div><p class="hint">Die Spalten zeigen die direkten Wirkungen vor Finanzierung. Ein Strich steht für einen fehlenden eigenen Rechnungsposten. Die Unternehmensförderung erreicht Haushalte hier nur über die Finanzierung.</p></div>
+<div><h3>Wer zahlt wie viel?</h3><div id="typ"></div><p class="hint">1–2 und 3+ stehen für die Zahl der Kinder. Die Umlage ist ein positiver Abzug. Kleine Unterschiede entstehen durch Rundung.</p></div></div>
+<h3>Einkommensverteilung</h3><div id="zehntel"></div>
+<p class="hint">Die Gruppen bleiben in ihrer ursprünglichen Reihenfolge. Das Modell verteilt die Steuerwirkung innerhalb der Haushaltstypen mit Hilfe der ifo-Einkommensgruppen. Die Variante „Steuerwirkung nur nach Familientyp“ zeigt, wie stark das Ergebnis daran hängt.</p>
+<h3>Vier Jahre im selben Modell</h3><div id="jahre"></div>
+<p class="hint">Nur die Summenspalte und die zusätzliche Verschuldung laufen über die Jahre auf. Ein negativer Schuldenwert zeigt ein Guthaben aus den Modellüberschüssen. Zinsen wirken ab dem Folgejahr.</p>
+<h3>Wie viel macht die Finanzierung aus?</h3><div id="finanzierung"></div>
+<p class="hint">Eine Umlage kann höchstens das verfügbare Geldeinkommen abschöpfen. Offene Beträge bleiben Kredit. Ein Kredit verlagert die Last in die Zukunft. Die Rückzahlung nach 2029 ist offen.</p>
+<h3>Soziale Folgen</h3><div id="sozial"></div>
+<p class="hint">Geldeinkommen nach Umlage. Die feste Grenze beträgt 60 % des ursprünglichen Medians. Die relative Grenze wird für jedes Paket neu berechnet. Der Gini reicht von 0 bis 1. Höhere Werte bedeuten mehr Ungleichheit. Die Modellgruppen sind synthetisch, besonders Kinder und sehr hohe Vermögen sind unsicher.</p>
+<h3>Wie empfindlich ist das Ergebnis?</h3><div id="empfindlich"></div>
+<p class="hint">Einzelne Annahmen im gewählten Jahr mit derselben Finanzierung. Die Varianten sind Denkproben ohne zugeordnete Eintrittswahrscheinlichkeit. Ein offener Posten ist keine Nullwirkung.</p>
+<details open><summary>Welchen Unterschied macht eine einzelne Entscheidung?</summary>
+<p class="info" id="kontext"></p><div id="beitrag"></div>
+<p class="hint">Für jede Zeile wird genau ein Baustein aus dem gemeinsamen Modelllauf entfernt und der ganze Zeitpfad neu berechnet. Gezeigt wird der Wert mit minus dem Wert ohne Baustein. Wegen der Wechselwirkungen lassen sich diese Beiträge nicht einfach addieren.</p></details>
+<details><summary>Programmstellen und Auslegung</summary><div id="regeln"></div></details>
+</section>
+<section class="sep"><span class="tag">03 · Zweite Rechnung</span><div class="top"><h2>Was zeigen unsere eigenen Fälle?</h2><label>Umlage im jeweiligen Ausschnitt<select id="probe"><option value="0">Keine Umlage</option><option value="0.5">Halbe Umlage</option><option value="1">Volle Umlage</option></select></label></div>
+<p class="hint">Separater R2-Vergleich für 2025. Die oberen Modellschalter gelten hier nicht. Bei den 172 Profilen bleibt der Leistungsbezug fest. Bei den 96 Profilen vergleichen wir Bürgergeld, die günstigere Leistungswahl mit Wohngeld und Kinderzuschlag sowie eine Lohnfortschreibung. Alle Werte sind Euro pro Jahr.</p>
+<div id="probe2"></div><p class="explain" id="probeText"></p>
+<p class="hint">Die zwei Gruppen decken 86,90 % und 40,40 % des Gewichts der ursprünglichen 267 Profile ab. Im zweiten Ausschnitt fehlt das oberste Fünftel. Umlagen verteilen die jeweilige Lücke innerhalb des Ausschnitts nach Ausgangsnetto. Keine Hochrechnung und keine Addition zur ersten Rechnung.</p></section>
+<section class="sep"><span class="tag">04 · Abdeckung und Grenzen</span><h2>Was steckt schon im Modell?</h2>
+<p class="info">Der Steuer-, Beitrags- und Transferblock übernimmt die Auslegung des ifo Instituts. Sie weicht teils von den endgültigen Programmen ab. Wir ergänzen ausgewählte Regeln zu Löhnen, Lebensmittelpreisen, CO₂, Unternehmen, Altersrenten und Vermögen. Die möglichen Folgen eines Währungswechsels, von Migration, Wohnungsneubau oder Betreuungsengpässen fehlen beispielsweise.</p>
+<p class="explain" id="luecken"></p>
+<details><summary id="felderTitel"></summary><div id="felder"></div></details>
+<details><summary>Kalibrierung und offene Abweichungen</summary><p id="kalText"></p><div id="kal"></div>
+<p>Die Ausgangseinkommen je Familientyp und die Durchschnittswirkungen dienen zur Kalibrierung. Ihre Übereinstimmung ist keine unabhängige Bestätigung. Der Abgleich zeigt die Abstände zum ifo vor allen Ergänzungen im gemeinsamen Modelllauf.</p></details>
+<details><summary>Wie hängen die Konten zusammen?</summary>
+<p>Jeder Lauf vergleicht dieselben synthetischen Familien mit und ohne Paket. Die Standardrechnung verwendet volle Umsetzung ab 2026, den ifo-Arbeitsangebotseffekt, einen halben Lebensmittelkorb, 70 % Weitergabe und einen Realzins von 1 %. Der zusätzliche Konsum wird mit einem Rückfluss von 10 % verrechnet. Die Hälfte der verbleibenden Lücke wird nach dem bisherigen Netto umgelegt, die andere Hälfte wird geliehen. Dies sind Modellentscheidungen.</p>
+<p>Die Vermögensteuer mindert den Jahresbetrag einschließlich Vermögensverzehr. Die Armutsrechnung berücksichtigt laufende Geldeinkommen ohne Bestandsabgabe und Preisersparnis. Die Haushaltswirkungen und der öffentliche Saldo aus dem ifo-Modell haben verschiedene Abgrenzungen. Ihre rechnerische Differenz bleibt gesondert sichtbar.</p>
+<div id="konten"></div><p>Die Nachfrageschätzung enthält weder Produktionsgrenzen noch Außenhandelsreaktionen, Lohn-Preis-Spiralen oder eine Geldpolitik. Aus ihr lässt sich kein BIP-Wachstum ablesen.</p></details></section>
+</main><footer><div class="wrap">Deutschland durchgerechnet · Stand 23. Dezember 2026 · Interne Szenarien in Modell-Euro auf dem Niveau von 2025<br>
+<a href="simulation.csv">Alle Jahreswerte</a><a href="gruppen.csv">Gruppen</a><a href="beitraege.csv">Einzelbeiträge</a><a href="felder.csv">Abdeckung</a><a href="kontrolle.csv">Gegenrechnung</a><a href="abgleich.csv">Kalibrierung</a><a href="https://www.ifo.de/DocDL/sd-2025-digital-02-bloemer-etal-bundestagswahl-2025-wahlprogramme-ZEIT.pdf">ifo-Studie</a></div></footer>
+<script>
+"use strict";
+const D = /*ERGEBNISSE*/;
+const $ = id=>document.getElementById(id);
+function expand([head,rows]){return rows.map(r=>Object.fromEntries(head.map((k,i)=>[k,r[i]])))}
+const all=expand(D.simulation), groups=expand(D.gruppen), checks=expand(D.kontrolle);
+const parts={steuer:"Steuern und Transfers · ifo",lohn:"Mindestlohn",essen:"Lebensmittel",klima:"CO₂ und Klimageld",rente:"Altersrenten",vermoegen:"Vermögensteuer",betrieb:"Unternehmen"};
+const names={Single:"Alleinlebende",Eineltern12:"Ein Elternteil, 1–2",Eineltern3:"Ein Elternteil, 3+",Paar:"Paare ohne Kinder",Familie12:"Paare, 1–2",Familie3:"Paare, 3+"};
+const metrics={
+ nach:["Haushalte nach Umlage","€",0,"Jährlicher Budgetunterschied pro Modellhaushalt inklusive Preisersparnis und Vermögensteuer, nach der zusätzlichen Umlage."],
+ vor:["Haushalte vor Umlage","€",0,"Durchschnitt je Modellhaushalt mit Preisersparnis und Bestandsabgabe, bevor eine zusätzliche Finanzierung berechnet wird."],
+ netto:["Laufendes Geldeinkommen","€",0,"Jährliche Veränderung nach Umlage ohne Preisersparnis und Bestandsabgabe. Grundlage für die sozialen Kennzahlen."],
+ unten:["Unterstes Zehntel","€",0,"Jährlicher Budgetunterschied je Haushalt im untersten Einkommenszehntel nach Umlage."],
+ oben:["Oberstes Zehntel","€",0,"Jährlicher Budgetunterschied je Haushalt im obersten Einkommenszehntel nach Umlage."],
+ arm_fix:["Unter der festen Armutsgrenze","PP",2,"Änderung des Personenanteils unter 60 % des ursprünglichen Medians. Eine Abnahme bedeutet weniger Betroffene im Modell."],
+ arm:["Unter der relativen Armutsgrenze","PP",2,"Veränderung des Personenanteils unter 60 % des jeweiligen Medians. Die Grenze selbst bewegt sich mit den Einkommen."],
+ kinder:["Kinder unter der festen Grenze","PP",2,"Änderung des Kinderanteils unter der ursprünglichen Einkommensgrenze. Sensitiv gegenüber Kinderzahl und Altersgewicht."],
+ gini:["Ungleichheit des Einkommens","",4,"Änderung des Gini-Koeffizienten der bedarfsgewichteten Geldeinkommen. Höher bedeutet ungleicher."],
+ staat:["Staat vor Finanzierung","Mrd. €",1,"Direkte öffentliche Einnahmen abzüglich Ausgaben. Ein Minus vergrößert den Finanzierungsbedarf."],
+ saldo:["Staat nach Finanzierung","Mrd. €",1,"Jahressaldo inklusive Zinsen, Konsumrückfluss und Umlage. Negative Beträge kommen zur Verschuldung hinzu."],
+ schuld:["Zusätzliche Staatsschuld","Mrd. €",1,"Kumulierter Schuldenunterschied seit 2026 mit Zinsen. Negative Beträge sind ein Guthaben."],
+ firma:["Direkter Betriebsimpuls","Mrd. €",1,"Kassenwirkung von Mindestlohn, Handel, CO₂-Preis und Unternehmensregeln. Das ist keine Gewinnprognose."],
+ konsum:["Konsumausgaben","Mrd. €",1,"Geschätzter zusätzlicher Konsum aus dem Jahresbudget ohne Bestandsabgabe. Die Konsumneigung beträgt im gemeinsamen Lauf im Mittel 51 % mit sechs Prozentpunkten Abstand zwischen unten und oben."],
+ invest:["Investitionen","Mrd. €",1,"Angenommene Reaktion auf die Änderung der betrieblichen Mittel, im gemeinsamen Lauf 20 %."],
+ angebot:["Arbeitsangebot","Tsd.",0,"Arbeitsangebot in Tausend Vollzeitäquivalenten zu 40 Stunden laut ifo-Szenario. Die tatsächlich realisierte Beschäftigung ist offen."],
+ kumuliert:["Haushalte seit 2026","€",0,"Summe der jährlichen Veränderungen je Modellhaushalt bis zum ausgewählten Jahr nach Finanzierung."]
+};
+const esc=x=>String(x).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;");
+const fmt=(x,n=0,sign=true)=> (Math.abs(x)<.5*Math.pow(10,-n)?0:x).toLocaleString("de-DE",{minimumFractionDigits:n,maximumFractionDigits:n,signDisplay:sign?"exceptZero":"auto"}).replace("-","−");
+const eur=x=>fmt(x)+" €", mrd=x=>fmt(x,1), pp=x=>fmt(x,2), change=(x,n=0)=>'<b class="'+(x<0?"neg":"pos")+'">'+fmt(x,n)+'</b>';
+function options(id,map){for(const [k,v] of Object.entries(map)) $(id).add(new Option(v,k))}
+options("weg",D.wege); options("modell",D.modelle); options("partei",D.parteien);
+options("mass",Object.fromEntries(Object.entries(metrics).map(([k,v])=>[k,v[0]])));
+function table(id,head,rows,active=-1,text=false){
+ $(id).innerHTML='<div class="box scroll" tabindex="0"><table class="'+(text?"text":"")+'"><thead><tr>'+head.map(h=>'<th scope="col">'+h+'</th>').join("")+'</tr></thead><tbody>'+rows.map((r,i)=>'<tr class="'+(i===active?"mark":"")+'">'+r.map(x=>'<td>'+x+'</td>').join("")+'</tr>').join("")+'</tbody></table></div>';
+}
+function render(){
+ const y=+$("jahr").value,m=$("modell").value,w=$("weg").value,p=$("partei").value,key=$("mass").value;
+ const [title,unit,n,text]=metrics[key], a=D.parteien, party=a[p], base=D.basis[m];
+ const year=all.filter(r=>r.jahr===y&&r.modell===m), rows=year.filter(r=>r.weg===w);
+ const gs=groups.filter(r=>r.jahr===y&&r.modell===m&&r.weg===w);
+ const find=(r,g)=>gs.find(x=>x.partei===r.partei&&x.gruppe===g).nach;
+ for (let r of rows){r.unten=find(r,"D1");r.oben=find(r,"D10")}
+ const current=rows.findIndex(r=>r.partei===p), z=rows[current];
+ const desc={mix:"Die Hälfte der jährlichen Lücke wird nach dem bisherigen Haushaltsnetto umgelegt. Die übrige Hälfte wird geliehen.",kredit:"Der Staat finanziert die Lücke auf Kredit. Es gibt keine zusätzliche Umlage im Modellzeitraum.",kopf:"Die zusätzliche Umlage verteilt die Lücke auf alle Erwachsenen zu gleichen Teilen.",netto:"Alle Haushalte tragen denselben Prozentsatz ihres bisherigen Nettoeinkommens, um die Lücke zu schließen."};
+ $("annahme").textContent=desc[w]+" Die Finanzierung ist eine Modellannahme für alle sieben Pakete.";
+ $("titel").textContent=title+" · "+y;
+ $("erklaerung").textContent=text;
+ const max=Math.max(.000001,...rows.map(r=>Math.abs(r[key])));
+ $("chart").innerHTML=rows.map(r=>{
+  const v=r[key], pct=100*Math.abs(v)/max/2, len=Math.abs(v)<.5*Math.pow(10,-n)?0:Math.max(pct,.4);
+  return '<button class="barrow" data-name="'+r.partei+'" aria-pressed="'+(p===r.partei)+'"><b>'+a[r.partei]+'</b><span class="track"><span class="beam '+(v<0?"down":"")+'" style="left:'+(v<0?50-len:50)+'%;width:'+len+'%"></span></span><b>'+fmt(v,n)+' '+unit+'</b></button>';
+ }).join("");
+ const sign=rows.filter(r=>r.vor*r.nach<0).map(r=>a[r.partei]);
+ $("befund").textContent=(sign.length?"Bei "+new Intl.ListFormat("de-DE").format(sign)+" dreht die gewählte Finanzierung das Vorzeichen des mittleren Haushaltsbetrags.":"Bei dieser Finanzierung wechselt der mittlere Haushaltsbetrag in keinem Paket sein Vorzeichen.")+" Die Durchschnittswerte können große Unterschiede zwischen Einkommensgruppen verdecken.";
+ table("vergleich",["Programm","Vor Umlage €","Danach €","Unten €","Oben €","Feste Grenze PP","Relativ PP","Kinder PP"],rows.map(r=>[a[r.partei],fmt(r.vor),change(r.nach),fmt(r.unten),fmt(r.oben),pp(r.arm_fix),pp(r.arm),pp(r.kinder)]),current);
+ table("wirtschaft",["Programm","Staat direkt","Umlage","Saldo","Schuld seit 2026","Betriebe","Konsum","Investition","Angebot Tsd."],rows.map(r=>[a[r.partei],mrd(r.staat),mrd(r.umlage),mrd(r.saldo),mrd(r.schuld),mrd(r.firma),mrd(r.konsum),mrd(r.invest),fmt(r.angebot)]),current);
+ $("detail").textContent=party+" · "+y;
+ $("karten").innerHTML=[["Vor Finanzierung",eur(z.vor)],["Abzug",fmt(z.beitrag,0,false)+" €"],["Nach Finanzierung",eur(z.nach)],["Seit 2026 insgesamt",eur(z.kumuliert)]].map(([label,val],i)=>'<div class="box '+(i===2?"dark":"")+'"><small>'+label+'</small><b>'+val+'</b></div>').join("");
+ $("hinweis").textContent="Je Modellhaushalt. Das laufende Geldeinkommen ändert sich um "+eur(z.netto)+". Preisvorteile und die aus Vermögen bezahlte Abgabe stehen separat im Jahresbudget.";
+ const erfasst=k=>k==="steuer"||D.regeln.some(r=>r.Partei===p&&r.Kanal===k);
+ table("posten",["Baustein","Haushalt €","Staat Mrd. €"],Object.keys(parts).map(k=>[parts[k],k==="betrieb"||!erfasst(k)?"–":fmt(z[k==="essen"?"preis":k]),erfasst(k)?mrd(z["staat_"+k]):"–"]).concat([["Gesamt",fmt(z.vor),mrd(z.staat)]]),7);
+ const own=gs.filter(r=>r.partei===p);
+ table("typ",["Familientyp","Vorher €","Umlage €","Danach €"],own.filter(g=>names[g.gruppe]).map(g=>[names[g.gruppe],fmt(g.vor),fmt(g.umlage,0,false),change(g.nach)]));
+ table("zehntel",["Zehntel","Ausgangsnetto €","Vor Umlage €","Abzug €","Danach €","In % des Netto"],own.filter(g=>!names[g.gruppe]).map(g=>[g.gruppe.slice(1)+".",fmt(g.netto_alt,0,false),fmt(g.vor),fmt(g.umlage,0,false),change(g.nach),pp(100*g.nach/g.netto_alt)+" %"]));
+ table("jahre",["Jahr","Jährlich €","Summe €","Feste Grenze PP","Staat Mrd. €","Zins Mrd. €","Schuld Mrd. €"],all.filter(r=>r.partei===p&&r.modell===m&&r.weg===w).map(r=>[r.jahr,fmt(r.nach),fmt(r.kumuliert),pp(r.arm_fix),mrd(r.saldo),mrd(r.zins),mrd(r.schuld)]),y-2026);
+ const fin=year.filter(r=>r.partei===p);
+ table("finanzierung",["Finanzierung","Nach Umlage €","Unten €","Oben €","Feste Grenze PP","Schuld Mrd. €"],fin.map(r=>{
+  const f=groups.filter(t=>t.partei===p&&t.modell===m&&t.weg===r.weg&&t.jahr===y);
+  return [D.wege[r.weg],change(r.nach),fmt(f.find(t=>t.gruppe==="D1").nach),fmt(f.find(t=>t.gruppe==="D10").nach),pp(r.arm_fix),mrd(r.schuld)];
+ }),fin.findIndex(r=>r.weg===w));
+ table("sozial",["Kennzahl","Referenz","Im Modell","Änderung"],[["schwelle","Relative Grenze pro Jahr",0," €"],["arm_fix","Unter fester Grenze",2," %"],["arm","Unter relativer Grenze",2," %"],["kinder","Kinder unter fester Grenze",2," %"],["luecke","Fehlbetrag je Person unter Einbezug aller",0," €"],["gini","Gini-Koeffizient",4,""]].map(([k,label,d,u])=>[label,fmt(base[k],d,false)+u,fmt(base[k]+z[k],d,false)+u,fmt(z[k],d)+(u===" %"?" PP":u)]));
+ const alt=all.filter(r=>r.partei===p&&r.weg===w&&r.jahr===y&&["reaktion","statisch","typ","gradient","struktur","flach","konzentriert","eng",m].includes(r.modell));
+ table("empfindlich",["Annahme","Nach Umlage €","Feste Grenze PP","Relativ PP","Schuld Mrd. €"],alt.map(r=>[D.modelle[r.modell],change(r.nach),pp(r.arm_fix),pp(r.arm),mrd(r.schuld)]),alt.findIndex(r=>r.modell===m));
+ $("kontext").textContent=party+" · "+y+" · "+D.wege[w]+" · Grundlage ist immer der gemeinsame Modelllauf, unabhängig vom Schalter für die Modellannahmen.";
+ table("beitrag",["Ausgelassener Baustein","Beitrag vor Umlage €","Danach €","Feste Grenze PP","Schuld Mrd. €"],expand(D.beitraege).filter(r=>r.partei===p&&r.weg===w&&r.jahr===y&&erfasst(r.kanal)).map(r=>[parts[r.kanal],fmt(r.vor),change(r.nach),pp(r.arm_fix),mrd(r.schuld)]));
+ table("regeln",["Baustein","R0-Kennung","Festlegung im gemeinsamen Lauf"],[["Steuern und Transfers","ifo 2025, Tabellen 1, 3–9 und 17","Studienpaket, keine Einzelzuordnung aller Maßnahmen."],...D.regeln.filter(r=>r.Partei===p).map(r=>[parts[r.Kanal],esc(r.Bezug),esc(r.Festlegung)])],-1,true);
+ const vals=checks.filter(r=>r.anteil===+$("probe").value);
+ const check=(par,k)=>vals.find(r=>r.partei===par&&r.lauf===k).nach;
+ table("probe2",["Programm","172 · ifo-Regeln","172 · Programm","96 · Bürgergeld","96 · Leistungswahl","96 · mit Lohnindex"],Object.keys(a).map(par=>[a[par],...["ifo fest","Programm fest","Vollbezug","Vorrang","Vorrang Lohnindex"].map(k=>change(check(par,k)))]),current);
+ $("probeText").textContent=party+" · Bei den 96 Profilen verschiebt die Leistungswahl den Jahresbetrag von "+eur(check(p,"Vollbezug"))+" auf "+eur(check(p,"Vorrang"))+". Mit fortgeschriebenen Löhnen ergibt sich "+eur(check(p,"Vorrang Lohnindex"))+".";
+ $("felderTitel").textContent=party+" · alle 35 Themen und ihre offenen Messgrößen";
+ const felder=expand(D.felder);
+ $("luecken").textContent="Von "+felder.length+" Kombinationen aus Thema und Partei sind "+felder.filter(r=>r.stand==="offen").length+" offen. Bei "+felder.filter(r=>r.stand.includes("ungeklärt")).length+" weiteren ist der Beitrag im ifo-Paket ungeklärt. Auch eine Teilregel bildet noch kein ganzes Thema ab.";
+ table("felder",["Thema","Bearbeitung","Positionen","Vorgesehene Messung"],expand(D.felder).filter(r=>r.partei===p).map(r=>[esc(r.thema),esc(r.stand),r.positionen,esc(r.messung)]),-1,true);
+ const cal=expand(D.abgleich).filter(r=>r.partei===p);
+ $("kalText").textContent=party+" · Im gemeinsamen Lauf liegt der größte Anpassungsbetrag für ein Einkommenszehntel bei "+fmt(Math.max(...cal.map(r=>Math.abs(r.reaktion_abstand))),0,false)+" € jährlich. Die Modellgewichte der Zehntel passen nicht exakt zur Studienbevölkerung.";
+ table("kal",["Gruppe","Netto-Abstand €","Statisch Δ €","Mit Reaktion Δ €"],cal.map(r=>[names[r.gruppe]||r.gruppe,pp(r.netto_abstand),pp(r.statisch_abstand),pp(r.reaktion_abstand)]));
+ table("konten",["Öffentliche Rechnung und Abgrenzung","Mrd. €"],[["Primärimpuls","staat"],["Zinsaufwand","zins"],["Konsumrückfluss","rueck"],["Gezahlte Zusatzumlage","umlage"],["Nicht einziehbarer Teil der Sollumlage","ausfall"],["Öffentlicher Saldo","saldo"],["Abgrenzungsrest im ifo-Baustein","rest"],["Inländischer Nachfrageimpuls","inland"]].map(([label,k])=>[label,mrd(z[k])]));
+}
+$("chart").addEventListener("click",ev=>{const b=ev.target.closest("button");if(b){const value=b.dataset.name;$("partei").value=value;render();$("chart").querySelector('[aria-pressed=true]').focus({preventScroll:true})}});
+document.querySelectorAll("select").forEach(s=>s.addEventListener("change",render));
+$("reset").onclick=()=>{document.querySelectorAll("select").forEach(s=>s.selectedIndex=0);render()};
+render();
+</script>
+</body>
+</html>

@@ -1,6 +1,22 @@
 # Mindestlohn 2015 und 2022 im selben Modell
 
+**Q.4 ist seit dem 23. Dezember 2026 eingefroren.** [Wissenschaftlicher Abschlussbericht](Abschlussbericht.md) · [Prüfsummen und Archivierung](abschluss/README.md)
+
+Die Entwicklung dieser Fassung ist abgeschlossen. Die folgenden Einzelberichte dokumentieren auch frühere, inzwischen ersetzte Regeln. Es gibt keine Freigabe als kausale Wirkungsprognose.
+
+**[Einmalige Stundenanpassung und zeitliche Umsetzung](Stufen.md)** · Q.4 trennt den Kürzungsbedarf vom Zeitverlauf und prüft beide Reformen in 512 Varianten.
+
+**[Wiederholte Stundenkürzungen im selben Betrieb](Wiederholung.md)** · Was die Studien zählen und warum die simulierte Häufigkeit von der Messregel abhängt.
+
+**[Wissenschaftliche Zwischenbilanz und Sensitivitätsanalyse](Zwischenbilanz.md)** · Welche Annahmen das Monatsbrutto nach zwölf Monaten bestimmen und wann die Richtung kippt.
+
 **Deutschland durchgerechnet · Entwicklungsrechnung C.1 vom 22.12.2026**
+
+Die [Mehrjahresrechnung Q.3](Persistenz.md) berücksichtigt die Lohnvorgeschichte und vergleicht den reformfreien Erwerbsverlauf mit Studien über drei und fünf Jahre.
+
+Die [Basisrechnung Q.2](Basis.md) kalibriert den Verlauf ohne Reform und prüft die Lohnentwicklung über zwei Jahre sowie die Übertragbarkeit auf 2022.
+
+Der [Modellkern Q.1](Kern.md) schreibt beide Erwerbsverläufe getrennt fort. Die synthetische Strukturprüfung trennt 2022 auch Mindestlohn und Minijobgrenze.
 
 Die [kausale Bestandsaufnahme zu P.1](Kausalitaet.md) zeigt, welche Ergebnisse die Regeln vorgeben. Im [Regelregister](Regelregister.md) stehen Annahmen und Gegenproben.
 

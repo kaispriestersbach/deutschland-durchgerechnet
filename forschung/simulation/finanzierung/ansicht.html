@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="de"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wer trägt die Kosten? · Deutschland durchgerechnet</title>
+<link rel="icon" href="data:,">
+<style>
+:root{--ink:#112f40;--mid:#425966;--paper:#f4f4ef;--line:#d5deda;--plus:#076658;--minus:#a73e23}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+header{background:#102e41;color:white;border-bottom:5px solid #e6ad58}
+main,header>div{width:min(1140px,93%);margin:auto}header>div{padding:27px 0 25px}
+h1,h2,p{margin:0 0 .45em}h1{font-size:clamp(30px,5vw,47px);letter-spacing:-.03em;line-height:1.13}
+h2{font-size:22px;line-height:1.2;margin-top:26px}header p{max-width:83ch;color:#e3edf2}
+small{font-size:13px;font-weight:650;letter-spacing:.07em;color:#f5ca82}main{padding-bottom:38px}
+p{max-width:98ch}main p,summary{color:var(--mid)}.wahl{display:flex;flex-wrap:wrap;gap:14px;margin:20px 0 10px}
+label{font-weight:600;flex:1;min-width:105px}label:first-child,label:nth-child(2){flex:2;min-width:min(100%,255px)}
+select{display:block;width:100%;margin-top:5px;border:1px solid #92a4ab;border-radius:6px;padding:10px;background:white;color:var(--ink);font:inherit}
+.box{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:white;margin:13px 0}
+table{width:100%;border-collapse:collapse;white-space:nowrap}th,td{text-align:right;padding:10px 12px;border-bottom:1px solid var(--line)}
+thead th{font-size:14px;background:#e6eeed}th:first-child{text-align:left;position:sticky;left:0;background:#f7faf8}
+tbody tr:hover,tbody tr:hover th{background:#eff7f5}tr:last-child td,tbody tr:last-child th{border-bottom:0}
+.pos{color:var(--plus)}.neg{color:var(--minus)}.bar{width:20%;min-width:110px}.track{position:relative;background:#eff2ef;height:13px}.track:before{content:'';width:1px;left:50%;background:#697982;height:100%;position:absolute}
+.track i{position:absolute;height:100%}.hinweis{font-size:14px}details{margin-top:22px}summary{cursor:pointer;font-weight:600}
+@media(max-width:680px){td,th{padding:8px;font-size:14px}.bar{display:none}header>div{padding:18px 0}main{width:95%}thead th{font-size:13px}h2{font-size:20px}}
+</style></head>
+<body><header><div><small>DEUTSCHLAND DURCHGERECHNET · MODELLVERSUCH #80</small>
+<h1>Wer trägt die Kosten?</h1>
+<p>Sieben Programmausschnitte auf denselben 5.243 synthetischen Familienprofilen. Wie viel nach der Finanzierung bleibt, hängt davon ab, wer die Lücke trägt.</p>
+</div></header>
+<main><div class="wahl">
+<label>Haushaltsgruppe<select id="gruppe"></select></label>
+<label>Finanzierung der Lücke<select id="weg"><option value="kredit">Alles auf Kredit</option><option value="mix" selected>Hälfte nach Netto, Rest Kredit</option><option value="netto">Voll nach Netto</option><option value="kopf">Voll je erwachsener Person</option></select></label>
+<label>Jahr<select id="jahr"><option>2026</option><option>2027</option><option>2028</option><option>2029</option></select></label></div>
+<p id="info" aria-live="polite"></p>
+<h2>Jährliche Veränderung des Haushaltsbudgets</h2>
+<p>Euro je Kernfamilie einschließlich Alleinlebender. Preiseffekte und Vermögensteuer zählen mit. Der Median teilt die Gruppe nach der Höhe der Veränderung in zwei Hälften.</p>
+<div id="haushalt"></div>
+<p class="hinweis">Die Anteile beziehen sich auf das Gewicht der modellierten Einheiten. Unveränderte Fälle fehlen an 100 %. Auf kleinen Bildschirmen lassen sich die Tabellen seitlich verschieben.</p>
+<h2>Was finanzieren Haushalte, Betriebe und öffentliche Kassen?</h2>
+<p>Gesamte Modellbevölkerung in Mrd. €. Positive Beträge sind Vorteile oder Überschüsse. Die Umlage ist als gezahlter Betrag angegeben und im Haushaltssaldo schon abgezogen.</p>
+<div id="konto"></div>
+<p class="hinweis">Der öffentliche Saldo nach Umlage enthält auch den Zins auf den Vorjahresstand. Eine negative Zusatzschuld bedeutet Guthaben. Die Kassenwirkung bei Betrieben sagt noch nichts über spätere Preise, Löhne oder Ausschüttungen.</p>
+<h2>Wann wechselt das Vorzeichen?</h2>
+<p id="titel"></p><div id="kippen"></div>
+<p class="hinweis">Die Grenze bezeichnet den Anteil der Lücke, bei dem der Gruppendurchschnitt null erreicht, wenn die Umlage proportional zum positiven Ausgangsnetto steigt. Ein Strich bedeutet, dass es zwischen 0 und 100 % keinen solchen Übergang vom Vorteil zum Nachteil gibt.</p>
+<details><summary>Was verändert eine andere Annahme bei halber Umlage 2026?</summary>
+<p>Euro im Gruppenmittel. Je Spalte ändert sich eine Annahme samt Finanzierungsbedarf. „Nachbau“ verwendet die eigene Annäherung an die Auslegung der ifo-Studie.</p><div id="proben"></div></details>
+<h2>Was diese Rechnung offenlässt</h2>
+<p>Die Finanzierungswege sind Vergleichsannahmen. Unbezifferte Kürzungen und zusätzliche Kreditspielräume decken hier keine Ausgaben. Die Rechnung hält Arbeit und Bevölkerung konstant. Einkommen, Vermögen und Leistungswahl sind modelliert. Sie liefert keine Prognose und keine Rangfolge ganzer Wahlprogramme.</p>
+<p class="hinweis">Die Zehntel folgen dem bedarfsgewichteten Ausgangseinkommen der Personen. Die Vermögensgruppen sind zugeordnete Bänder der Vermögensbefragung PHF. Transferbezug umfasst Bürgergeld, Grundsicherung, Wohngeld oder Kinderzuschlag im Ausgangsfall. Ab 2027 bleiben Steuerregeln vereinfacht konstant.</p>
+</main>
+<script>
+const daten=__DATEN__;
+const el=id=>document.getElementById(id);
+const namen={Gesamt:'Alle Haushalte',Single:'Alleinlebende',Eineltern12:'Alleinerziehend, 1–2 Kinder',Eineltern3:'Alleinerziehend, 3+ Kinder',Paar:'Paar ohne Kinder',Familie12:'Paar mit 1–2 Kindern',Familie3:'Paar mit 3+ Kindern'};
+const zahl=(v,n=0)=>Number(v).toLocaleString('de-DE',{minimumFractionDigits:n,maximumFractionDigits:n});
+const vorzeichen=(v,n=0)=>'<span class="'+(v<0?'neg':'pos')+'">'+(Math.abs(v)<.5*Math.pow(10,-n)?zahl(0,n):(v>0?'+':'−')+zahl(Math.abs(v),n))+'</span>';
+const pct=v=>zahl(v,1)+' %';
+function tabelle(id,titel,kopf,zeilen){
+ el(id).innerHTML='<div tabindex="0" role="region" aria-label="'+titel+'" class="box"><table><thead><tr>'+kopf.map(h=>'<th scope="col" class="'+(h==='Verteilung'?'bar':'')+'">'+h+'</th>').join('')+'</tr></thead><tbody>'+zeilen.map(z=>'<tr><th scope="row">'+daten.parteien[z[0]]+'</th>'+z.slice(1).map(w=>'<td class="'+(String(w).includes('track')?'bar':'')+'">'+w+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'
+}
+for(const g of new Set(daten.gruppen.map(x=>x.gruppe))){
+ const name=namen[g]||(/^D\d/.test(g)?'Einkommen · Zehntel '+g.slice(1):g.startsWith('V')?'Vermögen · '+g.slice(1)+' %':g);
+ el('gruppe').add(new Option(name,g))
+}
+function zeigen(){
+ const g=el('gruppe').value,j=el('jahr').value,w=el('weg').value;
+ const jetzt=r=>r.weg===w&&r.jahr===j;
+ const liste=daten.gruppen.filter(r=>jetzt(r)&&r.gruppe===g),max=Math.max(1,...liste.map(r=>Math.abs(r.nach)));
+ el('info').textContent=zahl(liste[0].mio,2)+' Mio. gewichtete Einheiten · '+zahl(liste[0].netto_alt)+' € mittleres Jahresnetto vor der Reform';
+ function balken(v){let b=50*Math.abs(v)/max;return '<div aria-hidden="true" class="track"><i style="left:'+(v<0?50-b:50)+'%;width:'+b+'%;background:var(--'+(v<0?'minus':'plus')+')"></i></div>'}
+ tabelle('haushalt','Haushaltsbudget',['Programm','Vor Umlage','Umlage','Danach','Verteilung','Median','Gewinner','Verlierer'],liste.map(r=>[r.partei,vorzeichen(r.vor),zahl(r.umlage),'<b>'+vorzeichen(r.nach)+'</b>',balken(r.nach),vorzeichen(r.median),pct(r.gewinn),pct(r.verlust)]));
+ tabelle('konto','Gesamtkonten',['Programm','Öffentlich vor Zins & Umlage','Umlage','Haushalte','Betriebe','Öffentlich danach','Zusatzschuld Ende '+j],daten.jahre.filter(jetzt).map(r=>[r.partei,vorzeichen(r.direkt,1),zahl(r.umlage,1),vorzeichen(r.haushalte,1),vorzeichen(r.betriebe,1),vorzeichen(r.saldo,1),zahl(r.schuld,1)]));
+ el('titel').textContent='Vergleich für 2026 · '+el('gruppe').selectedOptions[0].text+' · Euro je Jahr';
+ tabelle('kippen','Finanzierungswege 2026',['Programm','Kredit','Halb nach Netto','Voll nach Netto','Je Erwachsenem','Netto-Grenze'],daten.wechsel.filter(r=>r.gruppe===g).map(r=>[r.partei,...['kredit','mix','netto','kopf'].map(k=>vorzeichen(r[k])),r.netto_grenze?pct(r.netto_grenze):'–']));
+ tabelle('proben','Annahmen 2026',['Programm','Basis','Nachbau','Flache Spitze','Konzentrierte Spitze','Halbe Prämienbasis'],liste.map(r=>[r.partei,...['haupt','nachbau','flach','konzentriert','halbe_basis'].map(a=>vorzeichen(daten.annahmen.find(x=>x.gruppe===g&&x.partei===r.partei&&x.annahme===a).nach))]));
+}
+document.querySelectorAll('select').forEach(x=>x.addEventListener('change',zeigen));zeigen()
+</script></body></html>

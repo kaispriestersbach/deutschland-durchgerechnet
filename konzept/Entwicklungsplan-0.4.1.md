@@ -1,0 +1,43 @@
+# Welche Entwicklung bringt uns dem Programmvergleich am schnellsten näher?
+
+**Prioritäten nach der [Gesamtinventur](../forschung/inventur/README.md) · 23. Dezember 2026 · #72 und #88**
+
+Wir wollen für alle sieben Programme zeigen, was sich für Haushalte, Betriebe, öffentliche Haushalte und gesellschaftliche Teilhabe ändert. Die Reihenfolge konkretisiert den [Plan 0.4](https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/2621e0b857a3a24154f8564313021a147e062472/konzept/Entwicklungsplan-0.4.md) für die interne Simulation. Die [Projektentscheidung](https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/2621e0b857a3a24154f8564313021a147e062472/konzept/Projektentscheidung.md) gilt weiter. Externe Anfragen, Bestellungen, Anträge und Kosten bleiben ausgesetzt.
+
+## Die nächste Lieferung
+
+**#80 führt mit #84, #92 und #88.** Für dasselbe Ausgangsjahr 2026 und dieselben Fälle eine nachrechenbare Tabelle für sieben Programmausschnitte vorlegen. Erst wenn die Jahresrechnung stimmt, die Folgen bis 2029 fortschreiben. Die bestehende Vierjahresrechnung bleibt als Vergleich erhalten.
+
+1. **Was wird verglichen?** Modellierung und Daten (#79, #92) fixieren Programmfassung, Rechtsstand, Preise, Einheit, Gewichte und Gruppen. Ausgewählte eigene Regeln aus #100 und das ifo-Paket als zwei getrennte Rechnungen zeigen. Die vorhandenen Fälle aus #81 dürfen unverändert als Gegenprobe dienen. Bei verschiedenen Populationen nur den gemeinsamen Ausschnitt gegenüberstellen und fehlendes Gewicht ausweisen. Keine Addition beider Steuerblöcke.
+2. **Wer bezahlt?** Finanzmodell (#80, #84) gibt jeder Einnahme oder Ausgabe eine Regel-ID, Zahler, Empfänger, Jahr und öffentliche Ebene. Die Programmvorschläge zur Deckung zuerst mit Betrag, Zeitpunkt und verdrängter Leistung prüfen. Doppelzählungen streichen. Unbezifferte Vorschläge bleiben offen. Erst auf die verbleibende Lücke die vier gemeinsamen Wege anwenden. Den Abgrenzungsrest im ifo-Block der Linken von +52,8 Mrd. € getrennt erklären oder sichtbar offenlassen. Er steht als Deckung nicht zur Verfügung.
+3. **Für wen kippt die Aussage?** Verteilungsanalyse (#88) zeigt vor und nach Finanzierung Euro, Anteil am Ausgangseinkommen, Gewinner und Verlierer innerhalb der Gruppen, beide Armutsgrenzen, Saldo und Schulden. Je Einkommen, Vermögen und Familientyp dieselben Ausgangsgruppen verwenden. Fehlende Verteilungen ausdrücklich kennzeichnen. Ergebnisse bei geänderter Vermögensspitze und förderfähiger Investitionsbasis erneut rechnen. Diese beiden Annahmen können bereits den öffentlichen Saldo oder das mittlere Haushaltsbudget im Vorzeichen ändern.
+4. **Wann reicht dieser Schritt?** Ein Nullpaket verändert nichts. Jede eigene Buchung hat eine Gegenbuchung. Summen stimmen vor Rundung, ungeklärte externe Reste und ausfallende Umlagen stehen getrennt. Paket, isolierte Maßnahme und Weglassen derselben Maßnahme machen Wechselwirkungen sichtbar. Für jedes Programm ist mindestens eine durchgehende Spur von der Programmstelle zur Gruppe und zum Staatskonto prüfbar. Die [38 von 70 Richtungswechsel](../forschung/inventur/finanzierung.csv) im alten Lauf sind die Vergleichsbasis. Änderungen müssen sich auf Eingaben, Umsetzung oder Gruppenzuordnung zurückführen lassen. Weniger Wechsel sind kein Qualitätsziel.
+
+Diese Lieferung hat Vorrang, weil wir alle sieben vorhandenen Rechnungen unmittelbar verbessern können. Ein unaufgelöster Rest begrenzt die Aussage zum jeweiligen Saldo. Er hält die folgenden unabhängigen Arbeiten nicht auf.
+
+## Reihenfolge nach Wirkung auf die Aussage
+
+Bewertet werden beobachtete Richtungswechsel, fehlende betroffene Gruppen, Vergleichbarkeit und die Möglichkeit, vorhandene Bausteine wiederzuverwenden. Der Aufwand ist relativ eingeschätzt. Die Reihenfolge ist eine fachliche Empfehlung für die Umsetzung. Sie sagt nichts über die politische Bedeutung eines Themas.
+
+| Rang und Zuständigkeit | Warum jetzt und welcher Aufwand? | Kleinste überprüfbare Lieferung |
+|---|---|---|
+| 1 · Konten und Verteilung #80 #84 #88 #92 | Gemessene Wechsel in allen sieben Programmen prüfen, vorhandene Läufe nutzen. Mittel | Tabelle und Kontenprüfung oben, getrennte Ergebnisse für gemeinsame und programmspezifische Finanzierung. |
+| 2a · Bevölkerung und Rechte #82 #87 | Aufenthalt kann verändern, wer in der Rechnung überhaupt vorkommt. Hoch. Die Definition der Gruppen kann parallel zu 1 beginnen. | Für alle sieben Programme Rechtsänderung, Berechtigte, Vollzugsquote, Frist, Kapazität und tatsächliche Bewegung trennen. Freiwillige und erzwungene Ausreise überschneidungsfrei, Familienbindung und Rechtsschutz separat. Ausgangskohorte und spätere Wohnbevölkerung mit Zu- und Abgängen jährlich abstimmen. Erwerb, Leistungen und kommunale Kosten je Szenario. Fehlende Fallzahlen als Bandbreite oder offen. |
+| 2b · Vergleichswährung #86 | Ohne einheitliche Kaufkraft ist eine gemeinsame Euro-Tabelle irreführend. Kleine erste Abgrenzung, hoher Modellaufwand. Parallel zu 2a. | Referenz in Euro und gesonderter Wechselpfad für Vertragswährung, Löhne, Sparguthaben, Schulden und Importpreise. Zunächst markieren, welche Ergebnisse vergleichbar bleiben. Ohne begründete Umrechnung keine gemeinsame Geldsumme. |
+| 3 · Rente und Pflege #82 #83 | Vorhandene Zuschläge lassen sich mit der Altersstruktur aus 2a verbinden. Hoch. | Erwerbsjahre, Eintritt, Beitragsbasis, Versicherte, Rentenhöhe, Pflegebedarf und Finanzierung für dieselben Jahrgänge. Weiterarbeit und früherer Eintritt als Gegenproben. Beitragszahlende, Rentenbezug und Kassen jährlich abstimmen. Langfristige Ansprüche neben dem Vierjahresfenster ausweisen. |
+| 4 · Arbeit, Betriebe und Lebenshaltung #83–85 | Lohn und Preis allein sagen wenig über verfügbare Zeit, Stellen und reale Kaufkraft. Hoch, schrittweise. | Erst Stunden, Stellen, Betreuung und Miete an denselben Fällen. Dann Gesundheit, Bildung, Energie, Mobilität, Nahrungsmittel, Investition und Kapazitäten. Preise, Importanteil und tatsächliche Beschäftigung variieren. Nachfrage, Wertschöpfung und Verteilung getrennt ausweisen. |
+| 5 · Weitere Institutionen und Teilhabe #85–87 | Viele Wirkungen brauchen eigene Größen. Pro Einzelfall teils klein. | Früher Testfall für #87 ist der Vereinszuschuss. Kosten bei bestehender Teilnahme und zusätzliche Eintritte unter Platzgrenzen ausweisen. Danach unter anderem Umwelt, Verwaltung, Handel, Sicherheit, Kultur und digitale Rechte mit betroffenen Gruppen, Vollzug und eigenen Messgrößen dokumentieren. |
+
+Die Reihenfolge gilt für die Integration. Rechte und Teilhabe werden bereits beim jeweiligen Eingriff erfasst. Eine gesperrte Währungsannahme blockiert keinen Rentenfall in der unveränderten Währung. Ein belegter großer Effekt oder eine bisher ausgeschlossene Bevölkerungsgruppe kann ein Feld vorziehen.
+
+## Was bis dahin ruht
+
+**#81 und [Entwurf #98](https://github.com/kaispriestersbach/deutschland-durchgerechnet/pull/98) sind bei `0461e683e4df433669ce93888b79cd8f61aac4c1` vorläufig eingefroren.** Offen halten. Keine weiteren Tarifoptimierungen, Beispielserien, Antragsarbeiten oder Anpassungen an einzelne Studienwerte. Die Anbindung vorhandener Regeln in #100 ist Integrationsarbeit. Eine Änderung der eingefrorenen Annahmen gehört separat begründet.
+
+* Einen belegten Rechenfehler mit reproduzierbarem Minimalfall, Quelle, Korrektur und Vorher-nachher-Ergebnis gesondert beheben. Der Bezugspunkt bleibt erhalten.
+* Eine Vertiefung erneut priorisieren, wenn neue nutzbare Daten eine konkrete offene Annahme entscheiden können oder der gemeinsame Lauf eine wesentliche ungeklärte Abweichung auf denselben Fällen zeigt. Vorher betroffene Gruppe, fragliche Regel, plausible Alternativen und entscheidende Ergebnisänderung benennen. Beispiel wäre ein Wechsel zwischen Gewinn und Verlust unter sonst gleichen Bedingungen.
+* Das [Lebensmittelbeispiel #91](../forschung/machbarkeit/README.md), den historischen Methodenpilot und die Manuskriptarbeit nur bei unmittelbarem Nutzen für die nächste Rechnung aufgreifen. Die ausstehende wissenschaftliche Prüfung bleibt sichtbar.
+
+## Was #88 nach jeder Lieferung prüft
+
+Die [Matrix](../forschung/inventur/Felder.md) und die [P1-Fragen](../forschung/inventur/fragen.csv) gegen die tatsächlichen Regeleingaben des neuen Commits aktualisieren. Pro Ergebnis Programmbeleg, Annahmen, Datenjahr, Vergleichsgruppe, fehlende Personen, Geld- oder Sachgröße und empfindlichste Variante zeigen. Ein Feld kann quantitativ, als Szenario, qualitativ oder weiter offen bearbeitet werden. Fehlende Daten und fehlende Forderungen unterscheiden. Bei nicht vergleichbaren Größen oder Annahmen mit Richtungswechsel nur bedingte Aussagen treffen. Eine Rangliste ganzer Programme ist mit diesem Stand nicht begründbar.

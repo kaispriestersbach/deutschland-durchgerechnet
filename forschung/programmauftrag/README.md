@@ -1,8 +1,8 @@
 # Sieben Wahlprogramme als Auftrag an die Simulation
 
-**Vertiefung zu #81** · [Familien und Transferfälle](r2/familien/README.md) · [Prüfplan für SOEP und PASS](r2/familien/Datenplan.md)
+**Aktueller Arbeitsauftrag 0.4** · Die [interne Simulation](../simulation/README.md) der wirtschaftlichen und sozialen Auswirkungen hat Vorrang. Der [Arbeitsplan](../../konzept/Entwicklungsplan-0.4.md) führt R0 bis R9 zusammen. Jeder Modelllauf weist aus, welche Programmteile abgebildet sind und was fehlt.
 
-**Aktueller Arbeitsauftrag 0.3.1** · Für die [Lebensmittelsteuer](../machbarkeit/Studie.md) die Fundstelle, die Eingangsgrößen der Haushalte und die Rechnung bis zum Staatshaushalt prüfen. Der [Zwölfwochenplan](../../konzept/Entwicklungsplan-0.3.1.md) stellt die breite Umsetzung von R3 bis R8 zurück.
+**Vertiefung zu #81** · [Familien und Transferfälle](r2/familien/README.md) · [Prüfplan für SOEP und PASS](r2/familien/Datenplan.md)
 
 **Konsolidiertes Regelregister · Bundestagswahl 2025 · 22. Dezember 2026**
 
@@ -30,7 +30,7 @@ Welche Politik verändert das verfügbare Einkommen, wer bezahlt sie und was ver
 
 [35 Themen mit PDF-Fundstellen](themen.md) · [105 Antworten auf 15 Vergleichsfragen](vergleich.csv) · [34 Prüffälle](prueffaelle.csv) · [Entwicklungsplan 0.3](../../konzept/Entwicklungsplan-0.3.md) · [Aufgaben auf GitHub](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/72)
 
-## Ausbau nach dem Machbarkeitsnachweis
+## Ausbau in der Simulationsphase
 
 Für die erste gemeinsame Rechenprobe brauchen wir einen Haushalt mit Erwerbs- und Kapitaleinkommen, einen Betrieb mit ausgewiesener Eigentümerschaft und eine öffentliche Kasse. Dieselben Personen altern, können ein Kind bekommen, zuziehen, ausreisen oder in Rente gehen. Für jeden Eingriff führen wir den Weg über die Beteiligten bis zum Budget und zum tatsächlichen Zugang zu Leistungen nach.
 

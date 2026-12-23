@@ -1,0 +1,19 @@
+Frage;Thema;Bezugspunkte;Teilregel;Referenz;Ohne_Einzelbezug;Gegenprobe
+Q01;Gemeinsamer Ausgangspfad;262;N36 N76 bsw-30.4 N10 linke-9.1 linke-9.2 linke-9.3 linke-9.4 bsw-27.1 gruene-39.2 linke-37.3 spd-26.1 fdp-40.2;N78 N77 K-spd-034-003.1;246;Veröffentlichung, Inkrafttreten und volle Wirkung einzeln datieren. Bei bereits geltender identischer Leistung muss die Differenz null sein.
+Q02;Haushalte und Finanzierung;19;N36;;18;Kredit, Umschichtung und offene Deckung getrennt rechnen. Einen Euro Ländertransfer auf beiden Seiten buchen und konsolidieren.
+Q03;Währungsordnung;3;;;3;Ausbleibender Wechsel, Übergang und Parallelwährung mit demselben Vertrag getrennt führen.
+Q04;Aufenthalt und Rückkehr;38;;;38;Gleiche Ausgangskohorte mit und ohne Duldung. Mehrfachberechtigung, ausstehende Entscheidung und tatsächlichen Abgang einzeln testen.
+Q05;Rentenvergleich;10;N76 bsw-30.4;N78 N77;6;Gleiche Beitragsdauer mit unterschiedlichen letzten Nettolöhnen. Systemniveau und individuelle Auszahlung nebeneinander führen.
+Q06;Rentenstufen und Steuer;10;bsw-30.4;;9;Je Programm Grenzen der Versicherungsjahre prüfen. Beim BSW mit 40 Jahren und 900 Euro beide Reihenfolgen testen. Um 2.000 Euro Monatsrente mit null und einem Euro Nebeneinkommen testen.
+Q07;Vermögen und Erbschaften;43;N10 linke-9.1 linke-9.2 linke-9.3 linke-9.4;;38;Für jeden Tarif knapp unter, an und über jeder Schwelle testen. Beim BSW 25, 100 und 1.000 Mio. Euro verwenden. Betriebsanteile, Schulden und Erbschaft getrennt verändern.
+Q08;Einkommensteuer;33;;;33;Bei gleichem Haushaltseinkommen Erwerbsanteile und Heiratsdatum variieren. Lohn und Kapitalertrag getrennt halten.
+Q09;Grundsicherung und Wohngeld;12;;;12;Einen Euro Mehrverdienst stufenweise in beiden Systemen prüfen. Mitwirkung, anerkannte Ausnahme und Sanktion getrennt setzen.
+Q10;Lohnuntergrenze;22;bsw-27.1 gruene-39.2 linke-37.3 spd-26.1;;18;Stunden zunächst festhalten. Minderjährige und Saisonarbeit getrennt prüfen. Danach Stunden und Beschäftigung variieren.
+Q11;Leistungen je Geburt;10;;;10;19.999 und 20.000 Euro Vorbeiträge, zwei Geburten und zwei Elternkonten prüfen. Reservierte und frei verteilbare Monate gegen die Gesamtdauer testen.
+Q12;CO₂-Erlöse und Strompreise;5;N36 fdp-40.2;K-spd-034-003.1;2;Bei gleichen Emissionen Erlöse unterhalb und oberhalb der Finanzierungszusagen prüfen. 2025 und 2026 getrennt halten.
+Q13;Prüfung und Rechtsänderung;2;;;2;Prüfung ohne Änderung und Umsetzung nach Prüfung getrennt darstellen. Reihenfolge nicht vorwegnehmen.
+Q14;Wohnungsbestand;3;;;3;3.000 und 3.001 Wohnungen im Einzelunternehmen und über zwei Töchter testen.
+Q15;Renteneintritt und Weiterarbeit;19;;;19;Identische Jahrgänge mit 39, 40, 44 und 45 Jahren vergleichen. Pflegezeit statt Beitragsjahr und Weiterarbeit mit 1.999 oder 2.001 Euro monatlich testen.
+Q16;Versichertenkreis und Rentenkasse;13;;;13;Bei gleichem Einkommen eine angestellte und eine selbstständige Person sowie einen Beamten im Bestand und beim Berufseintritt prüfen.
+Q17;Arbeit und Kapitalerträge;10;;;10;Bei gleicher Einkommenssumme Lohn durch Zinsen oder Dividenden ersetzen. Jeweils knapp unter und über dem Freibetrag sowie mit Vorjahresverlust testen.
+Q18;Zugang zur Existenzsicherung;16;;;16;Erstbeschäftigung vor und ab 2026, knapp unter und über drei oder zehn Beitragsjahren sowie Monat zwölf und dreizehn prüfen. Aufenthaltsstatus bei gleichem Bedarf wechseln.
