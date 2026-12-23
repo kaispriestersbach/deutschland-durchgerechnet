@@ -1,5 +1,7 @@
 # Was ändert sich für wen?
 
+**#82 · [Welche Haushalte gewinnen über ihre verbleibende Lebenszeit?](alter/Lebensbilanz.md)** Die Folgerechnung verbindet Rentenzahlungen und Pflegevorteile mit der Finanzierung und prüft, wann die Bilanz kippt.
+
 **#82 · [Wer bezahlt Rente und Pflege?](alter/Finanzierung.md)** Neun Finanzierungswege zeigen, wie sich die Last bis 2070 auf Haushaltseinkommen, private Arbeitskosten und Staatsschulden verteilt.
 
 **#82 · [Welche Entlastung bleibt bis 2070?](alter/Langfrist.md)** Die Folgerechnung erfasst Arbeitgeberbeiträge, fortlaufende Pensionen und nach dem Stichtag fällige Renten. Die ursprüngliche Kassenrechnung bleibt nachvollziehbar.

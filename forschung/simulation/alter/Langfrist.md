@@ -1,5 +1,7 @@
 # Wie viel Entlastung bleibt nach Pensionen und neuen Rentenansprüchen?
 
+**#82 · [Welche Haushalte gewinnen über ihre verbleibende Lebenszeit?](Lebensbilanz.md)** Die Folgerechnung verbindet Rentenzahlungen und Pflegevorteile mit der Finanzierung und prüft, wann die Bilanz kippt.
+
 **#82 · [Wer bezahlt Rente und Pflege?](Finanzierung.md)** Neun Finanzierungswege zeigen, wie sich die Last bis 2070 auf Haushaltseinkommen, private Arbeitskosten und Staatsschulden verteilt.
 
 **#82 · Arbeitsstand 23. Dezember 2026** · [Ausgangsrechnung](README.md) · [Jahreskonten](ergebnisse/oeffentlich.csv) · [Barwerte](ergebnisse/barwerte.csv) · [Gegenproben](ergebnisse/langfristproben.csv)
