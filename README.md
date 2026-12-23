@@ -8,7 +8,9 @@ Mit »Deutschland durchgerechnet« wollen wir die wirtschaftlichen und sozialen 
 
 [**Startseite ↗**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/) · [**Projektstand ↗**](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/72) · [**Demo starten ↗**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/demo.html) · [**Forschungskonzept interaktiv lesen ↗**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/konzept/Deutschland-durchgerechnet.html) · [**PDF (46 S.)**](konzept/Deutschland-durchgerechnet.pdf) · [**Mitforschen**](#mitforschen)
 
-**Externe Anfragen pausieren.** Zuerst entscheidet die Projektleitung über [Ziel, Trägerschaft, Zusammenarbeit und wissenschaftliche Betreuung](konzept/Projektentscheidung.md). Das gilt auch für kostenfreie Anfragen und Nachfragen.
+**Oberstes Ziel der aktuellen Phase ist die vollständige interne Simulation der sieben Programme.** Wir übersetzen die Entscheidungen in begründete Regeln, kalibrieren die Modelle, rechnen die Folgen gemeinsam durch und vergleichen die Ergebnisse. [Eigene Steuer- und Transferrechnung im Vergleich zum ifo](forschung/simulation/steuer/README.md) · [Erste Ergebnisse und lokale Ansicht](forschung/simulation/README.md) · [Arbeitsplan 0.4](konzept/Entwicklungsplan-0.4.md)
+
+Die [Projektentscheidung](konzept/Projektentscheidung.md) hält externe Anfragen ausgesetzt. Für die internen Läufe verwenden wir verfügbare Daten. Ein Paper steht erst nach dieser Phase zur Entscheidung.
 
 ## 35 Stunden Kita. Reicht das?
 
@@ -36,13 +38,19 @@ Der Pro-Kopf-Ausgleich ist ein eigenes Gedankenexperiment. Er stammt weder aus d
 
 Die zentrale Übersicht zum [**aktuellen Projektstand (Issue #72)**](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/72) zeigt Dir für jeden Meilenstein, welche Aufgaben noch offen sind und wovon sie abhängen. Über die Checkliste gelangst Du zu den einzelnen Issues und den zugehörigen Prüfunterlagen.
 
-**Arbeitsstand 0.3.1 · [Zwölfwochenplan](konzept/Entwicklungsplan-0.3.1.md)**
+**Arbeitsstand 0.4 · [Eigene Steuern und Transfers für sieben Programme](forschung/simulation/steuer/README.md)**
+
+Was ändert die Auslegung einer einzelnen Forderung? Bei der Linken steigt das mittlere Jahresnetto in unserer Rechnung um 421 € allein dadurch, dass der Grenzsteuersatz von 53 % erst ab 85.000 € gilt. Wir zeigen die [Abstände zum ifo](forschung/simulation/steuer/ergebnisse/vergleich.csv) für dieselben 5.243 gewichteten Profile, die Teilbeträge und den ungeklärten Rest. [Annahmen und Grenzen](forschung/simulation/steuer/Methode.md) gehören zu diesen Zwischenwerten.
+
+**Arbeitsstand 0.4 · [Gemeinsame Szenarien 2026–2029](forschung/simulation/README.md)**
+
+Welche Unterschiede bleiben bestehen, wenn dieselben Haushalte die Finanzierung mittragen? Die erste Rechnung koppelt sieben Bausteine und macht die offenen Bereiche je Programm sichtbar. Die [Jahresergebnisse](forschung/simulation/ergebnisse/jahre.csv) sind bedingte Zwischenwerte. Die vollständige Abbildung der Programme bleibt das Ziel.
 
 Was spart ein Haushalt, wenn die Umsatzsteuer auf bestimmte Lebensmittel von sieben auf fünf Prozent sinkt? Bei einem Einkauf für 107 € sind es bei voller Weitergabe 2 €. Bleibt der Preis gleich, spart er nichts. Die [erste Fallstudie](forschung/machbarkeit/Studie.md) zeigt an drei künstlichen Haushalten auch, wer nach einer Umlage draufzahlt.
 
-Im [Meilenstein zur Machbarkeit](https://github.com/kaispriestersbach/deutschland-durchgerechnet/milestone/11) haben die [Haushaltsdaten](forschung/machbarkeit/Bevoelkerung.md) und die [unabhängige Prüfung](forschung/p11/Auftrag-0.3.1.md) Vorrang. Die [EVS-Ausgabenprofile](forschung/machbarkeit/evs2023/Profile.md) und die [Sichtung der Preisstudien](forschung/machbarkeit/evs2023/Preisstudien.md) liegen vor. Die bundesweite Verteilung bleibt offen. Der Mindestlohn dient vorerst als dokumentierter Entwicklungsfall.
+Der [Meilenstein zur Machbarkeit](https://github.com/kaispriestersbach/deutschland-durchgerechnet/milestone/11) liefert Testfälle. [Haushaltsdaten](forschung/machbarkeit/Bevoelkerung.md), [EVS-Ausgabenprofile](forschung/machbarkeit/evs2023/Profile.md) und [Preisstudien](forschung/machbarkeit/evs2023/Preisstudien.md) fließen in den Modellbau ein. Die [unabhängige Prüfung](forschung/p11/Auftrag-0.3.1.md) bleibt eine spätere Aufgabe.
 
-**Konzept 0.3 · Phase −1** · Die [Auswertung der sieben Wahlprogramme](forschung/programmauftrag/README.md) verbindet 644 PDF-Seiten mit 35 Themen, Datenbedarf und Gegenproben. Der [Vergleich nach Themen](forschung/programmauftrag/themen.md) führt von der Fundstelle zur Aufgabe auf GitHub. Eine unabhängige Prüfung und die eigene bundesweite Simulation stehen aus.
+**Konzept 0.3 · Phase −1** · Die [Auswertung der sieben Wahlprogramme](forschung/programmauftrag/README.md) verbindet 644 PDF-Seiten mit 35 Themen, Datenbedarf und Gegenproben. Der [Vergleich nach Themen](forschung/programmauftrag/themen.md) führt von der Fundstelle zur Aufgabe auf GitHub.
 
 **[AI Peer Review zur Arbeitsfassung 0.3](forschung/ai-peer-review/0.3/README.md)** · Wer die Zusatzsteuer trägt, entscheidet in 11 von 84 künstlichen Haushaltsvergleichen darüber, ob ein Gewinn oder ein Verlust entsteht. Das [KI-Gutachten](forschung/ai-peer-review/0.3/Gutachten.md) zeigt auch, wie Annahmen zum Mindestlohn und fehlende Kita-Daten die Ergebnisse verändern. [PDF mit 9 Seiten](forschung/ai-peer-review/0.3/Peer-Review-0.3.pdf)
 
@@ -67,6 +75,8 @@ Offen sind unter anderem die [getrennte Sichtung der Studien](forschung/p05/READ
 
 Für die Offline-Nutzung das [Projekt als ZIP herunterladen](https://github.com/kaispriestersbach/deutschland-durchgerechnet/archive/refs/heads/main.zip) und entpacken. Die [Startseite](index.html), die Demo und die Lesefassung lassen sich direkt im Browser öffnen.
 
+- `python3 -B -m forschung.simulation.steuer.pruefen --lokal` berechnet die [eigenen Steuern und Transfers](forschung/simulation/steuer/README.md) samt ifo-Vergleich und Folgerechnung. Die Ansicht liegt in `output/forschung/simulation/steuer/index.html`.
+- `python3 -B -m forschung.simulation.pruefen --lokal` erzeugt die [interne Simulation](forschung/simulation/README.md) mit interaktiver Auswertung und sieben CSV-Dateien im Ordner `output/forschung/simulation`. Dazu genügt Python ab 3.9.
 - [demo.html](demo.html) enthält die Wahldemo. Für den optionalen lokalen Quellenlink das [Originalgutachten des ZEW](https://www.zew.de/fileadmin/FTP/gutachten/Bundestagswahlprogramme_ZEW_2025.pdf) unter `quellen/ZEW-2025.pdf` ablegen.
 - [konzept/Deutschland-durchgerechnet.html](konzept/Deutschland-durchgerechnet.html) enthält die interaktive Lesefassung. Auf den Seiten 5 und 6 lassen sich Arbeitsstunden und Kita-Öffnungszeiten verändern.
 

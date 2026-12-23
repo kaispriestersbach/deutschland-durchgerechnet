@@ -83,6 +83,10 @@ def main():
     subprocess.run([sys.executable, HERE / "programmauftrag" / "r2" / "kalibrierung" / "pruefen.py"], check=True)
     subprocess.run([sys.executable, HERE / "programmauftrag" / "r2" / "pruefen.py"], check=True)
     subprocess.run([sys.executable, HERE / "machbarkeit" / "pruefen.py"], check=True)
+    subprocess.run([sys.executable, "-B", "-m", "forschung.simulation.pruefen"],
+                   cwd=HERE.parent, check=True)
+    subprocess.run([sys.executable, "-B", "-m", "forschung.simulation.steuer.pruefen"],
+                   cwd=HERE.parent, check=True)
     subprocess.run([sys.executable, HERE / "p01" / "pruefung.py"], check=True)
     check_models(registry)
     sys.stdout.flush()

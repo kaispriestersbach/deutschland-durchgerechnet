@@ -1,0 +1,45 @@
+partei;block;register;bezug
+afd;tarif;afd-49.1;Grundfreibetrag, Folgeeckwerte als Annahme
+afd;familie;K-afd-060-004.1 afd-94.1;Familiensplitting, höherer Kinderfreibetrag nur im Nachbau
+afd;soli;afd-z015016.1;Wegfall
+afd;kapital;afd-52.1;Sparerbetrag
+afd;rente;afd-17.1;Zusatzfreibetrag, Erwerbsbedingung offen
+afd;funk;afd-35.3;Wegfall
+bsw;tarif;bsw-20.4 bsw-20.5;Konkretisierung des Tarifs aus Studie
+bsw;familie;bsw-z032005.1;Zwei Interpretationen der Gleichbehandlung
+bsw;kapital;bsw-20.3;Progressive Besteuerung
+bsw;sv;bsw-22.1 bsw-22.3 bsw-34.2;Freibetrag und höhere Beitragsgrenzen, Zusatzbeiträge
+bsw;mini;bsw-z021007.1;Vollständiger Übergang als Annahme
+bsw;rente;N74;Freibetrag bei fehlenden weiteren steuerpflichtigen Einkünften
+union;tarif;union-z014005.1 union-2.1 union-2.2;Tarifverlauf gemäß Studie
+union;soli;union-8.1;Wegfall
+union;sv;union-4.1;Proportionale Skalierung
+union;familie;union-42.1 union-42.2 union-42.3 union-42.5 union-z063022.1;Kindergeld und Freibetrag, Splitting, Betreuung, Eineltern
+union;rente;union-22.3;Steuerfreiheit für zusätzlichen Lohn
+union;hilfe;union-18.4 union-18.5 union-18.6;Erwerbsfreibeträge und Karenz, ohne Staffel nach Arbeitsjahren
+fdp;tarif;fdp-8.1 fdp-8.2 fdp-z014011.1;Eine Progressionszone
+fdp;soli;fdp-8.3;Wegfall
+fdp;familie;fdp-30.3;Betreuungsaufwendungen
+fdp;kapital;fdp-z016009.1;Sparerbetrag
+fdp;sv;fdp-z019004.1 fdp-z021022.1;Selbständigkeit und proportional gesenkte Beiträge
+fdp;hilfe;fdp-19.6 fdp-19.7 fdp-19.8;Integration und Erwerbsfreibeträge
+fdp;funk;fdp-26.2;Ausbildung als Näherung
+gruene;tarif;gruene-44.1 gruene-44.3;Erhöhter Grundfreibetrag und integrierter Soli
+gruene;soli;gruene-44.3;Integration über Tarif
+gruene;familie;gruene-z020004.1 gruene-44.2 gruene-z083004.1 gruene-z083005.1;Pauschbetrag, Gutschrift und Unterhaltsvorschuss
+gruene;mini;gruene-z069004.1;Ausnahmen für Rente und Ausbildung
+gruene;hilfe;gruene-30.1;Klimakomponente
+gruene;sv;gruene-59.2 gruene-59.3;Nur Gegenprobe mit zwei möglichen Freibeträgen
+gruene;familie;gruene-8.1 gruene-8.2 gruene-8.3;Neue Ehen nur als Gegenprobe
+linke;tarif;linke-12.1 linke-12.2 linke-12.3 linke-12.4;Tarifschwellen, zwei Annahmen zur Progression
+linke;familie;linke-67.1 linke-67.2 linke-z016015.1 linke-25.4 linke-25.6;Individualbesteuerung, Steuergutschrift, Kindergeld und Vorschuss
+linke;familie;linke-25.7;Altersausweitung des Vorschusses nur Gegenprobe
+linke;kapital;linke-z011033.1;Progressive Besteuerung
+linke;sv;linke-24.3 linke-30.1 linke-30.2 K-linke-018-005.2;Grenzen und Einbezug von Kapital
+linke;mini;linke-z026029.1;Mini- und Midijobs
+linke;hilfe;linke-23.1 linke-23.3 linke-25.5 linke-27.1;Mindestbedarf und Anrechnung, maximale Kinderzulage für alle Altersgruppen
+spd;tarif;spd-27.1;Interpretation des Ziels durch ifo
+spd;soli;spd-21.1;Fortführung, Freigrenze gemäß Studie
+spd;kapital;spd-21.2;Progressive Besteuerung
+spd;familie;spd-z027008.1;Gutschrift
+spd;mini;spd-14.3 spd-z014010.1 spd-z014010.2;Dynamisierte Grenze, weitergehender Übergang als Gegenprobe
