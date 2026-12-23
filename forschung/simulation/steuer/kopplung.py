@@ -42,7 +42,12 @@ def folge(daten, einzel):
         steuer = [r["saldo"] for r in gruppe]
         etat = summe(hh, [r["staat"] for r in gruppe])
         ag = -summe(hh, [r["ag"] for r in gruppe])
-        lasten = [-v for v in uebertragen(p, "mittel", hh)]
+        # Abgaben auf den Bestand betreffen nur die Folgejahre. Ältere
+        # Modellstände übertragen die Last aus dem separaten Vermögensraster.
+        if any("abgabe_folge_euro" in r for r in gruppe):
+            lasten = [-r["abgabe_folge_euro"] for r in gruppe]
+        else:
+            lasten = [-v for v in uebertragen(p, "mittel", hh)]
         schuld = defaultdict(float)
         for jahr in JAHRE:
             e = weitere(p, jahr, m, hh, steuer, etat, 0., ag, lasten)

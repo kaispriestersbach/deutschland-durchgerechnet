@@ -1,7 +1,7 @@
 """Vergleiche auf unveränderten Fällen. Der ifo-Vergleich kommt erst nach der Simulation."""
 from collections import defaultdict
 from dataclasses import dataclass, replace
-from math import exp
+from math import exp, fsum
 
 from .bestand import lesen, referenz, schwellen
 from .regeln import FELDER, IFO, PROGRAMM, Paket, auszahlen, fordere, rechnen
@@ -57,10 +57,10 @@ def raenge(zeilen, personen=True):
     def anzahl(z):
         f = z.h.fall
         return z.w*(len(f.erw)+len(f.alter) if personen else 1)
-    dezil = sum(map(anzahl, zeilen))/10
+    dezil = fsum(map(anzahl, zeilen))/10
     a = 0.
     for _, g in sorted(gruppen.items()):
-        b = a+sum(map(anzahl, g))/dezil
+        b = a+fsum(map(anzahl, g))/dezil
         # Auch sehr kleine Gewichte behalten, wenn der kumulierte Rang schon
         # auf die nächste Grenze rundet. Alle Fälle dieser Bindung bleiben zusammen.
         if b-a <= 1e-12:
@@ -82,14 +82,14 @@ def norm(zeilen, netto):
     for typ in TYPEN:
         sub = [(i, z.w, z.netto/100) for i, z in enumerate(zeilen) if z.h.fall.typ == typ]
         ziel = netto[typ]
-        masse = sum(w for _, w, _ in sub)
+        masse = fsum(w for _, w, _ in sub)
         l, r = -20., 20.
         for _ in range(60):
             b = (l+r)/2
             # Hebel sehr hoher Beträge begrenzen.
             roh = [(i, w*exp(b*min(x/ziel, 2)), x) for i, w, x in sub]
-            n = sum(w for _, w, _ in roh)
-            mw = sum(w*x for _, w, x in roh)/n
+            n = fsum(w for _, w, _ in roh)
+            mw = fsum(w*x for _, w, x in roh)/n
             if mw < ziel:
                 l = b
             else:

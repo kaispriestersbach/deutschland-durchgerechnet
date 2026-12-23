@@ -66,7 +66,7 @@ def berechnen():
                 bevoelkerung=list(profile(daten, modell)), faelle=einzel)
 
 
-def ansicht(tabellen, ziel):
+def ansicht(tabellen, ziel, quelle=ORT):
     daten = {"parteien": PARTEIEN, "anzahl": len(tabellen["bevoelkerung"])}
     for k, zeilen in tabellen.items():
         if k in LOKAL:
@@ -76,9 +76,9 @@ def ansicht(tabellen, ziel):
         (ziel/(k+".csv")).write_text(s, encoding="utf-8")
         if k not in LOKAL:
             daten[k] = list(csv.DictReader(io.StringIO(s), delimiter=";"))
-    (ziel/"Methode.md").write_bytes((ORT/"Methode.md").read_bytes())
+    (ziel/"Methode.md").write_bytes((quelle/"Methode.md").read_bytes())
     (ziel/"Steuerregeln.md").write_bytes((STEUER/"Methode.md").read_bytes())
-    vorlage = (ORT/"ansicht.html").read_text(encoding="utf-8")
+    vorlage = (quelle/"ansicht.html").read_text(encoding="utf-8")
     fordere(vorlage.count("/*DATEN*/") == 1, "Ansicht")
     html = vorlage.replace("/*DATEN*/", json.dumps(daten, ensure_ascii=False, allow_nan=False,
                                                    separators=(",", ":")).replace("<", "\\u003c"))
