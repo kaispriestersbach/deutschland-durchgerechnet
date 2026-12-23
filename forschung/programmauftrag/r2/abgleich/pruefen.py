@@ -46,18 +46,18 @@ def bmwsb():
         yield dict(**z, Modell_EUR=geld//100)
 
 
-def paar(lohn, kapital, n, k, p, quelle, h=None, quote=10000, kalt=None, gerade=False, beitraege_fest=False):
+def paar(lohn, kapital, n, k, p, quelle, h=None, quote=10000, kalt=None, gerade=False, beitraege_fest=False, *, zweit=0):
     posten = []
     betraege = []
     for q in ("", p):
-        z = konto(lohn, kapital, n, k, q, quelle, gerade, beitraege_fest)
+        z = konto(lohn, kapital, n, k, q, quelle, gerade, beitraege_fest, zweit=zweit)
         soll = None
         if h is not None:
             fordere((n, k) == (h.n, len(h.alter)), "Abweichende Bedarfsgemeinschaft")
             if kalt is None:
-                weg = (anspruch(h, lohn, kapital, z, q, quelle), 0, 0)
+                weg = (anspruch(h, lohn, kapital, z, q, quelle, zweit=zweit), 0, 0)
             else:
-                weg = vorrang(h, lohn, kapital, z, q, quelle, kalt)
+                weg = vorrang(h, lohn, kapital, z, q, quelle, kalt, zweit=zweit)
             soll = sum(weg)
             for key, x in zip(("Grundzahlung", "Wohngeld", "KiZ"), weg):
                 z[key] = 12*anteil(x, quote)
@@ -133,7 +133,7 @@ LAEUFE = ("A", "Programm fest", "A Bezug", "Programm Bezug", "Vollbezug", "57 Pr
           "Gerade fest", "Vorrang Lohnindex", "Beiträge fest")
 
 
-def profil(h, p, name, alt, *, kdu=KDU):
+def profil(h, p, name, alt, *, kdu=KDU, zweit=0):
     n, k = personen(h)
     lohn, kapital = alt["Lohn"], alt["Kapital"]
     quelle = IFO if name.startswith("ifo") else ZEW if name.startswith("ZEW") else PROGRAMM
@@ -152,7 +152,7 @@ def profil(h, p, name, alt, *, kdu=KDU):
             quote = 5700
     kalt = anteil(bg.wohnen, 8400) if "Vorrang" in name else None
     delta, a, b = paar(lohn, kapital, n, k, p, quelle, bg, quote, kalt,
-                       name == "Gerade fest", name == "Beiträge fest")
+                       name == "Gerade fest", name == "Beiträge fest", zweit=zweit)
     direkt = sum(delta.values())
     for key in ("Grundzahlung", "Wohngeld", "KiZ"):
         delta.setdefault(key, None)

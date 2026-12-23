@@ -1,5 +1,7 @@
 # Gemeinsame Ausgangshaushalte für #92
 
+[**Verteilungsprüfung und Paarlöhne 2025**](paare/README.md) · Mikrozensus, EVS-Lohnanteile und Steuer- und Transfervergleich bei unverändertem Haushaltsbrutto.
+
 [**Fortschreibung auf 2025 und neue Steuer- und Transferrechnung**](jahr2025/README.md) · Vergleich auf denselben Profilen und mit aktualisierten Gewichten. Die folgenden Beispiele bleiben auf dem Ausgangsstand 2018.
 
 [**Steuer- und Transferrechnung mit verfeinerten Haushalten**](steuer/README.md) · Vergleich mit den unveränderten 267 Ausgangsprofilen und Abdeckung nach Einkommen.

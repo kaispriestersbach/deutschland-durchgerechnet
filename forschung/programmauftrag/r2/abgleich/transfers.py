@@ -63,7 +63,7 @@ def frei(brutto, k, p="", quelle=PROGRAMM):
 
 
 def anspruch(h, lohn, kapital, konto, p="", quelle=PROGRAMM, *,
-             kindeseinkommen=0, abgesenkt=False, normaltarif=False, nettolohn=None):
+             kindeseinkommen=0, abgesenkt=False, normaltarif=False, nettolohn=None, zweit=0):
     k = len(h.alter)
     fordere(kindeseinkommen >= 0 and (k or not kindeseinkommen), "Kindeseinkommen")
     schon = (h.n+k)*1500000
@@ -71,15 +71,18 @@ def anspruch(h, lohn, kapital, konto, p="", quelle=PROGRAMM, *,
         schon += 2500000
     if h.geld > schon:
         return 0
-    arbeit, sonst, kinder = anrechenbar(h, lohn, kapital, konto, p, quelle, normaltarif, nettolohn)
+    arbeit, sonst, kinder = anrechenbar(h, lohn, kapital, konto, p, quelle, normaltarif, nettolohn, zweit)
     return max(0, bedarf(h, p, abgesenkt=abgesenkt)-arbeit-sonst-kinder-kindeseinkommen)
 
 
-def anrechenbar(h, lohn, kapital, konto, p, quelle, normaltarif=False, nettolohn=None):
+def anrechenbar(h, lohn, kapital, konto, p, quelle, normaltarif=False, nettolohn=None, zweit=0):
     k = len(h.alter)
     # Kapitalentnahme und Lohnsteuer sind ohne Einzeldaten nicht trennscharf.
     netto = nettolohn if nettolohn is not None else cent(lohn+sum(konto[t] for t in ("Tarif", "Beiträge", "Soli", "Gutschrift")), 12)
-    arbeit = max(0, netto-frei(cent(lohn, 12), k, "" if normaltarif else p, quelle))
+    fordere(zweit == 0 or h.n == 2 and 0 < zweit < lohn, "Zweiter Erwerbsfreibetrag")
+    loehne = (lohn-zweit, zweit) if zweit else (lohn,)
+    abzug = sum(frei(cent(x, 12), k, "" if normaltarif else p, quelle) for x in loehne)
+    arbeit = max(0, netto-abzug)
     kinder = 0 if p == "linke" and quelle == PROGRAMM else konto["Kindergeld"]//12
     sonst = h.rest+cent(kapital+konto["Kapitalsteuer"], 12)
     return arbeit, sonst, kinder

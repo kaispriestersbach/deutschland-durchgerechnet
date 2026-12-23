@@ -77,6 +77,7 @@ def main():
     subprocess.run([sys.executable, HERE / "bevoelkerung" / "pruefen.py"], check=True)
     subprocess.run([sys.executable, HERE / "bevoelkerung" / "steuer" / "pruefen.py"], check=True)
     subprocess.run([sys.executable, HERE / "bevoelkerung" / "jahr2025" / "pruefen.py"], check=True)
+    subprocess.run([sys.executable, HERE / "bevoelkerung" / "paare" / "pruefen.py"], check=True)
     subprocess.run([sys.executable, HERE / "programmauftrag" / "r0" / "pruefen.py"], check=True)
     subprocess.run([sys.executable, HERE / "programmauftrag" / "r0" / "zweit" / "abgleich.py"], check=True)
     subprocess.run([sys.executable, HERE / "programmauftrag" / "r0" / "konsens" / "register.py"], check=True)
