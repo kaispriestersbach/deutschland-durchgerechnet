@@ -1,0 +1,19 @@
+Frage;Läufe;Reichweite;Prüfung im gemeinsamen Modell;Offen
+Q01;Referenz|Start 2027|Ziel indexiert|Basis indexiert|Beide indexiert;Rechnung;2025 als Preisbasis, Beginn, Referenz und Reformindex getrennt variieren;Rechtsvollständigkeit und rechtzeitige Veröffentlichung der Programmfassung
+Q02;Offen|Steuer|Kürzung|Kredit|Fonds|Fonds Kredit|Kredit begrenzt;Rechnung;Ebenen, Steuerlast, Leistungsrückforderung, Restschuld und Finanzaktiva abgleichen;Tatsächliche Titel und Kreditgrenzen, Recht und EU-Gegenfinanzierung
+Q03;Referenz;Vergleichsgrenze;Nur Euro, Lauf mit Währungswechsel gesperrt. Gesonderte Vertragsprobe in R0;Kurs, Vertragsumstellung, Außenhandel und Preise
+Q04;Prüfung|Abreise;Beobachtung;H7 erst bei gesetztem tatsächlichem Fortzug im Juli 2027 aus der Inlandsrechnung nehmen;Recht, Vollzug, Kosten und Einkommen nach Wegzug
+Q05;Referenz|Rente;Bezugsgröße;Individuelle Rentenzahlung von Haushaltsnetto und gesetzlichem Systemniveau trennen;Lebenseinkommen, Durchschnittsentgelt und künftige Anpassungen
+Q06;Offen|Rentenfolge;Rechnung;Zuschlag und Untergrenze tauschen, Transfer und Jahrestarif neu rechnen;Anrechenbare Jahre, Brutto- oder Nettoversprechen und weitere Einkünfte
+Q07;Vermögen|Vermögen gesamt;Grenzfall;Jährlich unveränderte Bemessungsgrundlage bei H4, Zahlung an Länder und Liquidität prüfen;Bewertung, Eigentumskette, Stundung, Reaktion und Fortschreibung
+Q08;Freibetrag|Übertrag;Rechnung;Tarif auf Jahreseinkommen, H2 alternativ mit Übertrag des zweiten Freibetrags;Vollständiger Tarif, Wahlrecht, Kinder und Sonderausgaben
+Q09;Lohn|Lohn Entzug 90|Kürzung|Kürzung mit Schutz;Rechnung;Aufstockung von H1 mit zwei Entzugssätzen, Finanzierung erst danach;Tatsächliche Leistungskombination, Nichtbezug und Sanktionen
+Q10;Lohn|Offen;Rechnung;Lohnuntergrenze bei festen Stunden, Beiträge beider Seiten, Transfer und Steuer;Ausnahmen, Kommissionspfad und Beschäftigungsreaktion
+Q11;Geburt|Geburt sofort;Rechnung;Ein Konto H2, Erstattung oder aus Steuern ersetzter Beitrag, Restguthaben vortragen;Mehrlinge, Elternkonten, Verfall und zusätzliche Geburten
+Q12;Energie;Rechnung;Gebundene Erlöse, entfallende Einnahmen und Netzhilfe einmal buchen;Durchreichung und reale CO₂-Menge
+Q13;Rechtsprüfung;Verfahrensgrenze;Prüfauftrag ohne unterstellte Gesetzesänderung oder Geldwert;Rechtsfolgen separat fachlich untersuchen
+Q14;Wohnungen|Konzern;Bestandsgrenze;Objekte unter zwei Gesellschaften oder einem Konzern zählen. Geldwirkung gesperrt;Kontrolle, Übernahme, Entschädigung, Mieten und Finanzierung
+Q15;Weiterarbeit;Rechnung;H5 arbeitet bereits nach Regelalter, Modellfreibetrag nur auf Lohn;Freigrenze, Rentenzugang und zusätzliche Arbeitsstunden
+Q16;Grenze;Rechnung;H4 höhere Beitragsgrenze mit Arbeitgeber- und Arbeitnehmeranteil;Aus den Mehrbeiträgen entstehende Rentenansprüche
+Q17;Kapital;Rechnung;B2 schüttet an H4 aus, Quellenabzug beim Jahresausgleich anrechnen;Verluste, Vorbelastung und Veräußerungszeitpunkt
+Q18;Versicherung;Rechnung;H6 nach 36 Beitragsmonaten sechs oder zwölf Monate ALG und anschließend neue Bedarfsprüfung;Rahmenfrist, Wartezeit und Ausnahmen

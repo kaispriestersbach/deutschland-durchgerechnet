@@ -1,0 +1,78 @@
+[
+  {
+    "gemeinsame_streuung_euro": 0,
+    "halbbreite_normal_bekannte_varianz_euro": 18.543384239207416,
+    "simulation": {
+      "abdeckung": {
+        "anteil": 0.962,
+        "mcse": 0.004275277768753747
+      },
+      "ablehnung_je_wirkung_cent": {
+        "-2500": {
+          "anteil": 0.7965,
+          "mcse": 0.009002437170011241
+        },
+        "0": {
+          "anteil": 0.038,
+          "mcse": 0.004275277768753745
+        },
+        "2500": {
+          "anteil": 0.7965,
+          "mcse": 0.009002437170011241
+        }
+      },
+      "gemeinsame_streuung_cent": 0,
+      "halbbreite_cent": 1788.3558927317392,
+      "innerhalb_testschritt": {
+        "anteil": 0.9955,
+        "mcse": 0.0014966211945579198
+      },
+      "laeufe": 2000,
+      "mcse_halbbreite_cent": 6.072669624845884,
+      "mcse_mittel_cent": 18.330354657251224,
+      "regionen": 24,
+      "testschritt_cent": 2500,
+      "verzerrung_cent": -10.17104539663745,
+      "ziehungen": 9999
+    },
+    "standardfehler_im_kunstmodell_euro": 8.273115763993903
+  },
+  {
+    "gemeinsame_streuung_euro": 12,
+    "halbbreite_normal_bekannte_varianz_euro": 32.66950734272298,
+    "simulation": {
+      "abdeckung": {
+        "anteil": 0.7805,
+        "mcse": 0.009255262016820486
+      },
+      "ablehnung_je_wirkung_cent": {
+        "-2500": {
+          "anteil": 0.6755,
+          "mcse": 0.010468995892634595
+        },
+        "0": {
+          "anteil": 0.2195,
+          "mcse": 0.009255262016820486
+        },
+        "2500": {
+          "anteil": 0.6935,
+          "mcse": 0.010309164612130316
+        }
+      },
+      "gemeinsame_streuung_cent": 1200,
+      "halbbreite_cent": 1788.3558927317392,
+      "innerhalb_testschritt": {
+        "anteil": 0.9955,
+        "mcse": 0.0014966211945579198
+      },
+      "laeufe": 2000,
+      "mcse_halbbreite_cent": 6.072669624845884,
+      "mcse_mittel_cent": 32.260538807848384,
+      "regionen": 24,
+      "testschritt_cent": 2500,
+      "verzerrung_cent": 27.57850931707265,
+      "ziehungen": 9999
+    },
+    "standardfehler_im_kunstmodell_euro": 14.575474072716963
+  }
+]

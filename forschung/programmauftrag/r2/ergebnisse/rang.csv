@@ -1,0 +1,13 @@
+ID;Typ;Einkommen;Einkommen_Rang;Einkommen_Basis;Vermögen;Vermögen_Rang;Vermögen_Basis;Privat;Betrieb
+H1;Teilzeit mit Kind;Mitte;5;19969.23;Mitte;5;2000.00;2000.00;0.00
+H2;Neuehe mit Kind und einem Lohn;Mitte;7;22284.44;Mitte;7;61000.00;61000.00;0.00
+H3;Kleine Rente mit Wartezeit;unten;3;17900.00;Mitte;6;3000.00;3000.00;0.00
+H4;Gehalt und mittelbarer Firmenbesitz;oben;10;68712.27;oben;12;120000000.00;2000000.00;118000000.00
+H5;Rente und Weiterarbeit;Mitte;8;32967.80;Mitte;8;389000.00;389000.00;0.00
+H6;Berufseinstieg mit Schulden;Mitte;6;20560.00;unten;1;-11500.00;-11500.00;0.00
+H7;Kein Erwerb und Grundzahlung;unten;1;14400.00;unten;2;1000.00;1000.00;0.00
+H8;Hohes Gehalt ohne große Rücklagen;oben;11;88628.92;unten;2;1000.00;1000.00;0.00
+H9;Niedrige Rente mit wertvollem Haus;unten;4;19181.00;oben;10;2203000.00;2203000.00;0.00
+H10;Bestandsehe mit einem Lohn;oben;9;36486.67;oben;9;480000.00;480000.00;0.00
+H11;Hohe Kapitalerträge;oben;12;258204.75;oben;11;10850000.00;10850000.00;0.00
+H12;Teilzeit ohne Antrag;unten;2;14574.00;unten;2;1000.00;1000.00;0.00

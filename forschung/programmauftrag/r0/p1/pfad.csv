@@ -1,0 +1,8 @@
+Jahr;Funktion;BIP_real_kalenderbereinigt_pct;HVPI_pct;Herkunft;Grundfreibetrag_EUR;Tarifquelle;Mindestlohn_EUR_h;Lohnquelle
+2025;Brücke;0.2;2.4;B01;12096;B02 B03;12.82;B04
+2026;Vergleich;0.8;2.1;B01;12348;B02 B03;offen;Kommissionspfad
+2027;Vergleich;0.9;1.9;B01;12348;Fortgeltung B02;offen;Kommissionspfad
+2028;Vergleich;0.9;1.9;Annahme letzte Rate;12348;Fortgeltung B02;offen;Kommissionspfad
+2029;Vergleich;0.9;1.9;Annahme letzte Rate;12348;Fortgeltung B02;offen;Kommissionspfad
+2035;Anschluss;offen;offen;Szenario;offen;Szenario;offen;Szenario
+2045;Anschluss;offen;offen;Szenario;offen;Szenario;offen;Szenario

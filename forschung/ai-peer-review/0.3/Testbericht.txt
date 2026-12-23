@@ -1,0 +1,47 @@
+Deutschland durchgerechnet · Abschlussmeldungen der Prüfungen
+22. Dezember 2026 · Python 3.9.6
+
+Git-Archiv · Forschung
+Ran 262 tests in 3.797s
+
+OK
+
+Git-Archiv · Pilot
+Ran 693 tests in 46.132s
+
+OK
+
+Lokaler Export · Forschung
+Ran 262 tests in 3.880s
+
+OK
+
+Lokaler Export · Pilot ohne Laufdaten
+Ran 818 tests in 55.713s
+
+OK (skipped=18)
+
+Lokaler Export · Pilot mit Laufdaten
+Ran 823 tests in 40.437s
+
+OK
+
+Auszug aus den Prüfprogrammen
+
+644 Seiten, 35 Felder, 105 Vergleichsbelege und 34 Prüffälle
+R1 · 40 Läufe, 160 Jahresergebnisse und 120 öffentliche Kontoauszüge geprüft. Synthetische Fälle.
+R2 · 240 Jahresvergleiche und 168 Erwerbsvarianten geprüft. Synthetisch.
+P04 · Datierung und Inhalt beider Protokolle geprüft. Auswertung gesperrt.
+P05 · 500 Treffer, 32 Dubletten, 468 Datensätze für A und B, 68 ähnliche Titelgruppen.
+P09 · Zwei Übergaben, drei Varianten und sechs isolierte Marktproben geprüft.
+P10 · 5 technische Prüfungen bestanden, 19 empirische Prüfaufträge ohne Freigabe.
+P11 · 5 technische Gegenproben bestanden. Fachlich ungeprüft.
+P12 · Fünf Entscheidungsvorlagen, kein externes Votum, kein Pilotbeschluss.
+
+Eigenständige Neuberechnung von M.1 ab H.1, K.1 und L.1
+10 Tests in pilot.test_mobilitaet erfolgreich. Dateien bytegleich.
+ecdc397489bd0286d87db32dad1e25dea72e4d27502306166d23a7cf035413ef  Pfade.json
+fba7c361eac3a5f6f436c9ab0288527321507bc71e56fc2d73af091add5467b4  Ergebnisse.json
+
+Zusatzproben Git-Archiv und lokaler Arbeitsstand
+Alle vergleichbaren Felder identisch. M.1 nur im lokalen Arbeitsstand.

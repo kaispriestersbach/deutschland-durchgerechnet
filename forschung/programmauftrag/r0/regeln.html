@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Einzelregeln · Deutschland durchgerechnet</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142d37;background:#f5f5ee;font:16px/1.48 system-ui,sans-serif}
+main{max-width:1320px;margin:auto;padding:2rem}a{color:#026164}h1,h2{font-family:Georgia,serif;line-height:1.13}
+h1{font-size:clamp(2rem,4vw,3rem);margin:.5rem 0}h2{font-size:1.55rem;margin:.75rem 0}
+h3{font-size:1rem;margin:1.3rem 0 .5rem}header{font-weight:650;color:#165e5d}
+form{display:flex;flex-wrap:wrap;gap:.7rem;align-items:end}label{flex:1;font-size:.86rem;font-weight:600;min-width:145px}label:first-child{flex:2}
+input,select,button{font:inherit;color:inherit;background:white;padding:.6rem;border:1px solid #94aba7;border-radius:4px;max-width:100%}
+select,input{width:100%;margin-top:.25rem}button{cursor:pointer}button:hover{background:#e3efeb}
+#count{font-size:.9rem;font-weight:600}section{display:grid;grid-template-columns:35% minmax(0,1fr);gap:1.4rem}
+nav,article{overflow:auto;max-height:68vh;border:1px solid #c8d3cd;border-radius:6px;background:white}
+nav button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid #d5dfda;border-radius:0;padding:1rem}
+button[aria-current=true]{border-left:5px solid #0e726a;background:#ddefe8}
+small{display:block;font-weight:620;font-size:.8rem;margin-bottom:.3rem;color:#436467}
+article{padding:1.4rem;overflow-wrap:anywhere}article p{margin:.5rem 0}
+dl{font-size:.93rem;display:grid;grid-template-columns:38% auto;margin:.65rem 0}dt,dd{margin:0;padding:.3rem;border-bottom:1px solid #dce5df}
+dt{color:#436467}dd{font-weight:520}.offen{color:#85441c;background:#fff2da;padding:.8rem}
+blockquote{margin:.6rem 0;padding:.1rem 1rem;border-left:3px solid #94aba7;font:1rem/1.55 Georgia,serif}
+mark{background:#ddefe8;color:inherit}footer{margin-top:1rem;font-size:.9rem}
+@media(max-width:760px){main{padding:1rem}section{grid-template-columns:1fr;gap:.75rem}nav{max-height:30vh}article{max-height:none;padding:1rem}label:first-child{min-width:100%}}
+</style>
+<main>
+<header>Deutschland durchgerechnet · Bundestagswahl 2025 · R0</header>
+<h1>Vom Programm zur Einzelregel</h1>
+<p>Erstlesung aller sieben Programme. Zu jeder Position gibt es ein Profil. Die Modellvorschläge sind regelbasiert zugeordnet und fachlich zu prüfen. Ein Zahlenwert kann auch ein Ziel oder eine Grenze sein. Keine Regel ist zur Berechnung freigegeben.</p>
+<form id="filter">
+<label>Suche<input id="q" type="search" placeholder="Regel, ID, Text oder Annahme"></label>
+<label>Programm<select id="partei"><option value="">Alle Programme</option></select></label>
+<label>Thema<select id="feld"><option value="">Alle Themen</option></select></label>
+<label>Art<select id="art"><option value="">Alle Arten</option></select></label>
+<label>Bearbeitung<select id="stand"><option value="">Alle Einträge</option><option>Finanzierung offen</option><option>Zuständigkeit offen</option><option>Zeitraum offen</option><option>Mit Zahlenwert</option><option>Mit eigenem Profil</option><option>Ohne eigenes Profil</option><option>Einzellesung</option><option>Einzelwert mit Modellvorschlag</option><option>Modellvorschlag</option></select></label>
+<button type="reset">Zurücksetzen</button>
+</form>
+<p id="count" aria-live="polite"></p>
+<section><nav id="liste" aria-label="Gefundene Einträge"></nav><article id="blatt" aria-live="polite"></article></section>
+<footer><a href="../index.html">Seiten vollständig lesen</a> · Originale und Textauszüge bleiben lokal. Ein Fragezeichen steht für eine ungeklärte Angabe.</footer>
+</main>
+<script>
+const d=/*DATEN*/;
+const el=id=>document.getElementById(id), alle=Object.values(d.regeln), teile=d.seiten.flatMap(s=>s.teile);
+const pos=new Map(teile.map((t,i)=>[t.id,i]));
+const span=r=>[pos.get(r.Textteil),pos.get(d.enden[r.ID]?.Bis_Textteil||r.Textteil)];
+const extra=r=>teile[pos.get(d.zusatz[r.ID]?.Textteil)];
+const profil=r=>d.parameter[r.ID]||d.parameter[r.Bezug];
+function put(target,tag,txt,cls=''){
+ const e=document.createElement(tag);e.textContent=txt;e.className=cls;target.append(e);return e;
+}
+for(const [k,v] of Object.entries(d.quellen))el('partei').add(new Option(v.name,k));
+for(const [k,v] of Object.entries(d.felder))el('feld').add(new Option(v.Thema,k));
+for(const k of [...new Set(alle.map(r=>r.Art))].sort())el('art').add(new Option(k,k));
+function label(r){return d.quellen[r.Programm].name+' · S. '+r.PDF+' · '+r.Art}
+function show(r,button){
+ el('liste').querySelector('[aria-current]')?.removeAttribute('aria-current');
+ button.setAttribute('aria-current','true');
+ const a=el('blatt'),f=d.felder[r.Feld],g=d.fragen[r.Feld],p=profil(r), [l,h]=span(r);
+ a.replaceChildren();a.scrollTop=0;
+ put(a,'small',label(r)+' · '+r.ID+' · '+r.Ankerstatus);
+ put(a,'h2',r.Lesart);
+ if(r.Ankerstatus==='Suchvorschlag')put(a,'p','Die Textstelle ist automatisch vorgeschlagen. Das Original und den Zusammenhang vor einer Übernahme prüfen.','offen');
+ if(r.Bezug!=='–')put(a,'p','Überschneidung mit '+r.Bezug+' · '+d.regeln[r.Bezug].Lesart+'. Reichweite abgleichen und nicht doppelt zählen.');
+ if(p){
+  put(a,'h3','Was für die Rechnung offen ist · '+p.ID);
+  put(a,'small',p.Herleitung);
+  put(a,'p',p.Offene_Annahme,'offen');
+  const dl=put(a,'dl','');
+  for(const [k,v] of Object.entries(p))if(!['ID','Offene_Annahme','Herleitung'].includes(k)){
+   put(dl,'dt',k.replaceAll('_',' '));put(dl,'dd',v==='?'?'?  offen':v);
+  }
+  const peers=alle.filter(x=>x.Programm===r.Programm&&x.ID!==p.ID&&d.parameter[x.ID]?.Paket===p.Paket);
+  if(peers.length)put(a,'p','Im selben Paket prüfen · '+peers.map(x=>x.ID).join(', '));
+ }else{
+  put(a,'p','Kein eigenes Profil. Leitfrage zum Thema „'+f.Thema+'“ für die Einheit „'+g.Modelleinheit+'“','offen');
+  put(a,'p',g.Offene_Annahme);
+ }
+ put(a,'h3','Original im Zusammenhang · '+r.Textteil);
+ const b=put(a,'blockquote','');
+ for(let i=l-1;i<=h+1;i++)if(teile[i]?.id.startsWith(r.Programm+'-')){
+  put(b,i>=l&&i<=h?'mark':'span',teile[i].text.replace(/\x84/g,'•')+' ');
+ }
+ if(extra(r)){
+  put(a,'h3','Getrennter Satzteil · '+extra(r).id);
+  put(a,'blockquote',extra(r).text);
+ }
+ const link=put(a,'a','PDF ab Seite '+r.PDF+' öffnen ↗');link.href=d.quellen[r.Programm].url+'#page='+r.PDF;link.target='_blank';link.rel='noopener';
+ put(a,'h3','Gegenprobe im Feld '+f.Thema);
+ put(a,'p',g.Empfindlichkeit+'.');put(a,'p',f.Gegenprobe);
+}
+const suche=alle.map(r=>{
+ const [l,h]=span(r);
+ return [...Object.values(r),...Object.values(profil(r)||{}),extra(r)?.text,...teile.slice(l,h+1).map(t=>t.text)].join(' ').toLowerCase();
+});
+const luecken={'Finanzierung offen':'Finanzierung','Zuständigkeit offen':'Zuständigkeit','Zeitraum offen':'Zeit'};
+if(alle.some(r=>r.Ankerstatus==='Suchvorschlag'))el('stand').add(new Option('Suchvorschlag'));
+function passt(r,s){
+ const p=d.parameter[r.ID];
+ if(!s||s===r.Ankerstatus)return true;
+ if(s==='Ohne eigenes Profil')return !p;
+ return p&&(s==='Mit eigenem Profil'||s===p.Herleitung||
+  (s==='Mit Zahlenwert'&&p.Wert!=='?')||p[luecken[s]]==='?');
+}
+function filter(){
+ const q=el('q').value.trim().toLowerCase(),k=el('partei').value,f=el('feld').value,t=el('art').value,s=el('stand').value;
+ const result=alle.filter((r,i)=>(!k||r.Programm===k)&&(!f||r.Feld===f)&&(!t||r.Art===t)&&
+ passt(r,s)&&
+ (!q||suche[i].includes(q)));
+ el('count').textContent=result.length+' von '+alle.length+' Einträgen · '+result.filter(r=>d.parameter[r.ID]).length+' mit Parametern';
+ const nav=el('liste');nav.replaceChildren();nav.scrollTop=0;
+ function weiter(start){
+  const ende=Math.min(start+120,result.length);
+  for(const r of result.slice(start,ende)){
+   const btn=put(nav,'button','');put(btn,'small',label(r)+' · '+r.ID);put(btn,'span',r.Lesart);
+   btn.onclick=()=>show(r,btn);
+  }
+  if(ende<result.length){
+   const mehr=put(nav,'button','Weitere Einträge laden · '+(result.length-ende)+' verbleiben');
+   mehr.onclick=()=>{mehr.remove();weiter(ende);nav.children[ende].focus()};
+  }
+ }
+ weiter(0);
+ if(result.length)show(result[0],nav.firstChild);else el('blatt').textContent='Kein Treffer für diese Auswahl. Eine fehlende Position lässt sich daraus nicht ableiten.';
+}
+el('filter').oninput=filter;el('filter').onreset=()=>setTimeout(filter,0);el('filter').onsubmit=e=>e.preventDefault();filter();
+</script></html>

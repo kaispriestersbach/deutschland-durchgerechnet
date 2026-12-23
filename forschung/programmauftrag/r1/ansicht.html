@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wer trägt die Kosten? · Deutschland durchgerechnet</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ee;color:#153237;font:16px/1.5 system-ui,sans-serif}
+main{width:min(1120px,93%);margin:28px auto 70px}
+header{border-top:5px solid #134f4b;border-bottom:1px solid #b5c5bf;padding:18px 0}
+h1,h2,h3{font:normal clamp(37px,5vw,62px)/1.08 Georgia,serif;letter-spacing:-.025em;margin:10px 0}
+h2{font-size:clamp(25px,3vw,34px)}h3{font-size:23px}
+p{margin:8px 0;max-width:85ch}small,.tag,label,button,th,.note,summary{font-size:14px;font-weight:600}
+a,summary,.tag{color:#155a53}.tag{text-transform:uppercase;letter-spacing:.1em;font-size:12px}
+button,select{cursor:pointer;font:inherit;border:1px solid #6c8885;background:white;color:inherit;border-radius:4px;padding:8px 14px}
+button[aria-pressed=true]{color:white;background:#155a53;border-color:#155a53}
+nav,#wege,.head{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+nav,.head{justify-content:space-between}nav{margin:20px 0}label select{margin-left:7px}
+section,.kpi{background:white;border:1px solid #cfdbd6;border-radius:5px}
+section{margin-top:16px;padding:16px 21px}.kpi{padding:16px 18px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.kpi b{display:block;font:normal clamp(24px,3vw,34px)/1.5 Georgia,serif;font-variant-numeric:tabular-nums}
+.kpi small,.note{color:#486160}.call{background:#e5efeb;border-left:4px solid #155a53;padding:12px 16px;margin-top:12px}
+.danger{background:#fff0df;border-color:#ad5528}.down{color:#a2451e}.up{color:#11685e}
+.scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:15px}
+td,th{padding:8px 9px;border-bottom:1px solid #dfe6e2;text-align:right;white-space:nowrap}
+th{color:#456460;font-size:13px}td:first-child,th:first-child{text-align:left}
+tr.sel{background:#eaf2ef;font-weight:650}.axis{position:relative;height:12px;min-width:110px}
+.axis:after{content:"";position:absolute;left:50%;height:100%;border-left:1px solid #8e9e9a}
+.axis i{position:absolute;height:8px;top:2px;background:#177467}.axis i.neg{background:#b3572d}
+td.chart{width:27%}td.desc{white-space:normal;min-width:176px}summary{cursor:pointer;margin:8px 0}
+details{margin-top:12px}.foot{margin-top:27px;color:#526768;font-size:14px}
+@media(max-width:710px){.grid{grid-template-columns:1fr;gap:6px}.kpi{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 11px}.kpi b{white-space:nowrap;font-size:22px}
+section{padding:11px 12px}main{margin-top:13px}td,th{padding:7px 5px;font-size:13px}td.desc{min-width:100px;font-size:12px}td.chart{width:20%}.axis{min-width:56px}nav button{padding:7px 9px;font-size:14px}
+nav{margin:12px 0}#wege{gap:4px}.extra{display:none}}
+</style>
+<main>
+<header>
+<div class="tag">Deutschland durchgerechnet · R1 · Synthetischer Modelltest</div>
+<h1>Wer trägt die Kosten?</h1>
+<p>Sieben Haushalte, zwei Betriebe und fünf öffentliche Ebenen. Vergleiche dieselbe Reform mit der gemeinsamen Referenz. Alle Beträge gelten nur für diese erfundenen Fälle.</p>
+<details><summary>Welche Maßnahmen und Annahmen stecken darin?</summary>
+<p>Wir kombinieren vier Eingriffe zu einem Testpaket. Die Lohnuntergrenze steigt auf 15 € pro Stunde und der Grundfreibetrag auf 15.000 € pro Jahr. Bei Renten kommen zuerst 120 € im Monat hinzu, dann greift die Untergrenze nach Versicherungsjahren. 2026 ersetzt ein kommunaler Bauauftrag von 12.000 € den bisherigen über 2.000 €. Die EU steuert 1.000 € bei.</p>
+<p>Die Zusammenstellung dient dem Rechentest und gehört zu keinem Parteiprogramm. Stunden und reale Konsummengen bleiben fest. Beiträge, Tarif, Grundzahlungen und Finanzierung sind vereinfachte Modellregeln. Der Vergleich nutzt für alle Beteiligten dieselben Ausgangsdaten. Die Finanzierungsentscheidung fällt jeweils im Dezember.</p>
+</details>
+</header>
+<nav aria-label="Vergleich auswählen"><div id="wege" role="group" aria-label="Finanzierungsweg"></div>
+<label>Jahr<select id="jahr"><option>2026</option><option>2027</option><option>2028</option><option>2029</option></select></label></nav>
+<div class="grid" aria-live="polite">
+<div class="kpi"><small>Zusätzlicher Bedarf vor Schuldendienst</small><b id="bedarf"></b></div>
+<div class="kpi"><small>Offene Deckung im Jahr</small><b id="offen"></b></div>
+<div class="kpi"><small>Nettoänderung aller Haushalte</small><b id="netto"></b></div>
+</div>
+<div id="hinweis" class="call"></div>
+<section>
+<div class="head"><h2>Wer gewinnt, wer verliert?</h2><label>Beträge<select id="preis"><option value="Netto">nominal</option><option value="Real">in Euro von 2025</option></select></label></div>
+<div class="note">Verfügbares Jahreseinkommen nach Finanzierung im Vergleich zur Referenz</div>
+<div class="scroll" id="hh"></div>
+<div id="warnung" class="call danger" hidden></div>
+<details><summary>Direkte Wirkung und zusätzliche Belastung je Haushalt</summary><div class="scroll" id="last"></div></details>
+</section>
+<section>
+<h2>Warum sich die Einzelwirkungen nicht einfach addieren</h2>
+<p id="wechsel"></p><div class="scroll" id="einzeln"></div>
+</section>
+<section>
+<h2>Wo kommt das Geld an?</h2>
+<p class="note">Veränderungen im gewählten Jahr, nominal in Euro</p>
+<div class="scroll" id="betriebe"></div>
+<p id="bilanz" class="call"></p>
+<details open><summary>Öffentliche Konten vor und nach Ausgleich</summary>
+<p>Der Bund gleicht die Änderungen bei Ländern, Kommunen und Kassen im Modell aus. Die Zeile Inland enthält jede externe Zahlung einmal. Die EU bleibt separat.</p>
+<div class="scroll" id="staat"></div></details>
+</section>
+<section>
+<h2>Wie entwickelt sich die Finanzierung?</h2>
+<div class="scroll" id="pfad"></div><p id="ende"></p>
+<details><summary>Annahmen im Vergleich</summary><div class="scroll" id="sens"></div>
+<p>Jeweils Summe der jährlichen offenen Beträge und der Zahlungen nach 2029. Die Indexvarianten verändern die nominalen Freibeträge. Der spätere Start verschiebt auch den Bauauftrag.</p></details>
+</section>
+<p class="foot">Wahlvergleich mit Informationsschluss 22.02.2025. Die Beispielrechnung enthält vereinfachte Regeln und angenommene Jahrespfade. Sie erlaubt keine Hochrechnung für Deutschland. <a href="zahlungen.csv" download>Alle Buchungen der fünf Hauptläufe in Cent herunterladen</a></p>
+</main>
+<script type="application/json" id="daten">__DATEN__</script>
+<script>
+const $=id=>document.getElementById(id)
+const d=JSON.parse($('daten').textContent)
+const eur=(n,plus=false)=>(plus&&n>0?'+':'')+(n/100).toLocaleString('de-DE',{minimumFractionDigits:2,maximumFractionDigits:2})+' €'
+const sign=n=>eur(n,true)
+const add=(el,t,s,c)=>{let a=document.createElement(t);el.append(a);if(s!=null)a.textContent=s;if(c)a.className=c;return a}
+function table(id,head,rows,selected=-1){
+ const el=$(id);el.replaceChildren()
+ const tab=add(el,'table'),tr=add(add(tab,'thead'),'tr')
+ head.forEach(h=>add(tr,'th',h))
+ const body=add(tab,'tbody')
+ rows.forEach((row,i)=>{
+  let tr=add(body,'tr',null,i===selected?'sel':'')
+  row.forEach(x=>{
+   if(typeof x==='object'){
+    let box=add(add(tr,'td',null,'chart'),'div',null,'axis')
+    let bar=add(box,'i',null,x.v<0?'neg':'')
+    bar.style.width=Math.abs(x.v)*49+'%'
+    bar.style.left=(50+Math.min(x.v,0)*49)+'%'
+   }else add(tr,'td',x,/^−|^-/u.test(x)?'down':/^\+/.test(x)?'up':id==='hh'&&row[0]===x?'desc':'')
+  })
+ })
+}
+let weg='Offen'
+const wege=['Offen','Steuer','Kürzung','Kredit']
+for(const w of wege){let b=add($('wege'),'button',w);b.onclick=()=>{weg=w;zeige()}}
+function zeige(){
+ let jahr=Number($('jahr').value),preis=$('preis').value
+ for(let b of $('wege').children)b.setAttribute('aria-pressed',String(b.textContent===weg))
+ const rows=(k,w=weg)=>d[k].filter(x=>x.Jahr===jahr&&x.Lauf===w)
+ const basis=(k,x)=>rows(k,'Referenz').find(y=>x.Konto===y.Konto)
+ const z=rows('varianten')[0],h=rows('haushalte')
+ $('bedarf').textContent=eur(z.Bedarf)
+ $('offen').textContent=eur(z.Lücke)
+ $('netto').textContent=sign(z.Delta_Netto)
+ $('hinweis').textContent={
+ Offen:'Der zusätzliche Bedarf bleibt offen. Der Modellhaushalt der öffentlichen Hand hat dafür keine weitere Einnahme oder Kreditaufnahme vorgesehen.',
+ Steuer:'Die zusätzliche Abgabe von '+eur(z.Zusatzsteuer)+' verteilt sich nach Bruttolohn und Ausschüttung auf die Haushalte. Renten bleiben ausgenommen.',
+ Kürzung:'Von den ausgezahlten Grundzahlungen werden anteilig '+eur(z.Kürzung)+' zurückgefordert. Das kann einzelne Haushalte überfordern.',
+ Kredit:'Der Bund nimmt '+eur(z.Neu)+' auf. Zins und Tilgung auf ältere Zusatzkredite betragen '+eur(z.Schuldendienst)+' und bleiben offen.'
+ }[weg]
+ const delta=x=>x['Delta_'+preis],max=Math.max(1,...h.map(x=>Math.abs(delta(x))))
+ table('hh',['Haushalt','Referenz','Reform','Änderung','Saldo'],h.map(x=>[x.Konto+' · '+d.typen[x.Konto],eur(basis('haushalte',x)[preis]),eur(x[preis]),sign(delta(x)),{v:delta(x)/max}]))
+ table('last',['Nominal','Vor Finanzierung¹','Zusatzlast','Nach Finanzierung¹','Rest nach Konsum'],h.map(x=>[x.Konto,sign(x.Delta_Netto+x.Zusatzlast),eur(x.Zusatzlast),sign(x.Delta_Netto),eur(x.Rest)]))
+ add($('last'),'small','¹ Änderung gegenüber der Referenz.')
+ const schutz=rows('varianten','Kürzung mit Schutz')[0];const warnings=h.filter(x=>x.Fehlbetrag>0)
+ $('warnung').hidden=!warnings.length
+ $('warnung').textContent=warnings.map(x=>x.Konto+' fehlen im gewählten Jahr einschließlich eines möglichen Übertrags bis zu '+eur(x.Fehlbetrag)+'. Der angenommene Konsum lässt sich mit den verfügbaren Mitteln nicht finanzieren.').join(' ')+(warnings.length?' Begrenzen wir die Rückforderung auf das nach Konsum und Rücklagen verfügbare Geld, bleiben im Staatshaushalt dieses Jahres '+eur(schutz.Lücke)+' offen.':'')
+ let wi=d.wechselwirkungen.filter(x=>x.Jahr===jahr&&['H3','Gesamt'].includes(x.Konto))
+ $('wechsel').textContent='Bei H3 wird der höhere Freibetrag erst nach der Rentenerhöhung wirksam. Der gemeinsame Betrag übersteigt die Summe der beiden Einzelwirkungen um '+eur(wi[0].Wechselwirkung)+' im Jahr. Die Tabelle zeigt die Änderung vor Gegenfinanzierung.'
+ table('einzeln',['Haushalt','Summe der Einzelwirkungen','Gemeinsam','Differenz'],wi.map(x=>[x.Konto,sign(x.Summe),sign(x.Gemeinsam),sign(x.Wechselwirkung)]))
+ table('betriebe',['Betrieb','Umsatz','Löhne','Arbeitgeberbeiträge','Operativer Saldo'],rows('betriebe').map(x=>[x.Konto,...['Umsatz','Lohn','Arbeitgeber','Operativ'].map(k=>sign(x[k]-basis('betriebe',x)[k]))]))
+ $('bilanz').textContent='Haushalte '+sign(z.Delta_Netto)+' · Betriebe '+sign(z.Delta_Betriebe)+' · Primärsaldo Inland '+sign(z.Delta_Primär)+' · EU '+sign(z.Delta_EU)+' · Summe '+eur(z.Delta_Netto+z.Delta_Betriebe+z.Delta_Primär+z.Delta_EU)
+ table('staat',['Ebene','Direkter Kasseneffekt','Primärsaldo Δ','Nettokredit Δ','Kasse nach Finanzierung Δ'],rows('staat').map(x=>[x.Konto,sign(x.Direkt),...['Primärsaldo','Nettokredit'].map(k=>sign(x[k]-basis('staat',x)[k])),sign(x.Delta)]),5)
+ let pfad=d.varianten.filter(x=>x.Lauf===weg)
+ table('pfad',['Jahr','Bedarf','Zins und Tilgung¹','Neue Kredite','Lücke','Zusatzschuld Ende'],pfad.map(x=>[String(x.Jahr),...['Bedarf','Schuldendienst','Neu','Lücke','Zusatzschuld'].map(k=>eur(x[k]))]),jahr-2026)
+ $('ende').textContent='¹ Nur Zusatzkredite. Bis 2029 bleiben insgesamt '+eur(z.Lücken_bis_2029)+' ungedeckt. Ab 2030 folgen weitere '+eur(z.Raten_ab_2030)+' Zins und Tilgung aus diesen Krediten.'
+ table('sens',['Variante','Offen 2026–2029','Raten danach'],d.varianten.filter(x=>x.Jahr===2029&&[...wege,'Kürzung mit Schutz','Start 2027','Rentenfolge','Ziel indexiert','Basis indexiert','Beide indexiert','Kredit 1 %','Kredit 5 %','Kredit begrenzt'].includes(x.Lauf)).map(x=>[x.Lauf,eur(x.Lücken_bis_2029),eur(x.Raten_ab_2030)]),wege.indexOf(weg))
+}
+$('jahr').onchange=zeige;$('preis').onchange=zeige;zeige()
+</script>
+</html>

@@ -1,0 +1,525 @@
+ID;Programm;Von;Bis;Feld;Lesart
+afd-001-X;afd;1;8;X;Titel, Beschluss, Inhaltsverzeichnis
+afd-009-X;afd;9;10;X;Trennblätter
+afd-011-UN;afd;11;13;UN;Soziale Marktwirtschaft und Unternehmertum stärken
+afd-011-BI;afd;11;13;BI;Talente früh fördern
+afd-011-LO;afd;11;13;LO;Schwarzarbeit und Lohndumping in Subunternehmerketten als Problembeschreibung
+afd-014-EN;afd;14;14;EN;Laufzeiten von Kohlekraftwerken verlängern, Verbot von Gas- und Ölheizungen aufheben, Nord Stream reaktivieren, Energie- und Stromsteuer senken, Windkraftausbau stoppen
+afd-014-UN;afd;14;14;UN;Lieferkettengesetz und EU-Richtlinie abschaffen
+afd-015-MO;afd;15;15;MO;Verbrennerverbot und Flottengrenzwerte aufheben
+afd-015-IN;afd;15;15;IN;Genehmigungen vereinfachen, Verkehrswege sanieren und digitale Infrastruktur schneller ausbauen
+afd-015-FO;afd;15;15;FO;KMU-freundliches Weltraumgesetz
+afd-015-AU;afd;15;15;AU;Handelshemmnisse abbauen
+afd-016-ZI;afd;16;17;ZI;Ausgewanderte zurückgewinnen
+afd-016-SO;afd;16;17;SO;Grundsicherung aktivierend ausgestalten
+afd-016-BI;afd;16;17;BI;Finanzbildung stärken
+afd-016-UN;afd;16;17;UN;Gründung vereinfachen
+afd-018-RE;afd;18;19;RE;Versicherungsfremde Leistungen aus Steuern finanzieren, Politiker einbeziehen, nach 45 beitragsberechtigten Arbeitsjahren abschlagsfrei, Fernziel am letzten Nettolohn orientiert
+afd-020-RE;afd;20;20;RE;Zuverdienst bei Hinterbliebenen nicht anrechnen, Elternschaft höher vergüten, steuerfinanziertes Depot mit 100 € monatlich bis 18 für Neugeborene mit deutscher Staatsangehörigkeit und dauerhaftem Inlandsaufenthalt
+afd-021-FA;afd;21;21;FA;20.000 € Geburtsprämie bei entsprechenden Rentenbeiträgen, sonst Beitragsgutschrift, Erziehungsgeld in den ersten drei Jahren
+afd-021-ST;afd;21;21;ST;Zusätzlicher Freibetrag von 12.000 € für arbeitende Rentner
+afd-021-KI;afd;21;21;KI;Wohnortnahe Plätze mit Vorrang für arbeitende Alleinerziehende und Doppelverdiener
+afd-021-ZI;afd;21;21;ZI;Zuwanderung auf qualifizierte Arbeitskräfte begrenzen
+afd-022-LO;afd;22;22;LO;Bei erster sozialversicherungspflichtiger Beschäftigung ab 2026 nach drei vollen Beitragsjahren sechs Monate Arbeitslosengeld, je zwei weitere Jahre ein Monat mehr, private Vermittlung ab Kündigung für über 50-Jährige
+afd-022-GE;afd;22;22;GE;Bürgergeldbeiträge aus Steuern finanzieren, Kranken- und Pflegeversicherung organisatorisch zusammenführen
+afd-023-SO;afd;23;25;SO;Aktivierende Grundsicherung anstelle Bürgergeld, Benachteiligung in der Grundsicherung im Alter bei Nebenbedingungen ändern
+afd-023-LO;afd;23;25;LO;Mindestlohn in Werkstätten durch Umschichtung ermöglichen
+afd-026-SO;afd;26;26;SO;Gemeinnützige Arbeit nach sechs Monaten, Bürgergeld für Ausländer an zehn Jahre Erwerbstätigkeit ohne Aufstockung knüpfen und auf ein Jahr begrenzen
+afd-026-MI;afd;26;26;MI;Aufenthaltsstatus bei Reisen ins Herkunftsland entziehen
+afd-027-SO;afd;27;27;SO;Mehrfachbezug durch Identitätsprüfung verhindern, Warenkorb neu prüfen
+afd-027-LO;afd;27;27;LO;Weiterbildung an belegten Vermittlungserfolg des Trägers knüpfen
+afd-028-GE;afd;28;29;GE;Krankenhausbudgets statt Fallpauschalen, ambulante Budgetierung abbauen, Versand verschreibungspflichtiger Medikamente untersagen und Arzneiproduktion zurückholen
+afd-028-PF;afd;28;29;PF;Häusliche Pflege stärker vergüten und Angehörige entlasten
+afd-030-GE;afd;30;31;GE;Pandemiepolitik aufarbeiten, WHO reformieren oder austreten, Widerspruchslösung bei Organspenden ablehnen
+afd-030-VI;afd;30;31;VI;Pubertätsblocker und bestimmte Eingriffe bei Minderjährigen verbieten
+afd-032-GE;afd;32;34;GE;Cannabisfreigabe zurücknehmen, Impfpflichten ablehnen, Impfschäden leichter anerkennen, Standards für ausländisches Fachpersonal
+afd-032-DI;afd;32;34;DI;Zentrale Patientendatenbank ablehnen, Notfalldaten auf der Karte befürworten
+afd-034-BE;afd;34;34;BE;Bürokratie im Gesundheitswesen abbauen und Selbstverwaltung stärken
+afd-035-X;afd;35;36;X;Trennblätter
+afd-037-WO;afd;37;37;WO;Erwerb durch Selbstnutzer steuerlich entlasten, 20 % Grunderwerbsteuer für ausländische Käufer mit Hauptwohnsitz außerhalb der EU
+afd-037-ST;afd;37;37;ST;Grundsteuer abschaffen
+afd-037-EN;afd;37;37;EN;Gebäudeenergiegesetz abschaffen
+afd-038-WO;afd;38;38;WO;Eigentumsbildung erleichtern, Einheimische bevorzugen, kommunales Wohngeld ergänzen
+afd-039-WO;afd;39;39;WO;Mietpreisbremse und Mietendeckel ablehnen
+afd-039-IN;afd;39;39;IN;Spannbetonbauweise neu bewerten, notwendige Reparaturen und Sanierungen durchführen
+afd-040-EN;afd;40;42;EN;Windkraft begrenzen, fossile Versorgung und Kernenergie ausbauen, Gasleitungen reparieren
+afd-043-MO;afd;43;45;MO;Begleitetes Fahren ab 16, Antriebsauswahl offenhalten, Dieselfahrverbote kritisieren und allgemeines Tempolimit ablehnen, Lkw-Stellplätze ausbauen
+afd-046-MO;afd;46;47;MO;Netz und Takt vor Ticketsubventionen priorisieren, Luftverkehrsteuer abschaffen, Seehäfen entlasten
+afd-048-DI;afd;48;51;DI;Analogen Zugang sichern, Sozialbewertung ablehnen, Ortung begrenzen, NetzDG rückabwickeln, Datenschutzaufsicht stärken, offene Software und KI
+afd-052-X;afd;52;54;X;Trennblätter
+afd-055-HA;afd;55;56;HA;Schuldenbremse einhalten, Ausgaben und NGO-Zuwendungen kürzen, Zuwanderungskosten ausweisen, Aufgaben und Finanzierung verbinden
+afd-057-ST;afd;57;58;ST;Einkommensteuertarif vereinfachen, Gastronomie mit 7 % besteuern
+afd-057-UN;afd;57;58;UN;Rechtsformneutral besteuern
+afd-057-KL;afd;57;58;KL;CO₂-Abgaben abschaffen
+afd-059-ST;afd;59;60;ST;Grundfreibetrag 15.000 €, Tarifeckwerte verschieben, Grundsteuer abschaffen und Ausfälle kompensieren, Familiensplitting
+afd-059-EU;afd;59;60;EU;Eigenständige EU-Besteuerung ablehnen
+afd-061-VE;afd;61;61;VE;Ausgesetzte Vermögensteuer und Erbschaftsteuer abschaffen
+afd-061-ST;afd;61;61;ST;Sparerpauschbetrag auf 6.672 € für Ledige erhöhen
+afd-062-GA;afd;62;64;GA;Euro-System verlassen, nationale Währung mit möglicher Parallelwährung, Goldreserven sichern
+afd-065-EU;afd;65;67;EU;EU-Schulden und gemeinsame Einlagensicherung ablehnen
+afd-065-GA;afd;65;67;GA;Risiken aus Target-Forderungen begrenzen
+afd-065-FI;afd;65;67;FI;EZB-Maßnahmen zur Marktbeeinflussung beenden, Taxonomievorgaben kritisieren
+afd-068-GA;afd;68;69;GA;Bargeldannahme sichern, digitalen Euro ablehnen
+afd-068-FI;afd;68;69;FI;Bitcoin-Nutzung und Eigenverwahrung erleichtern
+afd-070-X;afd;70;72;X;Trennblätter
+afd-073-AG;afd;73;75;AG;Direktvermarktung und Hofnachfolge stärken, Agrarförderung umstellen und Auflagen reduzieren
+afd-076-AG;afd;76;78;AG;Lebensmittel kennzeichnen, regionale Schlachtung fördern, Tiertransporte auf sechs Stunden begrenzen, Ausnahmen für Zucht beachten
+afd-079-NA;afd;79;81;NA;Agro-PV auf Agrarflächen ablehnen, Folgen von Windenergie für Boden und Wind untersuchen
+afd-079-KL;afd;79;81;KL;Pariser Abkommen verlassen
+afd-082-NA;afd;82;84;NA;Wolf regulieren und Wasserversorgung öffentlich halten
+afd-082-AG;afd;82;84;AG;Fangquoten, Küstenfischerei und Angelmöglichkeiten sichern
+afd-085-X;afd;85;86;X;Trennblätter
+afd-087-AU;afd;87;88;AU;Nationale Souveränität und Diplomatie stärken, EU-Osterweiterung ablehnen
+afd-089-VW;afd;89;90;VW;Wehrpflicht mit Ersatzdienst wieder einsetzen, Material und Personal der Bundeswehr stärken
+afd-091-AU;afd;91;93;AU;Abrüstungsabkommen erneuern, US-Waffenstationierung ablehnen, Russland-Sanktionen aufheben
+afd-094-AU;afd;94;95;AU;Entwicklungshilfe an China beenden, Handel auch mit China und BRICS ausbauen, Vorbehalte zu Mercosur
+afd-094-UN;afd;94;95;UN;Schlüsselindustrien schützen
+afd-096-AU;afd;96;97;AU;Auslandskultur und deutsche Sprache fördern, Entwicklungshilfe stärker an Rücknahmebereitschaft und Haushaltslage binden
+afd-098-X;afd;98;100;X;Trennblätter
+afd-101-MI;afd;101;102;MI;Remigration umfasst Abschiebung vollziehbar Ausreisepflichtiger, freiwillige Rückkehr fördern, Widerruf bei Wegfall des Fluchtgrunds und vorrangige Rückführung bestimmter Gruppen
+afd-103-MI;afd;103;105;MI;National über Asylzugang entscheiden, Grenzzurückweisung, freiwillige Aufnahmeprogramme für Afghanistan beenden, Arbeitserlaubnisse für Antragsteller und Abgelehnte einschränken
+afd-106-MI;afd;106;106;MI;Aufnahme und Asylverfahren bündeln, Sachleistungen vor Bezahlkarte, Leistungen für Ausreisepflichtige reduzieren
+afd-107-MI;afd;107;109;MI;Duldungs- und Bleiberegeln ändern, Rücknahme über Visa und Hilfen verhandeln, Schutzstatus syrischer Staatsangehöriger prüfen, freiwillige Rückkehr bewerben
+afd-110-ZI;afd;110;112;ZI;Integration stärker einfordern, Einbürgerung frühestens nach zehn Jahren und Mehrstaatigkeit begrenzen
+afd-110-WO;afd;110;112;WO;Zuweisung von Asylsuchenden und -berechtigten regional beschränken, u. a. Schwelle über 25 % Nicht-EU-Migranten im beschriebenen Quartier prüfen
+afd-113-ZI;afd;113;114;ZI;Rückgewinnung und Blaue Karte für Fachkräfte, insbesondere MINT
+afd-113-UN;afd;113;114;UN;Automatisierung zur Fachkräftesicherung
+afd-115-X;afd;115;116;X;Trennblätter
+afd-117-SI;afd;117;120;SI;Strafverfolgungsbefugnisse anpassen, Personalmangel und Gefährdungszulagen bei der Polizei
+afd-117-JU;afd;117;120;JU;Strafmündigkeit ab zwölf, Jugendstrafrecht nur unter 18
+afd-121-SI;afd;121;123;SI;Waffenrecht neu fassen, Förderung extremistischer Vereine unterbinden
+afd-121-VI;afd;121;123;VI;Religiöse Paralleljustiz sanktionieren
+afd-124-VI;afd;124;126;VI;Moscheeorganisationen und religiöse Bekleidung beschränken
+afd-124-SI;afd;124;126;SI;Grenzbefugnisse der Bundespolizei erweitern
+afd-127-X;afd;127;128;X;Trennblätter
+afd-129-DE;afd;129;132;DE;Volksentscheide auf Bundesebene, nationale Entscheidungshoheit stärken
+afd-133-DE;afd;133;135;DE;Meinungsäußerung und Parteienbeteiligung an Medien neu regeln, Gewaltenteilung stärken
+afd-133-VI;afd;133;135;VI;Geschlechterquoten ablehnen
+afd-135-DE;afd;135;135;DE;Absenkung des Wahlalters unter 18 ablehnen
+afd-136-DE;afd;136;140;DE;Wahlrecht, Amtszeiten, Parteien- und Stiftungsfinanzierung ändern
+afd-136-JU;afd;136;140;JU;Richterauswahl und Weisungsrechte reformieren
+afd-136-SI;afd;136;140;SI;Nachrichtendienste neu ordnen
+afd-141-EU;afd;141;141;EU;EU durch Bund europäischer Nationen ersetzen
+afd-142-X;afd;142;144;X;Trennblätter
+afd-145-FA;afd;145;149;FA;Eltern zeitlich entlasten und Mehrgenerationenmodelle stärken, Betreuungsgehalt am früheren Nettolohn orientieren, Ehe-Startkredit mit kindbezogenem Teilerlass, Geburtsprämie wie Seite 21
+afd-145-ST;afd;145;149;ST;Kinderfreibetrag anheben und Kinderbedarf mit 7 % besteuern
+afd-145-LO;afd;145;149;LO;Telearbeit erleichtern
+afd-150-VI;afd;150;153;VI;Abbruchberatung verschärfen, Leihmutterschaft ablehnen, Selbstbestimmungsgesetz zurücknehmen, Sexualpädagogik beschränken
+afd-154-FA;afd;154;156;FA;Mediation verpflichtend, Wechselmodell bei Einigkeit im gleichen Schulbezirk, Inobhutnahmen und Gutachten regeln
+afd-157-X;afd;157;158;X;Trennblätter
+afd-159-BI;afd;159;162;BI;Schulpflicht zur Bildungspflicht lockern, gegliedertes Schulsystem und Leistung stärken, Vorschule nach Bedarf bei Entwicklungs- und Sprachdefiziten, berufliche Bildung aufwerten
+afd-163-BI;afd;163;164;BI;Islamunterricht ablehnen, Diplom und Magister zurückholen, Hochschulzugang über Eignung prüfen
+afd-163-SP;afd;163;163;SP;Religionsbedingte Befreiung muslimischer Schüler vom Schwimm- und Sportunterricht ablehnen. Keine Beitragsregel für Vereine
+afd-165-FO;afd;165;168;FO;Strategische Technologien, Kernforschung, Recycling und Raumfahrt fördern, Regeln für Gentechnik ändern
+afd-169-X;afd;169;170;X;Trennblätter
+afd-171-KU;afd;171;173;KU;Leitkultur, Mundarten und Denkmäler fördern, Erinnerungspolitik neu gewichten
+afd-174-KU;afd;174;174;KU;Geförderte Vereine an Bekenntnis zur demokratischen Grundordnung binden, Kulturschaffende bei Umsatzsteuer entlasten
+afd-175-KU;afd;175;175;KU;Öffentlich-rechtlichen Rundfunk auf gebührenfreie Grundversorgung begrenzen, Filmförderung neu ausrichten
+afd-176-X;afd;176;177;X;Trennblatt und Impressum
+bsw-001-X;bsw;1;1;X;Titel
+bsw-002-AU;bsw;2;4;AU;Entspannungspolitik und Friedensinitiativen
+bsw-002-UN;bsw;2;4;UN;Industriestandort sichern
+bsw-002-GE;bsw;2;4;GE;Bürgerversicherung als Leitbild
+bsw-002-RE;bsw;2;4;RE;Österreich als Orientierung
+bsw-005-VW;bsw;5;7;VW;Rüstungsexporte begrenzen, nukleare Abrüstung, US-Mittelstreckenraketen ablehnen, Bundeswehr auf Verteidigung ausrichten
+bsw-005-AU;bsw;5;7;AU;Verhandlungen zur Ukraine statt Taurus-Lieferung
+bsw-008-AU;bsw;8;9;AU;Nahostkonflikt diplomatisch lösen, Handelskriege ablehnen
+bsw-008-EU;bsw;8;9;EU;Kompetenzen an Staaten zurückgeben und Erweiterung stoppen
+bsw-010-EN;bsw;10;10;EN;Gas aus Russland wieder beziehen und Heizungsgesetz zurücknehmen
+bsw-010-MO;bsw;10;10;MO;Verbrennerverbot zurücknehmen
+bsw-010-KL;bsw;10;10;KL;CO₂-Preis abschaffen
+bsw-011-EN;bsw;11;12;EN;Netzentgelte senken, Netze öffentlich organisieren, Fernwärme und Geothermie ausbauen
+bsw-011-UN;bsw;11;12;UN;CO₂-Abscheidung über Abschreibungen oder öffentliche Kredite fördern
+bsw-013-FO;bsw;13;14;FO;Forschungsausgaben 2030 mindestens 4 % der Wirtschaftsleistung
+bsw-013-UN;bsw;13;14;UN;Stahl und Chemie sichern, Reinvestition und Stiftungsunternehmen stärken
+bsw-013-AU;bsw;13;14;AU;Handelsbeziehungen mit China sichern
+bsw-015-UN;bsw;15;16;UN;Kartellaufsicht und Entflechtung stärken
+bsw-015-HA;bsw;15;16;HA;Infrastrukturinvestitionen von Schuldenbremse ausnehmen, Kommunen stärken
+bsw-015-IN;bsw;15;16;IN;Öffentliche Grundversorgung sichern
+bsw-016-ST;bsw;16;17;ST;Einkommen bis 7.500 € brutto entlasten, Rente bis 2.000 € monatlich bei fehlenden anderen Einkünften steuerfrei, Kapital wie Arbeit besteuern
+bsw-016-VE;bsw;16;17;VE;Vermögen ab 25 Mio. € mit 1 %, ab 100 Mio. mit 2 %, ab 1 Mrd. mit 3 % besteuern, Erbschaften oberhalb Freibeträgen gleich behandeln
+bsw-016-SO;bsw;16;17;SO;Beitragsfreibetrag über höhere Bemessungsgrenzen finanzieren
+bsw-016-FI;bsw;16;17;FI;Aktienrückkäufe besteuern
+bsw-018-BE;bsw;18;19;BE;Berichtspflichten und Ministerialbürokratie abbauen, Personal zu bürgernahen Diensten verlagern
+bsw-019-NA;bsw;19;19;NA;Umweltauflagen mit Landwirten entwickeln, boden- und klimaschonende Systeme fördern
+bsw-020-AG;bsw;20;20;AG;Agrarflächen sichern, Herkunft kennzeichnen, Lebendtiertransport auf vier Stunden begrenzen
+bsw-021-LO;bsw;21;22;LO;Mindestlohn unverzüglich 15 €, Tarifbindung und Mitbestimmung stärken, Missbrauch von Leiharbeit beenden
+bsw-021-SO;bsw;21;22;SO;Für langjährig Versicherte 60 % des letzten Nettogehalts bis zu zumutbarem Angebot oder neuer Arbeit, Bürgergeld ersetzen
+bsw-021-VI;bsw;21;22;VI;Ostdeutsche in Führungspositionen und Menschen mit Behinderungen einbeziehen
+bsw-022-RE;bsw;22;23;RE;Mindestrenten 1.200, 1.300, 1.500 € nach 15, 30, 40 Versicherungsjahren, zunächst 120 € mehr, mit 63 nach 45 Beitragsjahren abschlagsfrei, Beitragskreis erweitern
+bsw-023-RE;bsw;23;23;RE;Mindestens 75 % durchschnittliches Leistungsniveau bezogen auf das im Erwerbsleben erzielte Nettoeinkommen als Ziel
+bsw-024-BI;bsw;24;25;BI;Bundesrahmengesetz, Ganztag, Deutschtest ab drei, Ausbildung und Lehrkräfte stärken
+bsw-024-SP;bsw;24;25;SP;Erstes Vereinsjahr aller Kinder mit bis zu 150 € aus Bundesmitteln bezuschussen
+bsw-026-GE;bsw;26;27;GE;Bürgerversicherung und Ende der Zusatzbeiträge, wohnortnahe Versorgung statt Klinikschließungen, ambulant und stationär verbinden
+bsw-026-PF;bsw;26;27;PF;Pflegevollversicherung überwiegend aus Steuern, Eigenanteile senken und Personal besser bezahlen
+bsw-028-WO;bsw;28;28;WO;Mietendeckel statt höherem Wohngeld, gemeinnützigen Neubau fördern
+bsw-029-MO;bsw;29;30;MO;Deutschlandticket erhalten, technologieoffene Antriebe, integrierte Bundesbahn mit Takt und günstigeren Trassen
+bsw-029-IN;bsw;29;30;IN;Verkehrsinfrastruktur instand setzen
+bsw-031-ST;bsw;31;31;ST;Mehrwertsteuer auf Grundnahrung 0 %, Gastronomie 7 %
+bsw-031-SO;bsw;31;31;SO;Schuldnerberatung ausbauen, Energiesperren verhindern
+bsw-031-KI;bsw;31;31;KI;Kostenloses Mittagessen in Kita und Schule
+bsw-032-FA;bsw;32;33;FA;Kinder unabhängig von Herkunft fördern
+bsw-032-KI;bsw;32;33;KI;Firmen an Plätzen beteiligen, Ferienlücken angehen und soziale Berufe aufwerten
+bsw-032-SP;bsw;32;33;SP;Kostenlose Angebote für Sport, Kunst und Musik in der Ganztagsbetreuung während der Schulzeit
+bsw-032-PF;bsw;32;33;PF;Pflegegeld erhöhen
+bsw-032-VI;bsw;32;33;VI;Finanzierung von Frauenhäusern durch den Bund sichern und kostenfreien Zugang vorsehen
+bsw-034-VI;bsw;34;34;VI;Abbruch bis Woche zwölf straffrei stellen, Verhütung über Kassen finanzieren, Selbstbestimmungsgesetz ablehnen
+bsw-035-SI;bsw;35;36;SI;Polizeipräsenz und Schutz für Einsatzkräfte ausbauen, Verfassungsschutz kontrollieren
+bsw-035-JU;bsw;35;36;JU;Personal in der Justiz erhöhen, Zahl der Verfahren verringern
+bsw-036-MI;bsw;36;38;MI;Aufenthaltsrecht bei Einreise aus sicherem Drittstaat ausschließen, Abschiebungen durchsetzen, Asylverfahren regulär in drei Monaten, möglichst außerhalb der EU
+bsw-036-AU;bsw;36;38;AU;Fluchtursachen über UN-Hilfe und Sanktionsabbau angehen
+bsw-037-ZI;bsw;37;37;ZI;Integration über Sprache und Arbeit, Nachqualifizierung und Nachholen von Abschlüssen für Erwachsene
+bsw-039-DE;bsw;39;41;DE;Förderung von Meinungslenkung ablehnen, Löschpraxis begrenzen
+bsw-039-JU;bsw;39;41;JU;Unabhängigkeit der Staatsanwaltschaft stärken
+bsw-039-GE;bsw;39;41;GE;Corona-Amnestie und Aufarbeitung, WHO-Kompetenzen begrenzen
+bsw-041-KU;bsw;41;42;KU;Rundfunkaufsicht und Zugriff auf eigenproduzierte Sendungen reformieren
+bsw-043-DI;bsw;43;44;DI;Chatkontrolle und Vorratsdatenspeicherung ablehnen, offene Software und analoge Behördenwege sichern
+bsw-043-GA;bsw;43;44;GA;Behörden zur Bargeldannahme verpflichten
+bsw-044-DE;bsw;44;45;DE;Volksentscheide ermöglichen und Wechsel in betroffene Branchen mit mindestens fünf Jahren Karenz begrenzen
+union-001-X;union;1;2;X;Titel und Verzeichnis
+union-003-K;union;3;10;K;Eingebettete Kurzfassung zu Arbeit, Wirtschaft, Sicherheit, Familie, Gesundheit, Wohnen und Staat. Einzelnachweise im Hauptteil, auf Seite 8 auch höhere Ehrenamts- und Übungsleiterpauschalen
+union-011-UN;union;11;13;UN;Standortpolitik auf Wachstum und Mittelstand ausrichten
+union-014-ST;union;14;14;ST;Grundfreibetrag, Spitzensteuerschwelle und Pendlerpauschale anheben, Vollzeit-Überstundenzuschläge befreien
+union-014-LO;union;14;14;LO;Wochenarbeitszeit und mobile Arbeit flexibilisieren
+union-014-LO2;union;14;14;LO;Sozialversicherungsbeiträge in Richtung 40 % bewegen, Tragfähigkeit jährlich berichten
+union-015-LO;union;15;15;LO;Personalpartnerschaften und Nachqualifizierung erleichtern
+union-015-ZI;union;15;15;ZI;Digitale Fachkräfteanwerbung und schnellere Verfahren
+union-016-UN;union;16;16;UN;Maximal 25 % auf einbehaltene Gewinne, Verlustverrechnung und Abschreibung verbessern
+union-016-ST;union;16;16;ST;Rest-Soli abschaffen, Gastronomie mit 7 % besteuern
+union-017-BE;union;17;18;BE;Statistik-, Schriftform- und Steuererklärungspflichten vereinfachen
+union-017-UN;union;17;18;UN;Lieferkettengesetz abschaffen und zusätzliche EU-Auflagen vermeiden
+union-019-UN;union;19;20;UN;Missbrauch von Marktmacht begrenzen und geistiges Eigentum schützen
+union-019-AU;union;19;20;AU;Mercosur und Exportförderung voranbringen, Rohstoffabhängigkeiten senken
+union-021-EN;union;21;23;EN;Versorgung und Netze absichern, Option Kernenergie, Entgelte reformieren, Heizungsgesetz zurücknehmen, Wasserstoff fördern
+union-023-KL;union;23;24;KL;Paris-Ziele, Emissionshandel als Leitinstrument, Einnahmen an Verbraucher und Wirtschaft zurück, CO₂-Kreisläufe fördern
+union-025-NA;union;25;26;NA;Moore wiedervernässen, Wasser und Küsten schützen, Kreislaufwirtschaft und Pflichtversicherung gegen Elementarschäden fördern
+union-027-FO;union;27;28;FO;Forschung bis 2030 auf 3,5 % des BIP, Transfer und Ausgründungen stärken
+union-029-DI;union;29;31;DI;Bürgerkonto, digitale Dokumente, Netzausbau, KI in Betrieben und Verwaltung, Datennutzung vereinfachen
+union-031-SO;union;31;32;SO;Neue Grundsicherung, Vermittlungsvorrang, Entzug bei grundsätzlicher Arbeitsverweigerung, Hinzuverdienst ändern, Karenzzeit abschaffen
+union-033-LO;union;33;33;LO;Mindestlohnkommission beibehalten, Tariföffnung und Betriebsratsarbeit stärken
+union-034-WO;union;34;34;WO;Länderoption für Freibeträge beim Ersterwerb von Wohneigentum je Erwachsenem 250.000 € und je Kind 150.000 €
+union-034-VE;union;34;34;VE;Keine Vermögensteuer, höhere Erbschaftsteuerfreibeträge, Mitarbeiterbeteiligung erleichtern
+union-034-RE;union;34;35;RE;Rentenalter und Sonderregel für langjährig Versicherte beibehalten, freiwillige Weiterarbeit bis 2.000 € Monatsgehalt steuerfrei, Frühstart-Depot 10 € monatlich vom 6. bis 18. Lebensjahr
+union-036-AG;union;36;37;AG;Agrardieselrückvergütung zurückholen, EU-Agrarbudget, Züchtung, Tierhalter und Fischerei stärken
+union-036-NA;union;36;37;NA;Wolfsbestand regulieren, Wald nachhaltig nutzen
+union-038-JU;union;38;40;JU;Justiz personell und organisatorisch stärken
+union-038-SI;union;38;40;SI;IP-Adressen speichern, Polizei schützen
+union-038-GE;union;38;40;GE;Cannabisgesetz zurücknehmen
+union-039-JU;union;39;39;JU;Allgemeines Strafrecht für alle Heranwachsenden, Mindestalter für Strafmündigkeit überprüfen
+union-041-SI;union;41;42;SI;Nachrichtendienste, digitale Sicherheit und Zivilschutz ausbauen
+union-041-MI;union;41;42;MI;Grenzkontrollen mit Zurückweisung verbinden
+union-043-MI;union;43;44;MI;Familiennachzug begrenzen, Sachleistungen priorisieren, für neu ankommende ukrainische Flüchtlinge Asylbewerberleistungen statt Bürgergeld, Bundesausreisezentren und Drittstaatenverfahren vorsehen
+union-045-SI;union;45;46;SI;Extremismus, Antisemitismus und organisierte Kriminalität bekämpfen, Zollpolizei und Vermögensabschöpfung stärken
+union-047-AU;union;47;50;AU;Ukraine unterstützen, Russland-Sanktionen erweitern, nationale Sicherheitskoordination und transatlantische Partnerschaft stärken, Entwicklungshilfe an Bedingungen knüpfen
+union-051-VW;union;51;53;VW;NATO-Ziel von 2 % als Untergrenze, Personal auf 203.000 erhöhen, Wehrpflicht schrittweise einführen, Reserve neu aufstellen und Verteidigungsunion anstreben
+union-054-EU;union;54;55;EU;Wirtschafts- und Währungsunion stärken, Subsidiarität und Rechtsstaatlichkeit sichern, Beitrittskandidaten begleiten
+union-056-ZI;union;56;57;ZI;Verbindliche Integrationsvereinbarungen und Sprache, beschleunigte Einbürgerung zurücknehmen
+union-056-SP;union;56;57;SP;Pauschalen für Ehrenamt und Übungsleitung erhöhen, Vereinsformalitäten abbauen
+union-057-KU;union;57;60;KU;Duales Mediensystem erhalten, Kultur und Erinnerungsarbeit fördern, ausländischen Einfluss auf Religionsgemeinschaften begrenzen
+union-057-RE;union;57;60;RE;Fremdrentenrecht für Spätaussiedler reformieren
+union-061-SP;union;61;62;SP;Schwimmen, Trainer, Olympia-Bewerbung und gemeinnützigen E-Sport fördern
+union-061-VI;union;61;62;VI;Teilhabe und Barrierefreiheit verbessern
+union-063-FA;union;63;64;FA;Kinderfreibetrag und Kindergeld anheben, Ehegattensplitting erhalten, Alleinerziehende und Betreuungskosten entlasten
+union-063-VI;union;63;64;VI;§ 218 beibehalten, bei Änderung des Geschlechtseintrags Minderjähriger unabhängige psychologische Gutachten verlangen
+union-065-KI;union;65;66;KI;Sprach-Kitas und Ganztag ausbauen
+union-065-BI;union;65;66;BI;Verpflichtendes Vorschulprogramm für Kinder mit sprachlichem Förderbedarf, DigitalPakt und duale Ausbildung
+union-067-BI;union;67;69;BI;Berufsorientierung stärken, Stipendien und BAföG anpassen
+union-067-FO;union;67;69;FO;Exzellenz, internationale Kooperation und Sicherheitsforschung ausbauen
+union-069-GE;union;69;71;GE;Gesetzliche und private Krankenversicherung erhalten, Prävention, Praxen, Apotheken und Arzneimittelversorgung stärken
+union-071-PF;union;71;72;PF;Angehörige entlasten, Pflegeberufe aufwerten, Rehabilitation vor Pflege
+union-073-WO;union;73;73;WO;Baukostenmoratorium, Bauland mobilisieren, günstige Vermietung steuerlich fördern, Mieterschutz und regelmäßige Wohngeldanpassung
+union-074-MO;union;74;75;MO;Bahnnetz und Betrieb stärker trennen, Luftverkehr und Transport entlasten, ÖPNV und Häfen stärken
+union-074-IN;union;74;75;IN;Infrastrukturverfahren beschleunigen
+union-076-HA;union;76;77;HA;Kommunale Zuständigkeit und Finanzierung verbinden, Schuldenbremse beibehalten
+union-076-DE;union;76;77;DE;Wahlrecht zurückändern
+union-078-FI;union;78;79;FI;Kapitalmarktunion und Aktienrecht modernisieren
+union-078-GA;union;78;79;GA;Geldwert und Zahlungswahl sichern, digitalen Euro an Nutzen knüpfen
+union-079-BE;union;79;80;BE;Zahl der Beauftragten mindestens halbieren, Personal in Ministerial- und Bundestagsverwaltung um mindestens 10 % reduzieren, Verfahren verkürzen
+union-081-X;union;81;82;X;Wahlaufruf und Impressum
+fdp-001-X;fdp;1;4;X;Titel, redaktioneller Hinweis und Verzeichnis
+fdp-005-DE;fdp;5;6;DE;Leistung und Toleranz als Leitziele
+fdp-005-HA;fdp;5;6;HA;Staatsausgaben und Verschuldung begrenzen
+fdp-007-KI;fdp;7;8;KI;Bundesweite Qualitätsstandards, Betreuungsschlüssel und gezielte Förderung bei Platzmangel oder sozialer Benachteiligung, Erzieherausbildung verbessern
+fdp-008-BI;fdp;8;10;BI;Bildungsföderalismus reformieren, Chancenbudget und Schulautonomie, Lebenschancen-BAföG und elternunabhängigeres Studium
+fdp-011-FO;fdp;11;11;FO;Zivilklauseln ablehnen und europäische Verteidigungsforschungsanstalt schaffen
+fdp-012-UN;fdp;12;13;UN;Investitionsbedingungen verbessern, Regeln befristen
+fdp-012-BE;fdp;12;13;BE;Genehmigungsfiktion, Direktaufträge bis 100.000 € und weniger Nachweise
+fdp-014-ST;fdp;14;14;ST;Grundfreibetrag schrittweise mindestens 1.000 € höher, Spitzensteuersatz ab 96.600 €, Soli abschaffen, Überstundenzuschläge bei Vollzeit von Lohnsteuer befreien
+fdp-014-VE;fdp;14;14;VE;Vermögensteuer und Vermögensabgabe ablehnen
+fdp-015-VE;fdp;15;15;VE;Freibeträge für Erbschaften und Schenkungen an Inflation anpassen
+fdp-015-ST;fdp;15;15;ST;Gastronomiespeisen 7 %
+fdp-015-UN;fdp;15;15;UN;Unternehmenssteuerlast unter 25 %, Körperschaftsteuer senken und Sonderabschreibungen erwägen
+fdp-016-FI;fdp;16;17;FI;Übertrag ungenutzter Sparerfreibeträge und Risikokapital fördern, Unterstützung durch europäischen Abwicklungsfonds für nationale Einlagensicherungen ablehnen
+fdp-016-BE;fdp;16;17;BE;Steuer- und Zollkontrolle stärken
+fdp-017-GA;fdp;17;17;GA;Bargeld erhalten, digitalen Euro freiwillig, online und offline mit Privatsphäre nutzbar machen
+fdp-018-EN;fdp;18;18;EN;Wiederinbetriebnahme von Kernkraftwerken rechtlich ermöglichen, Gasversorgung diversifizieren, heimische Förderung ausbauen mit Fracking als Option, EEG-Subventionen für Neuanlagen beenden
+fdp-018-LO;fdp;18;18;LO;Mindestlohnkommission respektieren und Dokumentation vereinfachen
+fdp-019-LO;fdp;19;20;LO;Selbständigkeit rechtssicher abgrenzen und Streikrecht reformieren
+fdp-019-SO;fdp;19;20;SO;Jobcenter-Kontakt in ersten zwölf Monaten intensivieren, Zumutbarkeit und Hinzuverdienst ändern, Wohngeld und Bürgergeld bündeln
+fdp-021-RE;fdp;21;21;RE;Rentenbeginn flexibilisieren, Beitragsteil für Aktienrente und Altersvorsorgedepot vorsehen
+fdp-022-JU;fdp;22;24;JU;Gerichte digitalisieren, Verfahren beschleunigen
+fdp-022-SI;fdp;22;24;SI;Organisierte Kriminalität verfolgen und Polizeipräsenz auch bei Videoüberwachung sichern
+fdp-022-DI;fdp;22;24;DI;Anlasslose Speicherung, Chatkontrolle und Netzsperren ablehnen
+fdp-025-VI;fdp;25;27;VI;Selbstbestimmung und Schutz vor Diskriminierung stärken
+fdp-025-SI;fdp;25;27;SI;Islamismus und Extremismus bekämpfen
+fdp-025-KU;fdp;25;27;KU;Rundfunkbeitrag durch Strukturabbau senken und junge Menschen in Ausbildung befreien
+fdp-028-MI;fdp;28;28;MI;Sachleistungen und Arbeitszugang ändern, Abschiebungen beim Bund bündeln
+fdp-028-ZI;fdp;28;28;ZI;Orientierungsvisum und schneller Arbeitsmarktzugang
+fdp-029-ZI;fdp;29;29;ZI;Sprachkurse differenzieren und Einbürgerung an erfolgreiche Integration knüpfen
+fdp-030-FA;fdp;30;31;FA;Steuerklassen III und V abschaffen, 14 Monate Elterngeld bei mindestens vier Monaten je Partner, Betreuung steuerlich erleichtern
+fdp-030-LO;fdp;30;31;LO;Flexible Teilzeit und Jobsharing stärken
+fdp-030-PF;fdp;30;31;PF;Tages- und Kurzzeitpflege verbessern
+fdp-032-SP;fdp;32;32;SP;Übungsleiter- und Ehrenamtspauschalen anpassen, Vereinsverwaltung erleichtern und E-Sport als gemeinnützig anerkennen
+fdp-033-GE;fdp;33;34;GE;Duales System erhalten, Primärarztmodell und digitale Prävention, Therapiezeiten verbessern
+fdp-035-PF;fdp;35;35;PF;Pflege als Teilleistung mit zusätzlicher Kapitaldeckung, Personal durch Technik entlasten
+fdp-035-HA;fdp;35;36;HA;Schuldenbremse einhalten, Subventionen und Staatsbeteiligungen reduzieren
+fdp-035-EU;fdp;35;36;EU;EU-Verschuldungskompetenz ablehnen
+fdp-037-BE;fdp;37;39;BE;Kommission für Finanzföderalismus, Bürgerzufriedenheit bei Beurteilungen berücksichtigen, digitale Verwaltungsdienste
+fdp-037-DI;fdp;37;39;DI;Register und digitale Nachweise bündeln
+fdp-040-KL;fdp;40;40;KL;EU-Emissionshandel und Klimadividende pro Kopf, Klimaneutralitätsziel von 2045 auf 2050 verschieben
+fdp-041-NA;fdp;41;42;NA;Artenschutz stärker auf Populationen ausrichten
+fdp-041-IN;fdp;41;42;IN;Straßeninvestitionen aus Verkehrseinnahmen finanzieren und Ersatzbauten beschleunigen
+fdp-042-MO;fdp;42;43;MO;Begleitetes Fahren ab 16, Antriebsfreiheit und flexiblen Nahverkehr stärken
+fdp-042-MO2;fdp;42;42;MO;Begleitetes Fahren ab 16 ermöglichen
+fdp-043-WO;fdp;43;45;WO;Abschreibung und einfaches Bauen erleichtern, Mietpreisbremse auslaufen lassen, Ersterwerb selbstgenutzter Immobilie mit 500.000 € Freibetrag plus 100.000 € je Kind
+fdp-043-EN;fdp;43;45;EN;Heizungsgesetz auslaufen lassen und Energiebesteuerung senken
+fdp-045-AG;fdp;45;46;AG;Landwirtschaftliche Auflagen reduzieren, Biogas, neue Lebensmittel und Biotechnologie fördern
+fdp-047-VW;fdp;47;48;VW;Mindestens NATO-Zwei-Prozent-Ziel einhalten, Wehrpflicht ablehnen, freiwilligen Dienst stärken
+fdp-049-AU;fdp;49;51;AU;Sanktionen gegen Russland, Ausstiegsplan für russische Energiekäufe, Taiwan einbinden, Entwicklungszusammenarbeit neu ausrichten und Zweistaatenlösung fördern
+fdp-051-EU;fdp;51;52;EU;Binnenmarkt vertiefen, Beitritt von Westbalkan, Moldau und Ukraine nach Kriterien unterstützen
+gruene-001-X;gruene;1;7;X;Titel und Verzeichnis
+gruene-008-HA;gruene;8;13;HA;Investitionsfonds und soziale Absicherung als Leitziele
+gruene-008-DE;gruene;8;13;DE;Demokratische Teilhabe und Inklusion
+gruene-014-X;gruene;14;14;X;Kapitelauftakt
+gruene-015-UN;gruene;15;17;UN;Industrie klimaneutral umbauen und Energiebezug erleichtern
+gruene-015-IN;gruene;15;17;IN;Planungszeiten verkürzen
+gruene-018-UN;gruene;18;18;UN;Fünf Jahre 10 % Investitionsprämie außer für Gebäude, Überhang auszahlen
+gruene-018-BE;gruene;18;18;BE;Mehrfache Nachweise vermeiden und Regeln auf Praxistauglichkeit testen
+gruene-019-LO;gruene;19;20;LO;Qualifizierung und flexible Arbeitszeiten, Erwerbsbeteiligung erhöhen
+gruene-019-ST;gruene;19;20;ST;Individualbesteuerung mit übertragbarem Grundfreibetrag für neue Ehen
+gruene-019-ZI;gruene;19;20;ZI;Digitale Einwanderungsagentur und leichtere Verständigung auf Englisch
+gruene-021-UN;gruene;21;22;UN;Zukunftstechnologien und Clean Industrial Deal unterstützen
+gruene-021-FI;gruene;21;22;FI;Kapitalmarkt- und Bankenunion vertiefen
+gruene-021-FO;gruene;21;22;FO;Deutlich über 3,5 % der Wirtschaftsleistung für Forschung und Entwicklung
+gruene-023-FO;gruene;23;26;FO;Sprunginnovationen, Reallabore und Hochschulausgründungen fördern
+gruene-023-KL;gruene;23;26;KL;CO₂-Abscheidung für bestimmte Industrieprozesse ermöglichen
+gruene-027-UN;gruene;27;28;UN;Wettbewerb, Mittelstand, Nachfolge und gemeinwohlorientierte Firmen stärken
+gruene-027-LO;gruene;27;28;LO;Selbständigkeit klarer abgrenzen
+gruene-029-AU;gruene;29;30;AU;Handelsabkommen diversifizieren, Klimagrenzausgleich und Schutz strategischer Infrastruktur weiterentwickeln
+gruene-031-NA;gruene;31;32;NA;Produktpass und Reparaturbonus für Kreislaufwirtschaft
+gruene-031-EN;gruene;31;32;EN;Vor Wärme- und Stromsperren schützen, Strompreise vergleichbar machen
+gruene-032-GA;gruene;32;32;GA;Zugang zu bargeldlosen Zahlungen vereinfachen
+gruene-033-BE;gruene;33;35;BE;Staatliche Leistungen digital bündeln, Zuständigkeiten klären
+gruene-033-DI;gruene;33;35;DI;Offene Software, gemeinsame Architektur und BundID
+gruene-036-HA;gruene;36;37;HA;Schuldenbremse reformieren, Deutschlandfonds für Investitionen von Bund, Ländern und Kommunen
+gruene-038-KL;gruene;38;40;KL;EU-Emissionshandel und Minderungsziele, sozial gestaffeltes Klimageld für niedrige und mittlere Einkommen
+gruene-038-MO;gruene;38;40;MO;E-Autos über Leasing und Ladeangebote zugänglich machen
+gruene-038-KL2;gruene;38;38;KL;EU-Minderung bis 2040 um 90 bis 95 % gegenüber 1990 anstreben
+gruene-041-EN;gruene;41;43;EN;Netze und flexible Tarife, ab 2030 Kohleverstromung beenden
+gruene-041-EN2;gruene;41;41;EN;Anteil erneuerbaren Stroms 80 % bis 2030, klimaneutraler Strom 2035
+gruene-044-EN;gruene;44;45;EN;Fossilfreie Heizungen und Wärmenetze fördern, Preise beaufsichtigen
+gruene-044-WO;gruene;44;45;WO;Klimakomponente im Wohngeld stärken
+gruene-046-IN;gruene;46;48;IN;Hochwasserschutz und Schieneninfrastruktur finanzieren
+gruene-046-MO;gruene;46;48;MO;Verkehrsverlagerung und flexible Angebote auch im ländlichen Raum
+gruene-049-MO;gruene;49;50;MO;Rad- und Schulwege verbessern, Ticketziel 49 €, Deutschlandtakt und Nachtzüge, Güteranteil der Bahn auf 30 % in einem Jahrzehnt
+gruene-051-NA;gruene;51;53;NA;Lebensräume und Flüsse schützen, Herdenschutz und Entschädigung, Flächenverbrauch begrenzen
+gruene-051-IN;gruene;51;53;IN;Regionale Versorgung und Dorfzentren sichern
+gruene-054-NA;gruene;54;56;NA;Pestizide, Kunststoffe und Wasserschadstoffe reduzieren, Wasserrückhalt verbessern, Tiefseebergbau aussetzen
+gruene-057-AG;gruene;57;60;AG;Agrarförderung ökologisch ausrichten, Erzeugerposition und Tierhaltung verbessern, Ziel 30 % Ökolandbau bis 2030
+gruene-061-AG;gruene;61;62;AG;Lebensmittelrettung erleichtern und Tierschutz bei Zucht, Haltung und Handel ausbauen
+gruene-063-X;gruene;63;64;X;Trennblätter
+gruene-065-LO;gruene;65;67;LO;Arbeitsverbote abbauen, 2025 schrittweise 15 € auch unter 18, Referenz 60 % des Medianlohns, Tarifbindung über Vergabe
+gruene-068-LO;gruene;68;69;LO;Mitbestimmung und digitale Betriebsratsarbeit ausbauen, Brückenteilzeit und Gehaltstransparenz stärken
+gruene-069-WO;gruene;69;70;WO;Mietpreisbremse verlängern und auf Wohnungen älter als fünf Jahre ausweiten, Indexmieten begrenzen und Wohnungslosigkeit bekämpfen
+gruene-071-WO;gruene;71;73;WO;Genossenschaften, Umnutzung und gemeinnützigen Wohnungsbau stärken, Bindungen entfristen, Modernisierungsumlage zeitlich begrenzen
+gruene-073-VE;gruene;73;73;VE;Erbschaften mit persönlichem Lebensfreibetrag und weniger Ausnahmen, internationale Besteuerung von Milliardären
+gruene-074-ST;gruene;74;75;ST;Grundfreibetrag erhöhen, Arbeitnehmerpauschbetrag mindestens 1.500 €, Soli in Tarif integrieren, Steuergutschriften
+gruene-074-FI;gruene;74;75;FI;Fondssparen fördern
+gruene-075-KI;gruene;75;76;KI;Gesetzliche Qualitätsstandards und zusätzliche Fachkräfte, einkommensabhängige Gebühren als Standard
+gruene-077-BI;gruene;77;79;BI;Schulgebäude und Sozialarbeit stärken, Sprachbildung, Ausbildungsgarantie und Berufsorientierung verbessern
+gruene-079-BI;gruene;79;81;BI;BAföG und Weiterbildung ausbauen
+gruene-079-FO;gruene;79;81;FO;Hochschulen erneuern und Wissenschaftsfreiheit sichern
+gruene-082-FA;gruene;82;82;FA;Elterngeldgrenzen auf 500 und 2.400 € anheben, Familienstartzeit und Kinderkrankengeld für 15 Tage je Elternteil bzw. 30 bei Alleinerziehenden
+gruene-082-FA2;gruene;82;82;FA;Altersgrenze beim Kinderkrankengeld auf 14 Jahre anheben
+gruene-083-FA;gruene;83;84;FA;Kindergrundsicherung und automatisierte Anträge, Alleinerziehende entlasten und ein Regelmodell nach Trennung ablehnen
+gruene-083-SP;gruene;83;84;SP;Direkten Leistungsabruf für Bildung und Teilhabe durch Vereine erleichtern
+gruene-085-DE;gruene;85;87;DE;Wahlalter 16 im Bund
+gruene-085-FA;gruene;85;87;FA;Jugendhilfe und Kinderschutz stärken, Generationen verbinden
+gruene-085-DI;gruene;85;87;DI;Kinder auf Plattformen schützen
+gruene-088-GE;gruene;88;91;GE;Primärversorgung, Terminsteuerung, Krankenhausreform, Geburtshilfe und Patientenrechte, geschlechtsspezifische Forschung stärken
+gruene-092-PF;gruene;92;94;PF;Freistellungen, Pflegebudgets, häusliche Betreuung und Ausgleich privater und gesetzlicher Pflegeversicherung
+gruene-092-GE;gruene;92;94;GE;Bürgerversicherung und Einbezug von Kapitaleinnahmen
+gruene-095-GE;gruene;95;97;GE;Sprachmittlung, psychische Gesundheit und Suizidprävention, Pandemievorsorge und Arzneimittelreserven
+gruene-097-RE;gruene;97;99;RE;Mindestens 48 % Rentenniveau, Abgeordnete einbeziehen, Arbeitgeberbeiträge bei Weiterarbeit auszahlen, Bürgerfonds für Vorsorge
+gruene-099-SO;gruene;99;100;SO;Qualifizierung und Coaching statt Vermittlungsvorrang, sozialen Arbeitsmarkt weiterentwickeln
+gruene-101-X;gruene;101;102;X;Trennblätter
+gruene-103-DE;gruene;103;105;DE;Minderheiten und demokratische Institutionen schützen
+gruene-103-KU;gruene;103;105;KU;Begegnungsorte und Clubs vor Verdrängung schützen
+gruene-106-KU;gruene;106;108;KU;Religionsvielfalt und Gedenkstätten, NS-Verbrechen und rassistische Anschläge aufarbeiten
+gruene-108-HA;gruene;108;109;HA;Kommunale Investitionsfähigkeit und Förderzugang verbessern
+gruene-109-DE;gruene;109;111;DE;Engagierte schützen, politische Bildung, öffentliche Ausschüsse und Regeln für digitale Wahlwerbung stärken
+gruene-111-SP;gruene;111;113;SP;Recht auf Freiwilligendienst, Ehrenamt erleichtern, Sportstätten und Schwimmbäder sanieren, Spitzensport und Fanprojekte fördern
+gruene-113-JU;gruene;113;115;JU;Rechtsschutz und Unabhängigkeit der Justiz stärken
+gruene-113-DI;gruene;113;115;DI;Digitale Gewalt verfolgen, gezielte Datensicherung statt pauschaler Speicherung
+gruene-116-VI;gruene;116;118;VI;Diskriminierungsschutz erweitern, Antisemitismus und Rassismus bekämpfen, Frauenhäuser mitfinanzieren
+gruene-119-VI;gruene;119;121;VI;Zustimmungslösung im Sexualstrafrecht prüfen, Gewaltschutz, Frauenquoten und queere Beratungsangebote stärken
+gruene-122-FA;gruene;122;124;FA;Abstammungsrecht für Regenbogenfamilien anpassen
+gruene-122-VI;gruene;122;124;VI;Barrieren beseitigen, Werkstätten schrittweise zu Inklusionsunternehmen umbauen
+gruene-125-KU;gruene;125;126;KU;Kulturpass, Kulturfonds, Filmförderung und Honoraruntergrenzen, Vergütung von Urhebern sichern
+gruene-127-ZI;gruene;127;129;ZI;Abschlüsse schneller anerkennen, Einwanderungsbehörden und Sprachkurse ausbauen, Arbeit früher ermöglichen
+gruene-130-MI;gruene;130;132;MI;Familiennachzug erleichtern, freiwillige Rückkehr vorziehen, keine Abschiebung in Kriegs- und Krisengebiete, Einzelfallprüfung und offene Binnengrenzen
+gruene-133-SI;gruene;133;136;SI;Polizeiarbeit und Prävention ausbauen, Waffenrecht verschärfen, Geldwäsche verfolgen
+gruene-133-BE;gruene;133;136;BE;Steuerbetrug verfolgen und Eigentumsstrukturen transparent machen
+gruene-137-SI;gruene;137;139;SI;Deradikalisierung und Opferhilfe, Bevölkerungsschutz und kritische Infrastruktur stärken
+gruene-140-DI;gruene;140;141;DI;Desinformation und digitale Angriffe abwehren, digitale Strafverfolgung stärken
+gruene-142-EU;gruene;142;145;EU;Erweiterung und Mehrheitsentscheidungen erleichtern, Rechtsstaatsverfahren stärken
+gruene-142-AU;gruene;142;145;AU;Ukraine unterstützen und Sanktionen gegen Russland durchsetzen
+gruene-146-AU;gruene;146;148;AU;Taiwan unterstützen, Zweistaatenlösung und Waffenstillstand, vor übereilten Rückführungen nach Syrien warnen
+gruene-149-AU;gruene;149;151;AU;Krisenvorsorge und UN-Reform, internationale Strafjustiz und Aufarbeitung kolonialer Gewalt
+gruene-152-VW;gruene;152;155;VW;Dauerhaft deutlich über 2 % des BIP für Sicherheit und Verteidigungsfähigkeit, freiwilligen Dienst und Reserve ausbauen, Rüstungsexporte stärker kontrollieren und Abrüstung fördern
+gruene-155-AU;gruene;155;157;AU;Klima- und Entwicklungspartnerschaften, Schuldenerleichterung und 0,7 % des Bruttonationaleinkommens für Entwicklungszusammenarbeit
+gruene-158-X;gruene;158;160;X;Impressum und Abschlussblätter
+linke-001-X;linke;1;3;X;Titel und Verzeichnis
+linke-004-DE;linke;4;5;DE;Soziale Interessen und Beteiligung stärken
+linke-004-AU;linke;4;5;AU;Abrüstung und sichere Fluchtwege als Leitziele
+linke-006-ST;linke;6;7;ST;Grundnahrung, Hygieneprodukte und Bus und Bahn von Mehrwertsteuer befreien, Weitergabe kontrollieren
+linke-006-KL;linke;6;7;KL;Klimageld 320 € jährlich je Person
+linke-006-UN;linke;6;7;UN;Krisengewinne mit 90 % besteuern
+linke-008-WO;linke;8;8;WO;Bundesweiter Mietendeckel, sechs Jahre Mieterhöhungsstopp mit Ausnahme für bestimmte gemeinnützige Vermieter, Recht auf Wohnungstausch, Kündigungs- und Umwandlungsschutz, Wohngeldbescheid spätestens nach drei Monaten
+linke-009-WO;linke;9;10;WO;Gemeinnütziger Wohnungsbau mit 20 Mrd. € pro Jahr, dauerhafte Bindung, Vergesellschaftung großer Bestände und Housing First
+linke-009-WO2;linke;9;9;WO;Mittelfristig 30 % gemeinnützige Wohnungen
+linke-010-VE;linke;10;10;VE;Vermögensteuer ab 1 Mio. € privatem Nettovermögen, 5 Mio. Freibetrag für Betriebsvermögen, progressiv 1 bis 5 %, 12 % oberhalb 1 Mrd., Eigentümerregister
+linke-010-ST;linke;10;10;ST;Grundsteuer am Verkehrswert ausrichten und Umlage untersagen
+linke-011-VE;linke;11;11;VE;Einmalige Krisenabgabe bis 30 % über bis zu 20 Jahre, Erbschaftsteuerprivilegien abbauen
+linke-011-ST;linke;11;11;ST;Unter 16.800 € steuerfrei, Sätze von 53, 60 und 75 % ab 85.000, über 250.000 und über 1 Mio. € Jahreseinkommen, Soli für hohe Einkommen
+linke-011-VE2;linke;11;11;VE;Einheitliche Freibeträge von 200.000 €, Person freier Wahl begünstigen, je Erbschaft eine selbstgenutzte Immobilie bis 200 m² befreien
+linke-012-UN;linke;12;13;UN;Körperschaftsteuer auf 25 %, internationale Mindestbesteuerung erhöhen
+linke-012-BE;linke;12;13;BE;Finanzverwaltung und Verfolgung von Steuerbetrug stärken
+linke-012-HA;linke;12;13;HA;Schuldenbremse abschaffen und Kommunen entschulden
+linke-012-ST;linke;12;12;ST;Quellensteuer von 50 % auf Dividenden, Zinsen und Lizenzzahlungen an unkooperative Staaten
+linke-012-FI;linke;12;12;FI;Finanztransaktionssteuer 0,1 %
+linke-012-HA2;linke;12;12;HA;Gewerbesteuer auf Selbständige und Freiberufler ausdehnen, Freibetrag 30.000 €, Einkommensteueranrechnung
+linke-013-JU;linke;13;13;JU;Unternehmensstrafrecht einführen
+linke-014-FI;linke;14;14;FI;Macht der Finanzkonzerne begrenzen und Überziehungszinsen deckeln
+linke-014-GA;linke;14;14;GA;Digitaler Euro als Ergänzung zu Bargeld
+linke-015-SO;linke;15;15;SO;Individuelle sanktionsfreie Mindestsicherung an Armutsgefährdungsgrenze von damals rund 1.400 € inklusive Wohnkosten ausrichten, hohe Mieten berücksichtigen
+linke-015-RE;linke;15;15;RE;Erwerbstätigenversicherung, 53 % Rentenniveau, doppelte Beitragsbemessungsgrenze, Regelalter 65, ab 60 nach 40 Beitragsjahren abschlagsfrei, Mindestrente bis Armutsrisikogrenze
+linke-016-FA;linke;16;16;FA;28 Tage Schutz für zweiten Elternteil, Elterngeld mindestens 420 €, Kindergeld 350 € monatlich ohne Bürgergeldanrechnung, Kinderzuschlag
+linke-016-SP;linke;16;16;SP;Kostenfreie wohnortnahe und barrierefreie Angebote
+linke-016-FA2;linke;16;16;FA;Altersgestaffelter Kinderzuschlag bis 379 € monatlich und anteilige Unterkunftskosten
+linke-017-DE;linke;17;17;DE;Wahlalter 16 und Jugendvertretungen
+linke-017-VI;linke;17;17;VI;Teilhabe im Alter und Schutz vor Diskriminierung stärken
+linke-018-GE;linke;18;19;GE;Alle Einkommen ohne Beitragsobergrenze einbeziehen, Privatversicherte übernehmen, Versorgungszentren und Arzneipreise regulieren
+linke-018-PF;linke;18;20;PF;Pflegevollversicherung, Eigenanteile langfristig abschaffen, Tarifverträge refinanzieren und Angehörige entlasten
+linke-021-AU;linke;21;23;AU;Verhandlungen und gemeinsame Sicherheitsordnung statt Blockkonfrontation
+linke-021-VW;linke;21;23;VW;Wehrpflicht und NATO-Ausgabenziel ablehnen, Rüstungsausgaben reduzieren
+linke-024-EU;linke;24;25;EU;Neue Verträge und Änderung der Defizitregeln
+linke-024-AU;linke;24;25;AU;Entwicklungshilfe auf 0,7 % anheben, Ernährungssouveränität stärken
+linke-025-AU;linke;25;25;AU;Mindestens 0,2 % der Wirtschaftsleistung für die ärmsten Länder
+linke-026-LO;linke;26;27;LO;60 % des Medianlohns, etwa 15 € 2025 und 16 € spätestens 2026, Tarifbindung, Entgeltgleichheit, Achtstundentag und 40 Wochenstunden als Grenzen
+linke-026-LO2;linke;26;26;LO;Flexibilitätszulage von 10 % bei Leiharbeit
+linke-027-BI;linke;27;27;BI;Ausbildungsvergütung von mindestens 80 % der tariflichen Vergütung
+linke-027-LO;linke;27;27;LO;Ruhezeit von mindestens elf Stunden zwischen Schichten
+linke-028-SO;linke;28;30;SO;Arbeitslosengeld auf 68 % erhöhen und länger gewähren, Sperrzeiten abschaffen
+linke-028-LO;linke;28;30;LO;Betriebsräte und Weiterbildung stärken
+linke-028-UN;linke;28;30;UN;Lieferketten verkürzen und Versorgung sichern
+linke-028-BI;linke;28;28;BI;Bei Weiterbildung Lohnfortzahlung mindestens 70 %, staatlich ergänzt auf 100 % bei Niedriglohn, bei Jobverlust 90 % des letzten Nettolohns als Weiterbildungsgeld
+linke-030-UN;linke;30;31;UN;200 Mrd. € für Industrieumbau, Beschäftigte und Regionen beteiligen
+linke-030-HA;linke;30;31;HA;Klima- und Transformationsfonds jährlich 65 Mrd. €, Überschneidungen prüfen
+linke-030-UN2;linke;30;30;UN;Schutzschirm von 20 Mrd. € für Autozulieferer, Bezug zum Industrieumbau prüfen
+linke-031-LO;linke;31;31;LO;Weiterqualifizierungsgeld von 90 % des letzten Gehalts, Verhältnis zur Regel auf Seite 28 klären
+linke-032-KL;linke;32;33;KL;Klimaneutralität bis 2040, Emissionsgrenzen und Ausgleich
+linke-032-EN;linke;32;33;EN;Strompreise senken und Kommunen an Erzeugung beteiligen
+linke-033-HA;linke;33;33;HA;Standortkommunen mit 0,5 Cent je eingespeister kWh beteiligen, Altanlagen einbeziehen
+linke-034-EN;linke;34;35;EN;Fracking ablehnen, keine CO₂-Preise bei Wärme, 25 Mrd. € jährlich für energetische Sanierung und Heizungstausch zusammen, Wärmenetze gemeinwohlorientiert gestalten
+linke-034-NA;linke;34;35;NA;Rohstoffverbrauch und Abfall reduzieren
+linke-034-EN2;linke;34;34;EN;Einkommensbezogene Zuschüsse zum Heizungstausch bis 100 %, Beispielwerte sind kein vollständiger Tarif
+linke-036-MO;linke;36;37;MO;Deutschlandticket 9 €, Autobahntempo 120, Bürgerbahn, Schienengüterverkehr stärken und Vielfliegersteuer einführen
+linke-038-KI;linke;38;38;KI;Gebührenfrei, Betreuungsschlüssel maximal drei Kinder unter drei bzw. 7,5 ab drei je Fachkraft, Mittagessen und Ausfallzeiten absichern
+linke-038-BI;linke;38;38;BI;100 Mrd. € Sondervermögen für Bildungseinrichtungen
+linke-039-BI;linke;39;41;BI;Gemeinschaftsschule, Ausbildungsgarantie, Ausbildungsumlage, Studienfinanzierung stärken
+linke-039-FO;linke;39;41;FO;Dauerstellen und Grundfinanzierung ausbauen
+linke-041-AG;linke;41;43;AG;Herkunftsangaben, Pestizidreduktion und Tierschutz stärken
+linke-041-NA;linke;41;43;NA;Wildnis- und Meeresschutz ausweiten
+linke-042-AG;linke;42;42;AG;Bis 2030 Einsatz von Pflanzenschutzmitteln mindestens halbieren
+linke-043-NA;linke;43;43;NA;5 % Wildnisflächen, bis 2030 Schutz von 30 % der weltweiten Meeresflächen
+linke-044-IN;linke;44;45;IN;Infrastruktur garantieren und Städte an Hitze anpassen
+linke-044-HA;linke;44;44;HA;Mindesthebesatz für Kommunen 350 %
+linke-045-LO;linke;45;46;LO;Tarifbindung und Lohngleichheit in Ostdeutschland und Absicherung beim Industrieumbau
+linke-045-ST;linke;45;46;ST;Individualbesteuerung mit übertragbarem Grundfreibetrag
+linke-046-VI;linke;46;48;VI;Parität, § 218 streichen, Selbstbestimmungsgesetz verbessern
+linke-046-GE;linke;46;48;GE;Reproduktive Versorgung, Verhütung und Geburtshilfe zugänglich machen
+linke-048-DE;linke;48;51;DE;Parteispenden privater Personen auf 25.000 € jährlich begrenzen, Lobbyeinfluss einschränken und Erinnerung fördern
+linke-048-SI;linke;48;51;SI;Verfassungsschutz durch andere Beobachtungsstruktur ersetzen
+linke-049-JU;linke;49;49;JU;Politisches Sonderstrafrecht ablehnen
+linke-052-MI;linke;52;54;MI;Arbeitserlaubnis ab Ankunft, kommunale Finanzierung, sichere Fluchtwege, Bleiberechte stärken und Abschiebungen ablehnen
+linke-052-ZI;linke;52;54;ZI;Einwanderung und Familiennachzug erleichtern
+linke-054-VI;linke;54;55;VI;Inklusive Bildung, Arbeit und Barrierefreiheit
+linke-054-KU;linke;54;55;KU;Medienkonzentration problematisieren und Programmvielfalt des öffentlichen Rundfunks erhalten
+linke-056-KU;linke;56;56;KU;Kulturräume und Filmförderung sichern
+linke-056-SP;linke;56;56;SP;Bund soll 15 Jahre je 1 Mrd. € jährlich für Sportstätten und Schwimmbäder beitragen
+linke-057-DI;linke;57;58;DI;Internetzugang 100 Mbit/s, Preisdeckel, gemeinsame Netze und Schutz vor Überwachung, Automatisierungsgewinne verteilen
+linke-059-X;linke;59;60;X;Abschlussblätter
+spd-001-X;spd;1;3;X;Titel und Verzeichnis
+spd-004-HA;spd;4;6;HA;In Wohlstand und sozialen Zusammenhalt investieren
+spd-004-LO;spd;4;6;LO;Beschäftigung und Kaufkraft stärken
+spd-007-EN;spd;7;7;EN;Übertragungsnetzentgelte auf 3 Cent je kWh deckeln, Strompreiskompensation ausbauen
+spd-008-MO;spd;8;8;MO;Elektromobilität über Leasing und Dienstwagen fördern
+spd-008-HA;spd;8;8;HA;Deutschlandfonds anfangs 100 Mrd. €
+spd-008-UN;spd;8;8;UN;10 % Steuererstattung für Maschinen und Geräte
+spd-009-BE;spd;9;11;BE;Investitionen durch schnellere Verfahren erleichtern
+spd-009-FO;spd;9;11;FO;KI, Quanten, Robotik und Netzwerke fördern
+spd-009-UN;spd;9;11;UN;Leitmärkte und klimafreundliche Industrieproduktion schaffen
+spd-009-FI;spd;9;9;FI;Europäische Banken- und Kapitalmarktunion vorantreiben
+spd-012-EU;spd;12;13;EU;Soziale Mindeststandards stärken
+spd-012-LO;spd;12;13;LO;Fachkräfte sichern, Plattformarbeit absichern und Mitbestimmung erweitern
+spd-014-SO;spd;14;14;SO;Bürgergeld mit Qualifizierung und passendem Arbeitsangebot, Fördern und Fordern beibehalten
+spd-014-LO;spd;14;14;LO;Recht auf Weiterbildung, gleicher Lohn und Übergänge von Minijobs in abgesicherte Arbeit
+spd-015-KI;spd;15;16;KI;Öffnungszeiten ausweiten, weniger Schließzeiten und mehr Ausbildungskapazitäten
+spd-015-BI;spd;15;16;BI;Ganztag, Sanierung und BAföG bis hin zum Vollzuschuss
+spd-017-HA;spd;17;18;HA;Schuldenbremse für Investitionen reformieren und kommunale Altschulden angehen
+spd-017-EU;spd;17;18;EU;Europäische Arbeitslosenrückversicherung als Kriseninstrument
+spd-018-ST;spd;18;18;ST;Umsatzsteuerbetrug in bargeldintensiven Branchen bekämpfen
+spd-018-IN;spd;18;18;IN;Kapazitäten für gemeinsame kommunale Investitionsplanung stärken
+spd-019-ST;spd;19;19;ST;Soli fortführen, Kapitaleinkünfte über Einkommensteuertarif besteuern
+spd-019-VE;spd;19;19;VE;Sehr hohe Vermögen wieder besteuern, Mindestbesteuerung großer Betriebsvermögen bei Übertragung, persönliche Freibeträge erhöhen
+spd-020-WO;spd;20;21;WO;Mietpreisbremse entfristen und bis Erstbezug 2019 ausweiten, in angespannten Märkten maximal 6 % in drei Jahren, Wohngeld und Zugang zu günstigen WG-Zimmern
+spd-021-WO;spd;21;21;WO;Studierenden und Azubis die Differenz über 400 € Zimmermiete bei Anwendbarkeit der Mietpreisbremse nach Plattformprüfung und gegebenenfalls Klage erstatten
+spd-022-WO;spd;22;22;WO;Bundeseigene Wohnungsgesellschaft, Genossenschaftsprogramm und kommunales Vorkaufsrecht
+spd-023-LO;spd;23;23;LO;15 € Mindestlohn spätestens 2026 und Tariftreue für Bundesaufträge
+spd-023-ST;spd;23;23;ST;Rund 95 % der Steuerzahlenden entlasten, hohe Einkommen stärker heranziehen
+spd-023-LO2;spd;23;23;LO;Mindestlohn an mindestens 60 % des mittleren Einkommens orientieren
+spd-024-ST;spd;24;24;ST;Automatische Erstattung, Zuschläge über tariflicher Vollzeit steuerfrei, Mehrwertsteuer für Lebensmittel von 7 auf 5 %
+spd-025-RE;spd;25;25;RE;Mindestens 48 % dauerhaft, nach 45 Beitragsjahren weiter früher abschlagsfrei, Arbeitgeberbeiträge bei Weiterarbeit auszahlen, Versichertenkreis erweitern
+spd-026-FA;spd;26;27;FA;Familienstartzeit, Elterngeld von 14 auf 18 Monate, Steuerklassen auf Faktorverfahren umstellen, gemeinsame Anlaufstelle auch für Wohngeld
+spd-027-DE;spd;27;28;DE;Mitentscheidung ab 16 und Freiwilligendienst ausbauen
+spd-027-FA;spd;27;28;FA;Kinderrechte und Schutzkonzepte stärken
+spd-028-GE;spd;28;30;GE;Bürgerversicherung mit gesetzlichen und privaten Trägern, Vorhaltekosten und Steuerfinanzierung, Termingarantie mit Beitragsreduzierung, elektronische Akte und Früherkennung
+spd-031-PF;spd;31;32;PF;Pflegebezogenen Eigenanteil in stationärer Langzeitpflege auf 1.000 € pro Monat begrenzen, Besitzstand wahren, Personal und Tarife stärken
+spd-033-EN;spd;33;34;EN;Lokale Wärmepläne, Wärmepumpen-Leasing und Preisaufsicht für Fernwärme
+spd-033-KL;spd;33;34;KL;Überforderung beim CO₂-Preis verhindern, Klimageld als Option
+spd-035-MO;spd;35;37;MO;Integrierte Bahn, Deutschlandticket erhalten, Mobilitätspass 500 € im 17. Lebensjahr und Arbeitgeberzuschuss zum Führerschein bis 2.000 € steuer- und abgabenfrei, Ladesäulen und Häfen ausbauen
+spd-037-BE;spd;37;38;BE;Anlaufstellen, Fristen und Genehmigungsfiktion, digitale Zuständigkeiten bündeln
+spd-039-VI;spd;39;39;VI;Barrierefreiheit, Werkstatteinkommen und Gebärdensprache stärken
+spd-040-DE;spd;40;42;DE;Geloste Bürgerräte und Demokratiefördergesetz
+spd-040-SI;spd;40;42;SI;Extremistische Finanzquellen und Verfassungsfeinde im Staatsdienst angehen
+spd-043-SI;spd;43;46;SI;Polizei und Einsatzkräfte schützen, Daten zur Strafverfolgung, Katastrophenhilfe ausbauen
+spd-043-JU;spd;43;46;JU;Vorgehen gegen Femizide und sexualisierte Gewalt verbessern
+spd-043-GE;spd;43;46;GE;Cannabisregulierung weiterentwickeln
+spd-047-VI;spd;47;49;VI;Gleichstellung und Gewaltschutz, Schwangerschaftsabbruch außerhalb des Strafrechts regeln, Selbstbestimmung erhalten
+spd-047-FA;spd;47;49;FA;Sechs Elterngeldmonate je Elternteil und sechs frei verteilen, Familienrecht modernisieren
+spd-050-KU;spd;50;51;KU;Medienvielfalt, kulturelle Bildung und Gedenkorte fördern
+spd-050-DI;spd;50;51;DI;Plattformverantwortung und Algorithmustransparenz stärken
+spd-052-SP;spd;52;52;SP;Vereine und Kommunen bei Sanierung von Sportstätten unterstützen, Schutz vor Gewalt und Olympia-Bewerbung
+spd-052-NA;spd;52;54;NA;Biodiversität und Flächen schützen
+spd-052-AG;spd;52;54;AG;Agrarförderung an Leistungen für Umwelt und Klima ausrichten, Fischerei absichern
+spd-054-ZI;spd;54;55;ZI;Staatsangehörigkeit und Anerkennung, Einwanderungsbehörden und Anwerbung verbessern
+spd-054-VI;spd;54;55;VI;Antidiskriminierungsberatung und Antirassismus stärken
+spd-056-MI;spd;56;56;MI;Freiwillige Ausreise vorrangig, sonst rasche Abschiebung insbesondere von Straftätern, Auslagerung von Asylverfahren und Pushbacks ablehnen
+spd-057-VW;spd;57;59;VW;Mindestens 2 % des BIP, neuer freiwilliger Wehrdienst, NATO-Ostflanke und Abrüstungsinitiativen
+spd-057-AU;spd;57;59;AU;Unterstützung der Ukraine auch militärisch, Taurus-Lieferung ablehnen
+spd-060-EU;spd;60;61;EU;Erweiterung und Initiativrecht des Parlaments stärken, Zusammenarbeit mit Nachbarn und Großbritannien
+spd-062-AU;spd;62;63;AU;Abhängigkeiten von China verringern, Nahostpolitik und Sanktionen gegenüber Iran
+spd-064-AU;spd;64;65;AU;UN reformieren, mindestens 0,7 % des Bruttonationaleinkommens für Entwicklung, Handel mit Umwelt- und Sozialzielen verknüpfen
+spd-066-K;spd;66;66;K;Schlussübersicht mit Wiederholungen zu Lohn, Mehrwertsteuer, Einkommensteuer und Investitionen
+spd-067-X;spd;67;68;X;Schlussblatt und Beschlussvermerk

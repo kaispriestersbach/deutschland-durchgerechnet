@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Wer gewinnt, wer verliert? · Deutschland durchgerechnet</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f5ef;color:#192f38;font:16px/1.5 system-ui,sans-serif}
+main{width:min(1120px,94%);margin:32px auto 70px}
+header{border-top:5px solid #163640;padding-top:16px}
+small{font-size:.77rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700}
+h1,h2{font-family:Georgia,serif;line-height:1.13;letter-spacing:-.02em}
+h1{font-size:clamp(2rem,4vw,3.8rem);margin:16px 0}
+h2{font-size:1.7rem;margin:0 0 12px}
+p{margin:8px 0 15px;max-width:90ch}
+section{margin-top:24px;padding:24px;border:1px solid #d5dad5;background:white;border-radius:6px}
+.controls{display:flex;flex-wrap:wrap;align-items:end;gap:14px;margin-bottom:15px}
+label{display:grid;gap:4px;font-weight:600;font-size:.85rem;max-width:100%}
+select{font:inherit;color:inherit;background:#f5f7f6;border:1px solid #aeb9b6;border-radius:4px;padding:8px;max-width:100%;min-width:0}
+.scroll{overflow:auto}
+table{width:100%;text-align:right;font-size:.92rem;border-collapse:collapse;font-variant-numeric:tabular-nums;white-space:nowrap}
+td,th{padding:9px 13px;border-bottom:1px solid #e6e9e9}
+th:first-child{text-align:left;position:sticky;left:0;background:white;min-width:115px}
+thead th{color:#405e68;font-size:.83rem}
+.pos{color:#076051;background:#e6f5ef}
+.neg{color:#953d29;background:#faeae4}
+.note{font-size:.9rem;color:#48616b;margin-top:12px}
+strong{font-variant-numeric:tabular-nums}
+a{color:#075953}
+details{margin-top:15px}summary{cursor:pointer;font-weight:bold}
+@media(max-width:600px){section{padding:12px}td,th{padding:8px 6px}th:first-child{min-width:74px}body{font-size:.96rem}}
+</style>
+<main>
+<header><small>Deutschland durchgerechnet &nbsp; / &nbsp; Modellprüfung 81</small>
+<h1>Wer gewinnt, wer verliert?</h1>
+<p><strong>Zwölf erfundene Haushalte · sieben Ausschnitte aus den Wahlprogrammen 2025.</strong>
+Die Beträge gelten nur für diese Testfälle und Annahmen. Sie lassen keine Hochrechnung auf Deutschland zu. Offene Forderungen fehlen in den Summen.</p></header>
+<section>
+<h2>Jährliche Veränderung nach Ausgangslage</h2>
+<div class="controls">
+<label>Jahr<select id="jahr"></select></label>
+<label>Sortiert nach<select id="achse"><option>Einkommen</option><option>Vermögen</option></select></label>
+<label>Anzeige<select id="mass"></select></label>
+<label>Fälle<select id="auswahl"><option value="alle">Alle zwölf</option><option value="ohne H4">Ohne Haushalt H4</option></select></label>
+</div>
+<div class="scroll" id="matrix"></div>
+<p class="note" id="legende"></p>
+<p class="note">Direkte Wirkung vor Gegenfinanzierung inklusive Preisvorteil. Die Fallzahlen zählen Gewinne, unveränderte Fälle und Verluste in dieser Reihenfolge. Ein Minus bedeutet eine Belastung. Die Sollsteuer kann die verfügbaren Mittel übersteigen. Große Beträge hängen stark vom Firmenwert ab.</p>
+</section>
+<section>
+<h2>Wie entsteht das Ergebnis?</h2>
+<div class="controls"><label>Haushalt<select id="fall"></select></label><label>Rechnung<select id="variante"></select></label></div>
+<p id="profil"></p><div class="scroll" id="vergleich"></div>
+<p class="note">Vergleich mit der jeweils passenden Referenz. „Vorteil“ addiert Nettoänderung und Preisersparnis. Die Zahlungslücke zeigt die höchste ungedeckte Summe am Monatsende einschließlich früherer Jahre. Sonderfälle gelten nur für die angezeigten Parteien.</p>
+<details><summary>Die Rechnung im Einzelnen</summary><div class="scroll" id="details"></div>
+<p class="note">Jahresbeträge für die direkte Rechnung. Bei ausgewählten Varianten erscheinen die Einzelposten des Hauptlaufs zum Vergleich.</p></details>
+</section>
+<section>
+<h2>Erbe und Schenkung separat prüfen</h2>
+<div class="controls"><label>Einzelereignis 2026<select id="erbe"></select></label>
+<label>Auslegung<select id="lesart"><option>Ansatz</option><option>Alternative</option></select></label></div>
+<p id="erbetext"></p><div class="scroll" id="nachlass"></div>
+<p class="note">Eigenständige Beispiele außerhalb der Jahresrechnung. Die Auslegungen setzen teils frei gewählte Freibeträge und Tarife an. Eine spätere Zahlung reduziert die Steuerschuld nicht.</p>
+</section>
+<section><h2>Welche Forderungen stehen dahinter?</h2>
+<label>Programm<select id="quelle"></select></label><p id="offen"></p><ul id="liste"></ul>
+<p class="note">Die Liste enthält auch offene und nur als Variante geprüfte Forderungen. Die Rechenannahmen stehen im Projekt unter forschung/programmauftrag/r2/Methode.md.</p></section>
+</main>
+<script>
+const data=__DATEN__;
+const parteien={afd:'AfD',bsw:'BSW',fdp:'FDP',gruene:'Grüne',linke:'Linke',spd:'SPD',union:'Union'};
+const $=id=>document.getElementById(id);
+function optionen(id,values){for(const [v,s] of Object.entries(values))$(id).add(new Option(s,v))}
+const werte={Pro_Haushalt:'Mittel je Haushalt',Änderung_pct:'Saldo relativ zum Netto',Fälle:'Gewinn / Gleich / Verlust',Anteil_Gewinn_pct:'Anteil an allen Gewinnen',Anteil_Verlust_pct:'Anteil an allen Verlusten'};
+optionen('jahr',{2026:2026,2027:2027,2028:2028,2029:2029});
+optionen('mass',werte);
+$('mass').value='Fälle';
+optionen('fall',Object.fromEntries(data.rang.map(x=>[x.ID,x.ID+' · '+x.Typ])));
+optionen('variante',Object.fromEntries(['Direkt',...new Set(data.varianten.map(x=>x.Variante))].map(x=>[x,x])));
+optionen('erbe',Object.fromEntries(data.erbe.map(x=>[x.Fall,x.Fall])));
+optionen('quelle',parteien);
+const eur=(x,sign=false)=>x===''?'–':Number(x).toLocaleString('de-DE',{style:'currency',currency:'EUR',signDisplay:sign?'exceptZero':'auto'});
+const zelle=(x,format=eur)=>'<td class="'+(x>0?'pos':x<0?'neg':'')+'">'+format(x,true)+'</td>';
+const td=x=>'<td>'+x+'</td>';
+function tabelle(id,titel,zeilen){
+ $(id).innerHTML='<table><thead><tr>'+titel.map(x=>'<th scope="col">'+x+'</th>').join('')+'</tr></thead><tbody>'+zeilen.map(([p,z])=>'<tr><th scope="row">'+(parteien[p]||p)+'</th>'+z+'</tr>').join('')+'</tbody></table>';
+}
+function zeichne(){
+ const jahr=$('jahr').value, mass=$('mass').value, fall=$('fall').value, v=$('variante').value;
+ const g=data.gruppen.filter(x=>x.Jahr==jahr&&x.Achse==$('achse').value&&x.Auswahl==$('auswahl').value);
+ const pct=x=>x===''?'–':x.replace('.',',')+' %';
+ function feld(z){
+   if(mass==='Fälle')return td([z.Gewinner,z.Unverändert,z.Verlierer].join(' / '));
+   if(mass.startsWith('Anteil'))return td(pct(z[mass]));
+   return zelle(z[mass],mass==='Pro_Haushalt'?eur:pct);
+ }
+ tabelle('matrix',['Programm','Unten','Mitte','Oben'],Object.keys(parteien).map(p=>[p,g.filter(z=>z.Partei===p).map(feld).join('')]));
+ $('legende').textContent='Feste Gruppen aus 2026. '+g.slice(0,3).map(z=>z.Gruppe+' ('+z.Fälle+')').join(' · ')+'. Ein Strich steht für einen fehlenden Nenner.';
+ const r=data.rang.find(z=>z.ID===fall);
+ $('profil').textContent=jahr+' · Bedarfsgewichtetes Jahresnetto 2026 '+eur(r.Einkommen_Basis)+' ('+r.Einkommen+') · Nettovermögen '+eur(r.Vermögen_Basis)+' ('+r.Vermögen+')';
+ const passt=z=>z.ID===fall&&z.Jahr==jahr;
+ const rows=(v==='Direkt'?data.haushalte:data.varianten).filter(z=>passt(z)&&z.Variante===v&&z.Partei!=='Referenz');
+ tabelle('vergleich',['Programm','Netto vorher','Netto danach','Preisvorteil','Vorteil','Zahlungslücke'],rows.map(z=>[z.Partei,td(eur(z.Referenznetto))+td(eur(z.Netto))+td(eur(z.Preisvorteil))+zelle(z.Vorteil)+td(eur(z.Fehlbetrag))]));
+ tabelle('details',['Direkt','ESt inkl. Kapital und Soli','Vermögensteuer','Grundanspruch','Bezug','Vorschuss','Nach Fixkosten'],data.haushalte.filter(passt).map(z=>[z.Partei,td(eur(+z.ESt + +z.Kapitalsteuer + +z.Soli))+['Vermögensteuer','Anspruch','Bezug','Vorschuss','Nach_Fixkosten'].map(k=>td(eur(z[k]))).join('')]));
+ const erbe=data.erbe.filter(z=>z.Fall===$('erbe').value&&z.Variante===$('lesart').value), a=erbe[0];
+ $('erbetext').textContent=a.ID+' · '+a.Art+' von '+eur(a.Erwerb)+' · Frühere Schenkung '+eur(a.Früher)+' · Referenzsteuer '+eur(a.Referenz);
+ tabelle('nachlass',['Programm','Steuerschuld','Erste Zahlung','Noch fällig','Vorteil insgesamt'],erbe.map(z=>[z.Partei,td(eur(z.Steuerschuld))+td(eur(z.Erste_Zahlung))+td(eur(z.Forderung_Länder))+zelle(z.Vorteil)]));
+ const p=$('quelle').value;
+ $('offen').textContent='Offen bleiben insbesondere '+data.offen[p]+'.';
+ $('liste').replaceChildren();
+ for(const z of data.quellen.filter(z=>z.Partei===p)){
+   const li=document.createElement('li'), a=document.createElement('a');
+   a.href=z.Quelle;a.textContent='PDF S. '+z.PDF;li.append(z.Lesart+' · '+z.Umsetzung+' · ',a);$('liste').append(li);
+ }
+}
+document.querySelectorAll('select').forEach(el=>el.addEventListener('change',zeichne));
+zeichne();
+</script></html>

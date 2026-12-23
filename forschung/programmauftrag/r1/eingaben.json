@@ -1,0 +1,39 @@
+{
+  "Version": "R1.1",
+  "Modus": "Wahl",
+  "Wissen": "2025-02-22",
+  "Preisbasis": 2025,
+  "Vergleich": [2026, 2027, 2028, 2029],
+  "Anschluss": [2035, 2045],
+  "Daten": "Synthetische Fälle ohne Gewichte",
+  "Recht": "P1-Tarifanker und explizite Testregeln, kein vollständiger Rechtsstand",
+  "Einheit": "Cent, Stunden je Monat und Basispunkte",
+  "Kasse_2025": {
+    "H1":200000, "H2":500000, "H3":250000, "H4":12000000, "H5":400000, "H6":100000, "H7":100000,
+    "B1":1000000, "B2":5000000, "Bund":12000000, "Länder":500000, "Kommunen":10000000,
+    "Kassen":1500000, "EU":500000
+  },
+  "Haushalte": {
+    "H1": {"Typ":"Alleinerziehend, Teilzeit", "Betrieb":"B1", "Stunden":100, "Lohn":1300, "Rente":0, "Jahre":0, "Bedarf":180000, "Korb":140000},
+    "H2": {"Typ":"Paar, ein Lohn, Geburt im Januar 2026", "Betrieb":"B2", "Stunden":160, "Lohn":2400, "Rente":0, "Jahre":0, "Bedarf":0, "Korb":210000, "Vorbeiträge":1999900},
+    "H3": {"Typ":"Ruhestand mit kleiner Rente", "Betrieb":null, "Stunden":0, "Lohn":0, "Rente":90000, "Jahre":40, "Bedarf":125000, "Korb":110000},
+    "H4": {"Typ":"Hoher Lohn und Unternehmensanteile", "Betrieb":"B2", "Stunden":150, "Lohn":6000, "Rente":0, "Jahre":0, "Bedarf":0, "Korb":330000, "Ausschüttung":400000, "Vermögen":12000000000},
+    "H5": {"Typ":"Weiterarbeit nach Regelalter", "Betrieb":"B1", "Stunden":100, "Lohn":2001, "Rente":160000, "Jahre":42, "Bedarf":0, "Korb":190000},
+    "H6": {"Typ":"Erster Job Januar 2026, Verlust Januar 2029", "Betrieb":"B1", "Stunden":120, "Lohn":1800, "Rente":0, "Jahre":0, "Bedarf":125000, "Korb":110000},
+    "H7": {"Typ":"Ohne Erwerb, eigener Aufenthaltsverlauf", "Betrieb":null, "Stunden":0, "Lohn":0, "Rente":0, "Jahre":0, "Bedarf":120000, "Korb":95000}
+  },
+  "Betriebe": {
+    "B1": {"Typ":"Versorgung und Dienstleistungen", "Export":240000, "Vorleistung":190000},
+    "B2": {"Typ":"Produktion und Bau", "Export":1450000, "Vorleistung":410000}
+  },
+  "Sätze": {"Beitrag_je_Seite":1000, "Grenze":600000, "Tarif":3000, "Kapital":2500, "Entzug":6000, "ALG":6000, "Import":2000},
+  "Staat": {
+    "Kauf_Bund":180000, "Kauf_Länder":85000, "Kauf_Kommunen":60000,
+    "Zuschuss_Kassen":100000, "Zuschuss_Kommunen":140000,
+    "Projekt_neu":1200000, "Projekt_alt":200000, "EU":100000, "Land":200000,
+    "Darlehen":400000, "Beteiligung":200000,
+    "CO2":10000, "Gebunden":2000, "Stromsteuer":5000, "Netz":4000,
+    "Alt_Bund":800000, "Kreditgrenzen":{"Bund":3000000,"Länder":0,"Kommunen":0,"Kassen":0},
+    "Zins":300, "Laufzeit":4
+  }
+}

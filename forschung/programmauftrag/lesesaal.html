@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sieben Wahlprogramme · Deutschland durchgerechnet</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f3ec;color:#162f32;font:16px/1.55 system-ui,sans-serif}
+header{background:#123b40;color:#fff;padding:2rem max(5vw,calc((100vw - 1180px)/2))}
+main{margin:auto;width:min(90vw,1180px);padding-bottom:5rem}
+h1,h2{font:normal clamp(1.7rem,4vw,2.9rem)/1.12 Georgia,serif;margin:.5rem 0 1rem}
+h2{font-size:1.75rem}h3{margin:0}p{margin:.5rem 0 1rem;max-width:84ch}
+small,label{font-weight:650;font-size:.86rem}header small{color:#a7e6cc;letter-spacing:.07em}
+form{display:flex;flex-wrap:wrap;gap:.9rem;margin:1.6rem 0 1.1rem}label{flex:1 1 11rem;min-width:0}#auswahl{flex:2 1 15rem}
+select,input,button{display:block;width:100%;margin-top:.3rem;font:inherit;font-weight:450;background:white;border-radius:5px;border:1px solid #718787;padding:.7rem;color:inherit}
+button{color:white;background:#165950;cursor:pointer;width:auto;font-weight:600;align-self:end}
+button:disabled{opacity:.5;cursor:default}button:hover:enabled{background:#0d403c}a{color:#006452;text-underline-offset:.2em}
+.row{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;margin-bottom:1rem}.row span{margin-right:auto}
+article,#bedarf:not(:empty){border-radius:8px;background:white;padding:1.2rem 1.5rem;margin:1rem 0;overflow-wrap:anywhere}
+#bedarf:not(:empty){border-left:6px solid #166450;background:#e1eee7}
+article small{color:#496261}article p:last-child{margin-bottom:0}summary{cursor:pointer;color:#115349;font-weight:600}
+details{border-top:1px solid #d5dfda;margin-top:1rem;padding-top:.7rem}li{margin:.5rem 0}
+#hinweis{color:#41575b;font-size:.9rem}ol{padding-left:1.4rem}li small{display:block}mark{background:#ffe0ac}
+</style>
+<header><small>DEUTSCHLAND DURCHGERECHNET &nbsp; / &nbsp; PHASE −1</small>
+<h1>Was unterscheidet die Wahlprogramme?</h1>
+<p>Bundestagswahl 2025 · Sieben Langfassungen · 644 Seiten · 35 Themen</p>
+<p>Die erste Einordnung führt von den Quellen zum Prüfauftrag. Sie enthält keine berechneten Wirkungen. Die vollständigen Textauszüge bleiben lokal.</p></header>
+<main>
+<form id="filter">
+<label>Ansicht<select id="modus"><option value="themen">Themenvergleich</option><option value="fragen">15 Einzelfragen</option><option value="seiten">Volltext nach Seiten</option></select></label>
+<label>Programm<select id="partei"><option value="">Alle sieben</option></select></label>
+<label id="auswahl">Thema<select id="feld"></select></label>
+<label id="typ" hidden>Textstelle<select id="signal"><option value="">Alle Textstellen</option><option>Absicht</option><option>Grenze</option><option>Zahl</option><option>Zeit</option><option>Finanzierung</option><option>Ohne Feldsignal</option><option>Weitere Suchsignale</option></select></label>
+<label>Suchbegriff<input id="suche" type="search" placeholder="z. B. Remigration"></label>
+<button id="zuruecksetzen" type="button">Zurücksetzen</button>
+</form>
+<p id="hinweis"></p><div id="bedarf"></div>
+<div class="row"><span id="zahl" role="status"></span><button id="vor">Zurück</button><button id="weiter">Weiter</button></div>
+<div id="ausgabe"></div>
+</main>
+<script>
+const daten = /*DATEN*/;
+const $ = id => document.getElementById(id);
+const {quellen,felder,seiten,befunde,vergleiche,auftraege} = daten;
+const art = {D:'Direkte Regel', E:'Empirische Prüfung', S:'Szenario', Q:'Qualitative Prüfung'};
+const parteien = Object.keys(quellen);
+const fragen = [...new Set(vergleiche.map(x=>x.Thema))];
+const gruppen = Object.entries(felder).sort((a,b)=>a[1].Thema.localeCompare(b[1].Thema,'de'));
+const esc = s => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const pdf = (k,p,b=p) => '<a target="_blank" rel="noopener" href="'+quellen[k].url+'#page='+p+'">PDF '+p+(p==b?'':'–'+b)+'</a>';
+const original = (k,p) => '<button data-k="'+k+'" data-p="'+p+'">Zum Volltext</button>';
+function fall(id){
+ return daten.faelle.filter(t=>t.Fundstelle===id).map(t=>'<details><summary>Prüffall '+esc(t.Fall)+' · '+esc(t.Instrument)+'</summary>'+
+ ['Betroffene','Wert_oder_Ziel','Bedingung_und_Zeit','Finanzierungsfrage','Solltest','Unbestimmt'].map(k=>'<p><b>'+k.replaceAll('_',' ')+'</b> · '+esc(t[k])+'</p>').join('')+'</details>').join('');
+}
+let offset=0;
+for(const k of parteien) $('partei').add(new Option(quellen[k].name,k));
+function felderLaden(){
+ const m=$('modus').value;
+ $('typ').hidden=m!=='seiten';
+ $('auswahl').firstChild.textContent=m==='fragen'?'Frage':'Thema';
+ $('feld').replaceChildren();
+ if(m==='fragen') fragen.forEach(t=>$('feld').add(new Option(t,t)));
+ else{
+  if(m==='seiten')$('feld').add(new Option('Alle Themen',''));
+  for(const [f,x] of gruppen)$('feld').add(new Option(x.Thema,f));
+  if(m==='themen')$('feld').value='MI';
+ }
+}
+function anzeigen(start=0){
+ offset=start;
+ const m=$('modus').value, k=$('partei').value, f=$('feld').value, signal=$('signal').value;
+ const q=$('suche').value.trim().toLocaleLowerCase('de');
+ const treffer=s=>s.toLocaleLowerCase('de').includes(q);
+ const passtPartei=key=>!k||key===k;
+ const kurz=m==='fragen', text=m==='seiten';
+ $('hinweis').textContent=text?'Textteile aus der PDF-Extraktion. Suchsignale sind Hinweise, keine Auslegung. Überschriften, Seitenumbrüche und Aufzählungen können Sätze trennen. Im Zweifel die PDF-Seite lesen.':'Die Suche gilt im gewählten Thema oder in der gewählten Frage. Für eine Suche über alle Felder die Volltextansicht wählen. Ein fehlender Beleg lässt die Position offen.';
+ const fach=kurz?vergleiche.find(x=>x.Thema===f).Feld:f;
+ const x=felder[fach];
+ $('bedarf').innerHTML=!x?'':'<h2>'+esc(x.Thema)+'</h2><p>'+esc(x.Begruendung)+'</p><p><b>Datenbedarf</b> · '+esc(x.Bedarf)+'</p><p><b>Gegenprobe</b> · '+esc(x.Gegenprobe)+'.</p><p><b>Messgrößen</b> · '+esc(x.Messung)+'</p><a target="_blank" rel="noopener" href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/'+auftraege[x.Auftrag]+'">'+x.Auftrag+' · Prüfauftrag auf GitHub</a>';
+ let liste=[];
+ if(text){
+  for(const s of seiten){
+   if(!passtPartei(s.programm)) continue;
+   const gruppe=s.gruppen.map(id=>befunde[id]);
+   const passend=t=>(!f||gruppe.some(g=>g.Feld===f)||t.signale.includes(f))&&treffer(t.text)&&
+     (!signal||t.marken.includes(signal)||(signal==='Ohne Feldsignal'&&!t.signale.length)||(signal==='Weitere Suchsignale'&&t.zusatz.length));
+   if((!q&&!signal&&!f)||s.teile.some(passend)) liste.push({s,gruppe,passend});
+  }
+ }else{
+  for(const key of parteien.filter(passtPartei)){
+   const alle=(kurz?vergleiche:Object.values(befunde)).filter(v=>v.Programm===key&&(kurz?v.Thema===f:v.Feld===f));
+   const werte=alle.filter(v=>treffer(v.Lesart+' '+(v.Zu_pruefen||'')));
+   if(werte.length||!q)liste.push({key,werte});
+  }
+ }
+ const ende=Math.min(liste.length,offset+7);
+ $('zahl').textContent=liste.length?(offset+1)+'–'+ende+' von '+liste.length+(text?' Seiten':' Programmen'):'Keine Treffer in dieser Auswahl.';
+ $('vor').disabled=offset===0;
+ $('weiter').disabled=ende>=liste.length;
+ $('ausgabe').innerHTML=liste.slice(offset,ende).map(o=>{
+  if(!text)return '<article><h3>'+esc(quellen[o.key].name)+'</h3>'+(o.werte.map(v=>'<p>'+pdf(o.key,v.Seite||v.Von,v.Seite||v.Bis)+' · '+esc(v.Lesart)+'</p>'+(kurz?'<p><b>'+art[v.Art]+'</b> · '+esc(v.Zu_pruefen)+'</p>':'')+original(o.key,v.Seite||v.Von)+fall(v.ID)).join('')||'<p>Kein eigener Beleg in dieser Zuordnung. Offen.</p>')+'</article>';
+  const {s,gruppe,passend}=o;
+  const teile=s.teile.map(t=>'<li><small>'+esc(t.id)+' · '+esc(t.signale.join(' ')||'ohne Feldsignal')+' · '+esc(t.marken.join(' '))+'</small>'+((q||signal||f)&&passend(t)?'<mark>'+esc(t.text)+'</mark>':esc(t.text))+'</li>').join('');
+  return '<article id="seite-'+s.seite+'"><h3>'+esc(quellen[s.programm].name)+' · '+pdf(s.programm,s.seite)+'</h3>'+gruppe.map(g=>'<p><b>'+g.Feld+'</b> · '+esc(g.Lesart)+'</p>').join('')+'<details '+(q||signal?'open':'')+'><summary>Wortlaut der Seite · '+s.teile.length+' Textteile</summary><ol>'+teile+'</ol></details></article>';
+ }).join('');
+}
+$('filter').onsubmit=e=>e.preventDefault();
+$('filter').onchange=e=>{if(e.target.id==='modus')felderLaden(); anzeigen()};
+$('suche').oninput=()=>anzeigen();
+$('vor').onclick=()=>anzeigen(offset-7);
+$('weiter').onclick=()=>anzeigen(offset+7);
+$('zuruecksetzen').onclick=()=>{$('filter').reset();felderLaden();anzeigen()};
+$('ausgabe').onclick=e=>{
+ if(!e.target.dataset.k)return;
+ const p=Number(e.target.dataset.p);
+ $('filter').reset();$('modus').value='seiten';$('partei').value=e.target.dataset.k;
+ felderLaden();anzeigen(7*Math.floor((p-1)/7));
+ const el=$('seite-'+p);el.querySelector('details').open=true;el.scrollIntoView();
+};
+felderLaden();anzeigen();
+</script>
+</html>

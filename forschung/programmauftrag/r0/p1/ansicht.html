@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>18 Fragen vor dem Vergleich · Deutschland durchgerechnet</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#19363c;background:#f6f5ef;font:16px/1.53 system-ui,sans-serif}
+main{width:min(1100px,93%);margin:38px auto 68px}header{border-top:5px solid #185653;padding-top:15px}
+h1,h2,h3{font:normal clamp(32px,5vw,53px)/1.1 Georgia,serif;letter-spacing:-.02em;margin:12px 0}
+h2{font-size:30px}h3{font-size:22px}p{margin:8px 0}article,section{padding:18px 22px;margin-top:16px;border:1px solid #c9d6d3;background:white;border-radius:4px;overflow-wrap:anywhere}
+.tag,small,strong,th,label,button{font-size:14px;font-weight:650}small,.tag,a,summary{color:#185653}.tag{text-transform:uppercase;letter-spacing:.08em}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.grid p{margin:0}nav{display:flex;align-items:end;gap:9px;flex-wrap:wrap;margin:23px 0 15px}
+label{min-width:0;flex:1 1 270px}select,button,input{appearance:auto;display:block;margin-top:5px;width:100%;padding:11px 9px;border-radius:4px;font:inherit;background:white;color:inherit;border:1px solid #74918e}
+button{color:white;background:#185653;cursor:pointer;width:auto}button:disabled{opacity:.55}summary{cursor:pointer;font-weight:600;padding:7px 0}
+details{border-top:1px solid #d6e0de;margin-top:10px}details p{font-size:15px}section{border-left:4px solid #ae6526}
+.probe{background:#e5efeb;border-left:4px solid #185653}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:15px}
+td,th{padding:8px 6px;border-bottom:1px solid #c9d6d3;text-align:right}td:first-child,th:first-child{text-align:left}
+.scroll{overflow:auto}.fall{border-left:4px solid #185653}.label{display:block;color:#546765;margin:12px 0 3px}
+#fin label{max-width:320px}#titel{margin-top:24px}#hinweis{color:#744012}.rolle{font-weight:bold;font-size:14px}
+@media(max-width:680px){main{margin-top:15px}article,section{padding:14px}.grid{grid-template-columns:1fr}th,td{font-size:13px}nav label{flex-basis:100%}}
+</style>
+<main>
+<header>
+<div class="tag">Deutschland durchgerechnet · Bundestagswahl 2025</div>
+<h1>18 Fragen vor dem Vergleich</h1>
+<p>262 Positionen aus sieben Programmen. Die Beispiele prüfen Annahmen mit ausgewählten Zahlen. Sie erlauben keine Hochrechnung für Deutschland.</p>
+</header>
+<nav><label>Auslegungsfrage<select id="wahl"></select></label><button id="vor">Zurück</button><button id="weiter">Weiter</button></nav>
+<div id="kopf"></div>
+<div id="fin"></div>
+<div id="probe"></div>
+<div id="titel"></div>
+<div id="faelle"></div>
+</main>
+<script type="application/json" id="quelle">__DATEN__</script>
+<script>
+const $=i=>document.getElementById(i)
+const {fragen,faelle,regeln,tests,texte,programme,fund,pfad,konten}=JSON.parse($('quelle').textContent)
+const ids=Object.keys(fragen)
+const zahl=x=>Number.isFinite(Number(x))?Number(x).toLocaleString('de-DE',{maximumFractionDigits:3}):x
+function el(root,t,s,c){let e=document.createElement(t);if(s!=null)e.textContent=s;if(c)e.className=c;root.append(e);return e}
+function feld(root,name,x){let p=el(root,'p');el(p,'strong',name+' · ');p.append(x)}
+function link(root,name,url){let a=el(root,'a',name);a.href=url;a.target='_blank';a.rel='noopener'}
+function tabelle(root,titel,rows){
+ let t=el(el(root,'div',null,'scroll'),'table'),r=el(el(t,'thead'),'tr')
+ titel.forEach(n=>el(r,'th',n))
+ let b=el(t,'tbody')
+ for(let row of rows){let tr=el(b,'tr');row.forEach(x=>el(tr,'td',x))}
+}
+function referenz(){
+ let e=el($('fin'),'section')
+ el(e,'h3','Gemeinsamer Jahrespfad')
+ tabelle(e,['Jahr','BIP real¹','HVPI¹','Grundfreibetrag','Herkunft der Raten'],Object.entries(pfad).slice(0,5).map(([j,z])=>[j,zahl(z.BIP_real_kalenderbereinigt_pct)+' %',zahl(z.HVPI_pct)+' %',zahl(z.Grundfreibetrag_EUR)+' €',z.Herkunft==='B01'?'Bundesbank':z.Herkunft]))
+ el(e,'p','¹ Veränderung zum Vorjahr. BIP kalenderbereinigt. Ab 2027 ist der unveränderte Grundfreibetrag eine Annahme. 2035 und 2045 bleiben gesonderte Szenarien.')
+ el(e,'p','Alle sieben PDF-Dateien sind im Archiv dokumentiert. Die früheste öffentliche Verfügbarkeit der konkreten Fassung ist jeweils offen. Eine Hochrechnung mit damaligem Wissen bleibt gesperrt.','rolle')
+ let d=el(e,'details');el(d,'summary','Sieben Programme und Belegstand')
+ Object.values(programme).forEach(p=>{let l=el(d,'p');link(l,p.name,p.url);l.append(' · Beschluss oder Vorstellung '+p.datum+' · PDF erstellt '+p.pdf_erstellt+' · Abruf '+p.abruf)})
+ let ds=el(e,'details');el(ds,'summary','Externe Belege und ihre Grenzen')
+ for(let z of Object.values(fund)){let l=el(ds,'p');link(l,z.ID+' · '+z.Quelle,z.URL);l.append(' · '+z.Rolle+' · '+z.Gegenstand)}
+}
+function finanz(){
+ let e=el($('fin'),'section')
+ el(e,'h3','Wer trägt die offenen 80 Einheiten?')
+ el(e,'p','Der Bund gibt einmalig 120 aus. Ein bisheriger Auftrag von 20 entfällt. EU und Haushalte tragen je 10. Die Länder übertragen 10 an den Bund. Dieser interne Transfer verteilt den Bedarf auf Bund (70) und Länder (10).')
+ let label=el(e,'label','Finanzierungsvariante'),sel=el(label,'select')
+ sel.id='variante'
+ for(let k of ['Offen','Steuer','Kürzung','Kredit'])sel.add(new Option(k,k))
+ let out=el(e,'div')
+ function zeige(){
+ out.replaceChildren()
+ let v=sel.value,info={Offen:'80 bleiben im ersten Jahr ungeklärt. Es gibt keine automatische Kreditaufnahme.',Steuer:'Zusätzliche Steuer von 2 % auf 3.000 und 1.000 Einheiten. Zwei Haushalte tragen 60 und 20.',Kürzung:'20 % Kürzung auf Leistungen von 0 und 400 Einheiten. Dieselben Haushalte verlieren 0 und 80.',Kredit:'Kredit Ende 2026 mit 3 % Zins und vier gleichen Tilgungen. Die Deckung des späteren Schuldendiensts bleibt offen.'}
+ el(out,'p',info[v]);let f=['Primärbedarf','Bruttokredit','Zins','Tilgung','Restschuld','Kassenlücke']
+ tabelle(out,['Jahr',...f],[2026,2027,2028,2029,2030].map(j=>[j,...f.map(k=>zahl(konten.filter(z=>z.Variante===v&&z.Jahr===j).reduce((a,z)=>a+Number(z[k]),0)))]))
+ }
+ sel.onchange=zeige;zeige()
+}
+function stellen(root,ids,extra){
+ for(let i of ids.split(' ').filter(Boolean)){
+  let r=regeln[i],p=programme[r.Programm],d=el(root,'details')
+  el(d,'summary',(extra?'Ergänzend · ':'')+p.name+' · '+i+' · S. '+r.PDF+' · '+r.Lesart)
+  feld(d,'Register',r.Art+' · '+r.Herleitung+' · Wert '+r.Wert+' · Zeit '+r.Zeit+' · Finanzierung '+r.Finanzierung)
+  link(d,'Zum Original-PDF',p.url+'#page='+r.PDF)
+  for(let k of new Set([r.Textteil,...r.Belege.split(' ')]))feld(d,k,texte[k])
+ }
+}
+function anzeigen(){
+ let q=$('wahl').value,z=fragen[q],p=tests[q],idx=ids.indexOf(q)
+ $('vor').disabled=idx===0;$('weiter').disabled=idx===ids.length-1
+ for(let k of ['kopf','fin','probe','titel','faelle'])$(k).replaceChildren()
+ let h=el($('kopf'),'article')
+ el(h,'small',q+' · '+z.Paket+' · fachlich offen')
+ el(h,'h2',z.Entscheidung);el(h,'p',z.Folge)
+ feld(h,'Arbeitsregel',z.Arbeitsregel);feld(h,'Annahmen',z.Annahmen)
+ let d=el(h,'details');el(d,'summary','Daten, Gegenprobe und Abnahme')
+ feld(d,'Daten',z.Datenbedarf);feld(d,'Gegenprobe',z.Gegenprobe);feld(d,'Abnahme',z.Abnahme)
+ el(h,'p',z.Sperre,'rolle')
+ if(q==='Q01')referenz()
+ if(q==='Q02')finanz()
+ let b=el($('probe'),'section',null,'probe')
+ el(b,'small','Synthetische Gegenprobe · '+p.Einheit)
+ el(b,'h3',p.Eingabe)
+ tabelle(b,['Variante','Ergebnis'],['A','B'].map(k=>[p['Variante_'+k],zahl(p['Soll_'+k])]))
+ el(b,'p',p.Deutung)
+ let items=Object.values(faelle).filter(x=>x.Frage===q)
+ if(items.length)el($('titel'),'h2',items.length===1?'Eine Auslegung':items.length+' Auslegungsfälle')
+ else el($('titel'),'p','Q01 gilt für das gesamte Register. Über „Weiter“ geht es zur Gegenfinanzierung.')
+ for(let f of items){
+  let a=el($('faelle'),'article',null,'fall')
+  el(a,'small',f.Fall+' · Programmangaben');el(a,'h3',f.Programmkern)
+  for(let [col,key] of [['Modellvorschlag','Modellvorschlag'],['Offen','Offen_und_Varianten'],['Zeitansatz','Zeitansatz'],['Buchungsweg','Buchungsweg'],['Messgröße','Messgröße']])feld(a,col,f[key])
+  el(a,'small','Originalstellen und Register · ? bedeutet unbekannt','label')
+  stellen(a,f.Regeln,false);stellen(a,f.Mitlesen,true)
+ }
+}
+for(let q of ids)$('wahl').add(new Option(q+' · '+fragen[q].Thema,q))
+function setze(q){$('wahl').value=ids.includes(q)?q:ids[0];anzeigen()}
+function wechsle(q){location.hash=q}
+$('wahl').onchange=()=>wechsle($('wahl').value)
+$('vor').onclick=()=>wechsle(ids[$('wahl').selectedIndex-1])
+$('weiter').onclick=()=>wechsle(ids[$('wahl').selectedIndex+1])
+window.onhashchange=()=>setze(location.hash.slice(1))
+setze(location.hash.slice(1))
+</script>
+</html>

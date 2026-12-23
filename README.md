@@ -4,7 +4,7 @@
 
 **Was kommt von einer Reform im Alltag an?** Wie viel Geld bleibt einer Familie am Monatsende? Wer gewinnt Zeit, wer gerät unter Druck?
 
-Mit »Deutschland durchgerechnet« wollen wir einen öffentlichen Szenariorechner entwickeln. Er soll zeigen, wie politische Maßnahmen in Deutschland Einkommen, verfügbare Zeit und Lebensqualität verändern und wie sicher sich das jeweils sagen lässt.
+Mit »Deutschland durchgerechnet« wollen wir die wirtschaftlichen und sozialen Folgen deutscher Wahlprogramme vergleichbar machen. Der öffentliche Szenariorechner soll zeigen, was sich für Haushalte, Unternehmen und Staat ändert und wie sicher sich das jeweils sagen lässt.
 
 [**Startseite ↗**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/) · [**Projektstand ↗**](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/72) · [**Demo starten ↗**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/demo.html) · [**Forschungskonzept interaktiv lesen ↗**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/konzept/Deutschland-durchgerechnet.html) · [**PDF (46 S.)**](konzept/Deutschland-durchgerechnet.pdf) · [**Mitforschen**](#mitforschen)
 
@@ -34,15 +34,17 @@ Der Pro-Kopf-Ausgleich ist ein eigenes Gedankenexperiment. Er stammt weder aus d
 
 Die zentrale Übersicht zum [**aktuellen Projektstand (Issue #72)**](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/72) zeigt Dir für jeden Meilenstein, welche Aufgaben noch offen sind und wovon sie abhängen. Über die Checkliste gelangst Du zu den einzelnen Issues und den zugehörigen Prüfunterlagen.
 
-**Arbeitsfassung 0.2 · Phase 0** — Zum [Konzept](konzept/Konzept.md) und zur historischen Demo gibt es jetzt [fünf lokale Forschungsbeispiele und einen Überblick über alle 48 Aufgaben](pilot/stand/README.md). Die eigene bundesweite Simulation steht noch aus. Für eine kausale Prognose ist bislang keine der Hypothesen freigegeben.
+**Arbeitsfassung 0.3 · Phase −1** — Die [Auswertung der sieben Wahlprogramme](forschung/programmauftrag/README.md) verbindet 644 PDF-Seiten mit 35 Themen, Datenbedarf und Gegenproben. Der [Vergleich nach Themen](forschung/programmauftrag/themen.md) führt von der Fundstelle zur Aufgabe auf GitHub. Eine unabhängige Prüfung und die eigene bundesweite Simulation stehen aus.
+
+**[AI Peer Review zur Arbeitsfassung 0.3](forschung/ai-peer-review/0.3/README.md)** · Wer die Zusatzsteuer trägt, entscheidet in 11 von 84 künstlichen Haushaltsvergleichen darüber, ob ein Gewinn oder ein Verlust entsteht. Das [KI-Gutachten](forschung/ai-peer-review/0.3/Gutachten.md) zeigt auch, wie Annahmen zum Mindestlohn und fehlende Kita-Daten die Ergebnisse verändern. [PDF mit 9 Seiten](forschung/ai-peer-review/0.3/Peer-Review-0.3.pdf)
 
 | Etappe | Was wir prüfen wollen |
 | --- | --- |
-| [Grundlagen](konzept/Phase-0.md) · 12 Wochen | Welche Daten und Studien tragen die Aussagen zu Mindestlohn und Betreuung? |
-| [Pilot](konzept/Entwicklungsplan.md#die-ersten-sechs-pilotwochen) · 17 Wochen | Lassen sich die Ergebnisse für 24 Testhaushalte unabhängig nachrechnen? |
-| [Möglicher Ausbau](konzept/Entwicklungsplan.md) · bis Monat 48 | Für welche Bevölkerungsgruppen und Zeiträume halten die Modelle einer Überprüfung stand? |
+| [Programmauftrag](https://github.com/kaispriestersbach/deutschland-durchgerechnet/milestone/10) · R0–R9 | Welche Unterschiede entscheiden über Verteilung, Finanzierung, Wirtschaft und gesellschaftliche Teilhabe? |
+| [Methodenpilot](konzept/Phase-0.md) · 12 Wochen Grundlagen und 17 Pilotwochen | Tragen Daten und Studien die Aussagen zu Lohn, Wohngeld und Betreuung? |
+| [Entwicklungsplan](konzept/Entwicklungsplan-0.3.md) · Umfang nach R9 | Welche Teilvergleiche halten einer unabhängigen Prüfung stand? Wo würde eine Lücke das Ergebnis verändern? |
 
-Die Zeitangaben sind Planwerte. Der Pilot beginnt nach der Freigabe der Grundlagen und schließt die unabhängige Prüfung ein.
+Die [fünf Beispiele und 48 bisherigen Aufgaben](pilot/stand/README.md) dokumentieren den früheren Plan. Die Zeitangaben gelten nur für diesen Pilot und schließen seine unabhängige Prüfung ein.
 
 ## Mitforschen
 
