@@ -25,16 +25,24 @@ def loesen(matrix, seite):
     return x
 
 
-def kalibrieren(profile, merkmale, ziele, *, nur_freie=False, begrenzen=False):
+def kalibrieren(profile, merkmale, ziele, *, nur_freie=False, begrenzen=False, reserve=None):
     """Newton-Schritte im Dualproblem. Strukturgewichte in jedem Schritt normieren."""
     n = len(ziele)
     fordere(len(merkmale) == len(profile) and all(len(x) == n for x in merkmale), "Vorgaben")
+    # Bereits mit anderen Einheiten verbundene Profilteile bleiben fest.
+    if reserve is not None:
+        fest = [reserve.get(h.id, 0.) for h in profile]
+        fordere(all(0 <= v < h.w and not (v and h.spitze) for h, v in zip(profile, fest)),
+                "Unzulässige Gewichtsreserve")
+        ziele = [z-fsum(w*x for w, x in zip(fest, sp)) for z, sp in zip(ziele, zip(*merkmale))]
     rest, gruppen = dict(FAMILIEN), defaultdict(list)
     for i, h in enumerate(profile):
         if h.spitze:
             rest[h.gruppe] -= h.w
         else:
             gruppen[h.gruppe].append(i)
+            if reserve is not None:
+                rest[h.gruppe] -= fest[i]
     fordere(gruppen.keys() == rest.keys() and min(rest.values()) > 0, "Fehlende Familienzelle")
     # Beträge und Anzahlen auf vergleichbare Einheiten bringen.
     skalen = [max(1., max(map(abs, sp))) for sp in zip(*merkmale)]
@@ -63,10 +71,14 @@ def kalibrieren(profile, merkmale, ziele, *, nur_freie=False, begrenzen=False):
         return max(abs(v/d) for v, d in zip(g, toleranz)), a, g
 
     w = [h.w for h in profile]
+    if reserve is not None:
+        w = [v-u for v, u in zip(w, fest)]
     for _ in range(45):
         fehler, hesse, g = schritt(w, True)
         if fehler < 1e-10:
             fordere(min(w) > 0, "Gewicht ist nicht positiv")
+            if reserve is not None:
+                w = [v+u for v, u in zip(w, fest)]
             return tuple(replace(h, w=v) for h, v in zip(profile, w))
         richtung = loesen(hesse, g)
         neigung = [fsum(richtung[j]*v for j, v in row) for row in x]

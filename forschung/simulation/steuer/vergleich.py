@@ -141,13 +141,15 @@ def summen(zeilen, werte, gewichte=None):
             for g, d in konten.items()}
 
 
-def vergleich(daten, bezugsmodell=None):
+def vergleich(daten, bezugsmodell=None, *, haupt=None):
     """Zwei eigene Lesarten, dann Tabelle 1 und 3–9 nur als Maßstab."""
     zeilen = list(raenge(list(referenzzeilen(daten, bezugsmodell))))
     modell, einzel, tabelle, zerlegung, budget = {}, [], [], [], []
     for p in PARTEIEN:
         for lesart in (PROGRAMM, IFO):
-            werte = list(lauf(zeilen, Paket(p, lesart), bezugsmodell=bezugsmodell))
+            m = haupt[p] if haupt is not None and lesart == PROGRAMM else Paket(p, lesart)
+            fordere(m.partei == p and m.leseart == lesart, "Falsches Reformpaket")
+            werte = list(lauf(zeilen, m, bezugsmodell=bezugsmodell))
             modell[p, lesart] = summen(zeilen, werte)
             if lesart == IFO:
                 studienwerte = werte

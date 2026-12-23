@@ -73,7 +73,11 @@ def zuschlag(h, brutto, arbeit, sonst, maximum, kindeseinkommen=(), *,
     kinder = sum(map(kindersatz, h.alter))
     eltern = bedarf(h)-kinder-h.wohnen+anteil(h.wohnen, 100*wohnanteil)
     minderung = eltern_minderung(arbeit, sonst, eltern)
-    betrag = sum(max(0, maximum-anteil(x, 4500)) for x in kindeseinkommen or (0,)*k)
+    # Altersgestaffelte Höchstbeträge vor der Minderung je Kind anwenden.
+    maxima = maximum if isinstance(maximum, tuple) else (maximum,)*k
+    fordere(len(maxima) == k and min(maxima) >= 0, "Höchstbeträge je Kind")
+    betrag = sum(max(0, grenze-anteil(x, 4500))
+                 for grenze, x in zip(maxima, kindeseinkommen or (0,)*k))
     if kindvermoegen is None:
         return max(0, cent(betrag-minderung, 100)*100)
     # Freie Beträge der anderen Seite übertragen. Kind vor, Eltern nach Einkommensminderung.

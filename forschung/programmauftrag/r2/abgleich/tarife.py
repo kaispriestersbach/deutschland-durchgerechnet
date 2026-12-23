@@ -69,6 +69,11 @@ def tarif(x, p, quelle, gerade=False):
         # Gleiche Breite der ersten Progressionszone wie in der jeweiligen Referenz.
         zweite = 16800+(5401 if quelle == ZEW else 5347)
         zonen = (zonen[0], (zweite, 2397), zonen[1])
+    return zonentarif(x, zonen, stufen)
+
+
+def zonentarif(x, zonen, stufen):
+    """Eingang in vollen Euro, Eckwerte in Euro und Basispunkten, Ergebnis in Cent."""
     a, s = zonen[0]
     if x <= a:
         return 0

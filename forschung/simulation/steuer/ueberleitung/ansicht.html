@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="de">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Einkommensspitze und EU-SILC · Deutschland durchgerechnet</title>
+<link rel="icon" href="data:,">
+<style>
+:root{--ink:#112f40;--blue:#126883;--green:#00675a;--red:#984322;--dim:#465f69;--line:#d9e3e3;--sand:#fec36f}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#f4f4ef;font:16px/1.49 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+header{background:#102e41;color:white;border-bottom:5px solid var(--sand);padding:24px 0 34px}
+main,header>div{width:min(1190px,94%);margin:auto}main{padding:24px 0 56px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1,h2,h3,p{margin:0}h1{font:500 clamp(36px,4.7vw,67px)/1.07 Georgia,serif;letter-spacing:-.03em;margin:28px 0 14px}
+h2{font:500 clamp(25px,3vw,34px)/1.14 Georgia,serif;letter-spacing:-.018em;margin:6px 0}h3{font-size:18px;margin:17px 0 9px}
+header p{max-width:825px;color:#deebf1}header b{color:#ffda98}
+.tag,.sub{font-size:12px;letter-spacing:.13em;font-weight:720;text-transform:uppercase}.sub{color:var(--blue)}
+section,details{background:#fff;border:1px solid var(--line);border-radius:8px;margin:0 0 18px;padding:clamp(16px,2.4vw,27px);min-width:0}
+section p,details p{color:var(--dim);font-size:15px;margin-top:12px;max-width:104ch}
+label{font-weight:600;font-size:13px}select,button{font:inherit;color:var(--ink);border:1px solid #aebfc6;border-radius:4px;padding:9px 11px;background:white;cursor:pointer;max-width:100%}select{display:block;font-size:16px;font-weight:500;margin-top:4px}
+button{border:none;background:none;padding:4px 0;text-align:left;font-weight:650;text-decoration:underline;text-underline-offset:4px;color:var(--blue)}
+button:hover,a:hover{color:var(--red)}:focus-visible{outline:3px solid #df8932;outline-offset:3px}
+.scroll{overflow-x:auto;margin-top:16px}table{width:100%;border-spacing:0;border-collapse:collapse;font-size:15px}
+th,td{text-align:right;border-bottom:1px solid #e4eaeb;white-space:nowrap;padding:9px 10px}
+th{font-size:13px;color:var(--dim);font-weight:650;background:#eff4f4}th:first-child,td:first-child{text-align:left;padding-left:9px;white-space:normal}
+tr:last-child td{border-bottom:none}tr.selected td{background:#e2f2ef}tr.selected td:first-child{box-shadow:inset 4px 0 var(--green)}
+.good{color:var(--green)}.far{color:var(--red)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.grid section{padding:22px}
+.note{padding:13px 15px;border-left:3px solid #dfa243;background:#fdf6e8;color:var(--ink)}
+.controls{margin:30px 0 15px}small{font-size:13px;color:var(--dim)}
+summary{font-size:18px;font-weight:650;cursor:pointer}a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+nav{display:flex;gap:10px 24px;flex-wrap:wrap;margin-top:15px}footer{margin-top:22px;font-size:14px}
+.gap{text-align:center;width:25%}.band{position:relative;display:block;min-width:145px;background:linear-gradient(to right,transparent 49.75%,#7d929b 49.75%,#7d929b 50.25%,transparent 50.25%);height:22px}
+.band i{position:absolute;height:7px;top:3px;background:#a5b8c2;border-radius:2px}.band i:last-child{top:12px;background:var(--blue)}
+.key{margin:16px 0 0;display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--dim)}
+.key i{display:inline-block;width:19px;height:7px;margin:0 6px 2px 0;background:#a5b8c2}.key span:nth-child(2) i{background:var(--blue)}
+.gaptext{font-size:14px}#summary{font-weight:650;color:var(--ink)}#summary strong{color:var(--green)}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);margin:18px 0;gap:13px}
+.metrics>div{padding:12px 16px;border-left:3px solid var(--blue);background:#f1f6f7}
+.metrics strong{display:block;font-size:25px} .metrics span{font-size:13px}
+@media(max-width:980px){td,th{font-size:14px;padding:8px 6px}.wide{display:none}.grid{display:block}.grid section{padding:16px}}
+@media(max-width:760px){header{padding-bottom:26px}td,th{font-size:13px;padding:8px 5px}h1{margin-top:18px}.row label{width:100%}label select{width:100%}.gap,.key,.hide{display:none}.metrics{grid-template-columns:1fr}.metrics>div{display:flex;align-items:center;gap:10px}.metrics strong{min-width:114px;font-size:21px}}
+@media(max-width:530px){.compact th,.compact td{font-size:12px;padding:8px 3px}.compact th{white-space:normal}.compact th:first-child,.compact td:first-child{padding-left:5px}.compact button{white-space:nowrap}.tag{font-size:10px}section{padding:15px 11px}.row{gap:7px}.metrics>div{padding:7px 10px}.metrics{gap:8px}}
+@media(max-width:365px){.compact th,.compact td{font-size:11px;padding:7px 2px}}
+@media print{body{font-size:12px}section,details{break-inside:avoid}header{color:var(--ink);background:white}header p,header b{color:var(--ink)}.grid{display:block}.scroll{overflow:visible}}
+#summary{font-size:17px}
+.actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.actions button{border:1px solid var(--blue);text-decoration:none;padding:7px 12px;border-radius:20px;font-size:14px}
+.actions{margin:0}.actions button[aria-pressed=true]{color:white;background:var(--blue)}
+.metrics{grid-template-columns:repeat(2,1fr)}
+.metrics strong{font-size:clamp(25px,3vw,34px);line-height:1.4}
+.metrics>div{padding:14px 18px}
+.metrics b{font-size:14px}
+#vergleich{padding-top:18px}
+#vergleich td:nth-child(6),#vergleich td:nth-child(8){font-weight:700}
+.region{margin:18px 0}
+#demo{font-size:16px;margin-top:8px}
+.step{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin:17px 0 8px}
+.step>div{padding:12px;background:#f3f6f7;border-radius:4px;}
+.step span{display:block;color:var(--dim);font-size:14px}
+.step strong{font-size:23px}
+#anteile strong{font-size:22px}
+.bar{display:flex;align-items:center;gap:10px;font-size:14px;margin:12px 0}
+.bar span{width:125px;flex-shrink:0}
+.bar div{background:#edf1f2;flex-grow:1}.bar i{display:block;height:14px;background:#97afb8}
+.bar:nth-child(2) i{background:var(--blue)}.bar:last-child i{background:#b26c12}
+.bar b{width:66px;text-align:right}
+#konto tbody tr:last-child,#varianten tbody tr:first-child{background:#ebf3f4}
+.scroll:focus-visible{outline-offset:0}
+h2{max-width:31ch}h3{font-weight:650}
+@media(max-width:760px){.metrics{grid-template-columns:1fr 1fr;gap:8px}.metrics>div{display:block;padding:9px}
+.metrics b,.metrics span{font-size:12px}.metrics strong{min-width:0;font-size:18px;margin:6px 0}
+.compact th,.compact td,.compact button{font-size:12px;white-space:normal;padding:7px 3px}
+.compact button{padding:2px 0}.compact td:not(:first-child){white-space:nowrap}
+.step{grid-template-columns:1fr;gap:6px}.step>div{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.step strong{font-size:18px;white-space:nowrap}.actions button{font-size:13px}.bar span{width:110px}
+.metrics strong span{display:block}.grid section{padding:14px}}
+@media(max-width:410px){.metrics{grid-template-columns:1fr}.metrics>div{display:grid;grid-template-columns:1fr auto;align-items:center}
+.metrics strong{font-size:16px}.metrics>div>span{grid-column:span 2}.compact td,.compact th,.compact button{font-size:11px;padding:7px 2px}
+.compact button{white-space:nowrap}.bar{font-size:13px}}
+</style>
+<header><div>
+<div class="row tag"><span>Deutschland durchgerechnet</span><b>Interne Simulation · 2025</b></div>
+<h1>Wer gehört zum obersten Zehntel?</h1>
+<p>Wie sich der Abgleich zwischen Steuerstatistik und EU-SILC auf die Ergebnisse für sieben Parteien auswirkt. Wir vergleichen die jährliche Veränderung des verfügbaren Einkommens mit der statischen Rechnung des ifo.</p>
+</div></header>
+<main>
+<section id="vergleich">
+<div class="sub">01 · Vergleich mit dem ifo</div>
+<h2>Mittlerer absoluter Abstand</h2>
+<p>Durchschnitt der Beträge über die sieben Programme. Die Pfeile führen vom vorigen Modell zum neuen. Alle Beträge gelten je Kernfamilie einschließlich Alleinstehender, ohne zusätzliche Finanzierung oder Beschäftigungsreaktion.</p>
+<div class="metrics" id="kennzahlen"></div>
+<div class="row region">
+<div class="actions"><button type="button" id="gesamt">Gesamt</button><button type="button" id="oben">Oberstes Zehntel</button></div>
+<label>Gruppe auswählen<select id="gruppe"></select></label>
+</div>
+<div id="summary" aria-live="polite"></div>
+<div class="scroll"><table class="compact" id="tabelle" aria-label="Wirkungen und Abstände je Partei"></table></div>
+<div class="key"><span><i></i>Abstand bisher</span><span><i></i>Abstand neu</span><span>Mitte = ifo-Wert</span></div>
+<p>Alle Beträge in Euro pro Jahr. Der Abstand ergibt sich aus der eigenen Wirkung abzüglich des ifo-Werts. Ein positiver Abstand bedeutet mehr Entlastung oder weniger Belastung. Die Werte sind einzeln gerundet. Wähle eine Partei für die Aufschlüsselung.</p>
+</section>
+<section>
+<div class="row">
+<div><div class="sub">02 · Ursachen</div><h2 id="titel"></h2></div>
+<label>Programm auswählen<select id="partei"></select></label>
+</div>
+<p id="demo"></p>
+<div class="step" id="zerlegung"></div>
+<p>Die drei Beiträge ergeben zusammen die Änderung der eigenen Wirkung vor Rundung. Jeder Schritt enthält die nötige Neugewichtung. Die Aufteilung hängt von der Reihenfolge ab.</p>
+<p id="rest" class="note"></p>
+</section>
+<div class="grid">
+<section>
+<div class="sub">03 · Vom Steuerfall zum Netto</div>
+<h2>Die oberen 13 Steuerklassen</h2>
+<p>783.865 Veranlagungen aus 2022. Alle Beträge in Milliarden Euro, zusammen für den oberen Steuerblock.</p>
+<div class="scroll"><table id="konto" aria-label="Einkommensrechnung der oberen Steuerklassen"></table></div>
+<p>Für die Steuerrechnung bleibt das volle Jahreseinkommen erhalten. Die Befragung erfasst laufende Einkommen. Die geschätzten Veräußerungsgewinne lassen wir deshalb nur in der Befragungssicht weg.</p>
+</section>
+<section>
+<div class="sub">04 · Vergleich mit EU-SILC</div>
+<h2>Wie viel Einkommen entfällt auf die Spitze?</h2>
+<label>Personengruppe<select id="prozent"></select></label>
+<div id="anteile"></div>
+<p id="grenzen"></p>
+<p>In der EU-SILC-Sicht teilen wir das verfügbare Einkommen des gesamten Haushalts durch die modifizierte OECD-Skala. Für den ifo-Vergleich bleiben die Ränge der Kernfamilien vor der Reform maßgeblich.</p>
+<p class="note" id="sicht"></p>
+</section>
+</div>
+<section>
+<div class="row"><div><div class="sub">05 · Zehn Gegenproben</div><h2>Welche Annahmen zählen?</h2></div><b id="auswahl"></b></div>
+<p>Jede Zeile ändert eine Annahme der Überleitung. Die ersten Zahlen zeigen die Verteilung in der Haushaltssicht. Die letzten Spalten zeigen die jährliche Wirkung und den Abstand zum ifo in der oben gewählten Gruppe. Die Spannweite ist kein Konfidenzintervall.</p>
+<div class="scroll"><table class="compact" id="varianten" aria-label="Gegenproben für die gewählte Partei"></table></div>
+<p id="streng" class="note"></p>
+</section>
+<details><summary>Daten, Quellen und Rechenweg</summary>
+<p id="stand"></p>
+<p>Alle Profile und Verknüpfungen sind synthetisch. Die Zahl der Steuerfälle bleibt je Klasse fest. Die Gewichte beruhen auf öffentlich zugänglichen Ausgangsdaten, ohne die Reformwirkungen des ifo. Die Verbindung von Erwachsenen und die Höhe der Einmalerträge sind Annahmen. Die Haushaltsgrößen aus dem Mikrozensus wurden auf die Modellbevölkerung normiert.</p>
+<nav><a href="Methode.md">Methode und Quellen</a><a href="Steuerregeln.md">Steuerregeln</a><a href="aenderung.csv">119 Vergleiche</a><a href="steuerkonto.csv">Steuerkonto</a><a href="silc.csv">EU-SILC</a><a href="varianten.csv">Alle Varianten</a><a href="folge.csv">Folgejahre</a></nav>
+<nav><a href="https://www.ifo.de/DocDL/sd-2025-digital-02-bloemer-etal-bundestagswahl-2025-wahlprogramme-ZEIT.pdf">ifo, Tabellen 3–9</a><a href="https://www.destatis.de/DE/Themen/Staat/Steuern/Lohnsteuer-Einkommensteuer/Publikationen/Downloads-Lohn-und-Einkommenssteuern/statistischer-bericht-lohn-einkommensteuer-2140710227005.html">Steuerstatistik</a><a href="https://ec.europa.eu/eurostat/databrowser/view/ilc_di01/default/table?lang=de">Eurostat</a></nav>
+</details>
+<footer>Deutschland durchgerechnet · Arbeitsstand vom 23. Dezember 2026 · Interne Modellrechnung</footer>
+</main>
+<script>
+const daten=/*DATEN*/;
+const el=id=>document.getElementById(id);
+const fmt=(n,d=0,plus=false)=>new Intl.NumberFormat("de-DE",{minimumFractionDigits:d,maximumFractionDigits:d,signDisplay:plus?"exceptZero":"auto"}).format(+n).replace("-","−");
+const euro=(n,d=0)=>fmt(n,d,true)+" €";
+const gesamt=arr=>arr.reduce((s,n)=>s+(+n),0);
+const namen={Gesamt:"Gesamt",Single:"Alleinstehende",Eineltern12:"Ein Elternteil, 1–2 Kinder",Eineltern3:"Ein Elternteil, 3+ Kinder",Paar:"Paar ohne Kinder",Familie12:"Paar mit 1–2 Kindern",Familie3:"Paar mit 3+ Kindern"};
+for(let i=1;i<=10;i++)namen["D"+i]=i===10?"Oberstes Zehntel":i===1?"Unterstes Zehntel":i+". Zehntel";
+const version={ohne_einmal:"Keine Geschäftsverkäufe",doppelt:"Doppelte Geschäftsverkäufe",halb_32d:"50 % der §-32d-Basis einmalig",alles_32d:"100 % der §-32d-Basis einmalig",neutral:"Gleiche Chance auf Mitbewohner",feiner:"Zwölf Zuordnungen statt vier",getrennt:"Getrennte Kernfamilien",jahr_2024:"Grenzen in Euro von 2024",ohne_p98:"Ohne 98. Perzentil",ohne_grenzen:"Ohne obere EU-SILC-Grenzen"};
+function optionen(id,werte,wahl){for(const [k,v] of Object.entries(werte))el(id).add(new Option(v,k));el(id).value=wahl}
+optionen("gruppe",namen,"D10");optionen("partei",daten.parteien,"linke");optionen("prozent",{90:"Oberste 10 %",95:"Oberste 5 %",96:"Oberste 4 %",97:"Oberste 3 %",98:"Oberste 2 %",99:"Oberstes 1 %"},"99");
+function tabelle(id,kopf,zeilen){
+ const tr=(r,tag)=>"<tr>"+r.map(x=>"<"+tag+(Array.isArray(x)?' class="'+x[1]+'"':"")+">"+(Array.isArray(x)?x[0]:x)+"</"+tag+">").join("")+"</tr>";
+ el(id).innerHTML="<thead>"+tr(kopf,"th")+"</thead><tbody>"+zeilen.map(r=>tr(r,"td")).join("")+"</tbody>";
+}
+el("kennzahlen").innerHTML=daten.bilanz.slice(0,2).map(r=>'<div><b>'+namen[r.gruppe]+'</b><strong>'+fmt(r.vorher)+' → '+fmt(r.neu)+' €</strong><span>'+fmt(r.aenderung,0,true)+' € · '+r.naeher+' von 7 näher am ifo</span></div>').join("");
+const sum=k=>gesamt(daten.steuerkonto.map(x=>x[k]));
+tabelle("konto",["Rechenschritt","Mrd. €"],[
+ ["Zu versteuern 2022",fmt(gesamt(daten.steuerklassen.map(r=>r.zve_2022_mrd)),1)],
+ ["Zu versteuern 2025",fmt(sum("zve"),1)],["Abzüge zurückgerechnet",fmt(sum("hinzurechnung"),1,true)],
+ ["Kapitalerträge zusätzlich",fmt(sum("kapital"),1,true)],["<b>Modelliertes Brutto</b>",fmt(sum("brutto"),1)],
+ ["Steuern und Solidaritätszuschlag",fmt(sum("steuer"),1,true)],["Persönliche Sozialbeiträge",fmt(sum("sv"),1,true)],
+ ["Familienleistungen",fmt(sum("familie"),1,true)],["Rundfunkbeitrag",fmt(sum("rundfunk"),1,true)],
+ ["<b>Netto im Jahresmodell</b>",fmt(sum("netto"),1)],["Rundfunkbeitrag zurück",fmt(-sum("rundfunk"),1,true)],
+ ["Geschätzte Veräußerungsgewinne",fmt(-sum("einmalig"),1,true)],["<b>Laufendes Netto</b>",fmt(sum("laufend"),1)]]);
+function verteilung(){
+ const p=el("prozent").value;const wert=s=>daten.silc.find(r=>r.stand===s&&r.rang===p);
+ const r=wert("neu"),a=wert("vorher"),s=wert("erhebung");
+ const balken=[["Bisher",a.anteil_modell],["Neu",r.anteil_modell],["EU-SILC",r.anteil_silc]];
+ const max=Math.max(...balken.map(x=>+x[1]));
+ el("anteile").innerHTML=balken.map(([k,v])=>'<div class="bar"><span>'+k+'</span><div><i style="width:'+(100*v/max)+'%"></i></div><b>'+fmt(v,2)+' %</b></div>').join("");
+ el("grenzen").textContent="Die Grenze liegt im neuen Modell bei "+fmt(r.grenze_modell)+" € und in der auf 2025 übertragenen Befragung bei "+fmt(r.grenze_ziel)+" €. "+(r.gebunden==="1"?"Die Zahl der Personen über dieser Grenze ist vorgegeben.":"Diese Grenze dient als freie Kontrolle.")+" Der Einkommensanteil ist im Hauptlauf frei.";
+ el("sicht").textContent="Mit einer eigenen Gewichtung für die Befragung liegt der Anteil bei "+fmt(s.anteil_modell,2)+" %. Diese Gegenprobe bindet das oberste Prozent an die Befragung. Dabei sinkt das erfasste zu versteuernde Einkommen der oberen Klassen von "+fmt(daten.kontrolle[0].zve_mrd,1)+" auf "+fmt(daten.kontrolle[1].zve_mrd,1)+" Mrd. €.";
+}
+function anzeigen(){
+ const p=el("partei").value,g=el("gruppe").value;
+ const werte=daten.aenderung.filter(r=>r.gruppe===g),z=werte.find(r=>r.partei===p);
+ const max=Math.max(1,...werte.flatMap(r=>[Math.abs(r.abstand_alt),Math.abs(r.abstand_neu)]));
+ const band=n=>'<i style="left:'+(50+Math.min(0,n)*49/max)+'%;width:'+(Math.abs(n)*49/max)+'%"></i>';
+ el("oben").setAttribute("aria-pressed",g==="D10");el("gesamt").setAttribute("aria-pressed",g==="Gesamt");
+ const mae=k=>fmt(gesamt(werte.map(r=>Math.abs(r[k])))/werte.length);
+ el("summary").textContent=namen[g]+" · Mittlerer absoluter Abstand von "+mae("abstand_alt")+" auf "+mae("abstand_neu")+" €";
+ tabelle("tabelle",["Partei",["Bisher","hide"],"Neu","ifo",["Abstand bisher","tiny"],"Abstand neu",["Abstände","gap"],["Vergleich","wide"]],werte.map(r=>[
+  '<button type="button" data-p="'+r.partei+'" aria-pressed="'+(p===r.partei)+'">'+daten.parteien[r.partei]+'</button>',
+  [fmt(r.vorher,0,true),"hide"],fmt(r.neu,0,true),fmt(r.ifo,0,true),[fmt(r.abstand_alt,0,true),"tiny"],fmt(r.abstand_neu,0,true),
+  ['<span class="band">'+band(r.abstand_alt)+band(r.abstand_neu)+'</span>',"gap"],
+  [+r.naeher>0?"näher":+r.naeher<0?"weiter":"gleich","wide "+(+r.naeher>0?"good":"far")]]));
+ for(const b of el("tabelle").querySelectorAll("button")){
+  b.closest("tr").classList.toggle("selected",b.dataset.p===p);
+  b.onclick=()=>{el("partei").value=b.dataset.p;anzeigen();el("tabelle").querySelector('[aria-pressed=true]').focus({preventScroll:true})};
+ }
+ el("titel").textContent=daten.parteien[p]+" · "+namen[g];
+ el("demo").textContent="Die simulierte Wirkung verändert sich von "+euro(z.vorher)+" auf "+euro(z.neu)+". Das ifo weist "+euro(z.ifo)+" aus. Damit ändert sich der Abstand von "+euro(z.abstand_alt)+" auf "+euro(z.abstand_neu)+".";
+ el("zerlegung").innerHTML=[["Fortschreibung der Einkünfte",z.fortschreibung],["Familien in den Steuerklassen",z.kinder],["Gewichtung nach EU-SILC",z.anker]].map(([k,v])=>'<div><span>'+k+'</span><strong>'+euro(v,1)+'</strong></div>').join("");
+ el("rest").textContent="Mit unserer Nachbildung der ifo-Regeln ergeben sich "+euro(z.nachbau_neu)+". Unsere eigene Auslegung erklärt damit "+euro(z.auslegung)+" des Abstands, der übrige Unterschied beträgt "+euro(z.rest)+"."+(g==="D10"?" Wenn wir die Gruppe nach gemeinsamem Haushaltseinkommen bilden, liegt die eigene Wirkung je enthaltener Kernfamilie bei "+euro(z.haushaltsrang)+".":"");
+ el("auswahl").textContent=el("titel").textContent;
+ const v=daten.varianten.filter(r=>r.partei===p&&r.gruppe===g);
+ const anteil=p=>daten.silc.find(r=>r.stand==="neu"&&r.rang===p).anteil_modell;
+ tabelle("varianten",["Annahme",["Anteil oben 10 %","hide"],"Anteil oben 1 %","Wirkung €","Abstand €"],[
+  ["Hauptlauf",[fmt(anteil("90"),2)+" %","hide"],fmt(anteil("99"),2)+" %",fmt(z.neu,0,true),fmt(z.abstand_neu,0,true)],
+  ...v.map(r=>[version[r.variante],[fmt(r.anteil_10,2)+" %","hide"],fmt(r.anteil_1,2)+" %",fmt(r.saldo,0,true),fmt(r.abstand,0,true)])]);
+ el("streng").textContent="Bei gesonderter Gewichtung der Befragung ergibt sich für diese Gruppe eine Wirkung von "+euro(z.erhebung)+". Der Abstand zum ifo beträgt dann "+euro(z.abstand_erhebung)+".";
+}
+el("stand").textContent=fmt(daten.anzahl)+" Profile, 52 bisherige Kalibrierungsvorgaben und 119 Vergleiche. Statisches Jahresmodell für 2025. Die gesonderte Vermögensteuer betrifft nur die Folgejahre.";
+el("gesamt").onclick=()=>{el("gruppe").value="Gesamt";anzeigen()};el("oben").onclick=()=>{el("gruppe").value="D10";anzeigen()};
+el("gruppe").onchange=el("partei").onchange=anzeigen;el("prozent").onchange=verteilung;
+anzeigen();verteilung();
+</script>

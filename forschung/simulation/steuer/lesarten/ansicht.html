@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="de">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wie verändern einzelne Regeln den Abstand zum ifo? · Deutschland durchgerechnet</title>
+<link rel="icon" href="data:,">
+<style>
+:root{--ink:#112f40;--blue:#126883;--green:#00675a;--red:#984322;--dim:#465f69;--line:#d9e3e3;--sand:#fec36f}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:#f4f4ef;font:16px/1.49 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+header{background:#102e41;color:white;border-bottom:5px solid var(--sand);padding:24px 0 30px}
+main,header>div{width:min(1120px,94%);margin:auto}main{padding:21px 0 55px}
+header span,.kicker{color:var(--sand);text-transform:uppercase;letter-spacing:.11em;font-size:12px;font-weight:bold}
+h1{font-size:clamp(28px,4vw,47px);letter-spacing:-.03em;line-height:1.13;margin:14px 0}
+p{margin:7px 0 10px}header p{max-width:865px;color:#e3eff2;margin-bottom:0}
+a{color:var(--blue);text-underline-offset:3px}button,select{font:inherit;color:inherit;padding:8px 13px;border:1px solid #adbec3;border-radius:6px;max-width:100%;background:white;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #e08b14;outline-offset:3px}
+nav,.wahl,.reihe{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+nav{justify-content:space-between;margin-bottom:14px}
+label,button{font-weight:600;font-size:15px}label select{margin-left:5px}
+.kicker,small,.hinweis,footer{color:var(--dim)}.hinweis,footer{font-size:14px}
+article,.info{padding:18px 22px;background:#fff;border:1px solid var(--line);border-radius:11px;margin:14px 0}
+h2{font-size:24px;line-height:1.2;letter-spacing:-.02em;margin:0}h3{font-size:17px;margin:8px 0 4px}
+.raster{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:14px;align-items:center}
+.kopf{padding-bottom:12px;font-weight:bold}.kopf small{display:block;font-weight:400}
+.zeile{border-top:1px solid var(--line);padding:10px 0;break-inside:avoid}
+.titel{font-size:15px}.titel small{display:block;font-size:13px}
+.alle,.start{font-weight:650}.start{color:var(--dim)}.alle .titel{color:var(--blue)}
+.zahl{display:grid;grid-template-columns:minmax(0,1fr) 99px;column-gap:8px;text-align:right;align-items:center}
+.zahl b{font-size:18px;white-space:nowrap}.zahl small{grid-column:1/-1;font-size:13px;font-weight:500;line-height:1.3}
+.nahe{color:var(--green)}.fern{color:var(--red)}
+.achse{position:relative;background:#e2ebec;height:3px;display:block}
+.achse:before{content:"";position:absolute;left:50%;height:21px;top:-9px;border-left:1px solid #58737f}
+.achse i,.achse em{position:absolute;height:11px;width:11px;border-radius:100%;top:-4px;transform:translateX(-50%);background:var(--blue)}
+.achse em{height:13px;width:13px;top:-5px;border:2px solid #83969e;background:white}
+.achse u{background:var(--blue);height:3px;position:absolute}
+.ergebnis{background:#edf5f5;border-left:3px solid var(--blue);padding:11px 15px;margin-top:8px;font-size:15px}
+summary{cursor:pointer;font-weight:600;padding:11px 0;color:var(--blue)}
+details{margin-top:8px;border-top:1px solid var(--line)}
+details p{font-size:14px;color:var(--dim)}
+.table{table-layout:fixed;border-collapse:collapse;width:100%;font-size:15px;margin-top:8px}
+th,td{text-align:right;border-top:1px solid var(--line);padding:6px}
+th:first-child,td:first-child{text-align:left;overflow-wrap:anywhere}td{white-space:nowrap}
+.wege select{display:block;width:100%;margin:7px 0 10px}#wahltext{display:none}
+footer{padding-top:8px}
+@media(max-width:900px){
+.raster{grid-template-columns:1.3fr 1fr 1fr;gap:8px}.zahl{grid-template-columns:1fr}.zahl .achse{margin:10px 7px}
+.kopf>div{text-align:right}}
+@media(max-width:650px){
+main,header>div{width:93%}header{padding:17px 0 23px}header span{font-size:10px}
+article,.info{padding:14px 12px}.raster{grid-template-columns:1fr 1fr;gap:4px 14px}
+.raster>:first-child{grid-column:1/-1}.kopf>div,.zahl{text-align:left}
+.kopf h2{padding-bottom:6px}.kopf>div{font-size:14px}.zahl small{font-size:12px}.titel{font-size:15px}
+.wahl{gap:4px}button{padding:7px 10px;font-size:14px}nav label{display:flex;align-items:center;width:100%;justify-content:space-between;font-size:14px}
+nav select{padding:6px 3px;max-width:59%}td,th{padding:5px 2px;font-size:13px;overflow-wrap:anywhere}#wahltext{display:block}
+}
+@media(max-width:385px){td,th{font-size:11px}.table th:first-child{width:30%}}
+@media print{body{background:white}header{background:white;color:var(--ink);padding:0}header p,header span{color:inherit}nav,summary,.wege{display:none}article{break-inside:avoid}*{print-color-adjust:exact}}
+</style>
+<header><div>
+<span>Deutschland durchgerechnet · Steuern &amp; Transfers 2025</span>
+<h1>Welche Regel verändert den Abstand zum ifo?</h1>
+<p>Die Einzelvergleiche gehen von unserer bisherigen Rechnung aus. Die letzte hervorgehobene Zeile zeigt die gemeinsame Wirkung der darüber aufgeführten Änderungen. Alle Beträge gelten pro Kernfamilie und Jahr, einschließlich Alleinstehender.</p>
+</div></header>
+<main>
+<nav aria-label="Ansicht">
+<div class="wahl" id="parteien"></div>
+<label>Vergleichsgruppe <select id="gruppe"></select></label>
+</nav>
+<p class="hinweis"><b>Abstand in Euro = eigene Nettoänderung − veröffentlichter ifo-Wert.</b> Rechts der Mitte liegt unsere Entlastung höher oder die Belastung niedriger. Der offene Kreis markiert den Ausgangswert, der volle Punkt die Variante. Der Strich in der Mitte steht für Übereinstimmung. Die Skala ist je Spalte einheitlich.</p>
+<div id="inhalt" aria-live="polite"></div>
+<div class="info wege">
+<h2>Welche Zahlungen ändern sich?</h2>
+<p class="hinweis">Beiträge zur Veränderung gegenüber der bisherigen Rechnung. Positive Beträge erhöhen das verfügbare Einkommen.</p>
+<label>Partei und Variante<select id="fall"></select></label>
+<p class="hinweis" id="wahltext"></p>
+<div id="konten" aria-live="polite"></div>
+</div>
+<footer>
+<p><b>Grundlage</b> · 20.097 synthetische Profile. Die Gruppen bleiben vor allen Reformen fest. Das oberste Zehntel enthält die nach bedarfsgewichtetem Einkommen am höchsten eingestuften 10 % der Personen. Die Mittelwerte beziehen sich auf die Kerneinheiten in der Gruppe. Statische Rechnung ohne neue Gegenfinanzierung oder Beschäftigungsreaktionen. Zahlen getrennt gerundet.</p>
+<p>Der Nachbau ist unsere Rekonstruktion der Studienannahmen. Unklare Parameter prüfen wir getrennt. Ein kleinerer Abstand allein belegt keine bessere Auslegung.</p>
+<p><a href="Ergebnisse.md">Ergebnisse und Einordnung</a> · <a href="Methode.md">Rechenweg und Quellen</a> · <a href="varianten.csv">Alle Varianten</a> · <a href="bilanz.csv">Wechselwirkungen</a> · <a href="beitraege.csv">Reihenfolgen</a> · <a href="https://www.ifo.de/DocDL/sd-2025-digital-02-bloemer-etal-bundestagswahl-2025-wahlprogramme-ZEIT.pdf#page=9">ifo-Studie</a></p>
+</footer></main>
+<script>
+"use strict";
+const d=/*DATEN*/;
+const el=id=>document.getElementById(id);
+const fmt=(x,n=0)=>new Intl.NumberFormat("de-DE",{signDisplay:"exceptZero",minimumFractionDigits:n,maximumFractionDigits:n}).format(x).replace("-","−");
+const gruppen={D10:"Oberstes Zehntel",D9:"9. Zehntel",D8:"8. Zehntel",D7:"7. Zehntel",D6:"6. Zehntel",D5:"5. Zehntel",D4:"4. Zehntel",D3:"3. Zehntel",D2:"2. Zehntel",D1:"Unterstes Zehntel",Single:"Alleinstehende",Eineltern12:"Ein Elternteil, 1–2 Kinder",Eineltern3:"Ein Elternteil, 3+ Kinder",Paar:"Paar ohne Kinder",Familie12:"Paar, 1–2 Kinder",Familie3:"Paar, 3+ Kinder"};
+const felder={est:"Einkommensteuer",abgeltung:"Abgeltungsteuer",soli:"Solidaritätszuschlag",gutschrift:"Steuergutschrift",sv:"Sozialbeiträge",kg:"Kindergeld",uv:"Unterhaltsvorschuss",bg:"Bürgergeld",gs:"Grundsicherung im Alter",wg:"Wohngeld",kiz:"Kinderzuschlag",funk:"Rundfunkbeitrag"};
+const einordnung={
+linke:'Das <a href="https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=11">Endprogramm</a> nennt 85.000 € und schließt beim Bürgergeld die <a href="https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=16">Kindergeldanrechnung</a> aus. 70.000 € stehen in der Studie. Die Anrechnung ist unsere Annahme für den Nachbau.',
+afd:'Die Höhe der <a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=57">Tarifsenkung</a> bleibt offen. Beim <a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=149">Familiensplitting</a> kommt der Freibetrag nur zum Zug, soweit er günstiger ist als Kindergeld. Ein voller zusätzlicher Abzug ist eine gesonderte Probe aus einem anderen Reformkonzept.',
+bsw:'Das <a href="https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=32">Programm</a> nennt keinen Betrag für die Gleichbehandlung der Kinder. Die 379 € stammen aus der Studie. Wir testen die Steuerprüfung separat. Der Mindestunterhalt steigt im Nachbau proportional mit.'};
+let auswahl="alle";
+for(const [k,v] of Object.entries(gruppen)) el("gruppe").add(new Option(v,k));
+for(const [k,v] of Object.entries({alle:"Alle",...d.parteien})){
+ const b=document.createElement("button"); b.textContent=v;b.dataset.partei=k;
+ b.onclick=()=>{auswahl=k;anzeigen()};el("parteien").append(b);
+}
+const name=r=>r.art==="basis"?"Bisherige Rechnung":r.art==="nachbau"?"Alle Änderungen zusammen":
+ r.art==="zusatz"?d.proben[r.partei][r.variante]:r.variante.split("+").map(k=>d.regeln[r.partei][k]).join(" + ");
+function zahl(r,max){
+ const x=v=>50+46*v/max,a=x(r.abstand_vor),b=x(r.abstand);
+ const euro=Math.abs(r.naeher).toLocaleString("de-DE",{maximumFractionDigits:Math.abs(r.naeher)<1?2:0});
+ const note=r.art==="basis"?"Modell "+fmt(r.saldo)+" €":Math.abs(r.naeher)<.005?"Abstand gleich":
+ euro+" € "+(r.naeher>0?"näher":"weiter weg");
+ return '<div class="zahl"><span class="achse" aria-hidden="true"><em style="left:'+a+'%"></em><u style="left:'+Math.min(a,b)+'%;width:'+Math.abs(a-b)+'%"></u><i style="left:'+b+'%"></i></span><b>'+fmt(r.abstand)+' €</b><small class="'+(Math.abs(r.naeher)<.005?"":r.naeher>0?"nahe":"fern")+'">'+note+'</small></div>';
+}
+let liste=[];
+function anzeigen(){
+ for(const b of el("parteien").children)b.setAttribute("aria-pressed",b.dataset.partei===auswahl);
+ const g=el("gruppe").value,gruppenwahl=["Gesamt",g];
+ const max=gruppenwahl.map(k=>Math.max(1,...d.varianten.filter(r=>r.gruppe===k).map(r=>Math.abs(r.abstand))));
+ const vorher=el("fall").value;
+ el("fall").replaceChildren();liste=[];el("inhalt").replaceChildren();
+ for(const [p,partei] of Object.entries(d.parteien)){
+  if(auswahl!=="alle"&&auswahl!==p)continue;
+  const gruppenreihen=gruppenwahl.map(k=>d.varianten.filter(r=>r.partei===p&&r.gruppe===k));
+  const bilanz=gruppenwahl.map(k=>d.bilanz.find(r=>r.partei===p&&r.gruppe===k));
+  const zeile=i=>{
+   const r=gruppenreihen[0][i],paar=gruppenreihen.map(a=>a[i]);
+   if(r.art!=="basis") {
+    const key=p+"/"+r.variante;liste.push({key,paar});
+    el("fall").add(new Option(partei+" · "+name(r),key));
+   }
+   const typ={basis:"start",nachbau:"alle"}[r.art]||"";
+   const hinweis=r.art==="nachbau"?"<small>Unser Nachbau der Studienannahmen</small>":"";
+   return '<div class="raster zeile '+typ+'"><div class="titel">'+name(r)+hinweis+'</div>'+paar.map((v,j)=>zahl(v,max[j])).join("")+'</div>';
+  };
+  const zeilen=gruppenreihen[0].map((r,i)=>({art:r.art,s:zeile(i)}));
+  const block=zusatz=>zeilen.filter(z=>["zusatz","paar"].includes(z.art)===zusatz).map(z=>z.s).join("");
+  const artikel=document.createElement("article");
+  artikel.innerHTML='<div class="raster kopf"><h2>'+partei+'</h2>'+bilanz.map((v,i)=>'<div>'+(i?gruppen[g]:"Gesamt")+'<small>ifo '+fmt(v.ifo)+' €</small></div>').join("")+'</div>'+block(false)+
+   '<div class="ergebnis"><b>Wechselwirkung</b> · Gesamt '+fmt(bilanz[0].wechselwirkung,1)+' €, Vergleichsgruppe '+fmt(bilanz[1].wechselwirkung,1)+' €. Um diese Beträge weicht die gemeinsame Wirkung von der Summe der Einzelwirkungen ab.</div><p class="hinweis">'+einordnung[p]+'</p>'+
+   '<details><summary>Weitere Auslegungen und Kombinationen</summary><p>Jede Zeile bezieht sich ebenfalls auf die bisherige Rechnung. Diese Varianten dienen der Prüfung offener Annahmen.</p>'+block(true)+'</details>';
+  el("inhalt").append(artikel);
+ }
+ if(liste.some(t=>t.key===vorher))el("fall").value=vorher;
+ konten();
+}
+function konten(){
+ const paar=liste.find(t=>t.key===el("fall").value).paar;
+ el("wahltext").textContent=el("fall").selectedOptions[0].textContent;
+ const tr=(titel,werte,z=2)=>'<tr><th scope="row">'+titel+'</th>'+werte.map(v=>'<td>'+fmt(v,z)+' €</td>').join("")+'</tr>';
+ let s='<table class="table"><thead><tr><th>Zahlung</th><th>Gesamt</th><th>'+gruppen[el("gruppe").value]+'</th></tr></thead><tbody>';
+ for(const [k,t] of Object.entries(felder)){
+  const v=paar.map(r=>r["delta_"+k]);if(v.some(x=>Math.abs(x)>=.005))s+=tr(t,v);
+ }
+ s+=tr("Veränderung",paar.map(r=>r.verschiebung))+tr("Modellwert",paar.map(r=>r.saldo))+tr("ifo",paar.map(r=>r.ifo))+tr("Abstand",paar.map(r=>r.abstand));
+ el("konten").innerHTML=s+"</tbody></table>";
+}
+el("fall").onchange=konten;el("gruppe").onchange=anzeigen;anzeigen();
+</script>
+</html>
