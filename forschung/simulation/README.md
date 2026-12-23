@@ -1,5 +1,7 @@
 # Was ändert sich für wen?
 
+**#82 · [Migration, Aufenthalt und Rückkehr](migration/README.md)** Die sieben Szenarien trennen Zu- und Fortzüge, Erwerbstätigkeit, Sozialkassen und Gebietskörperschaften von 2026 bis 2029. Die ursprüngliche Abdeckungsmatrix unten beschreibt den früheren Modellstand.
+
 **#80 · [Wer finanziert die sieben Ausschnitte?](finanzierung/README.md)** Die gemeinsame Rechnung zeigt Gewinne, Verluste und Kipppunkte für 26 Gruppen auf denselben 5.243 Profilen. Die folgende erste Rechnung mit übernommenen Studienwerten bleibt als Vergleich erhalten.
 
 **Interner Simulationsstand 0.4 · 23. Dezember 2026** · [Projektziel](../../konzept/Entwicklungsplan-0.4.md) · [Daten, Gleichungen und Modellgrenzen](Methode.md) · [Jahresergebnisse](ergebnisse/jahre.csv) · [Kalibrierung](ergebnisse/abgleich.csv) · [Zweite Rechnung](ergebnisse/kontrolle.csv)
