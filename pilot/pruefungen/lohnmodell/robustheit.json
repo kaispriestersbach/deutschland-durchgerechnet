@@ -1,0 +1,26 @@
+{
+  "zweck": "Zwischenbilanz L15/L22. Bedingte Rechenproben, keine Nachschätzung oder Auswahl nach Passung.",
+  "faktoren": {
+    "basis": ["Q.2","Q.3"],
+    "sofort": [false,true],
+    "stunden": [0.5,2.0],
+    "deckel": [false,true],
+    "wechsel": [false,true],
+    "ausfall": [0,0.032],
+    "fortschreiben": [false,true]
+  },
+  "eta": {
+    "2015": [0.31944444444444436,0.31944444444444436,0.051304],
+    "2022": [0.1195849428786172,0.1195849428786172,0.274232]
+  },
+  "herkunft": {
+    "eta": "P.1 Ergebnisse.json, eta.P je Jahr, Reihenfolge voll, teil, kurz. Faktoren 0,5 und 2 sind Sensitivitätsannahmen.",
+    "tempo": "arbeitszeit.json, d. Übertragung der Gewichte als individueller Schaltzeitpunkt ab T.",
+    "wechsel": "wechsel.json, bossler.regulaer sowie interaktion.json, voll_teil. Einmalige Testwahrscheinlichkeiten bei erster wirksamer Lücke.",
+    "ausfall": "3,2 Punkte aus wechsel.json, bossler.ohne, Übertragung auf alle Formen und beide Jahre nur als Belastungsprobe. Kein geschätzter Individualeffekt.",
+    "startwerte": "kernlauf.ausgang. Zusätzlich 2022 Abbildung aus pfade.abbildung mit Ziel 11,17 Euro vor Fortschreibung, rückblickende Näherung."
+  },
+  "stress_ausfall": [0,0.032,0.05,0.10,0.15,0.20,0.30],
+  "stress_eta": [0,1,1.5],
+  "zeitpunkte": [0,3,6,12]
+}

@@ -1,0 +1,34 @@
+{
+  "fassung": "Q.3",
+  "monate": [12, 24, 36, 48, 60],
+  "gewicht_eintritt": 0.5,
+  "stundenfehler": 0.05,
+  "orientierung_pp": 5,
+  "jahrestermin": {
+    "quelle": "https://www.ecb.europa.eu/home/pdf/research/wdn/WDN_country_Report_DE.pdf#page=14",
+    "beleg": "WDN Deutschland 2010–13, Tabelle 10. 3,1 Prozent häufiger als jährlich, 35,6 Prozent jährlich. Grundlohn. Nur Motivation der nachträglichen Diagnose."
+  },
+  "anpassung": {
+    "quelle": "https://ftp.iza.org/report_pdfs/iza_report_83.pdf#page=146",
+    "beleg": "Bonin et al. 2018, Tabellen 8.9 und 8.10. Prozentanteile bedingt auf Zieljob aus bevoelkerung.json. Beide ersten Lohnzeilen der Jahresmatrix und die zwei Diagonalwerte nach zwei Jahren."
+  },
+  "drei": {
+    "quelle": "https://www.diw.de/documents/publikationen/73/diw_01.c.618167.de/19-14.pdf",
+    "beleg": "Grabka und Schröder 2019, Tabelle 2, 2010 bis 2013. Haupttätigkeit, vereinbarte Stunden. Zwei getrennte Nenner.",
+    "niedrig_bedingt": 66,
+    "beschaeftigt": 76,
+    "start_cent": 915,
+    "ende_cent": 930,
+    "naeherung": "IAQ-Reports 2012-01 und 2015-03 mit bundesweiten Schwellen. Andere Abgrenzung und Datenstände als DIW.",
+    "start_quelle": "https://duepublico2.uni-due.de/servlets/MCRFileNodeServlet/duepublico_derivate_00045048/IAQ-Report_2012_01.pdf",
+    "ende_quelle": "https://www.uni-due.de/iaq/iaq-report-info.php?nr=2015-03"
+  },
+  "fuenf": {
+    "quelle": "https://doku.iab.de/zaf/2011/2011_3_zaf_mosthaf_schnabel_stephani.pdf#page=6",
+    "beleg": "Mosthaf, Schnabel und Stephani 2011, Tabellen 2 und 3, 1998 und 1999 Vollzeit im Niedriglohn, Stand 2003. 16.998 Vollzeitfälle am Ende. Regionale Monatsgrenzen im Modell nur angenähert.",
+    "vollzeit_bedingt_niedrig": 74.8,
+    "vollzeit_alle": 60.31,
+    "monatsgrenzen_cent": [130000, 147220, 165000],
+    "hauptgrenze_cent": 147220
+  }
+}
