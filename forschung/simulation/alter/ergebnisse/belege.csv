@@ -1,0 +1,66 @@
+partei;id;feld;pdf;art;lesart
+afd;N71;RE;18;Ziel;Durchschnittliches Rentenniveau westeuropäischer Länder anstreben
+afd;afd-14.2;RE;19;Maßnahme;Politiker in Rentenversicherung einbeziehen
+afd;afd-14.3;RE;19;Maßnahme;Abschlagsfreier Rentenzugang nach 45 beitragsberechtigten Arbeitsjahren
+afd;afd-z019012.3;RE;19;Ziel;Freiwillige längere Erwerbsarbeit anregen
+afd;afd-15.3;RE;20;Maßnahme;Depot für neugeborene deutsche Kinder mit dauerhaftem Inlandsaufenthalt, 100 € monatlich bis 18 aus Steuermitteln
+afd;afd-29.2;PF;29;Ziel;Ambulante Entlastung bei Krankheit oder Urlaub pflegender Angehöriger ausbauen
+afd;afd-z029006.1;PF;29;Maßnahme;Befristete stationäre Entlastung für pflegende Angehörige ausbauen
+bsw;N75;RE;23;Ziel;Im Durchschnitt mindestens 75 Prozent des Nettoeinkommens im Erwerbsleben anstreben
+bsw;bsw-z023009.1;RE;23;Maßnahme;Dämpfungsfaktoren wie Riester-Faktor streichen
+bsw;bsw-30.1;RE;22;Maßnahme;Rentenuntergrenze 1.200 € nach 15 Versicherungsjahren
+bsw;bsw-30.2;RE;22;Maßnahme;Rentenuntergrenze 1.300 € nach 30 Versicherungsjahren
+bsw;bsw-30.3;RE;22;Maßnahme;Rentenuntergrenze 1.500 € nach 40 Versicherungsjahren
+bsw;bsw-30.4;RE;23;Maßnahme;Alle Renten zunächst um 120 € monatlich erhöhen
+bsw;bsw-30.5;RE;23;Maßnahme;Mit 63 nach 45 Arbeits- und Beitragsjahren abschlagsfrei in Rente
+bsw;bsw-30.6;RE;23;Maßnahme;Alle Erwerbstätigen einschließlich Abgeordneter und Bundesminister gesetzlich rentenversichern
+bsw;bsw-35.1;PF;27;Maßnahme;Pflegevollversicherung einführen
+bsw;bsw-35.2;PF;27;Maßnahme;Pflege überwiegend aus Steuern finanzieren
+bsw;bsw-z033023.1;PF;33;Maßnahme;Pflegegeld deutlich erhöhen
+union;union-22.1;RE;34;Erhalt;Gesetzliches Rentenalter beibehalten
+union;union-22.2;RE;34;Erhalt;Sonderregel für besonders langjährig Versicherte mit 45 Versicherungsjahren beibehalten
+union;union-22.3;ST;35;Maßnahme;Bei freiwilliger Weiterarbeit ab gesetzlichem Rentenalter bis 2.000 € Gehalt monatlich steuerfrei
+union;union-z035003.1;RE;35;Ziel;Stabiles Rentenniveau
+union;union-z035007.1;RE;35;Ziel;Beitragssätze stabil halten
+union;union-z035027.1;RE;35;Maßnahme;Vorsorge für unzureichend abgesicherte Selbstständige verpflichtend machen
+union;union-z071017.1;PF;71;Maßnahme;Pflegeversicherung, betriebliche Mittel, Steuern und Eigenvorsorge kombinieren
+union;union-z072003.1;PF;72;Ziel;Pflegebedarf mit Prävention und Reha verzögern
+fdp;fdp-20.1;RE;21;Ziel;Rentenbeginn flexibilisieren
+fdp;fdp-20.2;RE;21;Maßnahme;Teil der Rentenbeiträge in unabhängig verwalteten Aktienfonds lenken
+fdp;K-fdp-021-003.1;RE;21;Maßnahme;Rente bei späterem Eintritt erhöhen und bei früherem Eintritt mindern
+fdp;fdp-z021002.1;RE;21;Maßnahme;Wahl des Ruhestands an Verzicht auf Sozialleistungsbedarf knüpfen
+fdp;fdp-z019008.1;RE;19;Maßnahme;Selbstständigen Vorsorgeform freistellen
+fdp;fdp-35.1;PF;35;Erhalt;Pflegeversicherung als Teilleistung erhalten
+fdp;fdp-35.2;PF;35;Maßnahme;Zusätzliche Kapitaldeckung vorsehen
+fdp;fdp-32.2;PF;31;Maßnahme;Kurzzeitpflege verbessern
+gruene;N78;RE;97;Maßnahme;Gesetzliches Rentenniveau bei mindestens 48 Prozent stabilisieren
+gruene;gruene-61.3;RE;98;Maßnahme;Anderweitig ungesicherte Selbständige einbeziehen
+gruene;gruene-z098005.1;RE;98;Maßnahme;Beamte perspektivisch unter Wahrung der Alimentation aufnehmen
+gruene;gruene-z098006.1;RE;98;Erhalt;Regelrente mit 67
+gruene;gruene-z098009.1;RE;98;Maßnahme;Bei Weiterarbeit ohne freiwillige Rentenbeiträge Arbeitgeberbeitrag zur Rentenversicherung auszahlen
+gruene;gruene-z097012.1;RE;97;Maßnahme;Grundrente zur Garantierente nach 30 Versicherungsjahren ausbauen
+gruene;gruene-58.4;PF;94;Maßnahme;Private und gesetzliche Pflegeversicherung am Ausgleich beteiligen
+gruene;gruene-59.3;PF;94;Maßnahme;Kapitaleinnahmen zur Pflegefinanzierung heranziehen
+gruene;gruene-z092007.2;PF;92;Maßnahme;Kurzzeitpflege ausbauen
+gruene;gruene-z091019.1;PF;91;Maßnahme;Ambulante Pflege besser finanzieren
+linke;N76;RE;15;Maßnahme;Rentenniveau auf 53 Prozent anheben
+linke;linke-24.1;RE;15;Maßnahme;Alle Menschen mit Erwerbseinkommen in die Rentenversicherung einbeziehen
+linke;linke-24.3;RE;15;Maßnahme;Beitragsbemessungsgrenze verdoppeln
+linke;linke-24.4;RE;15;Maßnahme;Regelaltersgrenze auf 65 Jahre festlegen
+linke;linke-24.5;RE;15;Maßnahme;Ab 60 nach 40 Arbeitsjahren mit eigenen Beiträgen abschlagsfrei in Rente
+linke;linke-24.6;RE;15;Maßnahme;Mindestrente bis zur Armutsrisikogrenze aufstocken
+linke;linke-z015026.1;RE;15;Maßnahme;Steuerzuschüsse erhöhen
+linke;linke-31.1;PF;20;Maßnahme;Pflegevollversicherung einführen
+linke;linke-31.2;PF;20;Maßnahme;Eigenanteile langfristig abschaffen
+linke;linke-z018003.2;PF;18;Maßnahme;Solidarische Pflegeversicherung auf alle Einkommen ausweiten
+linke;K-linke-018-005.2;PF;18;Maßnahme;Beitragsbemessungsgrenze in der Pflegeversicherung abschaffen
+linke;linke-z020018.1;PF;20;Maßnahme;Geldleistung für alle pflegenden Angehörigen
+spd;N77;RE;25;Maßnahme;Gesetzliches Rentenniveau dauerhaft bei mindestens 48 Prozent sichern
+spd;spd-30.2;RE;25;Erhalt;Nach 45 Beitragsjahren zwei Jahre früher abschlagsfrei in Rente
+spd;spd-30.4;RE;25;Maßnahme;Arbeitgeberbeitrag zur Rentenversicherung ab Rentenalter an Beschäftigte auszahlen
+spd;spd-30.5;RE;25;Maßnahme;Zunächst alle Selbständigen in Alterssicherung einbeziehen
+spd;spd-z025018.1;RE;25;Maßnahme;Langfristig alle Erwerbstätigen in gesetzliche Rente einbeziehen
+spd;spd-35.1;PF;31;Maßnahme;Pflegebezogenen Eigenanteil in stationärer Langzeitpflege auf 1.000 € monatlich begrenzen
+spd;spd-z031009.1;PF;31;Maßnahme;Moderate Steuerfinanzierung ergänzen
+spd;spd-z031014.1;PF;31;Maßnahme;Zunächst Privatversicherung in Risikostrukturausgleich aufnehmen
+spd;spd-z031030.2;PF;31;Maßnahme;Familienpflegegeld analog Elterngeld schaffen
