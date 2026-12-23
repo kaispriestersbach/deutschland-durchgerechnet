@@ -1,0 +1,246 @@
+Feld;Thema;Partei;Auftrag;Stand;Positionen;Maßnahme;Erhalt;Ablehnung;Prüfung;Ziel;P1;P1_Bezug;Bezug;R2_im_Ausbau;Messung
+HA;Staat und Finanzierung;afd;R1;Szenario;24;11;3;2;1;7;2;0;;1;Primärsaldo, Nettokreditaufnahme, Zinsdienst und ungedeckter Betrag je Ebene
+HA;Staat und Finanzierung;bsw;R1;Szenario;12;5;0;2;1;4;2;0;;2;Primärsaldo, Nettokreditaufnahme, Zinsdienst und ungedeckter Betrag je Ebene
+HA;Staat und Finanzierung;union;R1;Szenario;30;7;4;3;1;15;1;0;;2;Primärsaldo, Nettokreditaufnahme, Zinsdienst und ungedeckter Betrag je Ebene
+HA;Staat und Finanzierung;fdp;R1;Szenario;19;11;3;1;1;3;2;0;;1;Primärsaldo, Nettokreditaufnahme, Zinsdienst und ungedeckter Betrag je Ebene
+HA;Staat und Finanzierung;gruene;R1;Szenario;50;37;3;0;0;10;2;0;;4;Primärsaldo, Nettokreditaufnahme, Zinsdienst und ungedeckter Betrag je Ebene
+HA;Staat und Finanzierung;linke;R1;Szenario;47;30;0;2;0;15;4;0;;10;Primärsaldo, Nettokreditaufnahme, Zinsdienst und ungedeckter Betrag je Ebene
+HA;Staat und Finanzierung;spd;R1;Szenario;36;19;0;2;0;15;2;0;;1;Primärsaldo, Nettokreditaufnahme, Zinsdienst und ungedeckter Betrag je Ebene
+ST;Einkommen und Verbrauchsteuern;afd;R2;ifo;31;21;2;1;0;7;9;0;;31;Netto in Euro und Prozent, Grenzbelastung, reale Kaufkraft und Aufkommen
+ST;Einkommen und Verbrauchsteuern;bsw;R2;ifo + Teilregel;18;10;0;1;0;7;5;0;bsw-39.1;18;Netto in Euro und Prozent, Grenzbelastung, reale Kaufkraft und Aufkommen
+ST;Einkommen und Verbrauchsteuern;union;R2;ifo;37;28;1;1;1;6;7;0;;37;Netto in Euro und Prozent, Grenzbelastung, reale Kaufkraft und Aufkommen
+ST;Einkommen und Verbrauchsteuern;fdp;R2;ifo;44;34;0;1;0;9;8;0;;44;Netto in Euro und Prozent, Grenzbelastung, reale Kaufkraft und Aufkommen
+ST;Einkommen und Verbrauchsteuern;gruene;R2;ifo;39;28;2;0;1;8;9;0;;39;Netto in Euro und Prozent, Grenzbelastung, reale Kaufkraft und Aufkommen
+ST;Einkommen und Verbrauchsteuern;linke;R2;ifo + Teilregel;45;41;1;0;0;3;7;0;linke-3.1 linke-z007008.1;45;Netto in Euro und Prozent, Grenzbelastung, reale Kaufkraft und Aufkommen
+ST;Einkommen und Verbrauchsteuern;spd;R2;ifo + Teilregel;22;13;2;0;1;6;2;0;spd-29.4;22;Netto in Euro und Prozent, Grenzbelastung, reale Kaufkraft und Aufkommen
+VE;Vermögen und Erbschaften;afd;R2;offen;3;2;0;1;0;0;1;0;;3;Laufende Last und Steuer je Übertragung getrennt nach Einkommens- und Vermögensrang
+VE;Vermögen und Erbschaften;bsw;R2;Teilregel;3;2;0;0;0;1;2;1;N10;3;Laufende Last und Steuer je Übertragung getrennt nach Einkommens- und Vermögensrang
+VE;Vermögen und Erbschaften;union;R2;offen;6;4;1;1;0;0;5;0;;6;Laufende Last und Steuer je Übertragung getrennt nach Einkommens- und Vermögensrang
+VE;Vermögen und Erbschaften;fdp;R2;offen;7;4;0;2;0;1;4;0;;7;Laufende Last und Steuer je Übertragung getrennt nach Einkommens- und Vermögensrang
+VE;Vermögen und Erbschaften;gruene;R2;offen;12;5;1;0;4;2;6;0;;12;Laufende Last und Steuer je Übertragung getrennt nach Einkommens- und Vermögensrang
+VE;Vermögen und Erbschaften;linke;R2;Teilregel;33;30;0;0;0;3;19;4;linke-9.1 linke-9.2 linke-9.3 linke-9.4;33;Laufende Last und Steuer je Übertragung getrennt nach Einkommens- und Vermögensrang
+VE;Vermögen und Erbschaften;spd;R2;offen;12;7;1;0;0;4;6;0;;12;Laufende Last und Steuer je Übertragung getrennt nach Einkommens- und Vermögensrang
+SO;Grundsicherung und Transfers;afd;R2;im ifo-Paket ungeklärt;27;14;2;1;0;10;4;0;;27;Anspruch, Bezug, Ausfallmonate, Budget nach Fixkosten und zusätzlicher Nettoverdienst
+SO;Grundsicherung und Transfers;bsw;R2;im ifo-Paket ungeklärt;23;15;2;0;0;6;4;0;;23;Anspruch, Bezug, Ausfallmonate, Budget nach Fixkosten und zusätzlicher Nettoverdienst
+SO;Grundsicherung und Transfers;union;R2;im ifo-Paket ungeklärt;20;12;1;0;0;7;6;0;;20;Anspruch, Bezug, Ausfallmonate, Budget nach Fixkosten und zusätzlicher Nettoverdienst
+SO;Grundsicherung und Transfers;fdp;R2;im ifo-Paket ungeklärt;29;22;0;0;1;6;1;0;;29;Anspruch, Bezug, Ausfallmonate, Budget nach Fixkosten und zusätzlicher Nettoverdienst
+SO;Grundsicherung und Transfers;gruene;R2;im ifo-Paket ungeklärt;25;7;1;0;1;16;0;0;;25;Anspruch, Bezug, Ausfallmonate, Budget nach Fixkosten und zusätzlicher Nettoverdienst
+SO;Grundsicherung und Transfers;linke;R2;im ifo-Paket ungeklärt;25;14;1;0;0;10;5;0;;25;Anspruch, Bezug, Ausfallmonate, Budget nach Fixkosten und zusätzlicher Nettoverdienst
+SO;Grundsicherung und Transfers;spd;R2;im ifo-Paket ungeklärt;14;4;1;0;0;9;0;0;;14;Anspruch, Bezug, Ausfallmonate, Budget nach Fixkosten und zusätzlicher Nettoverdienst
+MI;Schutz, Aufenthalt und Rückkehr;afd;R3;offen;68;53;1;6;0;8;15;0;;1;Bestände, freiwillige und erzwungene Fortzüge, Trennungen, Verfahrensdauer und kommunale Kosten
+MI;Schutz, Aufenthalt und Rückkehr;bsw;R3;offen;17;10;1;1;0;5;5;0;;0;Bestände, freiwillige und erzwungene Fortzüge, Trennungen, Verfahrensdauer und kommunale Kosten
+MI;Schutz, Aufenthalt und Rückkehr;union;R3;offen;60;41;0;1;0;18;9;0;;0;Bestände, freiwillige und erzwungene Fortzüge, Trennungen, Verfahrensdauer und kommunale Kosten
+MI;Schutz, Aufenthalt und Rückkehr;fdp;R3;offen;20;12;0;0;1;7;1;0;;0;Bestände, freiwillige und erzwungene Fortzüge, Trennungen, Verfahrensdauer und kommunale Kosten
+MI;Schutz, Aufenthalt und Rückkehr;gruene;R3;offen;80;38;10;12;0;20;6;0;;0;Bestände, freiwillige und erzwungene Fortzüge, Trennungen, Verfahrensdauer und kommunale Kosten
+MI;Schutz, Aufenthalt und Rückkehr;linke;R3;offen;41;23;2;12;0;4;1;0;;0;Bestände, freiwillige und erzwungene Fortzüge, Trennungen, Verfahrensdauer und kommunale Kosten
+MI;Schutz, Aufenthalt und Rückkehr;spd;R3;offen;34;10;6;4;0;14;2;0;;0;Bestände, freiwillige und erzwungene Fortzüge, Trennungen, Verfahrensdauer und kommunale Kosten
+ZI;Einwanderung und Integration;afd;R3;offen;34;19;0;1;0;14;1;0;;0;Bruttozu- und -fortzug, Beschäftigung, Lohn, Aufenthaltsdauer und Zugang zu Leistungen
+ZI;Einwanderung und Integration;bsw;R3;offen;2;0;0;0;0;2;0;0;;0;Bruttozu- und -fortzug, Beschäftigung, Lohn, Aufenthaltsdauer und Zugang zu Leistungen
+ZI;Einwanderung und Integration;union;R3;offen;40;22;4;2;0;12;0;0;;0;Bruttozu- und -fortzug, Beschäftigung, Lohn, Aufenthaltsdauer und Zugang zu Leistungen
+ZI;Einwanderung und Integration;fdp;R3;offen;24;16;1;0;2;5;0;0;;0;Bruttozu- und -fortzug, Beschäftigung, Lohn, Aufenthaltsdauer und Zugang zu Leistungen
+ZI;Einwanderung und Integration;gruene;R3;offen;48;29;0;3;0;16;0;0;;0;Bruttozu- und -fortzug, Beschäftigung, Lohn, Aufenthaltsdauer und Zugang zu Leistungen
+ZI;Einwanderung und Integration;linke;R3;offen;21;16;1;0;0;4;0;0;;0;Bruttozu- und -fortzug, Beschäftigung, Lohn, Aufenthaltsdauer und Zugang zu Leistungen
+ZI;Einwanderung und Integration;spd;R3;offen;20;13;0;0;1;6;0;0;;0;Bruttozu- und -fortzug, Beschäftigung, Lohn, Aufenthaltsdauer und Zugang zu Leistungen
+RE;Alterssicherung;afd;R3;offen;25;17;0;0;0;8;3;0;;5;Nettorente, Standardniveau, individuelle Ersatzquote, Armut, Beitrag und Bundeszuschuss
+RE;Alterssicherung;bsw;R3;Teilregel;16;8;0;2;0;6;9;1;bsw-30.4;1;Nettorente, Standardniveau, individuelle Ersatzquote, Armut, Beitrag und Bundeszuschuss
+RE;Alterssicherung;union;R3;offen;28;11;2;2;0;13;3;0;;1;Nettorente, Standardniveau, individuelle Ersatzquote, Armut, Beitrag und Bundeszuschuss
+RE;Alterssicherung;fdp;R3;offen;16;14;1;0;0;1;5;0;;2;Nettorente, Standardniveau, individuelle Ersatzquote, Armut, Beitrag und Bundeszuschuss
+RE;Alterssicherung;gruene;R3;Referenz;35;21;3;1;0;10;9;1;N78;4;Nettorente, Standardniveau, individuelle Ersatzquote, Armut, Beitrag und Bundeszuschuss
+RE;Alterssicherung;linke;R3;Teilregel;28;24;1;1;0;2;11;1;N76;7;Nettorente, Standardniveau, individuelle Ersatzquote, Armut, Beitrag und Bundeszuschuss
+RE;Alterssicherung;spd;R3;Referenz;29;11;4;2;0;12;7;1;N77;3;Nettorente, Standardniveau, individuelle Ersatzquote, Armut, Beitrag und Bundeszuschuss
+PF;Pflege;afd;R3;offen;8;4;0;1;0;3;0;0;;0;Eigenanteil, nicht gedeckte Stunden, Erwerbsausfall und Kassenbedarf
+PF;Pflege;bsw;R3;offen;11;6;0;0;0;5;0;0;;1;Eigenanteil, nicht gedeckte Stunden, Erwerbsausfall und Kassenbedarf
+PF;Pflege;union;R3;offen;27;9;0;0;0;18;0;0;;2;Eigenanteil, nicht gedeckte Stunden, Erwerbsausfall und Kassenbedarf
+PF;Pflege;fdp;R3;offen;16;9;1;0;0;6;0;0;;0;Eigenanteil, nicht gedeckte Stunden, Erwerbsausfall und Kassenbedarf
+PF;Pflege;gruene;R3;offen;30;19;0;0;0;11;0;0;;1;Eigenanteil, nicht gedeckte Stunden, Erwerbsausfall und Kassenbedarf
+PF;Pflege;linke;R3;offen;22;16;0;1;0;5;0;0;;2;Eigenanteil, nicht gedeckte Stunden, Erwerbsausfall und Kassenbedarf
+PF;Pflege;spd;R3;offen;34;15;2;0;0;17;0;0;;2;Eigenanteil, nicht gedeckte Stunden, Erwerbsausfall und Kassenbedarf
+LO;Arbeit, Lohn und Tarif;afd;R4;offen;29;20;1;0;0;8;4;0;;7;Stunden, Bruttolohn, Beschäftigung und Lohnkosten je Ausgangsgruppe
+LO;Arbeit, Lohn und Tarif;bsw;R4;Teilregel;40;21;0;3;0;16;2;1;bsw-27.1;0;Stunden, Bruttolohn, Beschäftigung und Lohnkosten je Ausgangsgruppe
+LO;Arbeit, Lohn und Tarif;union;R4;offen;57;17;7;1;2;30;3;0;;1;Stunden, Bruttolohn, Beschäftigung und Lohnkosten je Ausgangsgruppe
+LO;Arbeit, Lohn und Tarif;fdp;R4;offen;44;23;1;3;0;17;2;0;;3;Stunden, Bruttolohn, Beschäftigung und Lohnkosten je Ausgangsgruppe
+LO;Arbeit, Lohn und Tarif;gruene;R4;Teilregel;105;50;2;2;1;50;4;1;gruene-39.2;0;Stunden, Bruttolohn, Beschäftigung und Lohnkosten je Ausgangsgruppe
+LO;Arbeit, Lohn und Tarif;linke;R4;Teilregel;184;133;6;3;0;42;7;1;linke-37.3;2;Stunden, Bruttolohn, Beschäftigung und Lohnkosten je Ausgangsgruppe
+LO;Arbeit, Lohn und Tarif;spd;R4;Teilregel;113;53;4;3;1;52;3;1;spd-26.1;2;Stunden, Bruttolohn, Beschäftigung und Lohnkosten je Ausgangsgruppe
+FA;Familie und Kinderleistungen;afd;R4;im ifo-Paket ungeklärt;40;15;0;0;0;25;1;0;;40;Haushaltsbudget, Bezugsdauer, Verteilung von Sorge- und Erwerbszeit
+FA;Familie und Kinderleistungen;bsw;R4;im ifo-Paket ungeklärt;7;1;0;0;0;6;0;0;;7;Haushaltsbudget, Bezugsdauer, Verteilung von Sorge- und Erwerbszeit
+FA;Familie und Kinderleistungen;union;R4;im ifo-Paket ungeklärt;24;10;3;0;0;11;0;0;;24;Haushaltsbudget, Bezugsdauer, Verteilung von Sorge- und Erwerbszeit
+FA;Familie und Kinderleistungen;fdp;R4;im ifo-Paket ungeklärt;10;5;0;0;0;5;2;0;;10;Haushaltsbudget, Bezugsdauer, Verteilung von Sorge- und Erwerbszeit
+FA;Familie und Kinderleistungen;gruene;R4;im ifo-Paket ungeklärt;37;24;2;1;0;10;5;0;;37;Haushaltsbudget, Bezugsdauer, Verteilung von Sorge- und Erwerbszeit
+FA;Familie und Kinderleistungen;linke;R4;im ifo-Paket ungeklärt;24;21;0;0;0;3;0;0;;24;Haushaltsbudget, Bezugsdauer, Verteilung von Sorge- und Erwerbszeit
+FA;Familie und Kinderleistungen;spd;R4;im ifo-Paket ungeklärt;17;9;3;0;0;5;3;0;;17;Haushaltsbudget, Bezugsdauer, Verteilung von Sorge- und Erwerbszeit
+KI;Betreuung und Zeit;afd;R4;offen;10;5;0;0;0;5;0;0;;0;Ungedeckte Minuten, Gebühren, Nutzung, Stunden und verfügbare Zeit
+KI;Betreuung und Zeit;bsw;R4;offen;18;12;1;0;0;5;0;0;;0;Ungedeckte Minuten, Gebühren, Nutzung, Stunden und verfügbare Zeit
+KI;Betreuung und Zeit;union;R4;offen;12;4;1;0;0;7;0;0;;0;Ungedeckte Minuten, Gebühren, Nutzung, Stunden und verfügbare Zeit
+KI;Betreuung und Zeit;fdp;R4;offen;15;9;0;0;0;6;0;0;;0;Ungedeckte Minuten, Gebühren, Nutzung, Stunden und verfügbare Zeit
+KI;Betreuung und Zeit;gruene;R4;offen;23;12;0;0;0;11;0;0;;0;Ungedeckte Minuten, Gebühren, Nutzung, Stunden und verfügbare Zeit
+KI;Betreuung und Zeit;linke;R4;offen;16;12;0;0;0;4;0;0;;0;Ungedeckte Minuten, Gebühren, Nutzung, Stunden und verfügbare Zeit
+KI;Betreuung und Zeit;spd;R4;offen;24;7;1;0;1;15;0;0;;0;Ungedeckte Minuten, Gebühren, Nutzung, Stunden und verfügbare Zeit
+BI;Schule, Ausbildung und Studium;afd;R4;offen;65;32;5;5;0;23;0;0;;1;Zugang, Abschluss, Abbruch, Gebühren, Übergang zu Arbeit
+BI;Schule, Ausbildung und Studium;bsw;R4;offen;54;30;2;2;1;19;0;0;;1;Zugang, Abschluss, Abbruch, Gebühren, Übergang zu Arbeit
+BI;Schule, Ausbildung und Studium;union;R4;offen;80;39;6;0;2;33;0;0;;5;Zugang, Abschluss, Abbruch, Gebühren, Übergang zu Arbeit
+BI;Schule, Ausbildung und Studium;fdp;R4;offen;84;69;2;0;0;13;0;0;;3;Zugang, Abschluss, Abbruch, Gebühren, Übergang zu Arbeit
+BI;Schule, Ausbildung und Studium;gruene;R4;offen;110;58;1;0;3;48;0;0;;5;Zugang, Abschluss, Abbruch, Gebühren, Übergang zu Arbeit
+BI;Schule, Ausbildung und Studium;linke;R4;offen;102;74;2;4;0;22;0;0;;6;Zugang, Abschluss, Abbruch, Gebühren, Übergang zu Arbeit
+BI;Schule, Ausbildung und Studium;spd;R4;offen;61;27;3;0;0;31;0;0;;5;Zugang, Abschluss, Abbruch, Gebühren, Übergang zu Arbeit
+GE;Gesundheit und Versicherung;afd;R4;im ifo-Paket ungeklärt;61;29;6;8;1;17;0;0;;1;Beiträge, Zuschüsse, Wartezeit, ungedeckter Bedarf und Versorgungszugang
+GE;Gesundheit und Versicherung;bsw;R4;im ifo-Paket ungeklärt;49;19;3;3;2;22;0;0;;1;Beiträge, Zuschüsse, Wartezeit, ungedeckter Bedarf und Versorgungszugang
+GE;Gesundheit und Versicherung;union;R4;im ifo-Paket ungeklärt;53;18;6;1;0;28;0;0;;0;Beiträge, Zuschüsse, Wartezeit, ungedeckter Bedarf und Versorgungszugang
+GE;Gesundheit und Versicherung;fdp;R4;im ifo-Paket ungeklärt;44;21;4;1;3;15;0;0;;0;Beiträge, Zuschüsse, Wartezeit, ungedeckter Bedarf und Versorgungszugang
+GE;Gesundheit und Versicherung;gruene;R4;im ifo-Paket ungeklärt;149;93;2;1;1;52;0;0;;0;Beiträge, Zuschüsse, Wartezeit, ungedeckter Bedarf und Versorgungszugang
+GE;Gesundheit und Versicherung;linke;R4;im ifo-Paket ungeklärt;78;55;1;0;1;21;0;0;;2;Beiträge, Zuschüsse, Wartezeit, ungedeckter Bedarf und Versorgungszugang
+GE;Gesundheit und Versicherung;spd;R4;im ifo-Paket ungeklärt;77;31;1;1;0;44;0;0;;1;Beiträge, Zuschüsse, Wartezeit, ungedeckter Bedarf und Versorgungszugang
+UN;Betriebe und Investitionen;afd;R5;offen;27;8;3;1;0;15;0;0;;5;Steuerzahlung, Liquidität, zusätzliche reale Investition, Löhne, Gewinn und Preise
+UN;Betriebe und Investitionen;bsw;R5;offen;33;15;2;1;1;14;0;0;;4;Steuerzahlung, Liquidität, zusätzliche reale Investition, Löhne, Gewinn und Preise
+UN;Betriebe und Investitionen;union;R5;Teilregel;59;23;3;1;0;32;0;0;union-7.1;3;Steuerzahlung, Liquidität, zusätzliche reale Investition, Löhne, Gewinn und Preise
+UN;Betriebe und Investitionen;fdp;R5;Teilregel;32;12;1;1;2;16;0;0;fdp-12.1;5;Steuerzahlung, Liquidität, zusätzliche reale Investition, Löhne, Gewinn und Preise
+UN;Betriebe und Investitionen;gruene;R5;Teilregel;67;36;1;0;1;29;0;0;gruene-5.1;5;Steuerzahlung, Liquidität, zusätzliche reale Investition, Löhne, Gewinn und Preise
+UN;Betriebe und Investitionen;linke;R5;Teilregel;84;56;0;0;1;27;0;0;linke-14.1;9;Steuerzahlung, Liquidität, zusätzliche reale Investition, Löhne, Gewinn und Preise
+UN;Betriebe und Investitionen;spd;R5;Teilregel;37;15;4;1;0;17;0;0;spd-6.1;6;Steuerzahlung, Liquidität, zusätzliche reale Investition, Löhne, Gewinn und Preise
+FI;Finanzmarkt und Sparen;afd;R5;offen;7;1;1;2;0;3;0;0;;0;Sparbestand, Zinslast, Kapitalzugang und Ausfallrisiko
+FI;Finanzmarkt und Sparen;bsw;R5;offen;5;5;0;0;0;0;0;0;;2;Sparbestand, Zinslast, Kapitalzugang und Ausfallrisiko
+FI;Finanzmarkt und Sparen;union;R5;offen;33;12;2;1;1;17;0;0;;1;Sparbestand, Zinslast, Kapitalzugang und Ausfallrisiko
+FI;Finanzmarkt und Sparen;fdp;R5;offen;23;10;1;3;1;8;0;0;;1;Sparbestand, Zinslast, Kapitalzugang und Ausfallrisiko
+FI;Finanzmarkt und Sparen;gruene;R5;offen;34;17;2;0;0;15;0;0;;0;Sparbestand, Zinslast, Kapitalzugang und Ausfallrisiko
+FI;Finanzmarkt und Sparen;linke;R5;offen;28;21;0;3;0;4;0;0;;2;Sparbestand, Zinslast, Kapitalzugang und Ausfallrisiko
+FI;Finanzmarkt und Sparen;spd;R5;offen;3;1;0;0;0;2;0;0;;1;Sparbestand, Zinslast, Kapitalzugang und Ausfallrisiko
+FO;Forschung und Innovation;afd;R5;offen;31;10;2;1;1;17;0;0;;0;Zusätzliche Forschungsausgaben, erfolgreiche Übernahmen und Arbeitskräftebedarf
+FO;Forschung und Innovation;bsw;R5;offen;22;4;3;1;0;14;0;0;;0;Zusätzliche Forschungsausgaben, erfolgreiche Übernahmen und Arbeitskräftebedarf
+FO;Forschung und Innovation;union;R5;offen;98;54;2;0;0;42;0;0;;1;Zusätzliche Forschungsausgaben, erfolgreiche Übernahmen und Arbeitskräftebedarf
+FO;Forschung und Innovation;fdp;R5;offen;29;15;1;0;0;13;0;0;;1;Zusätzliche Forschungsausgaben, erfolgreiche Übernahmen und Arbeitskräftebedarf
+FO;Forschung und Innovation;gruene;R5;offen;73;42;1;1;0;29;0;0;;0;Zusätzliche Forschungsausgaben, erfolgreiche Übernahmen und Arbeitskräftebedarf
+FO;Forschung und Innovation;linke;R5;offen;26;20;0;2;0;4;0;0;;1;Zusätzliche Forschungsausgaben, erfolgreiche Übernahmen und Arbeitskräftebedarf
+FO;Forschung und Innovation;spd;R5;offen;26;9;0;0;0;17;0;0;;1;Zusätzliche Forschungsausgaben, erfolgreiche Übernahmen und Arbeitskräftebedarf
+IN;Infrastruktur und Regionen;afd;R5;offen;10;7;0;0;1;2;0;0;;0;Realisierte Investitionen, Kapazität und Erreichbarkeit nach Region
+IN;Infrastruktur und Regionen;bsw;R5;offen;17;8;0;0;0;9;1;0;;0;Realisierte Investitionen, Kapazität und Erreichbarkeit nach Region
+IN;Infrastruktur und Regionen;union;R5;offen;14;5;2;0;0;7;0;0;;0;Realisierte Investitionen, Kapazität und Erreichbarkeit nach Region
+IN;Infrastruktur und Regionen;fdp;R5;offen;4;3;0;0;0;1;0;0;;0;Realisierte Investitionen, Kapazität und Erreichbarkeit nach Region
+IN;Infrastruktur und Regionen;gruene;R5;offen;32;14;0;0;2;16;0;0;;0;Realisierte Investitionen, Kapazität und Erreichbarkeit nach Region
+IN;Infrastruktur und Regionen;linke;R5;offen;33;18;2;1;0;12;0;0;;0;Realisierte Investitionen, Kapazität und Erreichbarkeit nach Region
+IN;Infrastruktur und Regionen;spd;R5;offen;36;16;2;1;0;17;0;0;;0;Realisierte Investitionen, Kapazität und Erreichbarkeit nach Region
+BE;Verwaltung und Vollzug;afd;R5;offen;35;24;2;0;0;9;0;0;;3;Rückstand, Zeit bis Entscheidung und tatsächlicher Leistung, Verwaltungsaufwand
+BE;Verwaltung und Vollzug;bsw;R5;offen;35;20;0;3;1;11;0;0;;0;Rückstand, Zeit bis Entscheidung und tatsächlicher Leistung, Verwaltungsaufwand
+BE;Verwaltung und Vollzug;union;R5;offen;127;88;1;0;2;36;0;0;;11;Rückstand, Zeit bis Entscheidung und tatsächlicher Leistung, Verwaltungsaufwand
+BE;Verwaltung und Vollzug;fdp;R5;offen;94;62;0;2;2;28;0;0;;7;Rückstand, Zeit bis Entscheidung und tatsächlicher Leistung, Verwaltungsaufwand
+BE;Verwaltung und Vollzug;gruene;R5;offen;106;74;3;0;0;29;0;0;;2;Rückstand, Zeit bis Entscheidung und tatsächlicher Leistung, Verwaltungsaufwand
+BE;Verwaltung und Vollzug;linke;R5;offen;30;26;0;0;0;4;0;0;;2;Rückstand, Zeit bis Entscheidung und tatsächlicher Leistung, Verwaltungsaufwand
+BE;Verwaltung und Vollzug;spd;R5;offen;84;45;2;0;3;34;0;0;;10;Rückstand, Zeit bis Entscheidung und tatsächlicher Leistung, Verwaltungsaufwand
+WO;Miete, Wohngeld und Neubau;afd;R6;im ifo-Paket ungeklärt;24;14;0;4;0;6;0;0;;5;Wohnkostenquote, Einkommen nach Miete, Suche, Verdrängung, Zugang und Bestand
+WO;Miete, Wohngeld und Neubau;bsw;R6;im ifo-Paket ungeklärt;28;18;1;1;1;7;0;0;;3;Wohnkostenquote, Einkommen nach Miete, Suche, Verdrängung, Zugang und Bestand
+WO;Miete, Wohngeld und Neubau;union;R6;im ifo-Paket ungeklärt;33;25;1;1;0;6;0;0;;1;Wohnkostenquote, Einkommen nach Miete, Suche, Verdrängung, Zugang und Bestand
+WO;Miete, Wohngeld und Neubau;fdp;R6;im ifo-Paket ungeklärt;25;16;2;1;0;6;1;0;;2;Wohnkostenquote, Einkommen nach Miete, Suche, Verdrängung, Zugang und Bestand
+WO;Miete, Wohngeld und Neubau;gruene;R6;im ifo-Paket ungeklärt;102;69;0;1;1;31;0;0;;2;Wohnkostenquote, Einkommen nach Miete, Suche, Verdrängung, Zugang und Bestand
+WO;Miete, Wohngeld und Neubau;linke;R6;im ifo-Paket ungeklärt;78;61;0;0;1;16;3;0;;4;Wohnkostenquote, Einkommen nach Miete, Suche, Verdrängung, Zugang und Bestand
+WO;Miete, Wohngeld und Neubau;spd;R6;im ifo-Paket ungeklärt;71;43;3;0;0;25;0;0;;3;Wohnkostenquote, Einkommen nach Miete, Suche, Verdrängung, Zugang und Bestand
+EN;Strom, Wärme und Versorgung;afd;R6;offen;40;22;2;5;0;11;0;0;;3;Endpreis, Kosten je Haushalt und Branche, Auslastung und Versorgungslücken
+EN;Strom, Wärme und Versorgung;bsw;R6;offen;40;19;3;7;1;10;0;0;;0;Endpreis, Kosten je Haushalt und Branche, Auslastung und Versorgungslücken
+EN;Strom, Wärme und Versorgung;union;R6;offen;53;26;4;2;3;18;1;0;;0;Endpreis, Kosten je Haushalt und Branche, Auslastung und Versorgungslücken
+EN;Strom, Wärme und Versorgung;fdp;R6;offen;31;18;1;5;0;7;0;0;;0;Endpreis, Kosten je Haushalt und Branche, Auslastung und Versorgungslücken
+EN;Strom, Wärme und Versorgung;gruene;R6;offen;102;67;4;6;3;22;0;0;;0;Endpreis, Kosten je Haushalt und Branche, Auslastung und Versorgungslücken
+EN;Strom, Wärme und Versorgung;linke;R6;offen;73;54;0;4;0;15;0;0;;0;Endpreis, Kosten je Haushalt und Branche, Auslastung und Versorgungslücken
+EN;Strom, Wärme und Versorgung;spd;R6;offen;32;14;2;0;0;16;0;0;;2;Endpreis, Kosten je Haushalt und Branche, Auslastung und Versorgungslücken
+KL;Klima, Emissionen und Ausgleich;afd;R6;Teilregel;10;4;0;5;0;1;0;0;afd-35.5;2;Tonnen CO₂e, Kosten nach Rückzahlung, betroffene Gruppen und Emissionsverlagerung
+KL;Klima, Emissionen und Ausgleich;bsw;R6;Teilregel;12;5;1;3;0;3;0;0;bsw-11.1;0;Tonnen CO₂e, Kosten nach Rückzahlung, betroffene Gruppen und Emissionsverlagerung
+KL;Klima, Emissionen und Ausgleich;union;R6;Teilregel;25;17;1;0;0;7;1;1;N36 union-14.3 union-14.4;4;Tonnen CO₂e, Kosten nach Rückzahlung, betroffene Gruppen und Emissionsverlagerung
+KL;Klima, Emissionen und Ausgleich;fdp;R6;Teilregel;19;15;0;1;0;3;1;1;fdp-40.2;2;Tonnen CO₂e, Kosten nach Rückzahlung, betroffene Gruppen und Emissionsverlagerung
+KL;Klima, Emissionen und Ausgleich;gruene;R6;Teilregel;64;39;3;3;0;19;0;0;gruene-24.2;2;Tonnen CO₂e, Kosten nach Rückzahlung, betroffene Gruppen und Emissionsverlagerung
+KL;Klima, Emissionen und Ausgleich;linke;R6;Teilregel;39;20;0;4;0;15;0;0;linke-4.1 linke-52.2;2;Tonnen CO₂e, Kosten nach Rückzahlung, betroffene Gruppen und Emissionsverlagerung
+KL;Klima, Emissionen und Ausgleich;spd;R6;Referenz;31;9;6;1;0;15;1;1;K-spd-034-003.1;1;Tonnen CO₂e, Kosten nach Rückzahlung, betroffene Gruppen und Emissionsverlagerung
+MO;Verkehr und Mobilität;afd;R6;offen;48;24;6;6;0;12;0;0;;0;Tatsächliche Wegezeit, Ausgaben, Erreichbarkeit, Verkehrsmittel und Ausstoß
+MO;Verkehr und Mobilität;bsw;R6;offen;32;10;1;1;1;19;0;0;;0;Tatsächliche Wegezeit, Ausgaben, Erreichbarkeit, Verkehrsmittel und Ausstoß
+MO;Verkehr und Mobilität;union;R6;offen;32;10;1;3;1;17;0;0;;0;Tatsächliche Wegezeit, Ausgaben, Erreichbarkeit, Verkehrsmittel und Ausstoß
+MO;Verkehr und Mobilität;fdp;R6;offen;44;28;2;3;1;10;0;0;;1;Tatsächliche Wegezeit, Ausgaben, Erreichbarkeit, Verkehrsmittel und Ausstoß
+MO;Verkehr und Mobilität;gruene;R6;offen;90;45;4;1;4;36;0;0;;0;Tatsächliche Wegezeit, Ausgaben, Erreichbarkeit, Verkehrsmittel und Ausstoß
+MO;Verkehr und Mobilität;linke;R6;offen;90;54;4;11;0;21;0;0;;0;Tatsächliche Wegezeit, Ausgaben, Erreichbarkeit, Verkehrsmittel und Ausstoß
+MO;Verkehr und Mobilität;spd;R6;offen;58;33;3;1;0;21;0;0;;1;Tatsächliche Wegezeit, Ausgaben, Erreichbarkeit, Verkehrsmittel und Ausstoß
+AG;Landwirtschaft und Ernährung;afd;R6;offen;49;17;4;6;1;21;0;0;;0;Betriebseinkommen, Lebensmittelpreis und Flächennutzung
+AG;Landwirtschaft und Ernährung;bsw;R6;offen;32;14;2;3;1;12;0;0;;1;Betriebseinkommen, Lebensmittelpreis und Flächennutzung
+AG;Landwirtschaft und Ernährung;union;R6;offen;46;16;4;5;0;21;0;0;;0;Betriebseinkommen, Lebensmittelpreis und Flächennutzung
+AG;Landwirtschaft und Ernährung;fdp;R6;offen;18;6;3;1;0;8;0;0;;0;Betriebseinkommen, Lebensmittelpreis und Flächennutzung
+AG;Landwirtschaft und Ernährung;gruene;R6;offen;77;42;6;2;1;26;0;0;;0;Betriebseinkommen, Lebensmittelpreis und Flächennutzung
+AG;Landwirtschaft und Ernährung;linke;R6;offen;48;29;1;1;0;17;0;0;;0;Betriebseinkommen, Lebensmittelpreis und Flächennutzung
+AG;Landwirtschaft und Ernährung;spd;R6;offen;22;11;0;0;0;11;0;0;;0;Betriebseinkommen, Lebensmittelpreis und Flächennutzung
+NA;Natur, Tiere und Schutz vor Schäden;afd;R6;offen;41;13;3;9;0;16;0;0;;0;Geschützte Fläche, Belastung, Tierhaltung und exponierte Haushalte getrennt
+NA;Natur, Tiere und Schutz vor Schäden;bsw;R6;offen;11;6;1;0;0;4;0;0;;0;Geschützte Fläche, Belastung, Tierhaltung und exponierte Haushalte getrennt
+NA;Natur, Tiere und Schutz vor Schäden;union;R6;offen;49;21;1;2;1;24;0;0;;0;Geschützte Fläche, Belastung, Tierhaltung und exponierte Haushalte getrennt
+NA;Natur, Tiere und Schutz vor Schäden;fdp;R6;offen;17;9;2;3;0;3;0;0;;0;Geschützte Fläche, Belastung, Tierhaltung und exponierte Haushalte getrennt
+NA;Natur, Tiere und Schutz vor Schäden;gruene;R6;offen;137;73;7;6;0;51;0;0;;0;Geschützte Fläche, Belastung, Tierhaltung und exponierte Haushalte getrennt
+NA;Natur, Tiere und Schutz vor Schäden;linke;R6;offen;65;48;0;1;1;15;0;0;;0;Geschützte Fläche, Belastung, Tierhaltung und exponierte Haushalte getrennt
+NA;Natur, Tiere und Schutz vor Schäden;spd;R6;offen;15;6;1;0;0;8;0;0;;0;Geschützte Fläche, Belastung, Tierhaltung und exponierte Haushalte getrennt
+EU;EU, Zuständigkeit und Binnenmarkt;afd;R7;offen;30;12;3;12;0;3;0;0;;2;Handelskosten, Beiträge, Transfers, Marktzugang und Rechtsstatus
+EU;EU, Zuständigkeit und Binnenmarkt;bsw;R7;offen;16;3;0;5;0;8;0;0;;2;Handelskosten, Beiträge, Transfers, Marktzugang und Rechtsstatus
+EU;EU, Zuständigkeit und Binnenmarkt;union;R7;offen;67;22;9;9;0;27;0;0;;1;Handelskosten, Beiträge, Transfers, Marktzugang und Rechtsstatus
+EU;EU, Zuständigkeit und Binnenmarkt;fdp;R7;offen;36;20;1;5;0;10;0;0;;2;Handelskosten, Beiträge, Transfers, Marktzugang und Rechtsstatus
+EU;EU, Zuständigkeit und Binnenmarkt;gruene;R7;offen;64;37;0;3;0;24;0;0;;1;Handelskosten, Beiträge, Transfers, Marktzugang und Rechtsstatus
+EU;EU, Zuständigkeit und Binnenmarkt;linke;R7;offen;24;14;0;1;0;9;0;0;;0;Handelskosten, Beiträge, Transfers, Marktzugang und Rechtsstatus
+EU;EU, Zuständigkeit und Binnenmarkt;spd;R7;offen;56;35;2;2;2;15;0;0;;2;Handelskosten, Beiträge, Transfers, Marktzugang und Rechtsstatus
+GA;Währung, Geld und Zahlungsverkehr;afd;R7;offen;30;15;2;3;3;7;3;0;;1;Realer Schuldendienst, Kaufkraft, Liquiditätsrisiko und Zugang zu Bargeld
+GA;Währung, Geld und Zahlungsverkehr;bsw;R7;offen;5;4;1;0;0;0;0;0;;0;Realer Schuldendienst, Kaufkraft, Liquiditätsrisiko und Zugang zu Bargeld
+GA;Währung, Geld und Zahlungsverkehr;union;R7;offen;9;0;3;1;1;4;0;0;;0;Realer Schuldendienst, Kaufkraft, Liquiditätsrisiko und Zugang zu Bargeld
+GA;Währung, Geld und Zahlungsverkehr;fdp;R7;offen;6;2;1;1;1;1;0;0;;0;Realer Schuldendienst, Kaufkraft, Liquiditätsrisiko und Zugang zu Bargeld
+GA;Währung, Geld und Zahlungsverkehr;gruene;R7;offen;3;1;0;1;0;1;0;0;;0;Realer Schuldendienst, Kaufkraft, Liquiditätsrisiko und Zugang zu Bargeld
+GA;Währung, Geld und Zahlungsverkehr;linke;R7;offen;17;13;2;1;0;1;0;0;;0;Realer Schuldendienst, Kaufkraft, Liquiditätsrisiko und Zugang zu Bargeld
+GA;Währung, Geld und Zahlungsverkehr;spd;R7;keine eigene Position;0;0;0;0;0;0;0;0;;0;Realer Schuldendienst, Kaufkraft, Liquiditätsrisiko und Zugang zu Bargeld
+AU;Außenwirtschaft, Diplomatie und Entwicklung;afd;R7;offen;69;24;5;6;0;34;0;0;;1;Importkosten, Exportnachfrage, Wertschöpfung, Lieferausfälle und Leistungen im Ausland
+AU;Außenwirtschaft, Diplomatie und Entwicklung;bsw;R7;offen;49;12;0;8;0;29;0;0;;0;Importkosten, Exportnachfrage, Wertschöpfung, Lieferausfälle und Leistungen im Ausland
+AU;Außenwirtschaft, Diplomatie und Entwicklung;union;R7;offen;91;37;9;2;2;41;0;0;;0;Importkosten, Exportnachfrage, Wertschöpfung, Lieferausfälle und Leistungen im Ausland
+AU;Außenwirtschaft, Diplomatie und Entwicklung;fdp;R7;offen;59;28;5;4;1;21;0;0;;0;Importkosten, Exportnachfrage, Wertschöpfung, Lieferausfälle und Leistungen im Ausland
+AU;Außenwirtschaft, Diplomatie und Entwicklung;gruene;R7;offen;177;77;9;8;3;80;0;0;;1;Importkosten, Exportnachfrage, Wertschöpfung, Lieferausfälle und Leistungen im Ausland
+AU;Außenwirtschaft, Diplomatie und Entwicklung;linke;R7;offen;82;30;3;10;3;36;0;0;;0;Importkosten, Exportnachfrage, Wertschöpfung, Lieferausfälle und Leistungen im Ausland
+AU;Außenwirtschaft, Diplomatie und Entwicklung;spd;R7;offen;114;25;27;4;1;57;0;0;;0;Importkosten, Exportnachfrage, Wertschöpfung, Lieferausfälle und Leistungen im Ausland
+VW;Verteidigung und Dienstpflicht;afd;R7;offen;20;5;3;3;0;9;0;0;;0;Ausgaben, Personal, gebundene Ausbildungs- oder Arbeitszeit und verfügbare Ausstattung
+VW;Verteidigung und Dienstpflicht;bsw;R7;offen;32;9;2;14;0;7;0;0;;0;Ausgaben, Personal, gebundene Ausbildungs- oder Arbeitszeit und verfügbare Ausstattung
+VW;Verteidigung und Dienstpflicht;union;R7;offen;58;22;5;0;0;31;0;0;;0;Ausgaben, Personal, gebundene Ausbildungs- oder Arbeitszeit und verfügbare Ausstattung
+VW;Verteidigung und Dienstpflicht;fdp;R7;offen;34;15;4;2;0;13;0;0;;0;Ausgaben, Personal, gebundene Ausbildungs- oder Arbeitszeit und verfügbare Ausstattung
+VW;Verteidigung und Dienstpflicht;gruene;R7;offen;53;19;6;3;0;25;0;0;;0;Ausgaben, Personal, gebundene Ausbildungs- oder Arbeitszeit und verfügbare Ausstattung
+VW;Verteidigung und Dienstpflicht;linke;R7;offen;35;14;0;14;0;7;0;0;;0;Ausgaben, Personal, gebundene Ausbildungs- oder Arbeitszeit und verfügbare Ausstattung
+VW;Verteidigung und Dienstpflicht;spd;R7;offen;37;19;3;2;0;13;0;0;;0;Ausgaben, Personal, gebundene Ausbildungs- oder Arbeitszeit und verfügbare Ausstattung
+SI;Innere Sicherheit und Katastrophenschutz;afd;R8;offen;45;25;0;1;0;19;0;0;;0;Erreichbarkeit, Betroffenheit, Grundrechtseingriffe und Kosten
+SI;Innere Sicherheit und Katastrophenschutz;bsw;R8;offen;18;4;0;4;0;10;0;0;;0;Erreichbarkeit, Betroffenheit, Grundrechtseingriffe und Kosten
+SI;Innere Sicherheit und Katastrophenschutz;union;R8;offen;78;38;0;2;0;38;0;0;;0;Erreichbarkeit, Betroffenheit, Grundrechtseingriffe und Kosten
+SI;Innere Sicherheit und Katastrophenschutz;fdp;R8;offen;38;17;1;1;3;16;0;0;;0;Erreichbarkeit, Betroffenheit, Grundrechtseingriffe und Kosten
+SI;Innere Sicherheit und Katastrophenschutz;gruene;R8;offen;114;71;0;2;2;39;0;0;;2;Erreichbarkeit, Betroffenheit, Grundrechtseingriffe und Kosten
+SI;Innere Sicherheit und Katastrophenschutz;linke;R8;offen;27;15;0;4;0;8;0;0;;0;Erreichbarkeit, Betroffenheit, Grundrechtseingriffe und Kosten
+SI;Innere Sicherheit und Katastrophenschutz;spd;R8;offen;73;26;2;0;4;41;0;0;;0;Erreichbarkeit, Betroffenheit, Grundrechtseingriffe und Kosten
+JU;Recht, Verfahren und Sanktionen;afd;R8;offen;67;45;5;3;2;12;0;0;;0;Anwendungsbereich, Verfahrensdauer, Rechtsmittel, Vollzug und betroffene Rechte
+JU;Recht, Verfahren und Sanktionen;bsw;R8;offen;19;13;1;1;0;4;0;0;;0;Anwendungsbereich, Verfahrensdauer, Rechtsmittel, Vollzug und betroffene Rechte
+JU;Recht, Verfahren und Sanktionen;union;R8;offen;48;30;3;1;2;12;0;0;;0;Anwendungsbereich, Verfahrensdauer, Rechtsmittel, Vollzug und betroffene Rechte
+JU;Recht, Verfahren und Sanktionen;fdp;R8;offen;46;29;3;1;4;9;0;0;;0;Anwendungsbereich, Verfahrensdauer, Rechtsmittel, Vollzug und betroffene Rechte
+JU;Recht, Verfahren und Sanktionen;gruene;R8;offen;116;74;2;3;9;28;2;0;;1;Anwendungsbereich, Verfahrensdauer, Rechtsmittel, Vollzug und betroffene Rechte
+JU;Recht, Verfahren und Sanktionen;linke;R8;offen;72;60;1;4;1;6;0;0;;0;Anwendungsbereich, Verfahrensdauer, Rechtsmittel, Vollzug und betroffene Rechte
+JU;Recht, Verfahren und Sanktionen;spd;R8;offen;43;27;6;1;0;9;0;0;;0;Anwendungsbereich, Verfahrensdauer, Rechtsmittel, Vollzug und betroffene Rechte
+VI;Gleichstellung, Inklusion und Selbstbestimmung;afd;R8;offen;17;4;2;7;0;4;0;0;;0;Zugang, Ausschluss, Schutz, Selbstbestimmung, Zeit und Verteilung innerhalb der Familie
+VI;Gleichstellung, Inklusion und Selbstbestimmung;bsw;R8;offen;24;9;1;2;0;12;0;0;;0;Zugang, Ausschluss, Schutz, Selbstbestimmung, Zeit und Verteilung innerhalb der Familie
+VI;Gleichstellung, Inklusion und Selbstbestimmung;union;R8;offen;30;7;2;4;0;17;0;0;;0;Zugang, Ausschluss, Schutz, Selbstbestimmung, Zeit und Verteilung innerhalb der Familie
+VI;Gleichstellung, Inklusion und Selbstbestimmung;fdp;R8;offen;23;8;2;1;0;12;0;0;;0;Zugang, Ausschluss, Schutz, Selbstbestimmung, Zeit und Verteilung innerhalb der Familie
+VI;Gleichstellung, Inklusion und Selbstbestimmung;gruene;R8;offen;120;62;4;0;2;52;0;0;;0;Zugang, Ausschluss, Schutz, Selbstbestimmung, Zeit und Verteilung innerhalb der Familie
+VI;Gleichstellung, Inklusion und Selbstbestimmung;linke;R8;offen;70;34;4;3;1;28;0;0;;0;Zugang, Ausschluss, Schutz, Selbstbestimmung, Zeit und Verteilung innerhalb der Familie
+VI;Gleichstellung, Inklusion und Selbstbestimmung;spd;R8;offen;65;21;4;1;1;38;0;0;;0;Zugang, Ausschluss, Schutz, Selbstbestimmung, Zeit und Verteilung innerhalb der Familie
+DE;Demokratie und Institutionen;afd;R8;offen;56;29;6;11;0;10;0;0;;0;Wahlberechtigung, Mitwirkung, Kontrollrechte und Handlungsfähigkeit
+DE;Demokratie und Institutionen;bsw;R8;offen;32;12;5;4;0;11;0;0;;0;Wahlberechtigung, Mitwirkung, Kontrollrechte und Handlungsfähigkeit
+DE;Demokratie und Institutionen;union;R8;offen;14;8;2;1;0;3;0;0;;0;Wahlberechtigung, Mitwirkung, Kontrollrechte und Handlungsfähigkeit
+DE;Demokratie und Institutionen;fdp;R8;offen;9;5;1;0;1;2;0;0;;0;Wahlberechtigung, Mitwirkung, Kontrollrechte und Handlungsfähigkeit
+DE;Demokratie und Institutionen;gruene;R8;offen;70;44;2;0;5;19;0;0;;0;Wahlberechtigung, Mitwirkung, Kontrollrechte und Handlungsfähigkeit
+DE;Demokratie und Institutionen;linke;R8;offen;55;31;5;3;1;15;0;0;;0;Wahlberechtigung, Mitwirkung, Kontrollrechte und Handlungsfähigkeit
+DE;Demokratie und Institutionen;spd;R8;offen;30;15;5;0;0;10;0;0;;0;Wahlberechtigung, Mitwirkung, Kontrollrechte und Handlungsfähigkeit
+KU;Kultur, Medien und Religion;afd;R8;offen;52;19;9;10;0;14;0;0;;0;Haushaltsbeitrag, Angebotszugang, Vielfalt und Freiheiten getrennt
+KU;Kultur, Medien und Religion;bsw;R8;offen;23;11;4;3;0;5;0;0;;0;Haushaltsbeitrag, Angebotszugang, Vielfalt und Freiheiten getrennt
+KU;Kultur, Medien und Religion;union;R8;offen;53;28;11;0;0;14;0;0;;0;Haushaltsbeitrag, Angebotszugang, Vielfalt und Freiheiten getrennt
+KU;Kultur, Medien und Religion;fdp;R8;offen;29;15;4;2;1;7;0;0;;0;Haushaltsbeitrag, Angebotszugang, Vielfalt und Freiheiten getrennt
+KU;Kultur, Medien und Religion;gruene;R8;offen;65;38;4;0;3;20;0;0;;0;Haushaltsbeitrag, Angebotszugang, Vielfalt und Freiheiten getrennt
+KU;Kultur, Medien und Religion;linke;R8;offen;44;20;5;2;0;17;0;0;;1;Haushaltsbeitrag, Angebotszugang, Vielfalt und Freiheiten getrennt
+KU;Kultur, Medien und Religion;spd;R8;offen;55;10;9;0;1;35;0;0;;1;Haushaltsbeitrag, Angebotszugang, Vielfalt und Freiheiten getrennt
+SP;Sport, Vereine und Ehrenamt;afd;R8;keine eigene Position;0;0;0;0;0;0;0;0;;0;Kosten, erreichbare Plätze, Teilnahme und Zeit nach Einkommen, Alter und Behinderung
+SP;Sport, Vereine und Ehrenamt;bsw;R8;offen;6;2;1;0;0;3;0;0;;1;Kosten, erreichbare Plätze, Teilnahme und Zeit nach Einkommen, Alter und Behinderung
+SP;Sport, Vereine und Ehrenamt;union;R8;offen;34;21;1;0;0;12;0;0;;0;Kosten, erreichbare Plätze, Teilnahme und Zeit nach Einkommen, Alter und Behinderung
+SP;Sport, Vereine und Ehrenamt;fdp;R8;offen;15;9;1;0;0;5;0;0;;1;Kosten, erreichbare Plätze, Teilnahme und Zeit nach Einkommen, Alter und Behinderung
+SP;Sport, Vereine und Ehrenamt;gruene;R8;offen;39;27;0;0;0;12;0;0;;0;Kosten, erreichbare Plätze, Teilnahme und Zeit nach Einkommen, Alter und Behinderung
+SP;Sport, Vereine und Ehrenamt;linke;R8;offen;14;8;0;0;0;6;0;0;;0;Kosten, erreichbare Plätze, Teilnahme und Zeit nach Einkommen, Alter und Behinderung
+SP;Sport, Vereine und Ehrenamt;spd;R8;offen;16;7;3;0;0;6;0;0;;0;Kosten, erreichbare Plätze, Teilnahme und Zeit nach Einkommen, Alter und Behinderung
+DI;Digitales, Daten und Grundrechte;afd;R8;offen;34;16;1;10;0;7;0;0;;0;Nutzbarkeit, Ausschluss, Verfahrensaufwand und Reichweite von Eingriffen
+DI;Digitales, Daten und Grundrechte;bsw;R8;offen;23;11;2;4;0;6;0;0;;0;Nutzbarkeit, Ausschluss, Verfahrensaufwand und Reichweite von Eingriffen
+DI;Digitales, Daten und Grundrechte;union;R8;offen;64;36;1;0;1;26;0;0;;0;Nutzbarkeit, Ausschluss, Verfahrensaufwand und Reichweite von Eingriffen
+DI;Digitales, Daten und Grundrechte;fdp;R8;offen;34;17;3;8;0;6;0;0;;0;Nutzbarkeit, Ausschluss, Verfahrensaufwand und Reichweite von Eingriffen
+DI;Digitales, Daten und Grundrechte;gruene;R8;offen;95;56;4;4;1;30;0;0;;0;Nutzbarkeit, Ausschluss, Verfahrensaufwand und Reichweite von Eingriffen
+DI;Digitales, Daten und Grundrechte;linke;R8;offen;56;26;3;14;0;13;0;0;;0;Nutzbarkeit, Ausschluss, Verfahrensaufwand und Reichweite von Eingriffen
+DI;Digitales, Daten und Grundrechte;spd;R8;offen;36;20;3;0;0;13;0;0;;0;Nutzbarkeit, Ausschluss, Verfahrensaufwand und Reichweite von Eingriffen

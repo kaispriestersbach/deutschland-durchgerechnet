@@ -36,6 +36,8 @@ Der Pro-Kopf-Ausgleich ist ein eigenes Gedankenexperiment. Er stammt weder aus d
 
 ## Stand der Forschung
 
+**[Gesamtinventur der sieben Programme](forschung/inventur/README.md)** · [35 Themen je Partei](forschung/inventur/Felder.md) · [Prioritäten für die nächsten Modellläufe](konzept/Entwicklungsplan-0.4.1.md). Die gesonderte Vertiefung von #81 pausiert. Für den internen Vergleich kommt zuerst die Frage, wer die Kosten trägt.
+
 Die zentrale Übersicht zum [**aktuellen Projektstand (Issue #72)**](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/72) zeigt Dir für jeden Meilenstein, welche Aufgaben noch offen sind und wovon sie abhängen. Über die Checkliste gelangst Du zu den einzelnen Issues und den zugehörigen Prüfunterlagen.
 
 **Arbeitsstand 0.4 · [Eigene Steuern und Transfers für sieben Programme](forschung/simulation/steuer/README.md)**
