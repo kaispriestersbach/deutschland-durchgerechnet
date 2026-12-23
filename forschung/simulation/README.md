@@ -1,0 +1,65 @@
+# Was ändert sich für wen?
+
+**Interner Simulationsstand 0.4 · 23. Dezember 2026** · [Projektziel](../../konzept/Entwicklungsplan-0.4.md) · [Daten, Gleichungen und Modellgrenzen](Methode.md) · [Jahresergebnisse](ergebnisse/jahre.csv) · [Kalibrierung](ergebnisse/abgleich.csv) · [Zweite Rechnung](ergebnisse/kontrolle.csv)
+
+Wir rechnen ausgewählte Entscheidungen der sieben Programme über vier Jahre gemeinsam durch. Eine Steueränderung kann das verfügbare Einkommen erhöhen. Wie viel davon übrig bleibt, hängt auch von den Maßnahmen für Betriebe und von der Finanzierung ab. Für jedes Paket lassen sich diese Zusammenhänge in der lokalen Ansicht einzeln prüfen.
+
+**Die vollständige Simulation bleibt das Ziel.** Der erste Lauf verwendet für Einkommensteuer, Beiträge und Transfers die veröffentlichten Ergebnisse des [ifo Instituts](https://www.ifo.de/DocDL/sd-2025-digital-02-bloemer-etal-bundestagswahl-2025-wahlprogramme-ZEIT.pdf). Eigene Module ergänzen Lohnuntergrenze, Lebensmittelpreise, CO₂-Preis und Ausgleich, Unternehmensregeln, Altersrenten und Vermögensteuer. Die Annahmen zu Finanzierung und Verhalten stammen teils von uns. Die Programme sind unterschiedlich weit erfasst. Eine Rangfolge der vollständigen Programme lässt sich daraus nicht ableiten.
+
+## Erste Rechnung für 2026
+
+Die Werte sind jährliche Änderungen je synthetischer Kernfamilie, auch Alleinlebende zählen. Zum Budget gehören Preisersparnisse und die aus Vermögen bezahlte Abgabe. Die letzte Spalte bezieht sich auf den Staat nach vier Jahren. Für die Mischfinanzierung legen wir die Hälfte einer verbleibenden Lücke proportional zum bisherigen Nettoeinkommen um. Der Staat leiht sich den Rest. Das ist eine gemeinsame Vergleichsannahme. Ein Minus bei der Schuld bedeutet ein Guthaben.
+
+| Ausschnitt | Vor Umlage € | Halbe Umlage € | Volle Nettoumlage € | Unten bei halber Umlage € | Oben bei halber Umlage € | Zusätzliche Schuld Ende 2029 bei halber Umlage in Mrd. € |
+|---|---:|---:|---:|---:|---:|---:|
+| AfD | +3.748 | +2.079 | +322 | −635 | +7.905 | +312,5 |
+| BSW | +5.169 | +2.838 | +385 | +795 | +2.153 | +438,1 |
+| CDU/CSU | +1.905 | +927 | −103 | −85 | +4.271 | +186,4 |
+| FDP | +3.265 | +1.596 | −161 | −186 | +7.363 | +308,5 |
+| Grüne | +347 | −17 | −400 | +153 | −2.309 | +69,9 |
+| Die Linke | −525 | −528 | −532 | +3.292 | −25.210 | −5,9 |
+| SPD | +276 | −37 | −366 | −19 | −2.829 | +60,3 |
+
+Unten und oben stehen für die Haushalte im untersten und obersten Zehntel der Personen nach bedarfsgewichtetem Einkommen vor der Reform. Die Zuordnung ist rekonstruiert. Die Einheiten entsprechen weder der Zahl der Wohnungen noch der Zahl der Steuerfälle. Alle Zahlen sind bedingte Modellwerte. Die Darstellung in ganzen Euro dient der Nachrechnung.
+
+### Welche Annahmen entscheiden?
+
+* **Finanzierung.** Bei Union und FDP wird das positive Mittel der Mischfinanzierung bei voller Nettoumlage negativ. Bei Grünen und SPD ist das Mittel im Mischfall nahe null. Lassen wir die angenommene Investitionsprämie weg, steigt es auf +222 bzw. +202 €. Das zeigt den Einfluss der angenommenen förderfähigen Basis. Ob und wann die Investition Erträge bringt, bleibt offen.
+* **Soziale Verteilung.** Beim BSW sinkt der Anteil unter der ursprünglichen Einkommensgrenze im Modell um 1,33 Prozentpunkte. Unter der neu berechneten Grenze steigt er um 1,51 Punkte. Familien können mehr Geld haben und zugleich gegenüber der Mitte zurückfallen. Bei der Linken sinkt der Anteil unter der festen Grenze je nach Verteilung des Steuerimpulses um 5,89 oder nur 0,50 Punkte.
+* **Spitzenvermögen.** Bei gleichem Mittel des vermögendsten Zehntels bringt die Linke-Variante im Modell je nach Verteilung innerhalb der Spitze 24,2 bis 72,6 Mrd. € Vermögensteuer im Jahr. Auch der direkte öffentliche Saldo wechselt das Vorzeichen. Das sind Szenarien ohne Aussage über ihre Wahrscheinlichkeit.
+* **Abgrenzung.** Im Steuerblock der Linken bleibt ein rechnerischer Gegenposten von +52,8 Mrd. €. Staatssaldo und Verteilung der Nettoeinkommen aus der ifo-Studie sind keine spiegelbildlichen Konten. Der Rest bleibt in der Ansicht ausgewiesen. Ihn Betrieben oder einer verfügbaren Finanzierungsquelle zuzuschreiben wäre unbegründet.
+
+## Gegenrechnung mit unseren eigenen Tarif- und Transferfällen
+
+Das eigene R2-Modell liefert eine zweite Sicht auf 2025. Der [eingefrorene Auszug](profile.csv) enthält ausschließlich synthetische Fälle. Die 172 Profile mit festem Leistungsbezug und die 96 Profile mit modellierter Leistungswahl bilden unterschiedliche Ausschnitte. Sie repräsentieren 86,90 % und 40,40 % des Gewichts der vorbereiteten 267 Profile. Im zweiten Ausschnitt ist das oberste Fünftel gar nicht enthalten. Die Anwendung der eigenen Regeln ist in [R2, Fassung da3381b](https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/da3381bebad6a82eb5d2914d19d02105d0082697/forschung/programmauftrag/r2/abgleich/Methode.md) dokumentiert.
+
+Bei der FDP ändert sich für dieselben 96 Profile der Jahresbetrag vor Umlage von +619 € bei ausschließlicher Modellierung des Bürgergelds auf −42 € mit Wohngeld und Kinderzuschlag als Alternative. Bei der Union ergeben sich −33 und +201 €. Bei der Linken ergibt schon die eigene Annäherung an die statische ifo-Auslegung bei 172 Profilen +1.007 € gegenüber −718 € in der Studie. Gerade am oberen Rand, bei Leistungswahl und im Tarif fehlen entscheidende Informationen. Wir zeigen die Abweichung getrennt und addieren die Rechnungen nicht.
+
+## Was offen ist
+
+Die [25 eigenen Festlegungen](regeln.csv) verweisen auf 32 Kennungen des [Regelregisters](../programmauftrag/r0/konsens/register.csv). Die erzeugte Tabelle `felder.csv` prüft alle 245 Kombinationen aus Partei und Thema. 179 stehen ausdrücklich auf „offen“, bei weiteren 28 ist der Einzelbeitrag im übernommenen Steuer- und Transferpaket ungeklärt. Auch eine erfasste Teilregel bedeutet keine vollständige Abbildung des Feldes. Beispiele sind Aufenthaltsrecht und Migration, Währungsumstellung, Wohnungsangebot, Pflegezugang und Betreuungszeiten. Unbekannte Wirkungen bleiben offen. Die Schätzung zur inländischen Nachfrage trägt keine BIP- oder Beschäftigungsprognose.
+
+Der nächste Schritt im [Arbeitsplan](../../konzept/Entwicklungsplan-0.4.md) ist die eigene Berechnung der Steuer- und Transferregeln auf derselben kalibrierten Ausgangsbevölkerung. Parallel brauchen wir für die großen ausgelassenen Entscheidungen die Wirkung auf dieselben Personen, ihre Rechte, ihre verfügbare Zeit und die öffentlichen Konten.
+
+## Ansicht und Daten reproduzieren
+
+Im Projektstamm mit Python ab 3.9 und Standardbibliothek ausführen. Die Rechnung funktioniert offline.
+
+```sh
+python3 -B -m forschung.simulation.pruefen --lokal
+python3 -B -m unittest discover -s forschung -p test_simulation.py
+```
+
+Danach `output/forschung/simulation/index.html` direkt im Browser öffnen. Das Ergebnis enthält 26 Varianten × 4 Finanzierungen × 7 Programme × 4 Jahre. Die 2.912 Jahresrechnungen sind Kombinationen von Annahmen. Viele teilen sich dieselben Eingaben. Die interaktive Ansicht braucht keinen Server.
+
+| Lokale Datei | Inhalt |
+|---|---|
+| `jahre.csv` | 28 Jahreswerte im gemeinsamen Modell mit Finanzierungsalternativen |
+| `simulation.csv` | Alle Kombinationen und jährlichen Konten |
+| `gruppen.csv` | Zehn Zehntel und sechs Familientypen je Kombination |
+| `beitraege.csv` | 784 Unterschiede zwischen dem gemeinsamen Lauf und einem Lauf ohne den jeweiligen Baustein |
+| `felder.csv` | Abdeckung und vorgesehene Messung je Programm und Thema |
+| `abgleich.csv` | Ausgangseinkommen, Impulse, Zielwerte und Abstände |
+| `kontrolle.csv` | 105 eigene Profilvergleiche mit drei Umlagequoten |
+
+Die Option `--schreiben` erneuert die drei versionierten Kontrolltabellen nach einer Modelländerung. Der normale Aufruf prüft sie. Der [Rechenweg](Methode.md) gibt die Einheiten und den Befehl für den Auszug aus R2 an.

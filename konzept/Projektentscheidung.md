@@ -1,12 +1,14 @@
-# Wie soll Deutschland durchgerechnet weitergehen?
+# Zuerst die Auswirkungen der sieben Wahlprogramme simulieren
 
-**Beschlossen am 23.12.2026** · Bis die Projektleitung über die Ausrichtung des Gesamtprojekts entschieden hat, bleiben alle weiteren externen Anfragen ausgesetzt. Das gilt auch für kostenfreie Auskünfte, Nachfragen in laufenden Gesprächen und die Ansprache möglicher Partner, Betreuender oder Prüfender. Es werden keine Daten bestellt, Anträge eingereicht oder Kosten zugesagt.
+**Beschlossen am 23.12.2026** · Oberstes Projektziel dieser Phase ist eine vollständige interne Simulation der ökonomischen und sozialen Folgen der Programmentscheidungen. Wir wollen die Ergebnisse in einem oder mehreren plausiblen, begründeten und kalibrierten Modellen sehen. Der [Arbeitsplan 0.4](Entwicklungsplan-0.4.md) setzt die Reihenfolge. Die [ersten Läufe](../forschung/simulation/README.md) sind ein Zwischenstand. Über ein Paper wird erst später entschieden.
+
+Wir arbeiten ohne externe Hilfe mit vorhandenen Unterlagen, veröffentlichten Daten und ausdrücklich gekennzeichneten Annahmen. Alle weiteren externen Anfragen bleiben ausgesetzt. Das gilt auch für kostenfreie Auskünfte, Nachfragen in laufenden Gesprächen und die Ansprache möglicher Partner, Betreuender oder Prüfender. Es werden keine Daten bestellt, Anträge eingereicht oder Kosten zugesagt.
 
 Diese Entscheidung hat Vorrang vor früheren Arbeitsplänen, Fristen und vorbereiteten Anschreiben. Für die Lebensmittelsteuer bleiben die Sonderauswertung bei Destatis und der Zugang zu Mikrodaten beim Forschungsdatenzentrum offen. Kostenschätzungen sind keine Budgetzusagen. Eingehende Antworten können intern ausgewertet werden.
 
-## Welches Ergebnis soll zuerst entstehen?
+## Welche Form kann das Projekt später haben?
 
-Die folgenden Möglichkeiten dienen der internen Beratung. Die Wahl ist offen. Der bisherige [Entwicklungsplan](Entwicklungsplan-0.3.md) beschreibt den fachlichen Umfang. Aus ihm ergibt sich noch keine Trägerschaft.
+Die folgenden Möglichkeiten betreffen die Zeit nach der Simulation. Der bisherige [Entwicklungsplan](Entwicklungsplan-0.3.md) beschreibt den fachlichen Umfang. Aus ihm ergibt sich noch keine Trägerschaft.
 
 | Möglicher Schwerpunkt | Woran wäre ein erster Erfolg erkennbar? | Was müsste dafür geklärt sein? |
 |---|---|---|
@@ -15,13 +17,13 @@ Die folgenden Möglichkeiten dienen der internen Beratung. Die Wahl ist offen. D
 | Dauerhaftes gemeinsames Modell | Mehrere Beteiligte können einen geprüften Vergleich reproduzieren und bei einer Regeländerung gemeinsam aktualisieren. | Wer trägt den Betrieb, entscheidet bei Dissens und sichert dauerhaft Ressourcen, Datenzugang und Unabhängigkeit? |
 | Vorhaben ruhen lassen | Arbeitsstand, Grenzen und offene Fragen sind für einen späteren Wiedereinstieg nachvollziehbar. | Welcher Anlass rechtfertigt eine Wiederaufnahme? |
 
-Ein öffentlicher Rechner und eine wissenschaftliche Arbeit können aufeinander aufbauen. Für die nächste Etappe ist zu entscheiden, welches Ergebnis Vorrang hat. Bei der Lebensmittelsteuer genügt für eine Erklärung der Rechenregel ein Beispiel. Eine Aussage über die tatsächliche Entlastung nach Einkommen und Haushaltstyp braucht dagegen passende gemeinsame Beobachtungen und eine begründete Annahme zur Preisreaktion.
+Ein öffentlicher Rechner und eine wissenschaftliche Arbeit können später aufeinander aufbauen. Die Abgrenzung zwischen interner Szenariorechnung und empirisch geprüfter Aussage bleibt erhalten.
 
 ## Was die Projektleitung festhält
 
 | Entscheidung | Leitfrage | Stand |
 |---|---|---|
-| Ziel | Für wen soll welche Frage beantwortet werden? Welche Aussage bleibt bewusst außerhalb des Projekts? | Offen |
+| Ziel dieser Phase | Wie wirken die Entscheidungen einzeln und gemeinsam auf Haushalte, Unternehmen, Staat und Teilhabe? | Beschlossen. Vollständige interne Simulation mit Ergebnisvergleich. |
 | Projektträger | Wer verantwortet fachliche Entscheidungen, Verträge, Datenhaltung, Finanzierung und Veröffentlichung? Was kann in eigener Verantwortung bleiben? | Offen |
 | Kooperationspartner | Welche Beiträge fehlen intern? Wer soll Daten auswerten, Methoden entwickeln oder unabhängig prüfen? | Offen |
 | Betreuung | Braucht das Vorhaben formale wissenschaftliche Betreuung, punktuelle Beratung oder ausschließlich eine unabhängige Prüfung? | Offen |
