@@ -1,5 +1,7 @@
 # Gemeinsame Ausgangshaushalte für #92
 
+[**Steuer- und Transferrechnung mit verfeinerten Haushalten**](steuer/README.md) · Vergleich mit den unveränderten 267 Ausgangsprofilen und Abdeckung nach Einkommen.
+
 **23. Dezember 2026 · Synthetische Profile für die Entwicklung · Keine Hochrechnung**
 
 [267 Profile](ergebnisse/haushalte.csv) · [Gewichtete Einkommensdezile und Haushaltstypen](ergebnisse/gruppen.csv) · [Annahmen und Rechenweg](Methode.md) · [Gegenproben](ergebnisse/varianten.csv)
