@@ -16,6 +16,18 @@ class Annahme:
     sterblichkeit: float = 1.
 
 
+def pflegebeitraege(z, diff, a):
+    name = z["partei"]
+    # SPV berücksichtigt neue Rentenbeiträge und ggf. einen bindenden Steueranteil.
+    sockel = z['pv_beitraege']*3.6/z['pv_effektiv']
+    ein = sockel+diff*12.53/363.30335*(1+float(REGELN[name]['mehrbasis'])*a.pfad.pflegebasis)
+    steuer = a.pfad.steueranteil*z['pv_ausgaben'] if name == 'bsw' else 0.
+    pv = max(steuer, z['pv_ausgaben']-ein, 0.)
+    beitrag = min(ein, z['pv_ausgaben']-steuer) if steuer else ein
+    reserve = beitrag+pv-z['pv_ausgaben']
+    return ein, beitrag, pv, reserve
+
+
 def konten(z, ref, zahl, ersetzbar, a):
     j, name = z['jahr'], z['partei']
     r = referenz(j)
@@ -28,13 +40,7 @@ def konten(z, ref, zahl, ersetzbar, a):
     neu = sum(zahl.values())
     diff = neu-altansatz
     rv = z['rv_bund']+diff*(1+r['kv']/r['renten'])
-    # SPV berücksichtigt neue Rentenbeiträge und ggf. einen bindenden Steueranteil.
-    sockel = z['pv_beitraege']*3.6/z['pv_effektiv']
-    ein = sockel+diff*12.53/363.30335*(1+float(REGELN[name]['mehrbasis'])*a.pfad.pflegebasis)
-    steuer = a.pfad.steueranteil*z['pv_ausgaben'] if name == 'bsw' else 0.
-    pv = max(steuer, z['pv_ausgaben']-ein, 0.)
-    beitrag = min(ein, z['pv_ausgaben']-steuer) if steuer else ein
-    reserve = beitrag+pv-z['pv_ausgaben']
+    ein, beitrag, pv, reserve = pflegebeitraege(z, diff, a)
     alt, pension, hinter = dienst(j, a.sterblichkeit)
     ersetzt = ersetzbar*a.anrechnung
     fordere(0 <= ersetzt <= pension+1e-8, 'Geschützte Pensionen')

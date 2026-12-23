@@ -1,5 +1,7 @@
 # Wie viel Entlastung bleibt nach Pensionen und neuen Rentenansprüchen?
 
+**#82 · [Wer bezahlt Rente und Pflege?](Finanzierung.md)** Neun Finanzierungswege zeigen, wie sich die Last bis 2070 auf Haushaltseinkommen, private Arbeitskosten und Staatsschulden verteilt.
+
 **#82 · Arbeitsstand 23. Dezember 2026** · [Ausgangsrechnung](README.md) · [Jahreskonten](ergebnisse/oeffentlich.csv) · [Barwerte](ergebnisse/barwerte.csv) · [Gegenproben](ergebnisse/langfristproben.csv)
 
 **Kein Programmausschnitt spart unter allen geprüften Annahmen langfristig öffentliche Mittel.** Im Hauptlauf bleibt nur bei CDU/CSU ein positiver Saldo. Er hängt von der angenommenen gesetzlichen Versicherung zusätzlicher Selbstständiger, der Auslegung des Rentenniveaus und der Bewertung späterer Zahlungen ab. Bei SPD und Grünen wechselt 2045 das Vorzeichen, sobald der Staat zusätzlich zum Arbeitgeberbeitrag auch den Eigenanteil seiner Beamten vollständig ausgleicht. 2070 sind beide Varianten selbst ohne diesen Ausgleich teurer als die Referenz.

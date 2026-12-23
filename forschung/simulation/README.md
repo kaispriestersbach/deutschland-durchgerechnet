@@ -1,12 +1,14 @@
 # Was ändert sich für wen?
 
-**#72 · [Eingefrorene Gesamtbilanz vom 23. Dezember 2026](gesamt/README.md)** · [PDF](gesamt/Gesamtbilanz.pdf) · [Reproduktion](gesamt/Reproduktion.md). Der gemeinsame Lauf vergleicht beide Bevölkerungsstände unter vier Finanzierungen. Die folgenden Einzelstände bleiben als frühere Vergleiche erhalten.
+**#72 · [Eingefrorene Gesamtbilanz vom 23. Dezember 2026](gesamt/README.md)** · [PDF](gesamt/Gesamtbilanz.pdf) · [Reproduktion](gesamt/Reproduktion.md). Der gemeinsame Lauf vergleicht beide Bevölkerungsstände unter vier Finanzierungen. Die Zusatzrechnungen zur [Einkommensspitze](steuer/spitze/README.md) und zur [Finanzierung von Rente und Pflege](alter/Finanzierung.md) sind getrennt ausgewiesen. Die fünf Ergebnistabellen der Gesamtbilanz bleiben unverändert.
 
 **#80 und #84 · [Welche Eigenzahlungen sparen Familien?](nutzen/README.md)** Vergleich der sieben Ausschnitte bei identischer Finanzierung, mit bisherigen Essensbeiträgen, Standardtickets und Stromrechnungen.
 
 **#80 und #84 · [Welche staatlichen Ausgaben kommen hinzu?](ausgaben/README.md)** 37 zusätzliche Ausgabenpositionen, sieben Programmausschnitte und vier Finanzierungswege für 2026 bis 2029.
 
 **#80 · [Wie viel tragen die konkreten Gegenfinanzierungen?](deckung/README.md)** 50 Programmstellen, acht zusätzlich modellierte Vorschläge und neue Restlücken für 2026 bis 2029. Die folgenden Stände dienen dem Vergleich.
+
+**#82 · [Wer bezahlt Rente und Pflege?](alter/Finanzierung.md)** Neun Finanzierungswege zeigen, wie sich die Last bis 2070 auf Haushaltseinkommen, private Arbeitskosten und Staatsschulden verteilt.
 
 **#82 · [Welche Entlastung bleibt bis 2070?](alter/Langfrist.md)** Die Folgerechnung erfasst Arbeitgeberbeiträge, fortlaufende Pensionen und nach dem Stichtag fällige Renten. Die ursprüngliche Kassenrechnung bleibt nachvollziehbar.
 
