@@ -1,4 +1,6 @@
 """R2 · Gemeinsame Fälle, Jahresveranlagung und monatliche Leistungen in Cent."""
+import hashlib
+import json
 from pathlib import Path
 from dataclasses import dataclass
 
@@ -60,6 +62,13 @@ class Modell:
                 set(self.f) == set(r.hh), "Bestand")
         r.stand = r.fingerabdruck()
         self.basis = r1.rechnen(r).jahre
+        self.stand = self.fingerabdruck()
+
+    def fingerabdruck(self):
+        basis = [(jahr, t["Haushalte"], [vars(z) for z in t["Journal"].zeilen])
+                 for jahr, t in self.basis.items()]
+        daten = (self.r.fingerabdruck(), self.r.konten, self.f, self.w, self.bestand, basis)
+        return hashlib.sha256(json.dumps(daten, sort_keys=True, default=str).encode()).hexdigest()
 
 
 def grundzahlung(bedarf, lohn, rente, sonst, mittel, schon, entzug=6000):
@@ -103,6 +112,13 @@ def budget(m, i, h, p, v, jahr):
                 Ausfallmonate=12-monate if anspruch else 0, Netto=netto)
 
 
+def korbsaetze(p, w, gastro):
+    essen = {"bsw": w["bsw-39.1"], "linke": 0, "spd": w["spd-29.4"]}.get(p, 7)
+    lokal = {"afd": w["afd-46.2"], "bsw": w["bsw-39.2"], "fdp": w["fdp-11.1"],
+             "union": w["union-8.2"]}.get(p, gastro)
+    return essen, lokal
+
+
 def haushalt(m, j, i, p, v, letztes):
     jahr, r, w, f = j.jahr, m.r, m.w, m.f[i]
     alt = m.basis[jahr]
@@ -118,9 +134,7 @@ def haushalt(m, j, i, p, v, letztes):
     j.buche(12, "Soli", i, "Bund", b["Soli"])
     j.buche(12, "Vermögensteuer", i, "Länder", b["Vermögensteuer"])
     gastro = 7 if v == "Gastro schon 7 %" else 19
-    essen = {"bsw": w["bsw-39.1"], "linke": 0, "spd": w["spd-29.4"]}.get(p, 7)
-    lokal = {"afd": w["afd-46.2"], "bsw": w["bsw-39.2"], "fdp": w["fdp-11.1"],
-             "union": w["union-8.2"]}.get(p, gastro)
+    essen, lokal = korbsaetze(p, w, gastro)
     def preis(k):
         return round(f[k]*r.index[jahr])
     rabatt = ust = 0
@@ -152,6 +166,9 @@ def haushalt(m, j, i, p, v, letztes):
 
 @dataclass
 class Jahr:
+    stand: str
+    partei: str
+    variante: str
     journal: Journal
     hh: dict
     staat: dict
@@ -161,6 +178,11 @@ class Jahr:
 def rechnen(m, p="", v="Direkt", ref=None):
     fordere((p in PARTEIEN and ref is not None or not p and ref is None)
             and v in VARIANTEN, "Unbekannter Lauf")
+    fordere(m.stand == m.fingerabdruck(), "Geänderte R2-Eingaben")
+    if p:
+        fordere(isinstance(ref, dict) and tuple(ref) == r1.JAHRE and all(
+            isinstance(t, Jahr) and t.stand == m.stand and not t.partei and t.variante == v
+            and t.journal.jahr == jahr for jahr, t in ref.items()), "Unpassende R2-Referenz")
     r, pfad, plan = m.r, {}, []
     kasse = r.d["Kasse_2025"].copy()
     lauf = r1.Lauf(weg=v if v in r1.WEGE else "Offen")
@@ -184,5 +206,5 @@ def rechnen(m, p="", v="Direkt", ref=None):
         finanz["Zins_später"] = sum(x["Zins"] for x in plan if x["Jahr"] > jahr)
         j.auszug(INLAND)
         fordere(sum(j.saldo.values()) == 0, "Jahressaldo")
-        pfad[jahr] = Jahr(j, hh, finanz, liquid)
+        pfad[jahr] = Jahr(m.stand, p, v, j, hh, finanz, liquid)
     return pfad

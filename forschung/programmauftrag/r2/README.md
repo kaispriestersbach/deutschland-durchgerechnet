@@ -2,6 +2,8 @@
 
 **#81 · Stand 22. Dezember 2026 · Technische Fallprüfung für 2026 bis 2029**
 
+**Ergänzung vom 23. Dezember** · [Wie weit tragen die veröffentlichten Daten?](kalibrierung/README.md) Die neuen Gegenproben mit Haushaltsbefragung, Steuerstatistik und Konsumausgaben stehen getrennt von den zwölf Einzelfällen unten.
+
 Bei der Linken gewinnen in der untersten Einkommensgruppe drei der vier Testhaushalte. Der vierte lebt von einer niedrigen Rente und besitzt ein wertvolles Haus. Seine jährliche Belastung übersteigt den Gewinn der anderen drei zusammen. Wer nur das Gruppenergebnis betrachtet, übersieht beides.
 
 Die Rechnung verknüpft [zwölf synthetische Haushalte](ergebnisse/rang.csv) mit zwei Betrieben und den öffentlichen Konten aus [R1](../r1/README.md). Sie vergleicht **ausgewählte Maßnahmen** unter expliziten Annahmen. Die Haushalte sind absichtlich untypisch zusammengesetzt. Die Ergebnisse erlauben weder eine Hochrechnung auf Deutschland noch eine Rangliste der vollständigen Programme. Ein unveränderter Fall bedeutet nur, dass die hier berechneten Posten zusammen keinen Unterschied ergeben.
