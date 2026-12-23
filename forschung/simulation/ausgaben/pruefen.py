@@ -14,8 +14,8 @@ from ..steuer.vergleich import PARTEIEN
 from .modell import FAELLE, ORT, anwenden, posten, register, zahlensuche
 
 
-def ergaenzen(hh):
-    alter = {profil.id: profil.fall.alter for profil in bestand()}
+def ergaenzen(hh, daten=None):
+    alter = {profil.id: profil.fall.alter for profil in (bestand() if daten is None else daten)}
     return [dict(h, babyzahl=alter[h["id"]].count(0), klein=sum(a < 2 for a in alter[h["id"]]))
             for h in hh]
 

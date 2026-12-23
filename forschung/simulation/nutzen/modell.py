@@ -17,8 +17,8 @@ KITA = 54.90*12*121.9/110.2
 PREISE = (3.22*121.9/98.1, 3.45*121.9/98.1)
 
 
-def merkmale(hh):
-    alter = {x.id: x.fall.alter for x in bestand()}
+def merkmale(hh, daten=None):
+    alter = {x.id: x.fall.alter for x in (bestand() if daten is None else daten)}
     median = quantil([(h["netto"]/h["skala"], h["w"]*h["personen"]) for h in hh], .5)
     result = []
     for h in hh:
