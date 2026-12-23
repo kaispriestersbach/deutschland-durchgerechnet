@@ -7,14 +7,12 @@ from .regeln import PROGRAMM, Paket, fordere
 from .vergleich import PARTEIEN, lauf, referenzzeilen
 
 
-def folge(daten, einzel):
+def haushalte(daten, zeilen):
     profile = {h.id: h for h in daten}
     hh = []
     # Mehrere Zeilen an Antrags- oder Ranggrenzen. Nur der Umlageschlüssel
     # begrenzt negative Ausgangsbeträge auf null. Die Schulden bleiben im Konto.
-    for r in einzel:
-        if r["partei"] != "afd":
-            continue
+    for r in zeilen:
         h = profile[r["id"]]
         f = h.fall
         renten = sum(a.rente > 0 for a in f.erw)
@@ -30,6 +28,12 @@ def folge(daten, einzel):
     preis = 12*333.77*masse/sum(h["w"]*h["essen"] for h in hh)
     for h in hh:
         h["essen"] *= preis
+    return hh
+
+
+def folge(daten, einzel):
+    hh = haushalte(daten, (r for r in einzel if r["partei"] == "afd"))
+    masse = sum(h["w"] for h in hh)
     m = VARIANTEN["statisch"]
     for p in PARTEIEN:
         gruppe = [r for r in einzel if r["partei"] == p]

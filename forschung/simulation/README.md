@@ -1,5 +1,7 @@
 # Was ändert sich für wen?
 
+**#80 · [Wer finanziert die sieben Ausschnitte?](finanzierung/README.md)** Die gemeinsame Rechnung zeigt Gewinne, Verluste und Kipppunkte für 26 Gruppen auf denselben 5.243 Profilen. Die folgende erste Rechnung mit übernommenen Studienwerten bleibt als Vergleich erhalten.
+
 **Interner Simulationsstand 0.4 · 23. Dezember 2026** · [Projektziel](../../konzept/Entwicklungsplan-0.4.md) · [Daten, Gleichungen und Modellgrenzen](Methode.md) · [Jahresergebnisse](ergebnisse/jahre.csv) · [Kalibrierung](ergebnisse/abgleich.csv) · [Zweite Rechnung](ergebnisse/kontrolle.csv)
 
 **Aktueller Vergleich für Steuern und Transfers** · Die [eigene Rechnung für sieben Programme](steuer/README.md) berechnet die Beträge je Fall und weist Abweichungen zum ifo aus. Sie enthält eine neue Folgerechnung für 2026 bis 2029. Die folgenden Tabellen dokumentieren den ersten Lauf mit übernommenen Studienwerten.
