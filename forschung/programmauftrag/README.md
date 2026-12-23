@@ -8,6 +8,8 @@
 
 **Gemeinsames Referenzmodell** · [Sieben Testhaushalte, zwei Betriebe und öffentliche Konten](r1/README.md) · [Rechenweg und Grenzen](r1/Methode.md) · [Annahmen in 40 Läufen](r1/annahmen.csv)
 
+[Welche Haushalte gewinnen oder verlieren bei den sieben Programmausschnitten?](r2/haushalte/README.md) Die gemeinsame Rechnung verbindet #81 und #92 und zeigt, wann sich das Vorzeichen ändert.
+
 **Gemeinsame Ausgangshaushalte für #92** · [Einkommen, Familie, Vermögen, Konsum und Sozialleistungsbezug](../bevoelkerung/README.md) · Synthetische Profile auf Grundlage der EVS 2018
 
 **Ausarbeitung der 18 vorrangigen Fragen** · [Gemeinsames Referenzszenario und Gegenfinanzierung](r0/p1/Rahmen.md) · [108 Auslegungsfälle mit offenen Annahmen](r0/p1/README.md)

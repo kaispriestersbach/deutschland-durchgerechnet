@@ -6,6 +6,8 @@
 
 Wir können jetzt für denselben Modellhaushalt fragen, wie viel er verdient, wie viele Kinder dort leben, was er besitzt, was er ausgibt und ob ihm im Szenario eine Sozialleistung zugeordnet wurde. Ausgangspunkt sind 35 veröffentlichte Gruppen der Einkommens- und Verbrauchsstichprobe (EVS) 2018. Die 267 Profile entstehen durch Aufteilung dieser Gruppen. Sie sind keine zusätzlichen Beobachtungen.
 
+[Welche Haushalte gewinnen oder verlieren bei den sieben Programmausschnitten?](../programmauftrag/r2/haushalte/README.md) Die gemeinsame Rechnung verbindet #81 und #92 und zeigt, wann sich das Vorzeichen ändert.
+
 ## Ein Beispiel aus der Monatsrechnung
 
 Eine alleinerziehende Person mit einem Kind hat im Beispiel 1.754 € netto. Von 1.692 € Konsum entfallen 648 € auf Wohnen und Energie sowie 282 € auf Nahrungsmittel und alkoholfreie Getränke. Die Differenz von 62 € ist keine gesicherte Sparrate. Kredite, Tilgung und weitere Zahlungen außerhalb des Konsums können sie verändern.
