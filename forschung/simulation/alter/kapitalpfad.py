@@ -52,7 +52,8 @@ def raten(p, betrag, alter):
 
 
 def interpolieren(x, werte, punkte=PUNKTE):
-    fordere(punkte[0] <= x <= punkte[-1], 'Außerhalb des Kurvenbereichs '+str(x))
+    if not punkte[0] <= x <= punkte[-1]:
+        raise ValueError('Außerhalb des Kurvenbereichs '+str(x))
     i = min(len(punkte)-2, bisect_right(punkte, x)-1)
     return werte[i]+(werte[i+1]-werte[i])*(x-punkte[i])/(punkte[i+1]-punkte[i])
 
@@ -129,13 +130,18 @@ def zweige(g, a, i, probe):
     return ((0, 1-KLEIN[i]-GROSS[i]), (50000, KLEIN[i]), (600000, GROSS[i]))
 
 
-def jahr(p, probe, j, skala, zellen, bestand, konten, bedingt, *, bis=None):
+FREIBETRAG = 15000
+
+
+def jahr(p, probe, j, skala, zellen, bestand, konten, bedingt, *, bis=None, kredit=None):
     zins = 0 if probe == 'zins0' else 4 if probe == 'zins4' else 2
     zeilen = []
     haushalt = arbeitgeber = basis = 0.
     for a, i, g, masse, bw, netto, alt, fix, ag, last, zinsen in zellen:
         steuer0, steuer1 = zinsen[zins]
         umlage = 1. if probe == 'kopf' else netto
+        if probe == 'frei':
+            umlage = max(0., netto-FREIBETRAG*skala)
         basis += masse*umlage
         arbeitgeber += masse*ag
         for betrag, q in zweige(g, a, i, probe):
@@ -156,7 +162,11 @@ def jahr(p, probe, j, skala, zellen, bestand, konten, bedingt, *, bis=None):
                            k0, k1, abgabe, erbschaft, rate0, rate1, rest0, rest1))
     # Eine einheitliche Zusatzumlage für die gesamte Bevölkerung des Kalenderjahrs.
     # Vorzeichen des Arbeitgeberbeitrags wie in #81. Überschüsse werden erstattet.
-    satz = (haushalt-arbeitgeber)/basis
+    bedarf = haushalt-arbeitgeber
+    if kredit is not None:
+        bedarf = kredit(j, bedarf/1000)*1000
+    fordere(basis > 0, 'Leere Umlagebasis')
+    satz = bedarf/basis
     neu, gedeckt = {}, 0.
     for (g, a, i, betrag, q, bw, umlage, netto, alt, fix, v0, v1, r0, r1, k0, k1, abgabe,
          erbschaft, rate0, rate1, rest0, rest1) in zeilen:
@@ -189,6 +199,6 @@ def jahr(p, probe, j, skala, zellen, bestand, konten, bedingt, *, bis=None):
                 x['vor_erbe'] += bw*zahlung
             else:
                 bedingt[g, i, betrag] += bw*zahlung
-    fordere(abs(gedeckt-haushalt+arbeitgeber) < 1e-5, 'Gegenfinanzierung')
+    fordere(abs(gedeckt-bedarf) < 1e-5, 'Gegenfinanzierung')
     return neu, dict(partei=p, variante=probe, jahr=j, haushalte_mrd=haushalt/1000,
                      beitrag_ag_mrd=arbeitgeber/1000, umlage_mrd=gedeckt/1000, satz=satz)

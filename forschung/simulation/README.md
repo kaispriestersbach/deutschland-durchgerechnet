@@ -8,6 +8,8 @@
 
 **#80 · [Wie viel tragen die konkreten Gegenfinanzierungen?](deckung/README.md)** 50 Programmstellen, acht zusätzlich modellierte Vorschläge und neue Restlücken für 2026 bis 2029. Die folgenden Stände dienen dem Vergleich.
 
+**#82 · [Welche Ergebnisse hängen von der Finanzierung ab?](alter/Gegenfinanzierung.md)** Alle 16 Kombinationen bei vier Laufzeiten, mit [interaktiver Offline-Ansicht](alter/Gegenfinanzierung-Methode.md#reproduktion).
+
 **#82 · [Welche Verteilungswirkungen überdauern einen Regierungswechsel?](alter/Laufzeiten.md)** Vier, acht und zwanzig Jahre im Vergleich zur dauerhaften Umsetzung, einschließlich späterer Zahlungen.
 
 **#82 und #81 · [Lebenssalden mit Steuern, Transfers und Vermögensaufbau](alter/Lebenskonten.md)** Sechs Vermögensgruppen, drei Erbfälle und die jährliche Gegenfinanzierung für sieben Programme.

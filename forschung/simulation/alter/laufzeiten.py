@@ -28,6 +28,22 @@ def stabil(werte, grenze=.005):
     return 'nullnah'
 
 
+def kinder(p, d, konto):
+    j = d['jahr']
+    # Unter 20 Jahren erhalten alle Ränge denselben Pflegebetrag.
+    for a in range(20):
+        g = j-a
+        if g not in GEBURTEN:
+            continue
+        start = max(START, g)
+        bw = ueberleben(start-g, a)/(1+ZINS)**(j-start)
+        for k, key, x in stroeme(p, d, a, 0.):
+            if x:
+                fordere((k, key) == ('pflege', 'gleich'), 'Kinderprofil')
+                for i in range(len(P)):
+                    konto[g, i]['alt'] += x*1000/personen(j)[a]*bw
+
+
 def rechnung(p, bis, daten, ref, jahre):
     konto = defaultdict(lambda: defaultdict(float))
     bestand, bedingt, plan = {}, defaultdict(float), {}
@@ -40,18 +56,7 @@ def rechnung(p, bis, daten, ref, jahre):
             if j == ENDE:
                 for z in schuldendienst(p, 'basis', d['m']['schuld']):
                     plan[z['jahr']] = z
-            # Unter 20 Jahren erhalten alle Ränge denselben Pflegebetrag.
-            for a in range(20):
-                g = j-a
-                if g not in GEBURTEN:
-                    continue
-                start = max(START, g)
-                bw = ueberleben(start-g, a)/(1+ZINS)**(j-start)
-                for k, key, x in stroeme(p, d, a, 0.):
-                    if x:
-                        fordere((k, key) == ('pflege', 'gleich'), 'Kinderprofil')
-                        for i in range(len(P)):
-                            konto[g, i]['alt'] += x*1000/personen(j)[a]*bw
+            kinder(p, d, konto)
             m = d['m']
             tilgung = plan.get(j, {})
             jahre.append(dict(partei=p, dauer=bis-START if bis else 'dauerhaft', jahr=j,

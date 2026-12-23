@@ -8,6 +8,8 @@
 
 Die Programme beginnen 2026 und laufen bis Ende 2029, 2033, 2045 oder dauerhaft. Danach gelten in den befristeten Varianten die Referenzregeln. Wir verfolgen auch später fällige Renten, Steuerraten, Kapitalerträge und Schulden bis zum Ende der Lebenszeitkonten. Alle Beträge sind erwartete, abgezinste Euro je Person in Preisen von 2025 gegenüber der gemeinsamen Referenz. Ein Plus bedeutet einen Vorteil. Die Vermögensgruppen beziehen sich auf das Nettovermögen der Haushaltseinheit innerhalb desselben Jahrgangs.
 
+Die [Finanzierungsprüfung](Gegenfinanzierung.md) untersucht, ob die Ergebnisse auch bei anderen Umlagen und Kreditanteilen gelten.
+
 ## Jahrgang 1990 im Detail
 
 Die ersten vier Spalten zeigen das untere Fünftel, die letzten vier das obere Zehntel. In beiden Blöcken steht „Dauer“ für das unbefristete Programm.
