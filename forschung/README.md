@@ -8,6 +8,8 @@
 
 Stand 0.2 ist ein Ausgangsentwurf. Die Pfeile sind zu prüfende Hypothesen. Die Quellenkennungen beziehen sich auf die Reihenfolge im Literaturverzeichnis, beginnend mit Q01. Eine Quelle kann die Messung beschreiben oder die Suche anstoßen, ohne die Wirkung zu belegen. Kein Parameter ist zur Simulation freigegeben.
 
+**Externe Anfragen pausieren.** Zuerst entscheidet die Projektleitung über [Ziel, Trägerschaft, Zusammenarbeit und wissenschaftliche Betreuung](../konzept/Projektentscheidung.md). Das gilt auch für kostenfreie Anfragen und Nachfragen.
+
 ## Arbeitsstand in Phase 0
 
 **Der Pilot ist noch nicht fachlich freigegeben.** Die [Entscheidungsvorlage](p12/README.md) nennt die fünf getrennt zu beurteilenden Aussagen und die noch fehlenden Nachweise. Das [Prüfpaket](p11/README.md) hält fest, welche Fassung eine externe Fachperson prüfen soll. Ein Merge bestätigt keine wissenschaftliche Wirkung.

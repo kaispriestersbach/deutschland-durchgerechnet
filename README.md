@@ -8,6 +8,8 @@ Mit »Deutschland durchgerechnet« wollen wir die wirtschaftlichen und sozialen 
 
 [**Startseite ↗**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/) · [**Projektstand ↗**](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/72) · [**Demo starten ↗**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/demo.html) · [**Forschungskonzept interaktiv lesen ↗**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/konzept/Deutschland-durchgerechnet.html) · [**PDF (46 S.)**](konzept/Deutschland-durchgerechnet.pdf) · [**Mitforschen**](#mitforschen)
 
+**Externe Anfragen pausieren.** Zuerst entscheidet die Projektleitung über [Ziel, Trägerschaft, Zusammenarbeit und wissenschaftliche Betreuung](konzept/Projektentscheidung.md). Das gilt auch für kostenfreie Anfragen und Nachfragen.
+
 ## 35 Stunden Kita. Reicht das?
 
 In unserem Rechenbeispiel braucht eine Mutter von Montag bis Freitag jeweils von 8 bis 15 Uhr Betreuung für ihr Kind. Der Arbeitsweg ist schon eingerechnet. Zwei Kitas bieten ihr je 35 Stunden pro Woche an.
