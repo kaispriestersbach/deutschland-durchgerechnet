@@ -8,6 +8,8 @@
 
 **#80 · [Wie viel tragen die konkreten Gegenfinanzierungen?](deckung/README.md)** 50 Programmstellen, acht zusätzlich modellierte Vorschläge und neue Restlücken für 2026 bis 2029. Die folgenden Stände dienen dem Vergleich.
 
+**#82 und #81 · [Wer gewinnt innerhalb desselben Jahrgangs?](alter/Vermoegen.md)** Sechs Vermögensgruppen, relative Einkommensbelastung und zehn Gegenproben für alle Geburtsjahrgänge.
+
 **#82 · [Welche Generation finanziert Rente und Pflege?](alter/Generationen.md)** Die Jahrgänge 1925 bis 2110 im Vergleich mit früherer oder späterer Rückzahlung zusätzlicher Schulden.
 
 **#82 · [Welche Haushalte gewinnen über ihre verbleibende Lebenszeit?](alter/Lebensbilanz.md)** Die Folgerechnung verbindet Rentenzahlungen und Pflegevorteile mit der Finanzierung und prüft, wann die Bilanz kippt.

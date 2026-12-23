@@ -77,6 +77,9 @@ def rentenrechte(name):
             if ep and (j <= ENDE or art != 'wanderung'):
                 punkte[j-a, ab, art] += ep/LEBEN[a]
         auszahlung = [0.]*len(ALTERSJAHRE)
+        # Bei einer Aufteilung nach Vermögen müssen Beiträge und die jeweils
+        # daraus entstehenden Rechte demselben Personenkreis zugeordnet werden.
+        rechte = {k: [0.]*len(ALTERSJAHRE) for k in ('selbst', 'grenze', 'beamte', 'pflege')}
         brutto = ersatz = 0.
         for (geb, ab, art), ep in list(punkte.items()):
             a = j-geb
@@ -91,7 +94,8 @@ def rentenrechte(name):
                 ersatz += minder
                 if art != 'wanderung':
                     auszahlung[a] += wert-minder
-        yield j, brutto, ersatz, auszahlung
+                    rechte[art][a] += wert-minder
+        yield j, brutto, ersatz, auszahlung, rechte
 
 
 def querschnitte(name):
@@ -103,7 +107,7 @@ def querschnitte(name):
     faktor = 1+referenz(ENDE)['kv']/referenz(ENDE)['renten']
     if name != 'bsw':
         faktor -= 12.53/363.30335*(1+float(REGELN[name]['mehrbasis']))
-    for j, brutto, ersatz, neu in rentenrechte(name):
+    for j, brutto, ersatz, neu, rechte in rentenrechte(name):
         y = min(j, ENDE)
         i = y-2026
         m, z, r = mix[i], prog[i], referenz(y)
@@ -120,6 +124,7 @@ def querschnitte(name):
         primaer = m['primaer']*f+aenderung
         yield dict(jahr=j, m=m, teuer=teuer[i], anteil=anteil, f=f, niveau=niveau,
                    zugang=zugang, lohn=lohn, neu=neu, letzte=letzte, primaer=primaer,
+                   rechte=rechte, pauschal=z['pauschal'], mindest=z['mindest'],
                    reifung=aenderung, brutto=brutto, ersatz=ersatz,
                    heim=z['uebernahme'], ambulant=z['ambulant_extra']+z['pflegegeld'])
 
