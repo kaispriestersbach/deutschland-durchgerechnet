@@ -131,9 +131,13 @@ def familie(n, k, p, quelle):
     return kg*k, 100*frei*k, 100*allein, kredit
 
 
-def konto(lohn, kapital, n, k, p, quelle, gerade=False, beitraege_fest=False):
+def konto(lohn, kapital, n, k, p, quelle, gerade=False, beitraege_fest=False, *, halb=False):
     alt = quelle == ZEW
     kg, frei, abzug, kredit = familie(n, k, p, quelle)
+    # Geldzufluss ungeteilt. Steuerliche Hinzurechnung folgt dem Freibetragsanteil.
+    fordere(not halb or n == 1 and k > 0, "Halber Kinderfreibetrag nur bei getrennten Eltern")
+    if halb:
+        frei //= 2
     beitrag, vorsorge = sozial(lohn, k, "" if beitraege_fest else p, quelle)
     klima = 0
     if alt and p in ("spd", "fdp", "gruene"):
@@ -154,7 +158,7 @@ def konto(lohn, kapital, n, k, p, quelle, gerade=False, beitraege_fest=False):
         x = basis+(ertrag if progressiv else 0)
         t = faktor*tarif(x//faktor, p, quelle, gerade)
         kinder = faktor*tarif((x-frei)//faktor, p, quelle, gerade)
-        est = min(t, kinder+12*kg)
+        est = min(t, kinder+(6 if halb else 12)*kg)
         kap = 0 if progressiv else anteil(ertrag, 2500)
         g = min(est, kredit)
         soli = 0

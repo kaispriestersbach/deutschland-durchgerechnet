@@ -1,0 +1,6 @@
+Studie;ID;Jahr;Monat;Gewicht;Struktur;Erwachsene;Kinder;Alter;Löhne;Brutto;Netto;Kalt;Heizung;Stufe;Karenz;Geld;Rest;Kindeseinkommen;BG;WG;KiZ
+SOEP41;S1;2024;7;1;einfach;1;0;;0;0;0;320;71;3;1;0;0;;954;0;0
+SOEP41;S2;2024;7;2;einfach;1;1;9;1;1900;1425;530;100;3;0;0;0;301;0;250;
+SOEP41;S3;2024;7;1;mehrere;2;1;4;1;2300;1850;620;110;3;0;0;0;0;0;100;0
+SOEP41;S4;2024;7;1;einfach;2;2;7|9;1;2700;2050;730;140;;1;0;0;0|0;0;400;500
+SOEP41;S5;2024;7;1;einfach;2;1;5;1;2400;1950;610;102;3;0;;0;0;0;230;200

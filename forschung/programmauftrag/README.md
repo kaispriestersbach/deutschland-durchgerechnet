@@ -1,5 +1,7 @@
 # Sieben Wahlprogramme als Auftrag an die Simulation
 
+**Vertiefung zu #81** · [Familien und Transferfälle](r2/familien/README.md) · [Prüfplan für SOEP und PASS](r2/familien/Datenplan.md)
+
 **Aktueller Arbeitsauftrag 0.3.1** · Für die [Lebensmittelsteuer](../machbarkeit/Studie.md) die Fundstelle, die Eingangsgrößen der Haushalte und die Rechnung bis zum Staatshaushalt prüfen. Der [Zwölfwochenplan](../../konzept/Entwicklungsplan-0.3.1.md) stellt die breite Umsetzung von R3 bis R8 zurück.
 
 **Konsolidiertes Regelregister · Bundestagswahl 2025 · 22. Dezember 2026**

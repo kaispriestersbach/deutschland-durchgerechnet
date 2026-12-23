@@ -1,5 +1,7 @@
 # Was hält dem Vergleich mit externen Rechnungen stand?
 
+**Vertiefung zu #81** · [Familien und Transferfälle](../familien/README.md) · [Prüfplan für SOEP und PASS](../familien/Datenplan.md)
+
 **#81 · Kalibrierte Arbeitsfassung für 2025 · 23. Dezember 2026**
 
 Ein Paar mit zwei Kindern und einem Jahresbrutto von 40.000 € zeigt, warum wir die Leistungen zusammen prüfen müssen. In der FDP-Variante nach [ZEW, Abb. 37](https://ftp.zew.de/pub/zew-docs/gutachten/Bundestagswahlprogramme_ZEW_2025.pdf#page=51) beträgt die Veränderung **−1.518 €**. Mit Bürgergeld allein berechnet unser Modell **+5.994 €**. Im Ausgangszustand kann die Familie stattdessen monatlich 380 € Wohngeld und 344 € Kinderzuschlag erhalten. Im Reformfall ist in dieser Auslegung das Wohngeld abgeschafft und Bürgergeld günstiger. Die Modellrechnung ergibt dann **−2.694 €**. Das Vorzeichen stimmt, der Betrag weicht noch um 1.176 € ab. Unter anderem fehlen die abgesenkten Regelsätze des ZEW-Szenarios.

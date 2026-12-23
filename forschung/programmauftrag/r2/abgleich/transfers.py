@@ -23,13 +23,19 @@ class Haushalt:
                 and min(self.wohnen, self.rest, self.geld) >= 0, "Ungültiger Haushalt")
 
 
-def bedarf(h, p=""):
+def kindersatz(alter, abgesenkt=False):
+    stufen = (34100, 37200, 45000) if abgesenkt else (35700, 39000, 47100)
+    return stufen[0 if alter < 6 else 1 if alter < 14 else 2]
+
+
+def bedarf(h, p="", *, abgesenkt=False):
     k = len(h.alter)
-    grund = 56300 if h.n == 1 else 101200
-    grund += sum(35700 if a < 6 else 39000 if a < 14 else 47100 for a in h.alter)
+    allein, paar = (53700, 96600) if abgesenkt else (56300, 101200)
+    grund = allein if h.n == 1 else paar
+    grund += sum(kindersatz(a, abgesenkt) for a in h.alter)
     if h.n == 1 and k:
         jung = min(h.alter) < 7 or 2 <= sum(j < 16 for j in h.alter) <= 3
-        grund += anteil(56300, min(6000, max(3600 if jung else 0, 1200*k)))
+        grund += anteil(allein, min(6000, max(3600 if jung else 0, 1200*k)))
     if p == "linke":
         skala = 10+5*(h.n-1)+sum(3 if j < 14 else 5 for j in h.alter)
         return max(14000*skala, cent(grund*813, 563)+h.wohnen)
@@ -56,22 +62,24 @@ def frei(brutto, k, p="", quelle=PROGRAMM):
     return cent(summe, 100)
 
 
-def anspruch(h, lohn, kapital, konto, p="", quelle=PROGRAMM):
+def anspruch(h, lohn, kapital, konto, p="", quelle=PROGRAMM, *,
+             kindeseinkommen=0, abgesenkt=False, normaltarif=False, nettolohn=None):
     k = len(h.alter)
+    fordere(kindeseinkommen >= 0 and (k or not kindeseinkommen), "Kindeseinkommen")
     schon = (h.n+k)*1500000
     if h.karenz and not (p == "union" and quelle == PROGRAMM):
         schon += 2500000
     if h.geld > schon:
         return 0
-    arbeit, sonst, kinder = anrechenbar(h, lohn, kapital, konto, p, quelle)
-    return max(0, bedarf(h, p)-arbeit-sonst-kinder)
+    arbeit, sonst, kinder = anrechenbar(h, lohn, kapital, konto, p, quelle, normaltarif, nettolohn)
+    return max(0, bedarf(h, p, abgesenkt=abgesenkt)-arbeit-sonst-kinder-kindeseinkommen)
 
 
-def anrechenbar(h, lohn, kapital, konto, p, quelle):
+def anrechenbar(h, lohn, kapital, konto, p, quelle, normaltarif=False, nettolohn=None):
     k = len(h.alter)
     # Kapitalentnahme und Lohnsteuer sind ohne Einzeldaten nicht trennscharf.
-    netto = cent(lohn+sum(konto[t] for t in ("Tarif", "Beiträge", "Soli", "Gutschrift")), 12)
-    arbeit = max(0, netto-frei(cent(lohn, 12), k, p, quelle))
+    netto = nettolohn if nettolohn is not None else cent(lohn+sum(konto[t] for t in ("Tarif", "Beiträge", "Soli", "Gutschrift")), 12)
+    arbeit = max(0, netto-frei(cent(lohn, 12), k, "" if normaltarif else p, quelle))
     kinder = 0 if p == "linke" and quelle == PROGRAMM else konto["Kindergeld"]//12
     sonst = h.rest+cent(kapital+konto["Kapitalsteuer"], 12)
     return arbeit, sonst, kinder
