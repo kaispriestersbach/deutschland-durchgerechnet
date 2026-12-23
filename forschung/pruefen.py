@@ -74,6 +74,7 @@ def main():
     print(f"{len(tasks)} Aufträge, {len(used)} Konzeptquellen und {len(ids)} Indikatoren geprüft.",
           flush=True)
     subprocess.run([sys.executable, HERE / "programmauftrag" / "pruefen.py"], check=True)
+    subprocess.run([sys.executable, HERE / "bevoelkerung" / "pruefen.py"], check=True)
     subprocess.run([sys.executable, HERE / "programmauftrag" / "r0" / "pruefen.py"], check=True)
     subprocess.run([sys.executable, HERE / "programmauftrag" / "r0" / "zweit" / "abgleich.py"], check=True)
     subprocess.run([sys.executable, HERE / "programmauftrag" / "r0" / "konsens" / "register.py"], check=True)
