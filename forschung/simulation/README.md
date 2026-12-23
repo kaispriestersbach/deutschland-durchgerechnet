@@ -1,5 +1,7 @@
 # Was ändert sich für wen?
 
+**#80 und #84 · [Welche Eigenzahlungen sparen Familien?](nutzen/README.md)** Vergleich der sieben Ausschnitte bei identischer Finanzierung, mit bisherigen Essensbeiträgen, Standardtickets und Stromrechnungen.
+
 **#80 und #84 · [Welche staatlichen Ausgaben kommen hinzu?](ausgaben/README.md)** 37 zusätzliche Ausgabenpositionen, sieben Programmausschnitte und vier Finanzierungswege für 2026 bis 2029.
 
 **#80 · [Wie viel tragen die konkreten Gegenfinanzierungen?](deckung/README.md)** 50 Programmstellen, acht zusätzlich modellierte Vorschläge und neue Restlücken für 2026 bis 2029. Die folgenden Stände dienen dem Vergleich.

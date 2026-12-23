@@ -1,0 +1,149 @@
+partei;jahr;posten;art;aufwand;zuordnung;erspart
+afd;2026;baby;depot;0.307783;gebundene Vorsorge;0.0
+afd;2026;geburt;geld;6.54241;bereits im Geldkonto;0.0
+afd;2027;baby;depot;0.923348;gebundene Vorsorge;0.0
+afd;2027;geburt;geld;6.54241;bereits im Geldkonto;0.0
+afd;2028;baby;depot;1.538913;gebundene Vorsorge;0.0
+afd;2028;geburt;geld;6.54241;bereits im Geldkonto;0.0
+afd;2029;baby;depot;2.154478;gebundene Vorsorge;0.0
+afd;2029;geburt;geld;6.54241;bereits im Geldkonto;0.0
+bsw;2026;forschung;leistung;2.240757;Forschung;0.0
+bsw;2026;verein;leistung;0.060911;Mitnahme offen;0.0
+bsw;2026;sprache;leistung;0.127531;private Ersatzkosten offen;0.0
+bsw;2026;mittag;leistung;6.7463;bisherige Essensbeiträge;3.409584
+bsw;2027;forschung;leistung;4.481514;Forschung;0.0
+bsw;2027;verein;leistung;0.060911;Mitnahme offen;0.0
+bsw;2027;sprache;leistung;0.127531;private Ersatzkosten offen;0.0
+bsw;2027;mittag;leistung;6.7463;bisherige Essensbeiträge;3.409584
+bsw;2028;forschung;leistung;6.722271;Forschung;0.0
+bsw;2028;verein;leistung;0.060911;Mitnahme offen;0.0
+bsw;2028;sprache;leistung;0.127531;private Ersatzkosten offen;0.0
+bsw;2028;mittag;leistung;6.7463;bisherige Essensbeiträge;3.409584
+bsw;2029;forschung;leistung;8.963028;Forschung;0.0
+bsw;2029;verein;leistung;0.060911;Mitnahme offen;0.0
+bsw;2029;sprache;leistung;0.127531;private Ersatzkosten offen;0.0
+bsw;2029;mittag;leistung;6.7463;bisherige Essensbeiträge;3.409584
+union;2026;forschung;leistung;0.890903;Forschung;0.0
+union;2026;sprache;leistung;0.127531;private Ersatzkosten offen;0.0
+union;2026;digital;leistung;0.5;Infrastruktur;0.0
+union;2026;depot;depot;1.165741;gebundene Vorsorge;0.0
+union;2026;sold;lohn;0.141655;bereits im Geldkonto;0.0
+union;2026;sport;leistung;0.206;Infrastruktur;0.0
+union;2027;forschung;leistung;1.781807;Forschung;0.0
+union;2027;sprache;leistung;0.127531;private Ersatzkosten offen;0.0
+union;2027;digital;leistung;0.5;Infrastruktur;0.0
+union;2027;depot;depot;1.165741;gebundene Vorsorge;0.0
+union;2027;sold;lohn;0.28331;bereits im Geldkonto;0.0
+union;2027;sport;leistung;0.206;Infrastruktur;0.0
+union;2028;forschung;leistung;2.67271;Forschung;0.0
+union;2028;sprache;leistung;0.127531;private Ersatzkosten offen;0.0
+union;2028;digital;leistung;0.5;Infrastruktur;0.0
+union;2028;depot;depot;1.165741;gebundene Vorsorge;0.0
+union;2028;sold;lohn;0.424966;bereits im Geldkonto;0.0
+union;2028;sport;leistung;0.206;Infrastruktur;0.0
+union;2029;forschung;leistung;3.563613;Forschung;0.0
+union;2029;sprache;leistung;0.127531;private Ersatzkosten offen;0.0
+union;2029;digital;leistung;0.5;Infrastruktur;0.0
+union;2029;depot;depot;1.165741;gebundene Vorsorge;0.0
+union;2029;sold;lohn;0.566621;bereits im Geldkonto;0.0
+union;2029;sport;leistung;0.206;Infrastruktur;0.0
+fdp;2026;sprache;leistung;0.25767;private Ersatzkosten offen;0.0
+fdp;2026;digital;leistung;0.5;Infrastruktur;0.0
+fdp;2027;sprache;leistung;0.25767;private Ersatzkosten offen;0.0
+fdp;2027;digital;leistung;0.5;Infrastruktur;0.0
+fdp;2028;sprache;leistung;0.25767;private Ersatzkosten offen;0.0
+fdp;2028;digital;leistung;0.5;Infrastruktur;0.0
+fdp;2029;sprache;leistung;0.25767;private Ersatzkosten offen;0.0
+fdp;2029;digital;leistung;0.5;Infrastruktur;0.0
+gruene;2026;forschung;leistung;0.890903;Forschung;0.0
+gruene;2026;oda;ausland;6.5;Ausland;0.0
+gruene;2026;netz;leistung;12.329279;Strompreis;3.854472
+gruene;2026;solar;leistung;0.03125;Mitnahme und Ertrag offen;0.0
+gruene;2026;ticket;leistung;1.0935;Standardabos;0.959213
+gruene;2026;eltern;geld;0.730133;bereits im Geldkonto;0.0
+gruene;2027;forschung;leistung;1.781807;Forschung;0.0
+gruene;2027;oda;ausland;6.5;Ausland;0.0
+gruene;2027;netz;leistung;12.329279;Strompreis;3.854472
+gruene;2027;solar;leistung;0.03125;Mitnahme und Ertrag offen;0.0
+gruene;2027;ticket;leistung;1.0935;Standardabos;0.959213
+gruene;2027;eltern;geld;0.730133;bereits im Geldkonto;0.0
+gruene;2028;forschung;leistung;2.67271;Forschung;0.0
+gruene;2028;oda;ausland;6.5;Ausland;0.0
+gruene;2028;netz;leistung;12.329279;Strompreis;3.854472
+gruene;2028;solar;leistung;0.03125;Mitnahme und Ertrag offen;0.0
+gruene;2028;ticket;leistung;1.0935;Standardabos;0.959213
+gruene;2028;eltern;geld;0.730133;bereits im Geldkonto;0.0
+gruene;2029;forschung;leistung;3.563613;Forschung;0.0
+gruene;2029;oda;ausland;6.5;Ausland;0.0
+gruene;2029;netz;leistung;12.329279;Strompreis;3.854472
+gruene;2029;solar;leistung;0.03125;Mitnahme und Ertrag offen;0.0
+gruene;2029;ticket;leistung;1.0935;Standardabos;0.959213
+gruene;2029;eltern;geld;0.730133;bereits im Geldkonto;0.0
+linke;2026;mittag;leistung;6.7463;bisherige Essensbeiträge;3.409584
+linke;2026;sport;leistung;0.956;Infrastruktur;0.0
+linke;2026;oda;ausland;6.5;Ausland;0.0
+linke;2026;ticket;leistung;5.9535;Standardabos;5.222381
+linke;2026;eltern;geld;0.197842;bereits im Geldkonto;0.0
+linke;2026;ktf;leistung;38.4;Empfänger und Verdrängung offen;0.0
+linke;2026;wohnen;leistung;16.5;Mietdifferenz offen;0.0
+linke;2026;bildung;leistung;12.5;Infrastruktur;0.0
+linke;2026;pflege;lohn;1.11348;bereits im Geldkonto;0.0
+linke;2026;lehre;lohn;1.2096;bereits im Geldkonto;0.0
+linke;2027;mittag;leistung;6.7463;bisherige Essensbeiträge;3.409584
+linke;2027;sport;leistung;0.956;Infrastruktur;0.0
+linke;2027;oda;ausland;6.5;Ausland;0.0
+linke;2027;ticket;leistung;5.9535;Standardabos;5.222381
+linke;2027;eltern;geld;0.197842;bereits im Geldkonto;0.0
+linke;2027;ktf;leistung;38.4;Empfänger und Verdrängung offen;0.0
+linke;2027;wohnen;leistung;16.5;Mietdifferenz offen;0.0
+linke;2027;bildung;leistung;12.5;Infrastruktur;0.0
+linke;2027;pflege;lohn;2.22696;bereits im Geldkonto;0.0
+linke;2027;lehre;lohn;2.4192;bereits im Geldkonto;0.0
+linke;2028;mittag;leistung;6.7463;bisherige Essensbeiträge;3.409584
+linke;2028;sport;leistung;0.956;Infrastruktur;0.0
+linke;2028;oda;ausland;6.5;Ausland;0.0
+linke;2028;ticket;leistung;5.9535;Standardabos;5.222381
+linke;2028;eltern;geld;0.197842;bereits im Geldkonto;0.0
+linke;2028;ktf;leistung;38.4;Empfänger und Verdrängung offen;0.0
+linke;2028;wohnen;leistung;16.5;Mietdifferenz offen;0.0
+linke;2028;bildung;leistung;12.5;Infrastruktur;0.0
+linke;2028;pflege;lohn;3.34044;bereits im Geldkonto;0.0
+linke;2028;lehre;lohn;3.6288;bereits im Geldkonto;0.0
+linke;2029;mittag;leistung;6.7463;bisherige Essensbeiträge;3.409584
+linke;2029;sport;leistung;0.956;Infrastruktur;0.0
+linke;2029;oda;ausland;6.5;Ausland;0.0
+linke;2029;ticket;leistung;5.9535;Standardabos;5.222381
+linke;2029;eltern;geld;0.197842;bereits im Geldkonto;0.0
+linke;2029;ktf;leistung;38.4;Empfänger und Verdrängung offen;0.0
+linke;2029;wohnen;leistung;16.5;Mietdifferenz offen;0.0
+linke;2029;bildung;leistung;12.5;Infrastruktur;0.0
+linke;2029;pflege;lohn;4.45392;bereits im Geldkonto;0.0
+linke;2029;lehre;lohn;4.8384;bereits im Geldkonto;0.0
+spd;2026;mittag;leistung;6.7463;bisherige Essensbeiträge;3.409584
+spd;2026;digital;leistung;0.5;Infrastruktur;0.0
+spd;2026;oda;ausland;6.5;Ausland;0.0
+spd;2026;netz;leistung;0.0;Strompreis;0.0
+spd;2026;pass;leistung;0.294088;Verdrängung privater Ausgaben offen;0.0
+spd;2026;heim;leistung;2.0;Heimpopulation fehlt;0.0
+spd;2026;eltern;geld;1.058571;bereits im Geldkonto;0.0
+spd;2027;mittag;leistung;6.7463;bisherige Essensbeiträge;3.409584
+spd;2027;digital;leistung;0.5;Infrastruktur;0.0
+spd;2027;oda;ausland;6.5;Ausland;0.0
+spd;2027;netz;leistung;6.767198;Strompreis;2.115612
+spd;2027;pass;leistung;0.294088;Verdrängung privater Ausgaben offen;0.0
+spd;2027;heim;leistung;2.0;Heimpopulation fehlt;0.0
+spd;2027;eltern;geld;1.058571;bereits im Geldkonto;0.0
+spd;2028;mittag;leistung;6.7463;bisherige Essensbeiträge;3.409584
+spd;2028;digital;leistung;0.5;Infrastruktur;0.0
+spd;2028;oda;ausland;6.5;Ausland;0.0
+spd;2028;netz;leistung;6.767198;Strompreis;2.115612
+spd;2028;pass;leistung;0.294088;Verdrängung privater Ausgaben offen;0.0
+spd;2028;heim;leistung;2.0;Heimpopulation fehlt;0.0
+spd;2028;eltern;geld;1.058571;bereits im Geldkonto;0.0
+spd;2029;mittag;leistung;6.7463;bisherige Essensbeiträge;3.409584
+spd;2029;digital;leistung;0.5;Infrastruktur;0.0
+spd;2029;oda;ausland;6.5;Ausland;0.0
+spd;2029;netz;leistung;6.767198;Strompreis;2.115612
+spd;2029;pass;leistung;0.294088;Verdrängung privater Ausgaben offen;0.0
+spd;2029;heim;leistung;2.0;Heimpopulation fehlt;0.0
+spd;2029;eltern;geld;1.058571;bereits im Geldkonto;0.0
