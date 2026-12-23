@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wer trägt die Restlücke? · Deutschland durchgerechnet</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#113347;background:#f5f5f0;font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header{background:#102e41;color:white;border-bottom:5px solid #e6ad58}header div,main{width:min(1140px,93%);margin:auto;padding:1.35rem 0}
+h1,h2,p{margin:.35rem 0 .65rem}h1{font-size:clamp(1.7rem,4vw,2.4rem)}h2{font-size:1.28rem;margin-top:1.4rem}
+.controls{display:flex;flex-wrap:wrap;gap:12px}label{font-weight:600;flex:auto}select{display:block;color:inherit;background:white;font:inherit;width:100%;padding:.55rem;border:1px solid #8199a4;border-radius:4px}
+.scroll{overflow:auto;background:white;border-radius:6px;border:1px solid #d5deda}
+table{width:100%;border-collapse:collapse;white-space:nowrap}td,th{padding:.58rem .75rem;text-align:right;border-bottom:1px solid #dde4e3}
+th{background:#e6eeed;font-size:.88rem}tr>:first-child{text-align:left;position:sticky;left:0;background:#edf3f3;font-weight:600}
+.pos{color:#006457}.neg{color:#9e371d}b{font-weight:660}small{display:block;margin:.5rem 0 1rem}
+aside{background:#fff5df;padding:.75rem 1rem;border-left:4px solid #d79430;margin-top:1.2rem}
+</style>
+<header><div>DEUTSCHLAND DURCHGERECHNET · INTERNE RECHNUNG 2025
+<h1>Wer trägt die Restlücke?</h1>
+<p>Sieben Programmausschnitte auf 5.243 synthetischen Familienprofilen. Wirkungen gegenüber dem Referenzpfad in konstanten Euro von 2025.</p></div></header>
+<main>
+<div class="controls">
+<label>Jahr<select id="jahr"><option>2026</option><option>2027</option><option>2028</option><option>2029</option></select></label>
+<label>Finanzierung des Rests<select id="weg"><option value="mix">Halbe Umlage nach Netto</option><option value="kredit">Kredit</option><option value="netto">Volle Umlage nach Netto</option><option value="kopf">Je erwachsener Person</option></select></label>
+<label>Familiengruppe<select id="gruppe"></select></label>
+</div>
+<h2>Öffentlicher Haushalt und Wirkung auf die gewählte Gruppe</h2>
+<p>Der zusätzliche Deckungsbeitrag und die Restlücke vor Umlage einschließlich Zinsen gelten für den gesamten Ausschnitt. Die weiteren Spalten beziehen sich auf die ausgewählte Gruppe.</p>
+<div class="scroll"><table><thead><tr><th>Ausschnitt</th><th>Deckung Mrd. €</th><th>Rest Mrd. €</th><th>Bisher €/Jahr</th><th>Neu €/Jahr</th><th>Änderung €</th><th>Median €</th><th>Mit Plus</th></tr></thead><tbody id="werte"></tbody></table></div>
+<small>Bisher und neu zeigen die mittlere Budgetänderung vor und nach Einbezug ausgewählter Deckungsvorschläge bei identischem Finanzierungsweg. Eine Restlücke von null kann auch einen Überschuss bedeuten. Rundungsdifferenzen sind möglich.</small>
+<aside><b>Was ist angenommen?</b> Die Teilrechnung setzt unter anderem Kürzungsquoten, Stellenkosten, die volle Tarifbesteuerung von Kapital und die Einbeziehung zweier Handelsplätze voraus. Nur Die Linke nennt den hier einheitlich getesteten Steuersatz von 0,1 %. Die vier Restwege sind Modellannahmen. Die Rechnung ergibt keine Rangfolge vollständiger Wahlprogramme.</aside>
+<h2>Wie abhängig ist das Ergebnis von diesen Annahmen?</h2>
+<label>Programmausschnitt<select id="partei"></select></label>
+<p id="info"></p>
+<p>Gegenproben für <b>2026</b> in der oben gewählten Gruppe. Jede Zahl zeigt die mittlere jährliche Budgetänderung in Euro. Beide Vorzeichen in einer Zeile bedeuten einen Richtungswechsel.</p>
+<div class="scroll"><table><thead><tr><th>Variante</th><th>Kredit</th><th>Halbe Umlage</th><th>Volle Umlage</th><th>Pro Kopf (Erw.)</th></tr></thead><tbody id="varianten"></tbody></table></div>
+<h2>Was wurde für diesen Ausschnitt geprüft?</h2><ul id="register"></ul>
+<small>Die Seitenzahlen beziehen sich auf das PDF des jeweiligen Wahlprogramms zur Bundestagswahl 2025. Berechnung, Annahmen und Quellen stehen im Projekt unter forschung/simulation/deckung.</small>
+</main>
+<script>
+const data=__DATEN__;
+const el=id=>document.getElementById(id);
+const namen={Single:"Alleinstehend",Eineltern12:"Ein Elternteil, 1–2 Kinder",Eineltern3:"Ein Elternteil, 3+ Kinder",Paar:"Paar ohne Kinder",Familie12:"Paar, 1–2 Kinder",Familie3:"Paar, 3+ Kinder"};
+const proben={null:"Bisheriger Stand",teil:"Teilrechnung",halber_umsatz:"50 % des Umsatzes",viertel_umsatz:"25 % des Umsatzes",halber_satz:"0,05 % Steuersatz",weitergabe:"Volle Weitergabe an Anleger",parteiwert:"36 Mrd. € laut Partei",gering:"25 % Werbung, 10 % Zuschüsse",hoch:"75 % Werbung, 50 % Zuschüsse",nur_werbung:"Nur Werbung",sofort:"Sofortige Umsetzung",ersatzarbeit:"Gleich bezahlte Ersatzarbeit",fuenf_prozent:"5 % Stellenabbau",ohne_angleichung:"Keine Tarifangleichung"};
+const status={variante:"Modellvariante",doppelt:"Bereits erfasst",offen:"Offen",enthalten:"Im bisherigen Lauf",rahmen:"Rahmenbedingung",gebunden:"Zweckgebunden",bestand:"Kapitalvorgang"};
+const info={afd:"50 % der Mediakosten und bis 2029 schrittweise 25 % der bilateralen Finanzzuschüsse.",union:"10 % weniger Personal in ausgewählten Verwaltungstiteln bis 2029. Die geringeren Abgaben sind abgezogen.",fdp:"10 % weniger Personal als Vergleichsannahme für ausgewählte Ressorts bis 2029. Die FDP lässt die Quote offen.",gruene:"Kapitalerträge über dem Sparerbetrag werden vollständig in den Einkommensteuertarif einbezogen.",ftt:"Einmal 0,1 % auf den Kassamarktumsatz von Xetra und Frankfurt. Zunächst tragen Finanzdienstleister die Steuer."};
+for(const g of new Set(data.gruppen.map(r=>r.gruppe)))el('gruppe').add(new Option(namen[g]||(g.startsWith('D')?'Einkommenszehntel '+g.slice(1):g.startsWith('V')?'Vermögen '+g.slice(1)+' %':g),g));
+for(const [p,n] of Object.entries(data.parteien))el('partei').add(new Option(n,p));
+el('partei').value='spd';
+function zahl(x,n=2,zeichen=true){
+ const a=Number(x);const v=a.toLocaleString('de-DE',{minimumFractionDigits:n,maximumFractionDigits:n,signDisplay:zeichen?'exceptZero':'auto'});
+ return '<td class="'+(zeichen?(a<0?'neg':'pos'):'')+'">'+v+'</td>';
+}
+function anzeigen(){
+ const p=el('partei').value,g=el('gruppe').value;
+ const passt=r=>r.jahr===el('jahr').value&&r.weg===el('weg').value;
+ el('werte').innerHTML=data.jahre.filter(passt).map(r=>{
+  const z=data.gruppen.find(t=>passt(t)&&t.partei===r.partei&&t.gruppe===g);
+  return '<tr><td>'+data.parteien[r.partei]+'</td>'+zahl(r.deckung,3,false)+zahl(r.luecke,3,false)+zahl(z.alt)+zahl(z.nach)+zahl(z.delta)+zahl(z.median)+'<td>'+Number(z.gewinn).toLocaleString('de-DE',{maximumFractionDigits:1})+' %</td></tr>';
+ }).join('');
+ el('info').textContent=info[p]||info.ftt;
+ el('varianten').innerHTML=data.robustheit.filter(r=>r.partei===p&&r.gruppe===g).map(r=>'<tr><td>'+proben[r.fall]+'</td>'+[r.kredit,r.mix,r.netto,r.kopf].map(x=>zahl(x)).join('')+'</tr>').join('');
+ el('register').replaceChildren(...data.register.filter(r=>r.partei===p).map(r=>{
+  const li=document.createElement('li');li.textContent=status[r.status]+' · '+r.vorschlag+' (PDF S. '+r.pdf+') · '+r.abgrenzung;return li;
+ }));
+}
+document.querySelectorAll('select').forEach(x=>x.onchange=anzeigen);anzeigen();
+</script></html>

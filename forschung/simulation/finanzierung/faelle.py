@@ -51,10 +51,12 @@ def spitzenfaelle(daten, umgekehrt=False):
 
 
 @lru_cache(maxsize=1)
-def gemeinsame_faelle():
+def gemeinsame_faelle(mit_deckung=False):
     daten = bestand()
     kanten = spitzenfaelle(daten)
     pakete = {(p, a): Paket(p, a) for p in PARTEIEN for a in LESARTEN}
+    if mit_deckung:
+        pakete["gruene", "angleichung"] = Paket("gruene", PROGRAMM, kapital_tarif=True)
     konten = {k: [] for k in pakete}
     zeilen, merkmale = [], []
     # Alle Schwellen auf derselben Achse schneiden, bevor wir Gewinner zählen
@@ -82,6 +84,9 @@ def gemeinsame_faelle():
                     merkmale.append(dict(skala=f.skala, kinder=len(f.alter), typ=f.typ,
                                           band=VERMOEGEN[profil.rang], lasten=lasten,
                                           bezug=any(z.konto[7:11]), d=z.dezil))
+                    if mit_deckung:
+                        merkmale[-1].update(lohn_basis=sum(a.lohn for a in f.erw)/100,
+                                            anlage_basis=sum(a.kapital for a in f.erw)/100)
                     for k, v in deltas.items():
                         konten[k].append(v)
         fordere(abs(gewicht-profil.w) < 1e-9, "Profilgewicht "+profil.id)

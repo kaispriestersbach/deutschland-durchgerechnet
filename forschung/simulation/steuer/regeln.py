@@ -79,6 +79,7 @@ class Paket:
     kapital_sv_frei: int = -1  # -1 lässt die zusätzliche Beitragsbasis aus
     neue_ehen: bool = False
     mini_uebergang: bool = False
+    kapital_tarif: bool = False  # Zusatzlauf zur Angleichung von Arbeit und Kapital
 
     def __post_init__(self):
         fordere((not self.partei or self.partei in PARTEIEN) and self.leseart in (IFO, PROGRAMM)
@@ -86,6 +87,7 @@ class Paket:
                 and self.zugang in ("normal", "ohne", "getrennt")
                 and 0 <= self.rentenquote <= 10000 and self.kapital_sv_frei >= -1
                 and (self.kapital_sv_frei == -1 or self.partei == "gruene")
+                and (not self.kapital_tarif or self.partei == "gruene" and "kapital" in self.aktiv)
                 and (not self.neue_ehen or self.partei == "gruene")
                 and (not self.mini_uebergang or self.partei == "spd"), "Paket")
 
@@ -214,7 +216,7 @@ def veranlagen(f, m):
     moeglich = []
     for x, y in zip(basis, ertrag):
         wahl = [(max(0, x+y), 0)]
-        if y and kap not in ("spd", "linke", "bsw"):
+        if y and not m.kapital_tarif and kap not in ("spd", "linke", "bsw"):
             wahl.insert(0, (max(0, x), anteil(y, 2500)))
         moeglich.append(wahl)
     if f.ehe and individuell:

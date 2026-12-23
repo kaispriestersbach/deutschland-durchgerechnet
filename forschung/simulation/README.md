@@ -1,5 +1,7 @@
 # Was ändert sich für wen?
 
+**#80 · [Wie viel tragen die konkreten Gegenfinanzierungen?](deckung/README.md)** 50 Programmstellen, acht zusätzlich modellierte Vorschläge und neue Restlücken für 2026 bis 2029. Die folgenden Stände dienen dem Vergleich.
+
 **#80 · [Wer finanziert die sieben Ausschnitte?](finanzierung/README.md)** Die gemeinsame Rechnung zeigt Gewinne, Verluste und Kipppunkte für 26 Gruppen auf denselben 5.243 Profilen. Die folgende erste Rechnung mit übernommenen Studienwerten bleibt als Vergleich erhalten.
 
 **Interner Simulationsstand 0.4 · 23. Dezember 2026** · [Projektziel](../../konzept/Entwicklungsplan-0.4.md) · [Daten, Gleichungen und Modellgrenzen](Methode.md) · [Jahresergebnisse](ergebnisse/jahre.csv) · [Kalibrierung](ergebnisse/abgleich.csv) · [Zweite Rechnung](ergebnisse/kontrolle.csv)
