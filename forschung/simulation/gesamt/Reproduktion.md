@@ -4,6 +4,18 @@
 
 **Stichtag 23. Dezember 2026.** Der [Rechenstand 227f882](https://github.com/kaispriestersbach/deutschland-durchgerechnet/tree/227f8822591c5763843bf460f9d573bdf204b0cd) enthält die Eingaben, die Integration und die fünf Ergebnistabellen. Der nachfolgende Berichtscommit ergänzt Dokumentation, Druckfassung und Integritätsprüfung. Für die vollständige Reproduktion den Berichtscommit verwenden. Ein späterer Branchstand oder die spätere Fassung eines verlinkten Webdokuments kann abweichen.
 
+## Nachträgliche Einordnung vom 28. Dezember 2026
+
+Eine kritische Durchsicht mit KI hat mehrere Aussagen der eingefrorenen [Gesamtbilanz](README.md) eingeschränkt. Bericht, Druckfassung und Tabellen bleiben als Dokument des damaligen Stands unverändert. Für aktuelle Aussagen gilt die [Fassung mit Lauf 6](lauf6/README.md). **Die folgenden Stellen bitte nicht ohne diese Hinweise zitieren.**
+
+* **„Bei voller Umlage in allen negativ“ (Kapitel 5, sinngemäß auch in der Zusammenfassung).** Das Familienmittel ist bei geschlossener Lücke das Gegenstück der Konten von Betrieben, Ausland und nicht bewerteten Leistungen. Das Vorzeichen sagt wenig über den Nutzen eines Programms. Die [Zerlegung für Lauf 6](lauf6/README.md#was-sagt-der-mittelwert-nach-umlage-aus) zeigt das je Partei.
+* **Durchschnitt von Grünen, Linken und SPD im Mischfall (Kapitel 5 und 7).** Die Richtung ist offen. Buchen wir die Betriebssalden 2026 vollständig auf die Familien, werden aus −260, +231 und −151 € die Werte +154, −641 und +195 €. Das ist eine Rechengrenze und keine Schätzung der tatsächlichen Verteilung.
+* **„Bessere Anpassung an die Daten“ (Zusammenfassung).** Die zweite Bevölkerung trifft einige Größen besser, andere schlechter. Kapitel 2 hält selbst fest, dass eine Überlegenheit nicht belegt ist. Der Wechsel bei den Alleinerziehenden der Union zeigt daher die Empfindlichkeit gegenüber der Bevölkerung. Welche Zahl näher an der Wirklichkeit liegt, ist offen.
+* **Armutsrisiko (Kapitel 7).** Die Tabelle zeigt nur den Mischfall. Über alle vier Finanzierungen reicht die Änderung der festen Quote 2026 bei der AfD von −0,96 bis +4,47 Prozentpunkten, beim BSW von −2,64 bis +5,72 und bei der FDP von −0,88 bis +5,51. Nur bei der Linken sinkt sie in allen vier Fällen. Die [Jahreskonten](ergebnisse/jahre.csv) enthalten alle Werte.
+* **Feste Beschäftigung (Kapitel 8).** Zusätzliche Pflege- und Lehrkräfte bei der Linken zählen trotzdem als neues Einkommen. Bleibt der Aufwand und zählen diese Nettolöhne nicht als Einkommen, steigt das Mittel im Mischfall bis 2029 nicht von +231 auf +328 €, sondern sinkt von rund +184 auf +139 €.
+* **Barwert der Union (Kapitel 9).** Das Plus von 65 Mrd. € ist nicht gesichert. Die [Langfristrechnung](../alter/Langfrist.md) nennt −4 Mrd. € ohne zusätzlich gesetzlich versicherte Selbständige und −340 Mrd. € bei einem Rentenniveau von 48 %. Kapitel 9 erwähnt nur die Rechnung ohne Abzinsung.
+* **Umfang der Programmprüfung (Kapitel 1).** Das Register umfasst [13.882 Textteile](../../programmauftrag/r0/README.md). Die genannten 12.165 waren nur die zuvor noch offenen. Beide Lesungen stammen von KI. Der Bericht erwähnt das nicht.
+
 ## Neue Rechnung auf dem sechsten Steuerlauf
 
 Die [Gesamtbilanz mit Lauf 6](lauf6/README.md) verbindet die sieben Hauptvarianten des Steuer- und Transfermodells samt Sozialversicherung mit den übrigen Jahresbausteinen. Wir berechnen 168 Jahreskonten und 30 Gruppen je Konto. Die früheren fünf Tabellen und die Druckfassung bleiben als Vergleich erhalten. Für die neuere Fassung gelten [eigene Konten und Quellen](lauf6/Methode.md). Die zusätzlichen Rechnungsschritte sind im Projektstamm separat aufrufbar.

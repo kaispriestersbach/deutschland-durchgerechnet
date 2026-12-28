@@ -22,14 +22,14 @@ Ich lege die Fragen fest und entscheide, welche Annahmen in die Rechnung eingehe
 
 Eine Partei verspricht Entlastungen. Wer trägt die Kosten, wenn die im Programm bezifferten Mittel nicht reichen? Für die [Gesamtbilanz mit Steuerlauf 6](forschung/simulation/gesamt/lauf6/README.md) habe ich die erfassten Maßnahmen aller sieben Parteien auf dieselbe synthetische Bevölkerung angewandt. Die Verteilung ist an veröffentlichte Statistiken angepasst. Die einzelnen Familien sind Modellfälle.
 
-**Bei 35 von 70 Kombinationen aus Partei und Einkommenszehntel wechselt 2026 das Vorzeichen des durchschnittlichen Familieneffekts**, je nachdem, wie ich dieselbe Finanzierungslücke verteile. Ein Beispiel lässt sich [direkt auf der Projektseite ausprobieren](https://kaispriestersbach.github.io/deutschland-durchgerechnet/#simulation). Die zusätzlichen Finanzierungsregeln sind Annahmen des Experiments.
+**Bei 35 von 70 Kombinationen aus Partei und Einkommenszehntel wechselt 2026 das Vorzeichen des durchschnittlichen Familieneffekts**, je nachdem, wie ich dieselbe Finanzierungslücke verteile. Der Mittelwert über alle Familien [eignet sich dagegen nicht als Rangfolge](forschung/simulation/gesamt/lauf6/README.md#was-sagt-der-mittelwert-nach-umlage-aus), weil Gewinne und Belastungen der Betriebe sowie der Nutzen vieler öffentlicher Leistungen darin fehlen. Ein Beispiel lässt sich [direkt auf der Projektseite ausprobieren](https://kaispriestersbach.github.io/deutschland-durchgerechnet/#simulation). Die zusätzlichen Finanzierungsregeln sind Annahmen des Experiments.
 
 | Was möchtest Du prüfen? | Hier findest Du es |
 |---|---|
 | Wer gewinnt oder verliert von 2026 bis 2029? | [Sieben Programmausschnitte, sechs Finanzierungswege, 30 Gruppen](forschung/simulation/gesamt/lauf6/README.md) · [Gruppentabelle](forschung/simulation/gesamt/lauf6/ergebnisse/gruppen.csv) |
 | Welche Annahmen ändern das Ergebnis? | [Gewichte, Versicherungsaufwand und Rücklagen](forschung/simulation/gesamt/lauf6/Methode.md) · [Gegenproben](forschung/simulation/gesamt/lauf6/ergebnisse/proben.csv) |
 | Wie hängen heutige Zahlungen mit späteren Ansprüchen zusammen? | [Gesonderte Langfristrechnung](forschung/simulation/alter/README.md) · [Lebenszeitkonten](forschung/simulation/alter/Lebenskonten.md) · [Investitionen](forschung/simulation/alter/Investitionen.md) |
-| Was wurde früher gerechnet? | [Eingefrorene Vergleichsfassung](forschung/simulation/gesamt/README.md) · [Damalige Druckfassung](forschung/simulation/gesamt/Gesamtbilanz.pdf) · [Reproduktion](forschung/simulation/gesamt/Reproduktion.md) |
+| Was wurde früher gerechnet? | [Eingefrorene Vergleichsfassung](forschung/simulation/gesamt/README.md) · [Welche Aussagen daraus nur eingeschränkt gelten](forschung/simulation/gesamt/Reproduktion.md#nachträgliche-einordnung-vom-28-dezember-2026) · [Damalige Druckfassung](forschung/simulation/gesamt/Gesamtbilanz.pdf) · [Reproduktion](forschung/simulation/gesamt/Reproduktion.md) |
 
 Die Rechnung erfasst Teile der Programme zur Bundestagswahl 2025. Verhaltensänderungen, der Wert vieler öffentlicher Leistungen und künftige Rentenansprüche bleiben in der Jahresbilanz offen. Das Ziel bleibt eine umfassendere Simulation. Über ein Paper entscheide ich später. [Wie es nach der Pause weitergehen kann](konzept/Projektentscheidung.md)
 

@@ -4,9 +4,13 @@
 
 [Methode und Quellen](Methode.md) · [Jahreskonten](ergebnisse/jahre.csv) · [Alle Gruppen](ergebnisse/gruppen.csv) · [Gegenproben](ergebnisse/proben.csv) · [Vorgängerrechnung](../README.md)
 
+> Teil eines KI-Experiments. Programmstellen, Code und Texte sind mit KI entstanden. Auch die [zweite Lesung der Programme](../../../programmauftrag/r0/zweit/README.md) stammt von KI-Agenten. Eine unabhängige Fachprüfung steht aus. Text überarbeitet am 28. Dezember 2026, die Ergebnistabellen sind unverändert.
+
 **Wer die Restlücke trägt, entscheidet bei AfD, Union und FDP über die Mehrheit.** 2026 gewinnen bei einer Umlage auf das gesamte positive Netto zwischen 16 und 28 % der Kernfamilien in diesen drei Programmen. Bei einem Zuschlag zur bisherigen Einkommensteuer sind es zwischen 68 und 82 %. Bei BSW, Grünen, Linken und SPD gewinnt in der Hauptrechnung unter allen drei vollständigen Umlagen jeweils eine Mehrheit. Die Behandlung künftiger Rentenansprüche kann das bei Grünen und SPD ändern.
 
-**Mehrheit und Mittelwert erzählen unterschiedliche Geschichten.** Bei der Linken gewinnen rund 83,5 % der Familien. Die Verluste vor allem an der Einkommensspitze ziehen den Mittelwert dennoch auf −230 € im Jahr. Beim BSW bleibt im Mittel ein Plus von 218 €. Schon bei einer Bindung von knapp einem Viertel der zusätzlichen Rentenbeiträge der Selbständigen verschwindet es.
+**Der Mittelwert nach voller Umlage taugt nicht als Rangfolge.** Er ist das Gegenstück zu den Konten von Betrieben, Versicherungsträgern, weiteren Empfängern und Ausland. Bei der Linken gewinnen in der Hauptrechnung rund 83,5 % der Familien, im Mittel stehen −230 € im Jahr. Mit einer höheren Basis der Körperschaftsteuer werden daraus rund +113 €, die Gewinnerquote bleibt fast gleich. Beim BSW verschwindet das Plus von 218 €, sobald knapp ein Viertel der zusätzlichen Rentenbeiträge der Selbständigen gebunden wird.
+
+**Bei BSW und Linken sind die Mehrheiten belastbarer als die Beträge.** In fünf zusätzlichen Gegenproben für BSW, Linke, Union und FDP wechselt die Mehrheit nur einmal, bei der Union mit Freibetrag. Bei Grünen und SPD kippt sie unter zwei der drei Umlagen, wenn die zusätzlichen Rentenbeiträge vollständig als Rücklage gebunden werden. Die gemeinsame Wirkung mehrerer Änderungen ist nicht gerechnet.
 
 ## Wie viel bleibt 2026 übrig?
 
@@ -31,6 +35,28 @@ Die Spalten vor und nach Umlage zeigen die Änderung in Euro je Kernfamilie. Die
 | SPD | 21,9 | −158 | −603 | 55,6 / 44,4 | 68,5 / 31,5 | 81,3 / 18,7 |
 
 Ein Beispiel liefert die FDP. Die Lücke von 175,6 Mrd. € entspricht 3.576 € je Kernfamilie. Die mittlere Entlastung von 2.975 € vor Umlage reicht dafür nicht aus. Je nach Schlüssel gewinnen trotzdem 28,1 %, 56,4 % oder 81,7 % der Familien. Im obersten Einkommenszehntel fallen in allen sieben Programmen rund 26 % der Nettoumlage an, mit Freibetrag knapp 42 % und beim Steuerzuschlag 53 %.
+
+### Was sagt der Mittelwert nach Umlage aus?
+
+Jeder Euro wird im Modell genau einmal gegengebucht. Ist die Lücke vollständig geschlossen, ergeben alle Konten zusammen null. Das Konto der Familien ist deshalb immer das Gegenstück der übrigen vier. Die Tabelle zeigt die Änderungen 2026 in Mrd. €. Abweichungen von null sind Rundung.
+
+| Partei | Familien | Betriebe | Versicherungsträger | Weitere Empfänger | Ausland |
+|---|---:|---:|---:|---:|---:|
+| AfD | −6,6 | +6,4 | 0,0 | +0,3 | −0,1 |
+| BSW | +10,7 | −1,3 | −15,2 | +5,8 | 0,0 |
+| CDU/CSU | −20,0 | +17,1 | 0,0 | +2,9 | 0,0 |
+| FDP | −29,5 | +28,8 | 0,0 | +0,8 | 0,0 |
+| Grüne | −36,3 | +20,3 | 0,0 | +9,5 | +6,5 |
+| Die Linke | −11,3 | −52,5 | −15,2 | +72,4 | +6,5 |
+| SPD | −29,6 | +17,0 | 0,0 | +6,1 | +6,5 |
+
+Daraus folgen drei Einschränkungen.
+
+* **Ein Minus bedeutet nicht, dass ein Programm Familien insgesamt schadet.** Bei Union und FDP steht dem Minus vor allem ein Plus der Betriebe gegenüber. Wem es über Gewinne, Löhne oder Preise zugutekommt, ist offen.
+* **Viele öffentliche Leistungen zählen nur als Kosten.** Zu den weiteren Empfängern gehören Schulen, Wohnungsbau und Klimaschutz. Die Familien finanzieren diese Ausgaben mit. Gebucht sind nur ersparte Zahlungen für Essen, Fahrkarten und Netzentgelte. Der übrige Nutzen fehlt im Budget. Bei der Linken geht es nach Abzug dieser Ersparnis um 72,4 Mrd. € oder 1.475 € je Kernfamilie.
+* **Die Zurechnung verschiebt den Mittelwert stark.** Buchen wir die Betriebssalden vollständig auf die Familien, sinkt das Mittel bei der Linken von −230 auf −1.298 €. Bei den Grünen steigt es von −739 auf −326 €, bei der FDP von −601 auf −15 €. Zählen auch die weiteren Empfänger und die Versicherungsträger mit, bleibt nur das Gegenkonto des Auslands übrig. Das sind −132 € je Familie bei Grünen, Linken und SPD, rund +2 € bei der AfD und null bei den übrigen. Beides sind Rechengrenzen und keine Schätzung der tatsächlichen Verteilung.
+
+Aussagekräftiger ist, **welche** Familien gewinnen. Darauf bauen die folgenden Abschnitte auf.
 
 ### Wer gewinnt bei jedem der drei Wege?
 
@@ -118,6 +144,8 @@ Der Freibetrag dient als gemeinsames Beispiel für die folgenden drei Tabellen. 
 | Die Linke | +2.149 | +8.341 | −27.113 | −3.444 | −16.340 |
 | SPD | −24 | +95 | −8.453 | −1.218 | −3.791 |
 
+Die Gruppenmittel enthalten dieselbe Abgrenzung wie das Gesamtmittel. Bei kleinen Gruppen wie den Alleinerziehenden mit mindestens drei Kindern kommt die Unsicherheit der synthetischen Profile hinzu.
+
 Bei der Linken gewinnen 69,3 % der Paare mit ein oder zwei Kindern. Der Median liegt bei +3.816 €, das Mittel bei −5.687 €. Die Gruppe enthält auch sehr hohe Einkommen und Vermögen. Für Familien mit selbständigem Einkommen beträgt der Median dort −4.457 €, das Mittel −27.113 €. Zusätzliche Rentenbeiträge belasten heute das verfügbare Geld. Was davon als Altersversorgung zurückfließt oder andere Vorsorge ersetzt, geht in diesen Vergleich nicht ein.
 
 ### Wie verändert sich das Armutsrisiko?
@@ -180,6 +208,36 @@ Beim BSW ist der mittlere Gewinn schon bei einer Rücklage von rund 10,7 der 43,
 
 Für die Hauptrechnung sind die Gewichte des sechsten Steuerlaufs maßgeblich. Eine zweite Rechnung trifft unter der neuen Beitragsrechnung wieder alle [52 Zielwerte](ergebnisse/gewichte.csv). Im ersten Jahr verschiebt sich der Gesamtmittelwert um höchstens 0,61 €, die Gewinnerquote um höchstens 0,046 Prozentpunkte. Bei den Zehnteln beträgt der größte Unterschied im Mittel 77 € und bei den sechs Familientypen 114 €. Kein Zehntelmittel wechselt das Vorzeichen. Bei den Alleinerziehenden mit mindestens drei Kindern unter der SPD und Nettoumlage werden aus +7 € rund −1 €. Kleine Gruppen und sehr hohe Beträge bleiben besonders von den synthetischen Verknüpfungen abhängig.
 
+### Welche Aussagen halten weiteren Gegenproben stand?
+
+Am 28. Dezember 2026 haben wir fünf offene Punkte einzeln für 2026 nachgerechnet. Die Werte sind einmalige Überschläge. Sie stehen **nicht** in den versionierten Tabellen und gehören noch nicht zum Prüflauf. Die [Methode](Methode.md) beschreibt jede Änderung.
+
+| Änderung | Partei | Lücke Mrd. € | Danach € | Netto + | Schutz + | Steuer + |
+|---|---|---:|---:|---:|---:|---:|
+| Größere Basis der Körperschaftsteuer | CDU/CSU | 97,8 | −428 | 22,7 | 46,8 | 69,3 |
+| | FDP | 184,2 | −776 | 22,8 | 51,7 | 78,3 |
+| | Die Linke | 11,3 | **+113** | 84,3 | 84,3 | 84,2 |
+| Keine Senkung der Sozialbeiträge auf 40 % | CDU/CSU | 67,6 | −92 | 32,5 | **59,2** | 78,4 |
+| | FDP | 146,1 | −287 | 33,7 | 61,5 | 87,0 |
+| Zuschlag für 26,2 statt 19,1 Mio. Renten | BSW | 192,6 | +218 | 74,7 | 81,0 | 84,2 |
+| | Die Linke | 36,6 | −230 | 83,3 | 83,1 | 83,1 |
+| Neue Stellen ohne zusätzliches Einkommen | Die Linke | 28,1 | −277 | 83,4 | 83,3 | 83,4 |
+| Anderer Einkommensteuertarif | Die Linke | 10,7 | −230 | 83,3 | 83,3 | 83,3 |
+
+Fett steht, wo sich gegenüber der Hauptrechnung das Vorzeichen des Mittels oder die Mehrheit dreht.
+
+* **Es hält.** Mit der Nettoumlage verliert bei Union und FDP weiterhin eine Mehrheit, mit dem Steuerzuschlag gewinnt sie. Bei BSW und Linken gewinnt unter allen drei Umlagen eine Mehrheit. AfD, Grüne und SPD haben wir in diesen Proben nicht variiert.
+* **Es hält nicht.** Das Vorzeichen des Mittelwerts der Linken ist offen. Ebenso offen ist bei der Union, ob mit Freibetrag eine Mehrheit gewinnt.
+* **Der Tarif verschiebt die Lücke stärker als die Mehrheit.** Beim anderen Tarif der Linken sinkt die Lücke um 17,4 Mrd. €. Das Mittel nach voller Umlage bleibt bei −230 €, weil Familien die Einnahmen in beiden Fällen selbst aufbringen.
+
+### Was in der Rechnung fehlt oder gesetzt ist
+
+* **Ziele gelten zum Teil als umgesetzt.** Im [Register](../../../programmauftrag/r0/konsens/register.csv) steht die Marke von 40 % bei den Sozialbeiträgen als Ziel. Die Union will die Beiträge nach unserer Lesart in Richtung dieser Marke bewegen, die FDP einen weiteren Anstieg darüber verhindern. Die Rechnung senkt die Beiträge bei beiden auf 40 %. Eine einheitliche Regel für den Umgang mit Zielen fehlt.
+* **Große Einnahmen fehlen.** Die einmalige Vermögensabgabe der Linken mit Zahlung über 20 Jahre steht im Register (`linke-11.1`, `linke-11.2`), geht aber in keine Rechnung ein. Auch ihre Änderungen bei Erbschaft- und Gewerbesteuer sind nicht angesetzt. Die Partei schätzt sie auf 17 und 18 Mrd. €. Diese Angaben haben wir nicht geprüft. Die Lücke der Linken ist insoweit zu hoch.
+* **Offene Posten.** Von 86 geprüften [Ausgabenposten](../../ausgaben/ergebnisse/register.csv) sind 32 offen, von 50 [Deckungsposten](../../deckung/ergebnisse/register.csv) 20. Unterschiede zwischen den Lücken der Parteien hängen auch davon ab, was wir beziffern konnten.
+* **Neue Stellen zählen als neues Einkommen.** Bei der Linken setzen wir 2029 für zusätzliche Pflege- und Lehrkräfte 15,5 Mrd. € Aufwand an. Davon gehen 9,3 Mrd. € als Nettolohn an Familien. Kommen diese Kräfte aus gleich bezahlten Stellen, die danach unbesetzt bleiben, fällt das Mittel 2029 von −138 auf rund −327 €. Dabei bleiben die angesetzten Rückflüsse an Abgaben bestehen. Ohne sie sind es rund −453 €. Die Gewinnerquote liegt in beiden Fällen bei rund 83 %.
+* **Nur Altersrenten steigen.** Erwerbsminderungs- und Hinterbliebenenrenten sind bei BSW und Linken nicht erhöht. Das BSW fordert den Zuschlag für alle Renten.
+
 ## Was ändert sich bei Krediten oder einer Pauschale?
 
 Der **Mix** deckt die halbe Lücke aus dem Netto, den Rest auf Kredit. Die **Pauschale** ist eine Belastungsprobe mit demselben Soll je erwachsener Person und einer Begrenzung auf das verfügbare Geld. 2026 verbleiben dadurch je nach Programm bis zu 119,4 Mio. € auf Kredit. Beim **Kredit** entfällt die aktuelle Umlage vollständig. Die Spalten + / − zeigen Gewinner und Verlierer in Prozent. Die Durchschnittsbeträge beziehen sich wieder auf 2026.
@@ -226,7 +284,7 @@ Die erste Spalte zeigt das Einzeljahr 2029, die folgenden drei die nicht abgezin
 
 Der Kreditweg beim BSW lässt den Familien im Vierjahreszeitraum im Schnitt 15.797 € mehr und hinterlässt 765,4 Mrd. € zusätzliche Schulden. Die drei vollständigen Umlagen ergeben über vier Jahre jeweils insgesamt +440 € je Familie und schließen die erfasste Lücke jährlich. [Alle Vierjahressummen](ergebnisse/vierjahre.csv)
 
-**Grenzen.** Das Ergebnis gilt für die sieben Hauptvarianten des sechsten Steuerlaufs und die erfassten übrigen Programmteile. Es ist eine statische Budgetrechnung mit fester Bevölkerung. Verhaltensänderungen, die spätere Verteilung von Unternehmensgewinnen und -lasten, die Finanzierung von Altansprüchen sowie der volle Nutzen öffentlicher Leistungen fehlen. Eine gesellschaftliche Rangfolge der Programme lässt sich daraus nicht ableiten.
+**Grenzen.** Die Beträge sind Szenarienwerte ohne statistische Fehlergrenzen. Restlücken und Mittelwerte eignen sich nicht für eine Rangfolge der Parteien. Das Ergebnis gilt für die sieben Hauptvarianten des sechsten Steuerlaufs und die erfassten übrigen Programmteile. Es ist eine statische Budgetrechnung mit fester Bevölkerung. Verhaltensänderungen, die spätere Verteilung von Unternehmensgewinnen und -lasten, die Finanzierung von Altansprüchen sowie der volle Nutzen öffentlicher Leistungen fehlen. Auch eine gesellschaftliche Rangfolge lässt sich daraus nicht ableiten.
 
 ## Reproduktion
 
