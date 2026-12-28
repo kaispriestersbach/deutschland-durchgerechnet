@@ -32,6 +32,9 @@ class Modell:
     rentenquote: float = .8
     konsumprofil: str = "phf"
     kanaele: tuple = KANAELE
+    kst_basis: float = 39.164161/.15  # Mrd. Euro, Kassenaufkommen 2025 durch Satz
+    renten: float = RENTEN            # Mio. Renten mit Zuschlag
+    zahlbetrag: float = 1195.         # Euro im Monat, Grundlage der Anhebung der Linken
 
     def __post_init__(self):
         werte = (self.reaktion, self.preis, self.korb, self.breite, self.weiter, self.invest,
@@ -42,7 +45,8 @@ class Modell:
                self.verteilung in ("beide", "gradient", "typ") and set(self.kanaele) <= set(KANAELE)
                and self.spitze in ("mittel", "flach", "konzentriert")
                and self.konsumprofil in ("phf", "hoch", "konstant")
-               and len(self.kanaele) == len(set(self.kanaele)), "Ungültige Parameter")
+               and len(self.kanaele) == len(set(self.kanaele))
+               and min(self.kst_basis, self.renten, self.zahlbetrag) > 0, "Ungültige Parameter")
 
 
 STANDARD = Modell()
@@ -89,7 +93,7 @@ def lohnkurve(satz):
 
 def betrieb(regel, jahr, m):
     """Kassenänderung zugunsten der Betriebe. Keine automatische BIP-Wirkung."""
-    basis = 39.164161/.15
+    basis = m.kst_basis
     kst = .15 - max(0, jahr-2027)*.01
     if regel == "erhoehen":
         return -(0.25-kst)*basis
@@ -152,8 +156,8 @@ def weitere(p, jahr, m, hh, steuer, etat, rest, arbeitgeber, vermoegen):
     def faktor(k):
         return tempo if k in m.kanaele else 0.
     # Änderungen der Beitragsgrenzen sind im Steuerbaustein enthalten.
-    rentenplus = {"bsw": 120., "linke": 1195*(53/48-1)}.get(p, 0.)
-    betrag = rentenplus*12*RENTEN/1000*faktor("rente")*m.rentenquote
+    rentenplus = {"bsw": 120., "linke": m.zahlbetrag*(53/48-1)}.get(p, 0.)
+    betrag = rentenplus*12*m.renten/1000*faktor("rente")*m.rentenquote
     rente = verteilen(hh, "renten" if p == "bsw" else "rentenwert", betrag)
     # Nominelle Zielwerte werden gegen die jeweilige Referenz geprüft.
     mindest = (13.90, 14.60, 14.60*1.019, 14.60*1.019**2)[jahr-2026]

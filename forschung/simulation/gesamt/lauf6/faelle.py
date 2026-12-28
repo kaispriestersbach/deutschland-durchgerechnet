@@ -159,14 +159,19 @@ def versicherungen(teil, m):
     return konto
 
 
+def versicherungskonto(teil, hh, m, netto):
+    k = versicherungen(teil, m)
+    k["privat"] = k["pkv_eigen"]+k["pkv_ag"]+k["werk"]
+    k["gegenkonto"] = k["ag"]-summe(hh, netto)
+    k["steuer"] = k["gegenkonto"]+k["privat"]
+    return k
+
+
 def konten(teil, hh, pakete, netto, ziel):
     vorgabe = {r["partei"]: float(r["mrd"]) for r in
                lesen("simulation/steuer/spitze/ergebnisse/abgabe.csv") if r["variante"] == "mittel"}
     for p in PARTEIEN:
-        k = versicherungen(teil, pakete[p])
-        k["privat"] = k["pkv_eigen"]+k["pkv_ag"]+k["werk"]
-        k["gegenkonto"] = k["ag"]-summe(hh, netto[p])
-        k["steuer"] = k["gegenkonto"]+k["privat"]
+        k = versicherungskonto(teil, hh, pakete[p], netto[p])
         if ziel:
             for feld, ref in (("ag", "ag"), ("pkv_eigen", "privat_eigen"), ("pkv_ag", "privat_ag"),
                               ("gegenkonto", "gegenkonto"), ("rv_eigen", "rv_selbst")):

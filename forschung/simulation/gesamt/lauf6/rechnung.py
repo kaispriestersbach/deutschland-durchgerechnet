@@ -12,10 +12,20 @@ VOLL = ("netto", "schutz", "est")
 WEGE = (*VOLL, "mix", "kopf", "kredit")
 
 
-def jahrespaket(hh, p, jahr, netto, k, last, titel, regeln, essen):
+def ohne_einkommen(posten, rueckfluss=True):
+    """Lohn neuer Stellen als Aufwand ohne zusätzliches Einkommen der Familien."""
+    for z in posten:
+        if z["art"] == "lohn":
+            z = dict(z, art="leistung")
+            if not rueckfluss:
+                z.update(rueckfluss=0., mehr=z["brutto"])
+        yield z
+
+
+def jahrespaket(hh, p, jahr, netto, k, last, titel, regeln, essen, m=STANDARD, stellen=""):
     # Die private Seite ist ein eigenes Gegenkonto. Sie beeinflusst weder die
     # Verteilung der Steuern noch die Programmdeckung.
-    start = weitere(p, jahr, STANDARD, hh, netto[p], k["steuer"], -k["privat"], -k["ag"], last)
+    start = weitere(p, jahr, m, hh, netto[p], k["steuer"], -k["privat"], -k["ag"], last)
     if p == "gruene":
         # Der alte Deckungslauf würde die SV-Regeln durch den alten Tarif ersetzen.
         # Beide neuen Veranlagungen behalten hier die Kapitalbeiträge aus Lauf 6.
@@ -30,6 +40,9 @@ def jahrespaket(hh, p, jahr, netto, k, last, titel, regeln, essen):
         gedeckt, buch = deckung.anwenden(hh, p, jahr, start, None, None, titel, regeln)
         beitrag = fsum(z["oeffentlich"] for z in buch)
     posten = ausgaben.posten(p, jahr)
+    if stellen:
+        fordere(stellen in ("stellen", "stellen_voll"), "Neue Stellen")
+        posten = list(ohne_einkommen(posten, stellen == "stellen"))
     brutto = ausgaben.anwenden(hh, gedeckt, posten)
     eigen = nutzen.entlastung(hh, p, posten, essen)
     e = nutzen.anwenden(hh, brutto, eigen)

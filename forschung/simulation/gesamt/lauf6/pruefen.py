@@ -5,6 +5,7 @@ from math import fsum
 from pathlib import Path
 
 from ...deckung import modell as deckung
+from ...finanzierung.pruefen import lesen
 from ...finanzierung.rechnung import nahe
 from ...modell import JAHRE, verteilung
 from ...nutzen import modell as nutzen
@@ -16,6 +17,7 @@ from ...steuer.versicherung.bestand import aufteilen, kontrolle
 from .auswertung import CENT, gruppe, mittel, stabil
 from .faelle import gemeinsam, konten, pruefe_steuer, regeln
 from .gewichte import gegenprobe
+from .proben import gegenproben
 from .rechnung import VOLL, WEGE, finanzieren, jahrespaket, kassen, verteilschluessel
 
 ORT = Path(__file__).resolve().parent
@@ -92,13 +94,23 @@ def bestand(aus, teil, q, pakete, probe=False):
         print(p, "geprüft", flush=True)
 
 
-def berechnen():
-    aus = defaultdict(list)
+def ausgang():
     daten, wohnungen, teile, _ = modell()
-    q = antragsmodell()
     teil = list(aufteilen(daten))
     fordere(len(teil) == len({h.id for h in teil}) == 26061 and len(list(kontrolle(teil))) == 14
             and len(list(pruefe_haushalte(wohnungen, daten, teile))) == 5, "Lauf 6")
+    return daten, wohnungen, teile, teil, antragsmodell()
+
+
+def zusatz():
+    """Gegenproben zu offenen Annahmen auf Grundlage der versionierten Hauptrechnung."""
+    daten, _, _, teil, q = ausgang()
+    return {"annahmen": list(gegenproben(teil, q, regeln(daten), lesen(ORT/"ergebnisse/gruppen.csv")))}
+
+
+def berechnen():
+    aus = defaultdict(list)
+    daten, wohnungen, teile, teil, q = ausgang()
     neu, aus["gewichte"] = gegenprobe(daten, wohnungen, teile, teil, q)
     del wohnungen, teile
     pakete = regeln(daten)
@@ -107,18 +119,26 @@ def berechnen():
     return aus
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--schreiben", action="store_true")
-    args = parser.parse_args()
-    for name, rows in berechnen().items():
+def ausgeben(tabellen, schreiben):
+    for name, rows in tabellen.items():
         pfad = ORT/"ergebnisse"/(name+".csv")
         daten = tabelle(rows).encode("utf-8")
-        if args.schreiben:
+        if schreiben:
             pfad.parent.mkdir(exist_ok=True, parents=True)
             pfad.write_bytes(daten)
         fordere(pfad.read_bytes() == daten, str(pfad))
         print(name, len(rows))
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--schreiben", action="store_true")
+    parser.add_argument("--teil", choices=("alles", "haupt", "annahmen"), default="alles",
+                        help="Hauptrechnung und zusätzliche Gegenproben lassen sich getrennt prüfen")
+    args = parser.parse_args()
+    laeufe = {"haupt": (berechnen,), "annahmen": (zusatz,)}.get(args.teil, (berechnen, zusatz))
+    for lauf in laeufe:
+        ausgeben(lauf(), args.schreiben)
 
 
 if __name__ == "__main__":

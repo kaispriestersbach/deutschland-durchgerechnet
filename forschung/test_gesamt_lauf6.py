@@ -10,12 +10,21 @@ from types import SimpleNamespace
 
 from forschung.simulation.finanzierung.pruefen import lesen
 from forschung.simulation.finanzierung.rechnung import GRUPPEN
-from forschung.simulation.gesamt.lauf6.ansicht import TABELLEN, export
+from forschung.simulation.gesamt.lauf6.ansicht import NUR_DATEI, TABELLEN, export
 from forschung.simulation.gesamt.lauf6.auswertung import gruppe, stabil
 from forschung.simulation.gesamt.lauf6.faelle import GKV, SPV, ZUSATZ, eigentum, schnitt
 from forschung.simulation.gesamt.lauf6.pruefen import ORT
-from forschung.simulation.gesamt.lauf6.rechnung import VOLL, WEGE, finanzieren, kassen, umlage
-from forschung.simulation.modell import JAHRE
+from forschung.simulation.gesamt.lauf6.proben import (ACHSEN, BERICHT, KST_BASIS, RENTEN, ZAHLBETRAG,
+                                                       Fraktionstarif, annahmen, kombinationen)
+from forschung.simulation.gesamt.lauf6.rechnung import (VOLL, WEGE, finanzieren, kassen,
+                                                        ohne_einkommen, umlage)
+from forschung.simulation.ausgaben.modell import posten
+from forschung.simulation.finanzierung.rechnung import STANDARD
+from forschung.simulation.modell import JAHRE, betrieb
+from forschung.simulation.steuer.bandbreiten.linke import Linke
+from forschung.simulation.steuer.regeln import PROGRAMM, Paket, sozial
+from forschung.simulation.steuer.versicherung.beitraege import PaketSV, Regel
+from forschung.simulation.steuer.versicherung.bestand import Mitglied
 from forschung.simulation.steuer.spitze.modell import RASTER
 from forschung.simulation.steuer.vergleich import DEZILE, PARTEIEN, TYPEN
 
@@ -30,6 +39,10 @@ def zahlen(r):
     return {k: (v if k in ("partei", "weg", "gruppe", "merkmal") or
                 (k == "probe" and "merkmal" not in r) else float(v))
             for k, v in r.items()}
+
+
+def prozent(x):
+    return format(x, ".1f").replace(".", ",")
 
 
 def index(name, *felder):
@@ -99,6 +112,62 @@ class Mechanik(unittest.TestCase):
         self.assertAlmostEqual(feld["netto", "Gesamt"]["kippt"], 200/3)
 
 
+class Annahmen(unittest.TestCase):
+    """Schalter der zusätzlichen Gegenproben. Ohne Schalter gilt die Hauptrechnung."""
+    def test_ausgangswerte(self):
+        self.assertEqual(annahmen(()), (STANDARD, ""))
+        self.assertEqual(STANDARD.kst_basis, 39.164161/.15)
+        self.assertEqual((STANDARD.renten, STANDARD.zahlbetrag), (19.087911, 1195.))
+        m, stellen = annahmen(("kst", "rente", "stellen_voll"))
+        self.assertEqual((m.kst_basis, m.renten, m.zahlbetrag, stellen),
+                         (KST_BASIS, RENTEN, ZAHLBETRAG, "stellen_voll"))
+        # Ein Punkt Körperschaftsteuer entspricht dem Finanztableau.
+        self.assertAlmostEqual(betrieb("einbehalten", 2029, m)-betrieb("einbehalten", 2029, STANDARD),
+                               .03*.5*(KST_BASIS-STANDARD.kst_basis))
+        self.assertAlmostEqual(.01*m.kst_basis, 4.295)
+        self.assertEqual(betrieb("praemie", 2026, m), betrieb("praemie", 2026, STANDARD))
+
+    def test_kombinationen(self):
+        for p, n in dict(bsw=2, union=12, fdp=4, gruene=2, linke=24, spd=2).items():
+            alle = list(kombinationen(p))
+            self.assertEqual((len(alle), len(set(alle)), alle[0]), (n, n, ()))
+        self.assertNotIn("afd", ACHSEN)
+
+    def test_beitragssatz(self):
+        a = Mitglied(lohn=4800000)
+        basis = PaketSV(Paket()).konto(a, 1)
+        for p in ("union", "fdp"):
+            m = Paket(p, PROGRAMM)
+            self.assertEqual(PaketSV(m, Regel(ziel=False)).konto(a, 1), basis)
+            neu = PaketSV(m).konto(a, 1)
+            self.assertAlmostEqual((neu.eigen+neu.arbeit)/(basis.eigen+basis.arbeit), 40/41.9, places=5)
+            privat = Mitglied(lohn=9000000, kv="privat")
+            self.assertEqual(PaketSV(m, Regel(ziel=False)).konto(privat, 1), PaketSV(Paket()).konto(privat, 1))
+        # Die übrigen Regeln bleiben. Die FDP streicht weiter die Mindestbasis für Selbständige.
+        klein = Mitglied(gewinn=600000, kv="frei", rv="ohne")
+        self.assertLess(PaketSV(Paket("fdp", PROGRAMM), Regel(ziel=False)).konto(klein, 1).eigen,
+                        PaketSV(Paket()).konto(klein, 1).eigen)
+        self.assertEqual(sozial(a, 1, "bsw", "", ziel=False), sozial(a, 1, "bsw", ""))
+
+    def test_fraktionstarif(self):
+        f, h = Fraktionstarif().steuer, Linke().steuer
+        self.assertEqual(f(1680000), 0)
+        self.assertEqual(f(8500000), 100*int(68200*(.23+.53)/2))
+        for x in (30000000, 200000000):
+            self.assertEqual(f(x+100000)-f(x), h(x+100000)-h(x))
+
+    def test_neue_stellen(self):
+        for p, namen in (("linke", {"pflege", "lehre"}), ("union", {"sold"})):
+            vor = posten(p, 2029)
+            for voll in (False, True):
+                nach = list(ohne_einkommen(vor, not voll))
+                self.assertFalse([z for z in nach if z["art"] == "lohn"])
+                for a, b in zip(vor, nach):
+                    soll = a["brutto"] if voll and a["posten"] in namen else a["mehr"]
+                    self.assertEqual(b["mehr"], soll)
+                    self.assertEqual(a["art"] == "lohn", a["posten"] in namen)
+
+
 class Ergebnisse(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -121,7 +190,7 @@ class Ergebnisse(unittest.TestCase):
             for t in TABELLEN:
                 datei = t+".csv"
                 self.assertEqual((ziel/datei).read_bytes(), (ORT/"ergebnisse"/datei).read_bytes())
-                if t in ("gewichte", "bausteine"):
+                if t in NUR_DATEI:
                     continue
                 kopf, *werte = daten[t]
                 original = tabelle(t)
@@ -248,3 +317,58 @@ class Ergebnisse(unittest.TestCase):
                     ursprung = self.j[p, 2026, weg]
                     self.gleich((ursprung["nach"]-r["nach"])*49.108221/1000,
                                 r["luecke"]-ursprung["luecke"])
+
+    def test_annahmen_und_kombinationen(self):
+        z = index("annahmen", "partei", "jahr", "probe", "weg", "gruppe")
+        paare = [(p, "+".join(k)) for p in ACHSEN for k in kombinationen(p) if k]
+        self.assertEqual(set(z), {(p, float(j), k, w, g) for p, k in paare for j in BERICHT for w in VOLL
+                                  for g in (ALLE if j == BERICHT[0] else ("Gesamt",))})
+        def direkt(r):
+            return r["saldo"]-r["luecke"]
+        for p, name in paare:
+            erstes = self.j[p, BERICHT[0], "netto"]
+            for weg in VOLL:
+                r = z[p, BERICHT[0], name, weg, "Gesamt"]
+                # Alle Änderungen treffen getrennte Konten. Die Lücke ist vor Zinsen additiv.
+                summe = fsum(direkt(z[p, BERICHT[0], k, weg, "Gesamt"])-erstes["direkt"]
+                             for k in name.split("+"))
+                self.gleich(direkt(r), erstes["direkt"]+summe)
+                self.assertTrue(r["luecke"] == 0. or r["saldo"] == 0.)
+        def delta(p, k, j=BERICHT[0]):
+            r = z[p, j, k, "netto", "Gesamt"]
+            return direkt(r)-self.j[p, j, "netto"]["direkt"], r["nach"]-self.j[p, j, "netto"]["nach"]
+        mehr = KST_BASIS-STANDARD.kst_basis
+        self.gleich(delta("linke", "kst")[0], .1*mehr)
+        self.gleich(delta("fdp", "kst")[0], -.051*mehr)
+        self.gleich(delta("union", "kst")[0], -.05*.5*.25*mehr)
+        self.gleich(delta("bsw", "rente")[0], -120*12*.8*(RENTEN-STANDARD.renten)/1000)
+        self.gleich(delta("linke", "rente")[0],
+                    -(53/48-1)*12*.8*(RENTEN*ZAHLBETRAG-STANDARD.renten*1195)/1000)
+        for j in BERICHT:
+            for p in ("linke", "union"):
+                lohn = [x for x in posten(p, j) if x["art"] == "lohn"]
+                a, b = delta(p, "stellen", j)
+                self.gleich(a, 0.)
+                self.gleich(b*49.108221/1000, -fsum(x["mehr"] for x in lohn))
+                self.gleich(delta(p, "stellen_voll", j)[0], -fsum(x["rueckfluss"] for x in lohn))
+        # Steuern und Renten verschieben nur, wer zahlt. Das Mittel nach voller Umlage bleibt.
+        for p, k in (("linke", "tarif"), ("linke", "rente"), ("bsw", "rente"),
+                     ("spd", "ziel_tarif"), ("gruene", "ziel_kapital")):
+            self.gleich(delta(p, k)[1], 0.)
+        self.gleich(-delta("gruene", "ziel_kapital")[0], self.b["gruene", 2026]["deckung"])
+
+    def test_text_folgt_tabelle(self):
+        """Die Übersicht der Gegenproben im Bericht stammt aus der versionierten Tabelle."""
+        z = index("annahmen", "partei", "jahr", "probe", "weg", "gruppe")
+        text = (ORT/"README.md").read_text(encoding="utf-8")
+        teil = text.split("<!-- annahmen -->")[1]
+        zeilen = [[x.strip().replace("**", "") for x in r.strip("|").split("|")]
+                  for r in teil.splitlines() if r.startswith("| `")]
+        self.assertGreater(len(zeilen), 15)
+        namen = {v: k for k, v in PARTEIEN.items()}
+        for probe, partei, jahr, luecke, nach, *anteile in zeilen:
+            r = [z[namen[partei], float(jahr), probe.strip("`"), w, "Gesamt"] for w in VOLL]
+            bedarf = r[0]["luecke"]-r[0]["saldo"]
+            self.assertEqual(luecke, prozent(bedarf).replace("-", "−"), probe)
+            self.assertEqual(nach, format(r[0]["nach"], "+.0f").replace("-", "−"), probe)
+            self.assertEqual(anteile, [prozent(x["gewinn"]) for x in r], probe)
