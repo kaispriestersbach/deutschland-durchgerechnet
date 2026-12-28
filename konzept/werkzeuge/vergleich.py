@@ -5,26 +5,27 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-TABELLE = ROOT / "forschung/simulation/gesamt/lauf6/ergebnisse/jahre.csv"
+TABELLE = ROOT / "forschung/simulation/gesamt/lauf7/ergebnisse/jahre.csv"
 SEITE = ROOT / "index.html"
 PARTEIEN = {"afd": "AfD", "bsw": "BSW", "union": "CDU/CSU", "fdp": "FDP",
             "gruene": "Grüne", "linke": "Die Linke", "spd": "SPD"}
 WEGE = ("netto", "schutz", "est")
+SPALTEN = ("kern", "ziele")      # vom Programm festgelegt; mit Zielen und Annahmen
 
 
 def daten():
-    ergebnis = {p: {} for p in PARTEIEN.values()}
+    ergebnis = {p: {w: {} for w in WEGE} for p in PARTEIEN.values()}
     with TABELLE.open(encoding="utf-8", newline="") as stream:
         for z in csv.DictReader(stream, delimiter=";"):
             weg = z["weg"]
             if z["jahr"] != "2026" or weg not in WEGE:
                 continue
             partei = PARTEIEN[z["partei"]]
-            werte = ergebnis[partei]
-            if weg in werte or float(z["ausfall"]) or abs(float(z["saldo"])) > 1e-6:
-                raise ValueError(f"{partei} · {weg} ist doppelt oder unvollständig finanziert")
-            werte[weg] = {k: float(z[k]) for k in ("gewinn", "median")}
-    if any(set(werte) != set(WEGE) for werte in ergebnis.values()):
+            werte, spalte = ergebnis[partei][weg], z["spalte"]
+            if spalte in werte or float(z["ausfall"]) or abs(float(z["saldo"])) > 1e-6:
+                raise ValueError(f"{partei} · {weg} · {spalte} ist doppelt oder unvollständig finanziert")
+            werte[spalte] = {k: float(z[k]) for k in ("gewinn", "median")}
+    if any(tuple(werte) != SPALTEN for wege in ergebnis.values() for werte in wege.values()):
         raise ValueError("Unvollständiger Vergleich")
     return json.dumps(ergebnis, indent=2, ensure_ascii=False, allow_nan=False)
 
@@ -44,7 +45,7 @@ def main():
         SEITE.write_text(neu, encoding="utf-8")
     elif alt != neu:
         raise SystemExit("Abweichende Zahlen in index.html. Mit --schreiben aktualisieren.")
-    print("Startseite stimmt mit den 21 vollständigen Finanzierungen 2026 überein.")
+    print("Startseite stimmt mit den 42 vollständigen Finanzierungen 2026 aus Lauf 7 überein.")
 
 
 if __name__ == "__main__":
