@@ -165,13 +165,13 @@ class Ergebnisse(unittest.TestCase):
             for p in ("bsw", "linke"):
                 for s in ("kern", "ziele"):
                     self.assertEqual(mehrheit(p, s, jahr), [True]*3)
-            for p in ("union", "gruene"):
+            for p in ("union", "gruene", "spd"):
                 self.assertEqual(mehrheit(p, "kern", jahr), [False]*3)
             self.assertEqual(mehrheit("gruene", "ziele", jahr), [True]*3)
             for p in ("afd", "fdp"):
                 self.assertEqual(mehrheit(p, "kern", jahr), mehrheit(p, "ziele", jahr))
-        self.assertEqual(mehrheit("spd", "kern", "2026"), [False, False, True])
-        self.assertEqual(mehrheit("spd", "kern", "2029"), [False]*3)
+            self.assertEqual(mehrheit("union", "ziele", jahr), [False, False, True])
+        self.assertEqual(mehrheit("spd", "ziele", "2026"), [True]*3)
         self.assertEqual(mehrheit("spd", "ziele", "2029"), [False, True, True])
 
     def test_bericht_folgt_tabellen(self):
@@ -191,6 +191,21 @@ class Ergebnisse(unittest.TestCase):
         # Mehrheit der Linken in allen Proben.
         self.assertTrue(all(float(r["gewinn"]) > 80 for k, r in proben.items() if k[0] == "linke"))
         self.assertLess(float(proben["bsw", "kern", "2026", "gebunden", "schutz"]["gewinn"]), 50)
+        # Entschiedene Grenzfälle: Nur zwei davon verschieben eine Mehrheit.
+        wechsel = {(p, probe, jahr, w) for (p, s, jahr, probe, w), r in proben.items()
+                   if s == "kern" and probe.startswith(("ohne_", "mit_"))
+                   and (float(r["gewinn"]) > 50) != (float(self.jahre[p, s, jahr, w]["gewinn"]) > 50)}
+        self.assertEqual(wechsel, {("afd", "ohne_splitting", "2026", "schutz"),
+                                   ("afd", "ohne_splitting", "2029", "schutz"),
+                                   ("spd", "mit_rente", "2026", "est")})
+
+    def test_grenzfaelle(self):
+        for p in ("spd", "gruene"):
+            self.assertEqual(set(teile(p, "steuer")["sv"]), {"annahme"})
+        for p in ("bsw", "linke"):
+            self.assertIn("kern", teile(p, "steuer")["sv"])
+        for p, b in (("afd", "familie"), ("bsw", "mini"), ("gruene", "mini")):
+            self.assertIn("kern", teile(p, "steuer")[b])
 
 
 if __name__ == "__main__":

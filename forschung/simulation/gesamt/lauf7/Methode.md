@@ -2,18 +2,18 @@
 
 [Ergebnisse](README.md) · [Zuordnung](zuordnung.csv) · [Beschlossene Regel](../Zielregel.md) · [Methode von Lauf 6](../lauf6/Methode.md)
 
-Lauf 7 übernimmt Haushalte, Steuerrechnung, Umlagen und Jahreskonten aus Lauf 6. Neu sind die Trennung in zwei Spalten und zwei korrigierte Eingaben. Beide Spalten rechnen mit denselben 159.901 Teilfällen. Die feinere Aufteilung gegenüber Lauf 6 entsteht durch die zusätzlichen Steuerpakete und ändert keine Summe.
+Lauf 7 übernimmt Haushalte, Steuerrechnung, Umlagen und Jahreskonten aus Lauf 6. Neu sind die Trennung in zwei Spalten und zwei korrigierte Eingaben. Beide Spalten rechnen mit denselben 168.880 Teilfällen. Die feinere Aufteilung gegenüber Lauf 6 entsteht durch die zusätzlichen Steuerpakete und ändert keine Summe.
 
 ## Wie ordnen wir zu?
 
 Die Tabelle [zuordnung.csv](zuordnung.csv) enthält jeden gebuchten Posten mit Registerkennung, Spalte und Grund. Der Code liest sie direkt. Ein Posten ohne Zuordnung bricht den Lauf ab.
 
-* `kern` bedeutet: Das Programm nennt eine Höhe oder legt die Änderung eindeutig fest, etwa durch Abschaffung oder vollständige Übernahme.
+* `kern` bedeutet: Das Programm nennt eine Höhe oder legt die Änderung eindeutig fest, etwa durch Abschaffung oder eine genannte Rechenregel.
 * `annahme` bedeutet: Das Programm nennt ein Ziel ohne Weg oder eine Maßnahme ohne Höhe. Der Betrag stammt aus einer Studie oder von uns.
 
-Bei Zweifeln haben wir die Stelle im veröffentlichten Wahlprogramm nachgelesen. Das Register allein reicht nicht. Beim [Familiensplitting der AfD (S. 60)](https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=60) und bei den [Netzentgelten der Grünen (S. 17)](https://cms.gruene.de/uploads/assets/Gruenes-Bundestagswahlprogramm-2025.pdf#page=17) führt es keinen Wert, obwohl der Text die Änderung festlegt.
+Bei Zweifeln haben wir die Stelle im veröffentlichten Wahlprogramm nachgelesen. Das Register allein reicht nicht. Beim [Familiensplitting der AfD (S. 60)](https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=60) und bei den [Netzentgelten der Grünen (S. 17)](https://cms.gruene.de/uploads/assets/Gruenes-Bundestagswahlprogramm-2025.pdf#page=17) führt es keinen Wert, obwohl der Text die Änderung beschreibt. Die [Grenzfälle](../Zielregel.md#grenzfälle) hat die Projektleitung einzeln entschieden.
 
-**Auch im Kern stecken Annahmen.** Sie betreffen die Umsetzung, nicht die Höhe des Vorhabens. Beispiele sind der Tarifverlauf der Linken bis 85.000 €, die Laufzeit ihres Bildungsfonds, der Anteil einbehaltener Gewinne bei der Union und die Nutzung des kostenlosen Mittagessens. Alle Steuerregeln gelten sofort, auch wenn ein Programm wie bei den Minijobs der Grünen eine schrittweise Einführung vorsieht.
+**Auch im Kern stecken Annahmen.** Sie betreffen die Umsetzung, nicht die Höhe des Vorhabens. Beispiele sind die vollständige Übernahme der Netzentgelte bei den Grünen, ein Zielwert von 24,9 % für „unter 25 Prozent“ bei der FDP, der Tarifverlauf der Linken bis 85.000 €, die Laufzeit ihres Bildungsfonds, der Anteil einbehaltener Gewinne bei der Union und die Nutzung des kostenlosen Mittagessens. Alle Steuerregeln gelten sofort, auch wenn ein Programm wie bei den Minijobs der Grünen eine schrittweise Einführung vorsieht.
 
 **Einige Steuerblöcke enthalten beides.** Wir trennen sie so:
 
@@ -24,7 +24,6 @@ Bei Zweifeln haben wir die Stelle im veröffentlichten Wahlprogramm nachgelesen.
 | CDU/CSU, Bürgergeld | Karenzzeit entfällt | Neue Freibeträge für Erwerbstätige |
 | FDP, Sozialversicherung | Beiträge Selbständiger nach Einnahmen | Senkung auf 40 % |
 | Grüne, Familie | Pauschbetrag von 1.500 €, hälftige Anrechnung des Kindergelds | Gutschrift für Alleinerziehende, höherer Betreuungsabzug |
-| Grüne, Sozialversicherung | Einbezug nicht abgesicherter Selbständiger | Beiträge auf Kapitalerträge |
 | Die Linke, Familie | Alle bezifferten Teile | Nur hälftige Anrechnung beim Unterhaltsvorschuss |
 | Die Linke, Pflege | 100.000 Stellen in Heimen | 100.000 Pflegekräfte in Krankenhäusern |
 
@@ -57,6 +56,9 @@ Das [Finanzministerium Baden-Württemberg, S. 1](https://fm.baden-wuerttemberg.d
 | `kst_alt`, `kst_2028` | Basis der Körperschaftsteuer von 261,1 oder 429,5 Mrd. € |
 | `rente_alt` | Zuschlag nur für Altersrenten wie in Lauf 6 |
 | `gebunden` | Zusätzliche Rentenbeiträge decken keine laufenden Ausgaben |
+| `mit_rente` | Kern von SPD und Grünen mit vollem Rentenbeitrag der Selbständigen |
+| `ohne_mini` | Kern von BSW und Grünen ohne Überführung der Minijobs |
+| `ohne_betrieb` | Kern von FDP und Union ohne niedrigere Unternehmenssteuern |
 | `stellen`, `stellen_voll` | Neue Stellen ohne zusätzliches Einkommen der Familien, mit und ohne Rückfluss von Abgaben |
 | `tarif` | Tarif der Bundestagsfraktion der Linken statt eigener Kurve |
 | `ohne_splitting`, `ohne_netz` | AfD-Kern ohne Familiensplitting, Kern der Grünen ohne Netzentgelte |
@@ -66,4 +68,4 @@ python3 -B -m forschung.simulation.gesamt.lauf7.pruefen
 python3 -B -m unittest forschung.test_gesamt_lauf7
 ```
 
-Der Prüflauf braucht mit sechs Prozessen rund zweieinhalb Minuten. Mit `--schreiben` erzeugt er die Tabellen neu. `python3 -B -m forschung.simulation.gesamt.lauf7.text` setzt danach die Tabellen im Bericht ein.
+Der Prüflauf braucht mit sechs Prozessen rund drei Minuten. Mit `--schreiben` erzeugt er die Tabellen neu. `python3 -B -m forschung.simulation.gesamt.lauf7.text` setzt danach die Tabellen im Bericht ein.

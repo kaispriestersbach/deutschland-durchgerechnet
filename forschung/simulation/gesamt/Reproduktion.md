@@ -28,7 +28,7 @@ python3 -B -m forschung.simulation.gesamt.lauf6.ansicht
 
 ## Lauf 7 mit Kern und Zielen
 
-[Lauf 7](lauf7/README.md) rechnet jedes Programm zweimal, einmal nur mit festgelegten Vorhaben und einmal mit Zielen und Annahmen. Die [Regel](Zielregel.md) hat die Projektleitung am 28. Dezember 2026 beschlossen. Vier eigene Tabellen enthalten 168 Jahreskonten, 2.520 Gruppenwerte, 56 Bausteinzeilen und 204 Gegenproben. Mit den Eingaben von Lauf 6 trifft die zweite Spalte dessen Gruppentabelle.
+[Lauf 7](lauf7/README.md) rechnet jedes Programm zweimal, einmal nur mit festgelegten Vorhaben und einmal mit Zielen und Annahmen. Die [Regel](Zielregel.md) hat die Projektleitung am 28. Dezember 2026 beschlossen und am 29. Dezember Grenzfälle entschieden. Vier eigene Tabellen enthalten 168 Jahreskonten, 2.520 Gruppenwerte, 56 Bausteinzeilen und 228 Zeilen mit Gegenproben. Mit den Eingaben von Lauf 6 trifft die zweite Spalte dessen Gruppentabelle.
 
 ```sh
 python3 -B -m forschung.simulation.gesamt.lauf7.pruefen

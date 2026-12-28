@@ -31,23 +31,26 @@ STAND = {}      # gemeinsamer Bestand, wird an die Rechenprozesse vererbt
 # Je Probe eine Änderung gegenüber der jeweiligen Spalte.
 PROBEN = {
     "afd": {"kern": ("ohne_splitting",)},
-    "bsw": {s: ("rente_alt", "gebunden") for s in SPALTEN},
-    "union": {"kern": ("kst_alt", "kst_2028"), "ziele": ("kst_alt", "kst_2028", "stellen", "stellen_voll")},
-    "fdp": {s: ("kst_alt", "kst_2028") for s in SPALTEN},
-    "gruene": {"kern": ("ohne_netz", "gebunden"), "ziele": ("gebunden",)},
+    "bsw": {"kern": ("rente_alt", "gebunden", "ohne_mini"), "ziele": ("rente_alt", "gebunden")},
+    "union": {"kern": ("kst_alt", "kst_2028", "ohne_betrieb"), "ziele": ("kst_alt", "kst_2028", "stellen", "stellen_voll")},
+    "fdp": {"kern": ("kst_alt", "kst_2028", "ohne_betrieb"), "ziele": ("kst_alt", "kst_2028")},
+    "gruene": {"kern": ("ohne_netz", "ohne_mini", "mit_rente"), "ziele": ("gebunden",)},
     "linke": {s: ("kst_alt", "kst_2028", "rente_alt", "stellen", "stellen_voll", "tarif", "gebunden")
               for s in SPALTEN},
-    "spd": {s: ("gebunden",) for s in SPALTEN},
+    "spd": {"kern": ("mit_rente",), "ziele": ("gebunden",)},
 }
+# Grenzfälle der Zuordnung. Ein Steuerblock kommt hinzu oder entfällt im Kern.
+BLOCK = {"ohne_splitting": dict(ohne=("familie",)), "ohne_mini": dict(ohne=("mini",)),
+         "mit_rente": dict(dazu=("sv",))}
 
 
 def pakete(haupt):
     """Hauptpakete für „ziele“, dazu Kernpakete und abweichende Steuerproben."""
     fordere({p for p, _, _ in zuordnung()} == PARTEIEN.keys(), "Parteien")
     neu = {(p, "kern"): kernpaket(p, haupt[p]) for p in PARTEIEN}
-    afd = neu["afd", "kern"]
-    neu["afd", "ohne_splitting"] = PaketSV(replace(
-        afd.modell, aktiv=tuple(b for b in afd.modell.aktiv if b != "familie")), afd.regel)
+    for p, spalten in PROBEN.items():
+        for probe in sorted(BLOCK.keys() & set(spalten["kern"])):
+            neu[p, "kern", probe] = kernpaket(p, haupt[p], **BLOCK[probe])
     neu["linke", "ziele", "tarif"] = PaketSV(Fraktionstarif(), haupt["linke"].regel)
     linke = neu["linke", "kern"]
     neu["linke", "kern", "tarif"] = PaketSV(
@@ -56,9 +59,7 @@ def pakete(haupt):
 
 
 def veranlagung(p, spalte, probe):
-    if probe == "ohne_splitting":
-        return p, probe
-    if probe == "tarif":
+    if probe == "tarif" or probe in BLOCK:
         return p, spalte, probe
     return p if spalte == "ziele" else (p, spalte)
 
@@ -78,7 +79,7 @@ def rechne(auftrag):
     netto = {p: STAND["netto"][key], "angleichung": STAND["netto"][key]}
     if p == "gruene" and spalte == "ziele":
         netto["angleichung"] = STAND["netto"]["angleichung"]
-    m = jahresmodell(p, spalte, parameter(probe))
+    m = jahresmodell(p, spalte, parameter(probe), ("betrieb",) if probe == "ohne_betrieb" else ())
     wahl = ausgabenwahl(p, spalte, ("netz",) if probe == "ohne_netz" else ())
     schuld = dict.fromkeys(VOLL, 0.)
     aus = {"bausteine": [], "jahre": [], "gruppen": [], "proben": []}

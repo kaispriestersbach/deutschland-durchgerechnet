@@ -44,9 +44,10 @@ def teile(p, bereich):
     return {name: t for (partei, b, name), t in zuordnung().items() if (partei, b) == (p, bereich)}
 
 
-def kernpaket(p, haupt):
+def kernpaket(p, haupt, ohne=(), dazu=()):
     """Nur Steuerblöcke, deren Höhe das Programm nennt oder eindeutig festlegt."""
-    aktiv = tuple(b for b in BLOECKE if "kern" in teile(p, "steuer").get(b, ()))
+    aktiv = tuple(b for b in BLOECKE if b not in ohne
+                  and (b in dazu or "kern" in teile(p, "steuer").get(b, ())))
     modell = haupt.modell
     if p == "bsw":
         modell = Paket(p, PROGRAMM)      # ohne den angenommenen Kindergeldbetrag
@@ -58,10 +59,10 @@ def kernpaket(p, haupt):
                    replace(haupt.regel, ziel=False, kern=True))
 
 
-def jahresmodell(p, spalte, m=KORREKTUR):
+def jahresmodell(p, spalte, m=KORREKTUR, ohne=()):
     if spalte == "ziele":
         return m
-    aus = {k for k, t in teile(p, "jahr").items() if "kern" not in t}
+    aus = {k for k, t in teile(p, "jahr").items() if "kern" not in t} | set(ohne)
     return replace(m, kanaele=tuple(k for k in m.kanaele if k not in aus))
 
 

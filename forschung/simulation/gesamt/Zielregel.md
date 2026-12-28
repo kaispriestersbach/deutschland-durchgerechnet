@@ -15,11 +15,24 @@ Für jede Programmstelle gelten dieselben Fragen, bei Einnahmen wie bei Ausgaben
 
 Es zählt der Wortlaut des Programms, nicht allein der Eintrag im Register. Schätzungen der Parteien selbst, etwa 17 und 18 Mrd. € bei der Linken, erscheinen als Parteiangabe neben dem Ergebnis.
 
-**Grenzfälle.** Eine Bundeswehr mit 203.000 Soldatinnen und Soldaten ist ein Bestand, kein Schritt dorthin. Sie gehört in die zweite Spalte, ebenso die 100.000 Pflegekräfte in Krankenhäusern. Die Einstellung von 160.000 Lehrkräften und die Schaffung von 100.000 Stellen in Pflegeheimen bleiben im Kern.
+## Grenzfälle
 
-**Zwei Beispiele wurden nachträglich korrigiert.** Vor der Entscheidung nannte die KI das Familiensplitting der AfD und die Netzentgelte der Grünen als Maßnahmen ohne Höhe. Nach dem Programmtext legen beide Stellen die Änderung fest. Sie stehen deshalb im Kern. [Lauf 7](lauf7/README.md#was-kann-das-ergebnis-noch-kippen) zeigt den Kern auch ohne sie.
+Die Projektleitung hat am 29. Dezember 2026 vier Grenzfälle entschieden. [Lauf 7](lauf7/README.md#was-kann-das-ergebnis-noch-kippen) zeigt zu jedem eine Gegenprobe.
 
-**Noch zu bestätigen.** Die Regel ist beschlossen. Die [Zuordnung der einzelnen Posten](lauf7/zuordnung.csv) stammt von KI und wurde an Zweifelsfällen mit dem Programmtext verglichen. Die Projektleitung hat sie noch nicht Zeile für Zeile bestätigt.
+| Posten | Entscheidung | Grund |
+|---|---|---|
+| Rente der Selbständigen bei SPD und Grünen | Zweite Spalte | Kein Beitrag genannt. Die SPD will „gute Lösungen“ (S. 25), die Grünen „faire Bedingungen“ (S. 98) |
+| Familiensplitting der AfD | Kern | Das Programm beschreibt die Rechenregel (S. 60) |
+| Minijobs bei BSW und Grünen | Kern | Die Änderung ist eindeutig, nur das Tempo ist bei den Grünen offen |
+| Unternehmenssteuern bei FDP und Union, Netzentgelte bei den Grünen | Kern | Höchstwert genannt (S. 15 und S. 16) oder Übernahme ohne Einschränkung (S. 17). „Vollständig“ ist unsere Lesart |
+
+BSW und Linke beziehen alle Erwerbstätigen ohne Vorbehalt in die Rente ein. Das bleibt im Kern.
+
+**Kleinere Fälle.** Eine Bundeswehr mit 203.000 Soldatinnen und Soldaten ist ein Bestand, kein Schritt dorthin. Sie gehört in die zweite Spalte, ebenso die 100.000 Pflegekräfte in Krankenhäusern. Die Einstellung von 160.000 Lehrkräften und die Schaffung von 100.000 Stellen in Pflegeheimen bleiben im Kern.
+
+**Zwei Beispiele wurden korrigiert.** Vor dem Beschluss der Regel nannte die KI das Familiensplitting der AfD und die Netzentgelte der Grünen als Maßnahmen ohne Höhe. Die Prüfung am Programmtext ergab eine andere Einordnung, die nun entschieden ist.
+
+**Übrige Posten.** Die [Zuordnung](lauf7/zuordnung.csv) stammt von KI und wurde an Zweifelsfällen mit dem Programmtext verglichen. Außer den Grenzfällen hat die Projektleitung sie nicht einzeln bestätigt.
 
 ## Was wurde außerdem entschieden?
 
