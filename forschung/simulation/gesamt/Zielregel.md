@@ -1,12 +1,41 @@
 # Wie gehen Ziele und unbezifferte Maßnahmen in die Rechnung ein?
 
-**Vorschlag an die Projektleitung vom 28. Dezember 2026 · nicht beschlossen.** Die Hauptwerte von [Lauf 6](lauf6/README.md) sind unverändert. Der Vorschlag stammt von KI. Eine unabhängige Fachprüfung steht aus.
+**Beschlossen von der Projektleitung am 28. Dezember 2026.** Umgesetzt in [Lauf 7](lauf7/README.md). Vorschlag und Text stammen von KI. Eine unabhängige Fachprüfung steht aus.
 
-**Empfehlung: Kern und Ziele getrennt rechnen und immer nebeneinander zeigen.** Der Kern enthält nur Maßnahmen, bei denen das Programm sagt, was der Staat tut und in welcher Höhe. Eine zweite, gleichrangige Spalte rechnet alle bezifferten Ziele als erreicht. Eine Aussage über Mehrheiten gilt nur dann als stabil, wenn beide Spalten übereinstimmen.
+**Kern und Ziele werden getrennt gerechnet und immer nebeneinander gezeigt.** Der Kern enthält nur, was das Programm selbst beziffert oder eindeutig festlegt. Die zweite Spalte heißt „mit Zielen und Annahmen“ und umfasst alles, was Lauf 6 bucht. Eine Aussage über Mehrheiten gilt erst als stabil, wenn beide Spalten übereinstimmen.
+
+## Die Regel im Wortlaut
+
+Für jede Programmstelle gelten dieselben Fragen, bei Einnahmen wie bei Ausgaben.
+
+1. **Nennt das Programm eine Höhe oder legt es die Änderung eindeutig fest?** Es ändert einen Satz, zahlt einen Betrag, setzt einen Preis fest, schafft etwas ab oder stellt eine genannte Zahl von Menschen ein. Dann gehört die Stelle zum **Kern**, auch wenn das Register sie als Ziel führt. Beispiel ist das Ticket für 49 €.
+2. **Steht nur ein messbares Ergebnis im Programm?** Der Weg dorthin fehlt, etwa bei einer Quote oder einem Personalbestand. Dann gehört die Stelle in die Spalte **mit Zielen und Annahmen**. Dort gilt das Ziel als erreicht, im genannten Jahr oder nach gleichmäßigem Aufbau bis 2029.
+3. **Steht eine Maßnahme ohne Höhe im Programm, die Lauf 6 trotzdem bucht?** Auch sie gehört in die zweite Spalte. Wir nennen die Studie oder die eigene Annahme, aus der die Höhe stammt.
+4. **Fehlt eine brauchbare Annahme?** Dann bleibt der Posten **offen** und zählt nicht als null. Er fehlt in beiden Spalten.
+
+Es zählt der Wortlaut des Programms, nicht allein der Eintrag im Register. Schätzungen der Parteien selbst, etwa 17 und 18 Mrd. € bei der Linken, erscheinen als Parteiangabe neben dem Ergebnis.
+
+**Grenzfälle.** Eine Bundeswehr mit 203.000 Soldatinnen und Soldaten ist ein Bestand, kein Schritt dorthin. Sie gehört in die zweite Spalte, ebenso die 100.000 Pflegekräfte in Krankenhäusern. Die Einstellung von 160.000 Lehrkräften und die Schaffung von 100.000 Stellen in Pflegeheimen bleiben im Kern.
+
+**Zwei Beispiele wurden nachträglich korrigiert.** Vor der Entscheidung nannte die KI das Familiensplitting der AfD und die Netzentgelte der Grünen als Maßnahmen ohne Höhe. Nach dem Programmtext legen beide Stellen die Änderung fest. Sie stehen deshalb im Kern. [Lauf 7](lauf7/README.md#was-kann-das-ergebnis-noch-kippen) zeigt den Kern auch ohne sie.
+
+**Noch zu bestätigen.** Die Regel ist beschlossen. Die [Zuordnung der einzelnen Posten](lauf7/zuordnung.csv) stammt von KI und wurde an Zweifelsfällen mit dem Programmtext verglichen. Die Projektleitung hat sie noch nicht Zeile für Zeile bestätigt.
+
+## Was wurde außerdem entschieden?
+
+* **Körperschaftsteuer.** Beide Spalten rechnen mit 393,2 statt 261,1 Mrd. €. Das ist die Basis aus dem [Finanztableau in BT-Drucksache 21/323, S. 14](https://dserver.bundestag.de/btd/21/003/2100323.pdf#page=14), umgerechnet auf 2025. Die [Methode von Lauf 7](lauf7/Methode.md#welche-eingaben-sind-korrigiert) zeigt den Rechenweg.
+* **Renten.** Der Zuschlag gilt für alle 26,2 Mio. Renten nach [DRV-Statistik Band 236, S. 23](https://www.deutsche-rentenversicherung.de/SharedDocs/Downloads/DE/Statistiken-und-Berichte/statistikpublikationen/statistikband_rente.pdf?__blob=publicationFile#page=23).
+* **Neue Stellen.** Sie bleiben eine Gegenprobe. Wie viele Kräfte aus anderen Stellen kommen, ist nicht belegt.
+
+Lauf 6 und die [eingefrorene Fassung](README.md) bleiben bytegleich.
+
+# Grundlage der Entscheidung
+
+Die folgenden Abschnitte geben die Vorlage wieder. Sie zeigte nur die vier größten Ziele und nicht, wie viel an Maßnahmen ohne Höhe hängt. Dieser Teil ist größer, etwa beim Tarif des BSW. Die Ergebnisse von Lauf 7 zeigen ihn erstmals.
 
 ## Warum braucht es eine Regel?
 
-Das [Register](../../programmauftrag/r0/konsens/register.csv) unterscheidet Maßnahmen und Ziele. Die Hauptrechnung folgt dieser Unterscheidung bisher nicht. Sie bucht einige Ziele als erreicht und lässt andere Vorhaben offen. Betroffen sind mindestens sechs Programme.
+Das [Register](../../programmauftrag/r0/konsens/register.csv) unterscheidet Maßnahmen und Ziele. Die Hauptrechnung von Lauf 6 folgt dieser Unterscheidung nicht. Sie bucht einige Ziele als erreicht und lässt andere Vorhaben offen. Betroffen sind mindestens sechs Programme.
 
 | Partei | Ziel im Register, PDF-Seite | So rechnet Lauf 6 | Größenordnung |
 |---|---|---|---|
@@ -41,25 +70,3 @@ Für C spricht, dass weder A noch B neutral ist. Die Wahl verschiebt Mehrheiten 
 | SPD | 55,6 | **25,2** | 68,5 | **43,0** | 81,3 | 56,5 |
 
 Fett steht, wo die Mehrheit wechselt. „Ohne“ lässt jeweils nur das eine große Ziel aus den ersten vier Zeilen oben weg. Die kleineren Ziele sind darin weiter enthalten.
-
-## Die Regel im Wortlaut
-
-Für jede Programmstelle gelten dieselben drei Fragen, bei Einnahmen wie bei Ausgaben.
-
-1. **Sagt das Programm, was der Staat tut und in welcher Höhe?** Er ändert einen Satz, zahlt einen Betrag, setzt einen Preis fest oder stellt eine genannte Zahl von Menschen ein. Dann gehört die Stelle zum **Kern**, auch wenn das Register sie als Ziel führt. Beispiel ist das Ticket für 49 €.
-2. **Steht nur ein messbares Ergebnis im Programm?** Der Weg dorthin fehlt, etwa bei einer Quote oder einem Personalbestand. Dann gehört die Stelle zur Spalte **mit Zielen**. Dort wird das Ziel genau erreicht. Es gilt das genannte Jahr, sonst ein gleichmäßiger Aufbau bis 2029. Fehlt ein Tarif, nennen wir die verwendete Lesart.
-3. **Fehlt beides?** Dann bleibt der Posten **offen**. Er zählt nicht als null. Wir nennen je Partei die Zahl der offenen Posten und ob sie die Lücke eher vergrößern oder verkleinern.
-
-Schätzungen der Parteien selbst, etwa 17 und 18 Mrd. € bei der Linken, erscheinen als Parteiangabe neben dem Ergebnis. Sie gehen in keine der beiden Spalten ein, solange wir sie nicht nachrechnen können.
-
-**Grenzfälle.** Eine Bundeswehr mit 203.000 Soldatinnen und Soldaten ist ein Bestand, kein Schritt dorthin. Nach dem Vorschlag gehört sie zu den Zielen, ebenso die 100.000 zusätzlichen Pflegekräfte in Krankenhäusern. Die Einstellung von 160.000 Lehrkräften und die Schaffung von 100.000 Stellen in Pflegeheimen bleiben im Kern. Die Einordnung im Register stammt aus KI-Lesungen. Vor einem neuen Lauf sollte die Projektleitung die Liste der Ziele einzeln bestätigen.
-
-## Was ist zu entscheiden?
-
-1. **Welche Regel gilt?** Empfehlung C mit dem Wortlaut oben.
-2. **Welche Rechengrößen ändern sich im nächsten Lauf?** Zwei Korrekturen sind an der Quelle belegt, der dritte Punkt bleibt offen. Alle drei hängen nicht von der Zielregel ab.
-   * *Körperschaftsteuer.* Empfehlung: Basis 429,5 statt 261,1 Mrd. €. Grundlage ist das [Finanztableau in BT-Drucksache 21/323, S. 14](https://dserver.bundestag.de/btd/21/003/2100323.pdf#page=14). Der Wert gilt in Preisen von 2028 und ist noch nicht auf 2025 umgerechnet. Das sollte vor dem neuen Lauf geschehen.
-   * *Renten.* Empfehlung: Zuschlag für alle 26,2 Mio. Renten nach [DRV-Statistik Band 236, S. 23](https://www.deutsche-rentenversicherung.de/SharedDocs/Downloads/DE/Statistiken-und-Berichte/statistikpublikationen/statistikband_rente.pdf?__blob=publicationFile#page=23). Das BSW fordert ihn für alle Renten. Ein höheres Rentenniveau wirkt ebenfalls auf alle Rentenarten.
-   * *Neue Stellen.* Empfehlung: weiter als Spanne zeigen. Wie viele Kräfte aus anderen Stellen kommen, ist nicht belegt.
-
-Nach der Entscheidung entsteht ein **neuer Lauf mit eigenen Tabellen**. Lauf 6 und die [eingefrorene Fassung](README.md) bleiben bytegleich. Bis dahin gelten die Hauptwerte von Lauf 6 mit den dort genannten Einschränkungen.

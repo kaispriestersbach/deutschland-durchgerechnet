@@ -26,6 +26,15 @@ python3 -B -m unittest forschung.test_gesamt_lauf6
 python3 -B -m forschung.simulation.gesamt.lauf6.ansicht
 ```
 
+## Lauf 7 mit Kern und Zielen
+
+[Lauf 7](lauf7/README.md) rechnet jedes Programm zweimal, einmal nur mit festgelegten Vorhaben und einmal mit Zielen und Annahmen. Die [Regel](Zielregel.md) hat die Projektleitung am 28. Dezember 2026 beschlossen. Vier eigene Tabellen enthalten 168 Jahreskonten, 2.520 Gruppenwerte, 56 Bausteinzeilen und 204 Gegenproben. Mit den Eingaben von Lauf 6 trifft die zweite Spalte dessen Gruppentabelle.
+
+```sh
+python3 -B -m forschung.simulation.gesamt.lauf7.pruefen
+python3 -B -m unittest forschung.test_gesamt_lauf7
+```
+
 ## Ergänzungen bei der Zusammenführung in main
 
 Für den exakten Berichtsstand gilt [9e91bc4 mit der ursprünglichen Prüfliste über 1.301 Dateien](https://github.com/kaispriestersbach/deutschland-durchgerechnet/tree/9e91bc420734bd239f94da71e74dab920d3970d4/forschung/simulation/gesamt). Die Tabelle unten dokumentiert die Eingaben dieser Fassung. Der integrierte Stand enthält zusätzlich die folgenden Erweiterungen. Die Prüfliste im jeweiligen Checkout gehört zu dessen Dateistand.

@@ -22,7 +22,8 @@ def ohne_einkommen(posten, rueckfluss=True):
         yield z
 
 
-def jahrespaket(hh, p, jahr, netto, k, last, titel, regeln, essen, m=STANDARD, stellen=""):
+def jahrespaket(hh, p, jahr, netto, k, last, titel, regeln, essen, m=STANDARD, stellen="",
+                wahl=None, fall="teil"):
     # Die private Seite ist ein eigenes Gegenkonto. Sie beeinflusst weder die
     # Verteilung der Steuern noch die Programmdeckung.
     start = weitere(p, jahr, m, hh, netto[p], k["steuer"], -k["privat"], -k["ag"], last)
@@ -37,9 +38,11 @@ def jahrespaket(hh, p, jahr, netto, k, last, titel, regeln, essen, m=STANDARD, s
         for feld in ("geld", "budget"):
             gedeckt[feld] = [x+y for x, y in zip(start[feld], delta)]
     else:
-        gedeckt, buch = deckung.anwenden(hh, p, jahr, start, None, None, titel, regeln)
+        gedeckt, buch = deckung.anwenden(hh, p, jahr, start, None, None, titel, regeln, fall)
         beitrag = fsum(z["oeffentlich"] for z in buch)
     posten = ausgaben.posten(p, jahr)
+    if wahl is not None:
+        posten = list(wahl(posten))
     if stellen:
         fordere(stellen in ("stellen", "stellen_voll"), "Neue Stellen")
         posten = list(ohne_einkommen(posten, stellen == "stellen"))

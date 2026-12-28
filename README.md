@@ -8,7 +8,7 @@ Ich bin [Kai Spriestersbach](https://github.com/kaispriestersbach). Mit „Deuts
 >
 > Die Zahlen sind vorläufige Modellrechnungen für ausgewählte Maßnahmen. Eine unabhängige fachliche Prüfung steht aus. Aus den Ergebnissen lässt sich keine Wahlempfehlung ableiten.
 
-[**Modellvergleich ausprobieren**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/#simulation) · [**Ergebnisse**](forschung/simulation/gesamt/lauf6/README.md) · [**Annahmen und Quellen**](forschung/simulation/gesamt/lauf6/Methode.md) · [**Stand und offene Fragen**](konzept/Projektentscheidung.md) · [**Aufgaben auf GitHub**](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/72)
+[**Modellvergleich ausprobieren**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/#simulation) · [**Ergebnisse**](forschung/simulation/gesamt/lauf7/README.md) · [**Annahmen und Quellen**](forschung/simulation/gesamt/lauf7/Methode.md) · [**Stand und offene Fragen**](konzept/Projektentscheidung.md) · [**Aufgaben auf GitHub**](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/72)
 
 ## Woran ich das Experiment messe
 
@@ -24,8 +24,11 @@ Eine Partei verspricht Entlastungen. Wer trägt die Kosten, wenn die im Programm
 
 **Bei 35 von 70 Kombinationen aus Partei und Einkommenszehntel wechselt 2026 das Vorzeichen des durchschnittlichen Familieneffekts**, je nachdem, wie ich dieselbe Finanzierungslücke verteile. Der Mittelwert über alle Familien [eignet sich dagegen nicht als Rangfolge](forschung/simulation/gesamt/lauf6/README.md#was-sagt-der-mittelwert-nach-umlage-aus), weil Gewinne und Belastungen der Betriebe sowie der Nutzen vieler öffentlicher Leistungen darin fehlen. Ein Beispiel lässt sich [direkt auf der Projektseite ausprobieren](https://kaispriestersbach.github.io/deutschland-durchgerechnet/#simulation). Die zusätzlichen Finanzierungsregeln sind Annahmen des Experiments.
 
+**Der neue [Lauf 7](forschung/simulation/gesamt/lauf7/README.md) trennt, was im Programm steht, von dem, was wir ergänzen.** Bei CDU/CSU, Grünen und SPD hängen viele Mehrheiten an Posten, für die das Programm keine Höhe nennt. Das interaktive Beispiel auf der Projektseite beruht noch auf Lauf 6.
+
 | Was möchtest Du prüfen? | Hier findest Du es |
 |---|---|
+| Was folgt aus dem Programm selbst, was aus Annahmen? | [Kern und Ziele nebeneinander](forschung/simulation/gesamt/lauf7/README.md) · [Zuordnung aller Posten](forschung/simulation/gesamt/lauf7/zuordnung.csv) · [Beschlossene Regel](forschung/simulation/gesamt/Zielregel.md) |
 | Wer gewinnt oder verliert von 2026 bis 2029? | [Sieben Programmausschnitte, sechs Finanzierungswege, 30 Gruppen](forschung/simulation/gesamt/lauf6/README.md) · [Gruppentabelle](forschung/simulation/gesamt/lauf6/ergebnisse/gruppen.csv) |
 | Welche Annahmen ändern das Ergebnis? | [Gewichte, Versicherungsaufwand und Rücklagen](forschung/simulation/gesamt/lauf6/Methode.md) · [Gegenproben](forschung/simulation/gesamt/lauf6/ergebnisse/proben.csv) · [Offene Annahmen und Kombinationen](forschung/simulation/gesamt/lauf6/README.md#welche-aussagen-halten-weiteren-gegenproben-stand) |
 | Wie hängen heutige Zahlungen mit späteren Ansprüchen zusammen? | [Gesonderte Langfristrechnung](forschung/simulation/alter/README.md) · [Lebenszeitkonten](forschung/simulation/alter/Lebenskonten.md) · [Investitionen](forschung/simulation/alter/Investitionen.md) |
@@ -129,6 +132,7 @@ Offen sind unter anderem die [getrennte Sichtung der Studien](forschung/p05/READ
 
 Für die Offline-Nutzung das [Projekt als ZIP herunterladen](https://github.com/kaispriestersbach/deutschland-durchgerechnet/archive/refs/heads/main.zip) und entpacken. Die [Startseite](index.html), die Demo und die Lesefassung lassen sich direkt im Browser öffnen.
 
+- `python3 -B -m forschung.simulation.gesamt.lauf7.pruefen` prüft den [Lauf 7 mit Kern und Zielen](forschung/simulation/gesamt/lauf7/README.md).
 - `python3 -B -m forschung.simulation.gesamt.lauf6.pruefen` prüft die [Gesamtbilanz mit Steuerlauf 6](forschung/simulation/gesamt/lauf6/README.md). `python3 -B -m forschung.simulation.gesamt.lauf6.ansicht` erstellt die lokale Ansicht aus den Ergebnistabellen in `output/forschung/simulation/gesamt/lauf6/index.html`.
 - `python3 -B -m forschung.simulation.steuer.versicherung.pruefen --lokal` zeigt den [sechsten Steuerlauf](forschung/simulation/steuer/versicherung/README.md) in `output/forschung/simulation/steuer/versicherung/index.html`.
 - `python3 -B -m forschung.simulation.steuer.bandbreiten.pruefen --lokal` zeigt den [fünften Steuerlauf](forschung/simulation/steuer/bandbreiten/README.md) in `output/forschung/simulation/steuer/bandbreiten/index.html`.
