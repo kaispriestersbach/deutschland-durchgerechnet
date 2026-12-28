@@ -1,0 +1,122 @@
+partei;bereich;posten;anteil;spalte;regeln;grund
+afd;steuer;tarif;1;kern;afd-49.1;Grundfreibetrag 15.000 €. Folgeeckwerte sind eine Annahme
+afd;steuer;familie;1;kern;K-afd-060-004.1;Programm beschreibt die Teilung durch alle Familienmitglieder. Bisheriger Kinderfreibetrag bleibt
+afd;steuer;familie;1;annahme;afd-94.1;Höherer Kinderfreibetrag ohne Betrag. 12.000 € aus einem Bundestagsantrag
+afd;steuer;soli;1;kern;afd-z015016.1;Abschaffung
+afd;steuer;kapital;1;kern;afd-52.1;6.672 €
+afd;steuer;rente;1;kern;afd-17.1;12.000 €
+afd;steuer;funk;1;kern;afd-35.3;Abschaffung
+bsw;steuer;tarif;1;annahme;bsw-20.4 bsw-20.5;Weder Grundfreibetrag noch Eckwert genannt. Zahlen aus einer Studie
+bsw;steuer;familie;1;annahme;bsw-z032005.1;Gleiche Höhe von Freibetrag und Kindergeld ohne Betrag
+bsw;steuer;kapital;1;kern;bsw-20.3;Besteuerung wie Arbeitseinkommen
+bsw;steuer;sv;1;kern;bsw-34.1 bsw-30.6 bsw-34.2;Einbezug aller und Wegfall der Zusatzbeiträge
+bsw;steuer;sv;1;annahme;bsw-22.1 bsw-22.3;Höhe von Freibetrag und Beitragsgrenzen fehlt
+bsw;steuer;mini;1;kern;bsw-z021007.1;Überführung in versicherungspflichtige Beschäftigung
+bsw;steuer;rente;1;kern;N74;2.000 € im Monat
+union;steuer;tarif;1;annahme;union-z014005.1 union-2.1 union-2.2;Weder Grundfreibetrag noch Eckwerte genannt. Zahlen aus einer Studie
+union;steuer;soli;1;kern;union-8.1;Abschaffung
+union;steuer;sv;1;annahme;union-4.1;Ziel von 40 % ohne Weg
+union;steuer;familie;1;annahme;union-42.1 union-42.2 union-42.5 union-z063022.1;Ziel und Erhöhungen ohne Betrag
+union;steuer;rente;1;kern;union-22.3;2.000 € im Monat
+union;steuer;hilfe;1;kern;union-18.5 union-18.6;Karenzzeit entfällt
+union;steuer;hilfe;1;annahme;union-18.4;Neue Freibeträge ohne Höhe
+fdp;steuer;tarif;1;kern;fdp-8.1 fdp-8.2 fdp-z014011.1;1.000 € mehr Grundfreibetrag und Spitzensatz ab 96.600 €
+fdp;steuer;soli;1;kern;fdp-8.3;Abschaffung
+fdp;steuer;familie;1;annahme;fdp-30.3;Höherer Abzug ohne Betrag
+fdp;steuer;kapital;1;annahme;fdp-z016009.1;Höherer Sparerfreibetrag ohne Betrag
+fdp;steuer;sv;1;kern;fdp-z019004.1;Beiträge Selbständiger nach tatsächlichen Einnahmen
+fdp;steuer;sv;1;annahme;fdp-z021022.1;Ziel von 40 % ohne Weg
+fdp;steuer;hilfe;1;annahme;fdp-19.6 fdp-19.7 fdp-19.8;Zusammenlegung und Freibeträge ohne Höhe
+fdp;steuer;funk;1;kern;fdp-26.2;Befreiung in Ausbildung
+gruene;steuer;tarif;1;annahme;gruene-44.1 gruene-44.3;Höherer Grundfreibetrag und Einbau des Solidaritätszuschlags ohne Eckwerte
+gruene;steuer;soli;1;annahme;gruene-44.3;Wegfall nur zusammen mit dem Tarif
+gruene;steuer;familie;1;kern;gruene-44.2 gruene-z083005.1;1.500 € Pauschbetrag und hälftige Anrechnung
+gruene;steuer;familie;1;annahme;gruene-z020004.1 gruene-z083004.1;Höhe von Abzug und Gutschrift fehlt
+gruene;steuer;mini;1;kern;gruene-z069004.1;Überführung mit genannten Ausnahmen. Schrittweise laut Programm, hier sofort
+gruene;steuer;sv;1;annahme;gruene-61.3 gruene-59.2 gruene-59.3;Rente Selbständiger „unter fairen Bedingungen“ ohne Beitrag. Kapitaleinnahmen ohne Freibetrag oder Satz
+gruene;steuer;hilfe;1;annahme;gruene-30.1;Stärkere Klimakomponente ohne Betrag
+linke;steuer;tarif;1;kern;linke-12.1 linke-12.2 linke-12.3 linke-12.4;Eckwerte genannt. Verlauf bis 85.000 € ist eine Annahme
+linke;steuer;familie;1;kern;linke-67.1 linke-67.2 linke-z016015.1 linke-25.4;Einzelbesteuerung, Gutschrift und 350 € Kindergeld
+linke;steuer;familie;1;annahme;linke-25.6;Teilweise Anrechnung ohne Anteil
+linke;steuer;soli;1;kern;linke-12.5;Erhalt
+linke;steuer;kapital;1;kern;linke-z011033.1;Besteuerung wie Arbeitseinkommen
+linke;steuer;sv;1;kern;linke-24.1 linke-24.3 linke-30.1 linke-30.2 K-linke-018-005.2;Doppelte oder keine Grenze, alle Einkommen
+linke;steuer;mini;1;kern;linke-z026029.1;Ab dem ersten Euro
+linke;steuer;hilfe;1;kern;linke-23.1 linke-23.3 linke-25.5 linke-27.1;1.400 € und bis zu 379 €
+spd;steuer;tarif;1;annahme;spd-27.1;Ziel, 95 % zu entlasten. Tarif aus einer Studie
+spd;steuer;soli;1;annahme;spd-21.1;Freigrenze folgt dem Tarif der Studie
+spd;steuer;kapital;1;kern;spd-21.2;Besteuerung nach Tarif
+spd;steuer;familie;1;annahme;spd-z027008.1;Abzug von der Steuerschuld ohne Betrag
+spd;steuer;mini;1;annahme;spd-14.3 spd-z014010.1 spd-z014010.2;Ziel. Grenze von 650 € ist eine Annahme
+spd;steuer;sv;1;annahme;spd-30.5;Absicherung Selbständiger ohne Beitrag. Voller Satz von 18,6 % angenommen
+afd;jahr;klima;1;kern;afd-35.5;Abschaffung
+bsw;jahr;klima;1;kern;bsw-11.1;Abschaffung
+union;jahr;klima;1;annahme;union-14.3 union-14.4 N36;Rückgabe ohne Anteil der Haushalte
+fdp;jahr;klima;1;kern;fdp-40.2;Einnahmen gleich je Person
+gruene;jahr;klima;1;annahme;gruene-24.2;„Großteil“ ohne Anteil. Drei Viertel angenommen
+linke;jahr;klima;1;kern;linke-52.2 linke-4.1 linke-z007008.1;320 € je Person
+spd;jahr;klima;1;kern;K-spd-034-003.1;Erhalt, kein Betrag gebucht
+bsw;jahr;lohn;1;kern;bsw-27.1;15 €
+gruene;jahr;lohn;1;kern;gruene-39.2;15 €
+linke;jahr;lohn;1;kern;linke-37.3;16 €
+spd;jahr;lohn;1;kern;spd-26.1;15 €
+bsw;jahr;essen;1;kern;bsw-39.1;0 %
+linke;jahr;essen;1;kern;linke-3.1;Befreiung
+spd;jahr;essen;1;kern;spd-29.4;5 %
+union;jahr;betrieb;1;kern;union-7.1;25 % auf einbehaltene Gewinne. Deren Anteil ist eine Annahme
+fdp;jahr;betrieb;1;kern;fdp-12.1;Unter 25 %
+linke;jahr;betrieb;1;kern;linke-14.1;25 %
+gruene;jahr;betrieb;1;kern;gruene-5.1;10 %
+spd;jahr;betrieb;1;kern;spd-6.1;10 %
+bsw;jahr;rente;1;kern;bsw-30.4;120 € im Monat für alle Renten
+linke;jahr;rente;1;kern;N76;53 %
+gruene;jahr;rente;1;kern;N78;48 %, kein Betrag gebucht
+spd;jahr;rente;1;kern;N77;48 %, kein Betrag gebucht
+bsw;jahr;vermoegen;1;kern;N10;1, 2 und 3 %
+linke;jahr;vermoegen;1;kern;linke-9.1 linke-9.2 linke-9.3 linke-9.4;1 bis 12 %
+afd;ausgabe;baby;1;kern;afd-15.3 afd-z111001.1;100 € im Monat
+afd;ausgabe;geburt;1;kern;afd-16.1 afd-16.2 afd-16.3 afd-93.6;20.000 €
+bsw;ausgabe;forschung;1;annahme;bsw-14.1;Quote von Staat und Wirtschaft. Staatlicher Anteil fehlt
+bsw;ausgabe;verein;1;kern;bsw-33.1;Bis zu 150 € im Jahr
+bsw;ausgabe;sprache;1;annahme;bsw-32.3 bsw-32.6 bsw-32.7;Umfang der Förderung fehlt
+bsw;ausgabe;mittag;1;kern;bsw-41.1 bsw-41.2;Kostenlos
+union;ausgabe;depot;1;kern;union-22.4;10 € im Monat
+union;ausgabe;sport;1;kern;union-z061003.1;1 Mrd. € in der Wahlperiode
+union;ausgabe;forschung;1;annahme;union-16.1;Quote von Staat und Wirtschaft. Staatlicher Anteil fehlt
+union;ausgabe;digital;1;annahme;union-45.2;Kein Betrag
+union;ausgabe;sprache;1;annahme;union-45.1;Umfang der Förderung fehlt
+union;ausgabe;sold;1;annahme;union-34.2;Bestand von 203.000 ohne Weg
+fdp;ausgabe;digital;1;annahme;fdp-z008024.1;Kein Betrag
+fdp;ausgabe;sprache;1;annahme;fdp-z007027.1;Umfang der Förderung fehlt
+gruene;ausgabe;forschung;1;annahme;gruene-12.1;Quote von Staat und Wirtschaft. Staatlicher Anteil fehlt
+gruene;ausgabe;ticket;1;kern;gruene-33.3;49 €
+gruene;ausgabe;eltern;1;kern;gruene-50.1 gruene-50.2;500 und 2.400 €
+gruene;ausgabe;netz;1;kern;gruene-z017010.1;Übernahme der überregionalen Entgelte ohne Einschränkung. Vollständig ist unsere Lesart
+gruene;ausgabe;solar;1;annahme;gruene-z040015.1;Eine Million Geräte ohne Fördersatz
+gruene;ausgabe;oda;1;kern;gruene-87.4;0,7 %
+linke;ausgabe;wohnen;1;kern;linke-7.1;20 Mrd. € im Jahr
+linke;ausgabe;ktf;1;kern;linke-46.1;65 Mrd. € im Jahr
+linke;ausgabe;bildung;1;kern;linke-57.1;100 Mrd. €. Laufzeit ist eine Annahme
+linke;ausgabe;sport;1;kern;linke-78.1;1 Mrd. € im Jahr
+linke;ausgabe;ticket;1;kern;linke-55.1;9 €
+linke;ausgabe;mittag;1;kern;linke-56.4 linke-56.6;Kostenlos
+linke;ausgabe;eltern;1;kern;linke-25.2;420 €
+linke;ausgabe;pflege;0.5;kern;linke-z020010.1;100.000 Stellen in Heimen schaffen
+linke;ausgabe;pflege;0.5;annahme;linke-z018024.1;Bedarf von 100.000 Pflegekräften in Krankenhäusern ohne Weg
+linke;ausgabe;lehre;1;kern;linke-z039035.1;160.000 einstellen
+linke;ausgabe;oda;1;kern;linke-35.1 linke-36.1;0,7 %
+spd;ausgabe;pass;1;kern;spd-38.3;500 €
+spd;ausgabe;digital;1;annahme;spd-z015019.1;Kein Betrag
+spd;ausgabe;mittag;1;kern;spd-z027004.1 spd-z026032.1;Kostenlos
+spd;ausgabe;heim;1;kern;spd-35.1;1.000 € im Monat
+spd;ausgabe;netz;1;kern;spd-3.1 spd-3.2;3 Cent je kWh
+spd;ausgabe;oda;1;kern;spd-60.2;0,7 %
+spd;ausgabe;eltern;1;kern;spd-31.2 spd-47.1 spd-47.2;18 Monate
+afd;deckung;werbung;1;annahme;afd-z057001.1;Kürzung ohne Quote
+afd;deckung;zuschuss;1;annahme;afd-70.4;„Deutlich“ ohne Quote
+bsw;deckung;ftt;1;annahme;bsw-z017027.1;Kein Steuersatz
+union;deckung;personal;1;kern;union-57.2;Mindestens 10 % weniger
+fdp;deckung;personal;1;annahme;fdp-z037012.1;„Deutlich“ ohne Quote
+gruene;deckung;kapital;1;annahme;gruene-z074001.2;Ziel der Angleichung ohne Weg
+linke;deckung;ftt;1;kern;linke-18.1;0,1 %
+spd;deckung;ftt;1;annahme;spd-z019027.1;Kein Steuersatz

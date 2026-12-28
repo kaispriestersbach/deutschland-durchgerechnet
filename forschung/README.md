@@ -1,6 +1,6 @@
 # Arbeitsunterlagen zu Phase 0
 
-**Öffentliches KI-Experiment · Feiertagspause ab 23. Dezember 2026.** [Ziel und Stand](../konzept/Projektentscheidung.md) · [Aktuelle Gesamtbilanz mit Steuerlauf 6](simulation/gesamt/lauf6/README.md) · [Annahmen und Grenzen](simulation/gesamt/lauf6/Methode.md). Die Ergebnisse sind vorläufig. Die folgenden Unterlagen dokumentieren auch frühere Stadien und deren jeweilige Prüfaufträge.
+**Öffentliches KI-Experiment · Feiertagspause ab 23. Dezember 2026.** [Ziel und Stand](../konzept/Projektentscheidung.md) · [Aktuelle Gesamtbilanz, Lauf 7](simulation/gesamt/lauf7/README.md) · [Annahmen und Grenzen](simulation/gesamt/lauf7/Methode.md) · [Vorgänger mit Steuerlauf 6](simulation/gesamt/lauf6/README.md). Die Ergebnisse sind vorläufig. Die folgenden Unterlagen dokumentieren auch frühere Stadien und deren jeweilige Prüfaufträge.
 
 **Frühere, eingefrorene Gesamtbilanz vom 23. Dezember 2026** · [Bericht und Grenzen](simulation/gesamt/README.md) · [Druckfassung](simulation/gesamt/Gesamtbilanz.pdf) · [Rechenstand und Prüfungen](simulation/gesamt/Reproduktion.md) · [Nachträgliche Einschränkungen](simulation/gesamt/Reproduktion.md#nachträgliche-einordnung-vom-28-dezember-2026). Die Einzeluntersuchungen dokumentieren die Entwicklung bis zu diesem Stand.
 

@@ -80,6 +80,7 @@ class Paket:
     neue_ehen: bool = False
     mini_uebergang: bool = False
     kapital_tarif: bool = False  # Zusatzlauf zur Angleichung von Arbeit und Kapital
+    kern: bool = False  # in gemischten Blöcken nur Teile, deren Höhe das Programm festlegt
 
     def __post_init__(self):
         fordere((not self.partei or self.partei in PARTEIEN) and self.leseart in (IFO, PROGRAMM)
@@ -123,7 +124,9 @@ class Paket:
         return cent(satz*kindergeld, 25500)
 
     def uv_anrechnung(self, kg):
-        return cent(kg, 2) if self.p("familie") in ("gruene", "linke") else kg
+        # Die Linke nennt keinen Anteil. Die Hälfte ist bei ihr eine Annahme.
+        halb = ("gruene",) if self.kern else ("gruene", "linke")
+        return cent(kg, 2) if self.p("familie") in halb else kg
 
     def parallel(self, f):
         return self.p("hilfe") == "afd" and self.quelle("hilfe") == IFO
@@ -134,11 +137,14 @@ class Paket:
 
 @lru_cache(120000)
 def sozial(a, k, sv, mini, kapital_sv_frei=-1, *, rente_frei=False, linke_kv=None,
-           ziel=True):
+           ziel=True, kern=False):
     """AN, Vorsorge, AG (ohne interne Transfers RV an KV), pauschalierter Minilohn."""
     rv, kv, gesund, frei_sv = 9660000, 6615000, 855, 0
     if sv == "bsw":
-        rv, kv, gesund, frei_sv = 12558000, 8599500, 730, 667200
+        # Ohne Zusatzbeitrag. Freibetrag und höhere Grenzen sind Annahmen.
+        gesund = 730
+        if not kern:
+            rv, kv, frei_sv = 12558000, 8599500, 667200
     if sv == "linke":
         rv, kv, gesund = 19320000, a.brutto, 635
     ag_gesund = 695 if sv == "linke" else gesund
@@ -197,11 +203,13 @@ def veranlagen(f, m):
     """Beiträge pro Person, danach Günstigerprüfung pro Veranlagung."""
     n, k = len(f.erw), len(f.alter)
     fam, kap, zus = m.p("familie"), m.p("kapital"), m.p("soli")
-    _, _, allein, kredit = familie(n, k, fam, m.quelle("familie"))
+    # Grüne: Höhe von Gutschrift und Betreuungsabzug fehlt im Programm.
+    fest = "" if m.kern and fam == "gruene" else fam
+    _, _, allein, kredit = familie(n, k, fest, m.quelle("familie"))
     kinder = k+f.volljaehrig
     kg, frei_k, ansetzen = m.kinderwerte(n, kinder)
     wk = 150000 if fam == "gruene" else 123000
-    deckel = {"gruene": 900000, "fdp": 750000}.get(fam, 600000)
+    deckel = {"gruene": 900000, "fdp": 750000}.get(fest, 600000)
     betreuung = anteil(min(deckel, f.betreuung), 8000)*sum(j < 14 for j in f.alter)
     if fam == "union":
         kredit = anteil(min(deckel, f.betreuung), 3000)*sum(j < 14 for j in f.alter)
@@ -304,7 +312,8 @@ def ansprueche(f, m, konto, uv, *, vor_vorrang=False):
     p = m.p("hilfe")
     alt = all(a.rente for a in f.erw)
     h = Haushalt(n, f.alter, f.warm, geld=f.geld, karenz=f.karenz)
-    satz = "" if alt else p
+    # Union: Karenzzeit entfällt laut Programm, die Freibeträge sind eine Annahme.
+    satz = "" if alt or m.kern and p == "union" else p
     brutto = sum(a.lohn+a.gewinn for a in f.erw)
     lohn = [cent(a.lohn+a.gewinn, 12) for a in f.erw]
     eink = cent(f.brutto+sum(konto.values())-konto["kg"], 12)
