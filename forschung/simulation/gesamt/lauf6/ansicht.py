@@ -12,7 +12,9 @@ ORT = Path(__file__).resolve().parent
 ZIEL = ORT.parents[3]/"output/forschung/simulation/gesamt/lauf6"
 
 
-TABELLEN = ("bausteine", "gewichte", "gruppen", "jahre", "proben", "stabil", "vierjahre")
+# Nur als Datei mitgeliefert, nicht in die Ansicht eingebettet.
+NUR_DATEI = ("annahmen", "bausteine", "gewichte")
+TABELLEN = ("annahmen", "bausteine", "gewichte", "gruppen", "jahre", "proben", "stabil", "vierjahre")
 
 
 def export(ziel):
@@ -23,7 +25,7 @@ def export(ziel):
     for tabelle in TABELLEN:
         pfad = ORT/"ergebnisse"/(tabelle+".csv")
         (ziel/pfad.name).write_bytes(pfad.read_bytes())
-        if pfad.stem in ("gewichte", "bausteine"):
+        if pfad.stem in NUR_DATEI:
             continue
         zeilen = lesen(pfad)
         inhalt[pfad.stem] = [list(zeilen[0])]+[[wert(v) for v in r.values()] for r in zeilen]

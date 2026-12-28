@@ -2,15 +2,15 @@
 
 **Interne Modellrechnung · Steuerlauf 6 · 2026 bis 2029**
 
-[Methode und Quellen](Methode.md) · [Jahreskonten](ergebnisse/jahre.csv) · [Alle Gruppen](ergebnisse/gruppen.csv) · [Gegenproben](ergebnisse/proben.csv) · [Vorgängerrechnung](../README.md)
+[Methode und Quellen](Methode.md) · [Jahreskonten](ergebnisse/jahre.csv) · [Alle Gruppen](ergebnisse/gruppen.csv) · [Gegenproben](ergebnisse/proben.csv) · [Offene Annahmen](ergebnisse/annahmen.csv) · [Vorgängerrechnung](../README.md)
 
-> Teil eines KI-Experiments. Programmstellen, Code und Texte sind mit KI entstanden. Auch die [zweite Lesung der Programme](../../../programmauftrag/r0/zweit/README.md) stammt von KI-Agenten. Eine unabhängige Fachprüfung steht aus. Text überarbeitet am 28. Dezember 2026, die Ergebnistabellen sind unverändert.
+> Teil eines KI-Experiments. Programmstellen, Code und Texte sind mit KI entstanden. Auch die [zweite Lesung der Programme](../../../programmauftrag/r0/zweit/README.md) stammt von KI-Agenten. Eine unabhängige Fachprüfung steht aus. Text überarbeitet am 28. Dezember 2026. Die sieben bisherigen Ergebnistabellen sind unverändert, eine achte mit Gegenproben ist hinzugekommen.
 
-**Wer die Restlücke trägt, entscheidet bei AfD, Union und FDP über die Mehrheit.** 2026 gewinnen bei einer Umlage auf das gesamte positive Netto zwischen 16 und 28 % der Kernfamilien in diesen drei Programmen. Bei einem Zuschlag zur bisherigen Einkommensteuer sind es zwischen 68 und 82 %. Bei BSW, Grünen, Linken und SPD gewinnt in der Hauptrechnung unter allen drei vollständigen Umlagen jeweils eine Mehrheit. Die Behandlung künftiger Rentenansprüche kann das bei Grünen und SPD ändern.
+**Wer die Restlücke trägt, entscheidet bei AfD, Union und FDP über die Mehrheit.** 2026 gewinnen bei einer Umlage auf das gesamte positive Netto zwischen 16 und 28 % der Kernfamilien in diesen drei Programmen. Bei einem Zuschlag zur bisherigen Einkommensteuer sind es zwischen 68 und 82 %. Bei BSW, Grünen, Linken und SPD gewinnt in der Hauptrechnung unter allen drei vollständigen Umlagen jeweils eine Mehrheit. Bei Grünen und SPD kann sich das ändern, je nachdem, wie wir Rentenansprüche und Programmziele behandeln.
 
 **Der Mittelwert nach voller Umlage taugt nicht als Rangfolge.** Er ist das Gegenstück zu den Konten von Betrieben, Versicherungsträgern, weiteren Empfängern und Ausland. Bei der Linken gewinnen in der Hauptrechnung rund 83,5 % der Familien, im Mittel stehen −230 € im Jahr. Mit einer höheren Basis der Körperschaftsteuer werden daraus rund +113 €, die Gewinnerquote bleibt fast gleich. Beim BSW verschwindet das Plus von 218 €, sobald knapp ein Viertel der zusätzlichen Rentenbeiträge der Selbständigen gebunden wird.
 
-**Bei BSW und Linken sind die Mehrheiten belastbarer als die Beträge.** In fünf zusätzlichen Gegenproben für BSW, Linke, Union und FDP wechselt die Mehrheit nur einmal, bei der Union mit Freibetrag. Bei Grünen und SPD kippt sie unter zwei der drei Umlagen, wenn die zusätzlichen Rentenbeiträge vollständig als Rücklage gebunden werden. Die gemeinsame Wirkung mehrerer Änderungen ist nicht gerechnet.
+**Bei BSW und Linken sind die Mehrheiten belastbarer als die Beträge.** Sie bleiben in allen gerechneten [Kombinationen offener Annahmen](ergebnisse/annahmen.csv) bestehen. Bei der Union wechselt die Mehrheit mit Freibetrag, wenn die Sozialbeiträge nicht auf 40 % sinken. Bei der SPD kippt sie unter zwei der drei Umlagen, wenn der bisherige Einkommensteuertarif bleibt. Bei Grünen und SPD kippt sie dort auch, wenn die zusätzlichen Rentenbeiträge vollständig als Rücklage gebunden werden.
 
 ## Wie viel bleibt 2026 übrig?
 
@@ -210,33 +210,68 @@ Für die Hauptrechnung sind die Gewichte des sechsten Steuerlaufs maßgeblich. E
 
 ### Welche Aussagen halten weiteren Gegenproben stand?
 
-Am 28. Dezember 2026 haben wir fünf offene Punkte einzeln für 2026 nachgerechnet. Die Werte sind einmalige Überschläge. Sie stehen **nicht** in den versionierten Tabellen und gehören noch nicht zum Prüflauf. Die [Methode](Methode.md) beschreibt jede Änderung.
+Wir ändern sieben offene Annahmen einzeln und in allen passenden Kombinationen. Die 40 Fälle stehen in einer [eigenen Tabelle](ergebnisse/annahmen.csv) und gehören zum Prüflauf. Die [Methode](Methode.md) beschreibt jede Änderung und nennt die Quellen.
 
-| Änderung | Partei | Lücke Mrd. € | Danach € | Netto + | Schutz + | Steuer + |
-|---|---|---:|---:|---:|---:|---:|
-| Größere Basis der Körperschaftsteuer | CDU/CSU | 97,8 | −428 | 22,7 | 46,8 | 69,3 |
-| | FDP | 184,2 | −776 | 22,8 | 51,7 | 78,3 |
-| | Die Linke | 11,3 | **+113** | 84,3 | 84,3 | 84,2 |
-| Keine Senkung der Sozialbeiträge auf 40 % | CDU/CSU | 67,6 | −92 | 32,5 | **59,2** | 78,4 |
-| | FDP | 146,1 | −287 | 33,7 | 61,5 | 87,0 |
-| Zuschlag für 26,2 statt 19,1 Mio. Renten | BSW | 192,6 | +218 | 74,7 | 81,0 | 84,2 |
-| | Die Linke | 36,6 | −230 | 83,3 | 83,1 | 83,1 |
-| Neue Stellen ohne zusätzliches Einkommen | Die Linke | 28,1 | −277 | 83,4 | 83,3 | 83,4 |
-| Anderer Einkommensteuertarif | Die Linke | 10,7 | −230 | 83,3 | 83,3 | 83,3 |
+* `kst` · größere Basis der Körperschaftsteuer
+* `beitrag` · keine Senkung der Sozialbeiträge auf 40 %
+* `rente` · Zuschlag für alle 26,2 Mio. statt nur für 19,1 Mio. Altersrenten
+* `stellen` · neue Stellen ohne zusätzliches Einkommen, mit `stellen_voll` auch ohne Rückflüsse an den Staat
+* `tarif` · anderer Einkommensteuertarif der Linken
+* `ziel_kapital` · Grüne ohne Tarifbesteuerung von Kapital
+* `ziel_tarif` · SPD mit bisherigem Einkommensteuertarif
 
-Fett steht, wo sich gegenüber der Hauptrechnung das Vorzeichen des Mittels oder die Mehrheit dreht.
+**Einzelne Änderungen, danach ausgewählte Kombinationen**
 
-* **Es hält.** Mit der Nettoumlage verliert bei Union und FDP weiterhin eine Mehrheit, mit dem Steuerzuschlag gewinnt sie. Bei BSW und Linken gewinnt unter allen drei Umlagen eine Mehrheit. AfD, Grüne und SPD haben wir in diesen Proben nicht variiert.
-* **Es hält nicht.** Das Vorzeichen des Mittelwerts der Linken ist offen. Ebenso offen ist bei der Union, ob mit Freibetrag eine Mehrheit gewinnt.
-* **Der Tarif verschiebt die Lücke stärker als die Mehrheit.** Beim anderen Tarif der Linken sinkt die Lücke um 17,4 Mrd. €. Das Mittel nach voller Umlage bleibt bei −230 €, weil Familien die Einnahmen in beiden Fällen selbst aufbringen.
+<!-- annahmen -->
+| Änderung | Partei | Jahr | Lücke Mrd. € | Danach € | Netto + | Schutz + | Steuer + |
+|---|---|---|---:|---:|---:|---:|---:|
+| `kst` | CDU/CSU | 2026 | 97,8 | −428 | 22,7 | 46,8 | 69,3 |
+| `kst` | FDP | 2026 | 184,2 | −776 | 22,8 | 51,7 | 78,3 |
+| `kst` | Die Linke | 2026 | 11,3 | **+113** | 84,3 | 84,3 | 84,2 |
+| `beitrag` | CDU/CSU | 2026 | 67,6 | −92 | 32,5 | **59,2** | 78,4 |
+| `beitrag` | FDP | 2026 | 146,1 | −287 | 33,7 | 61,5 | 87,0 |
+| `rente` | BSW | 2026 | 192,6 | +218 | 74,7 | 81,0 | 84,2 |
+| `rente` | Die Linke | 2026 | 34,0 | −230 | 83,3 | 83,2 | 83,3 |
+| `stellen` | CDU/CSU | 2026 | 96,8 | −410 | 23,6 | 47,2 | 69,8 |
+| `stellen` | Die Linke | 2026 | 28,1 | −277 | 83,4 | 83,3 | 83,4 |
+| `stellen_voll` | Die Linke | 2026 | 29,6 | −309 | 83,3 | 83,2 | 83,4 |
+| `tarif` | Die Linke | 2026 | 10,7 | −230 | 83,3 | 83,3 | 83,3 |
+| `ziel_kapital` | Grüne | 2026 | 32,0 | −739 | 50,2 | 56,8 | 64,7 |
+| `ziel_tarif` | SPD | 2026 | 11,8 | −603 | **25,2** | **43,0** | 56,5 |
+| `kst+beitrag` | CDU/CSU | 2026 | 68,7 | −114 | 31,7 | **58,3** | 76,4 |
+| `kst+beitrag+stellen_voll` | CDU/CSU | 2026 | 68,8 | −118 | 31,4 | **58,0** | 75,7 |
+| `kst+beitrag` | FDP | 2026 | 154,7 | −461 | 28,1 | 55,8 | 82,5 |
+| `kst+rente` | Die Linke | 2026 | 17,1 | **+113** | 84,1 | 84,0 | 84,0 |
+| `kst+stellen_voll` | Die Linke | 2026 | 12,8 | **+34** | 84,1 | 84,0 | 84,1 |
+| `kst+tarif` | Die Linke | 2026 | −6,2 | −13 | 83,9 | 83,9 | 83,9 |
+| `kst+tarif+rente+stellen_voll` | Die Linke | 2026 | 1,2 | **+34** | 83,8 | 83,8 | 83,8 |
+| `beitrag` | CDU/CSU | 2029 | 72,9 | −193 | 28,9 | **51,2** | 65,6 |
+| `kst+beitrag` | CDU/CSU | 2029 | 75,4 | −244 | 27,1 | 45,1 | 54,1 |
+| `kst+beitrag+stellen` | CDU/CSU | 2029 | 75,4 | −256 | 26,4 | 43,9 | **46,6** |
+| `kst+beitrag` | FDP | 2029 | 146,0 | −287 | 33,7 | 61,5 | 87,0 |
+| `kst` | Die Linke | 2029 | 9,9 | **+273** | 85,0 | 84,9 | 84,9 |
+| `kst+stellen_voll` | Die Linke | 2029 | 16,1 | −42 | 83,9 | 83,8 | 83,9 |
+| `kst+tarif+rente+stellen_voll` | Die Linke | 2029 | 4,6 | −42 | 83,6 | 83,5 | 83,6 |
+| `ziel_kapital` | Grüne | 2029 | 35,9 | −858 | **41,5** | 52,8 | 61,6 |
+| `ziel_tarif` | SPD | 2029 | 19,8 | −762 | 9,1 | **33,3** | **45,4** |
+<!-- annahmen -->
+
+Fett steht, wo sich gegenüber der Hauptrechnung desselben Jahres das Vorzeichen des Mittels oder die Mehrheit dreht. Eine negative Lücke ist ein Überschuss. Er bleibt beim Staat, das Mittel der Familien ist dann nicht mit den übrigen Fällen vergleichbar.
+
+* **Es hält.** Bei BSW und Linken gewinnt in jeder gerechneten Kombination und unter allen drei Umlagen eine Mehrheit. Bei der Linken liegt die Quote immer zwischen 82 und 85 %. Mit der Nettoumlage verliert bei Union und FDP immer eine Mehrheit.
+* **Es hält nicht.** Das Mittel der Linken reicht 2026 von −309 bis +113 € und 2029 von −454 bis +273 €. Sein Vorzeichen ist offen. Bei der Union gewinnt mit Freibetrag 2026 eine Mehrheit, sobald die Beiträge nicht sinken. Das gilt auch zusammen mit der höheren Körperschaftsteuerbasis. 2029 geht diese Mehrheit in den Kombinationen wieder verloren, in zwei Fällen auch die beim Steuerzuschlag.
+* **Bei Grünen und SPD hängen Mehrheiten an Zielen.** Bleibt bei der SPD der bisherige Tarif, verliert 2026 unter zwei der drei Umlagen eine Mehrheit, 2029 unter allen drei. Mit der Nettoumlage verliert 2029 schon in der Hauptrechnung eine Mehrheit. Bei den Grünen bleibt ohne die Tarifbesteuerung von Kapital 2026 eine knappe Mehrheit, 2029 geht sie mit der Nettoumlage verloren.
+* **Mehrere Änderungen können die Lücke der Linken schließen.** Höhere Körperschaftsteuerbasis und anderer Tarif ergeben zusammen 2026 einen Überschuss von 6,2 Mrd. €. Kommen alle Renten und die neuen Stellen ohne Rückflüsse hinzu, bleibt eine Lücke von 1,2 Mrd. €.
+
+Für die AfD greift keine dieser Änderungen. Das belegt keine größere Sicherheit ihrer Ergebnisse.
 
 ### Was in der Rechnung fehlt oder gesetzt ist
 
-* **Ziele gelten zum Teil als umgesetzt.** Im [Register](../../../programmauftrag/r0/konsens/register.csv) steht die Marke von 40 % bei den Sozialbeiträgen als Ziel. Die Union will die Beiträge nach unserer Lesart in Richtung dieser Marke bewegen, die FDP einen weiteren Anstieg darüber verhindern. Die Rechnung senkt die Beiträge bei beiden auf 40 %. Eine einheitliche Regel für den Umgang mit Zielen fehlt.
+* **Ziele gelten zum Teil als umgesetzt.** Im [Register](../../../programmauftrag/r0/konsens/register.csv) steht die Marke von 40 % bei den Sozialbeiträgen als Ziel. Die Union will die Beiträge nach unserer Lesart in Richtung dieser Marke bewegen, die FDP einen weiteren Anstieg darüber verhindern. Die Rechnung senkt die Beiträge bei beiden auf 40 %. Auch der Tarif der SPD und die Kapitalbesteuerung der Grünen beruhen auf Zielen. Eine einheitliche Regel ist noch nicht beschlossen. Ein [Vorschlag mit drei Möglichkeiten](../Zielregel.md) liegt der Projektleitung vor.
 * **Große Einnahmen fehlen.** Die einmalige Vermögensabgabe der Linken mit Zahlung über 20 Jahre steht im Register (`linke-11.1`, `linke-11.2`), geht aber in keine Rechnung ein. Auch ihre Änderungen bei Erbschaft- und Gewerbesteuer sind nicht angesetzt. Die Partei schätzt sie auf 17 und 18 Mrd. €. Diese Angaben haben wir nicht geprüft. Die Lücke der Linken ist insoweit zu hoch.
 * **Offene Posten.** Von 86 geprüften [Ausgabenposten](../../ausgaben/ergebnisse/register.csv) sind 32 offen, von 50 [Deckungsposten](../../deckung/ergebnisse/register.csv) 20. Unterschiede zwischen den Lücken der Parteien hängen auch davon ab, was wir beziffern konnten.
-* **Neue Stellen zählen als neues Einkommen.** Bei der Linken setzen wir 2029 für zusätzliche Pflege- und Lehrkräfte 15,5 Mrd. € Aufwand an. Davon gehen 9,3 Mrd. € als Nettolohn an Familien. Kommen diese Kräfte aus gleich bezahlten Stellen, die danach unbesetzt bleiben, fällt das Mittel 2029 von −138 auf rund −327 €. Dabei bleiben die angesetzten Rückflüsse an Abgaben bestehen. Ohne sie sind es rund −453 €. Die Gewinnerquote liegt in beiden Fällen bei rund 83 %.
-* **Nur Altersrenten steigen.** Erwerbsminderungs- und Hinterbliebenenrenten sind bei BSW und Linken nicht erhöht. Das BSW fordert den Zuschlag für alle Renten.
+* **Neue Stellen zählen als neues Einkommen.** Bei der Linken setzen wir 2029 für zusätzliche Pflege- und Lehrkräfte 15,5 Mrd. € Aufwand an. Davon gehen 9,3 Mrd. € als Nettolohn an Familien. Kommen diese Kräfte aus gleich bezahlten Stellen, die danach unbesetzt bleiben, fällt das Mittel 2029 von −138 auf −327 €. Dabei bleiben die angesetzten Rückflüsse an Abgaben bestehen. Ohne sie sind es −454 €. Die Gewinnerquote liegt in beiden Fällen bei rund 83 %. Die Werte stehen als `stellen` und `stellen_voll` in den [offenen Annahmen](ergebnisse/annahmen.csv).
+* **Nur Altersrenten steigen.** Erwerbsminderungs- und Hinterbliebenenrenten sind bei BSW und Linken in der Hauptrechnung nicht erhöht. Das BSW fordert den Zuschlag für alle Renten. Die Probe `rente` ergänzt sie. Die Lücke steigt dadurch 2026 beim BSW um 8,2 und bei der Linken um 5,9 Mrd. €.
 
 ## Was ändert sich bei Krediten oder einer Pauschale?
 
@@ -296,4 +331,4 @@ python3 -B -m unittest forschung.test_gesamt_lauf6
 python3 -B -m forschung.simulation.gesamt.lauf6.ansicht
 ```
 
-Der erste Aufruf rechnet alle Fälle neu und vergleicht sieben Tabellen byteweise. Nur mit `--schreiben` werden die Referenztabellen ersetzt. Der dritte Aufruf erzeugt die lokale Ansicht mit den Tabellen und Erläuterungen unter `output/forschung/simulation/gesamt/lauf6/index.html`. Die Ansicht lädt keine externen Daten.
+Der erste Aufruf rechnet alle Fälle neu und vergleicht acht Tabellen byteweise. Mit `--teil haupt` und `--teil annahmen` lassen sich die sieben bisherigen Tabellen und die Gegenproben zu offenen Annahmen getrennt und gleichzeitig prüfen. Nur mit `--schreiben` werden die Referenztabellen ersetzt. Der dritte Aufruf erzeugt die lokale Ansicht mit den Tabellen und Erläuterungen unter `output/forschung/simulation/gesamt/lauf6/index.html`. Die Ansicht lädt keine externen Daten.

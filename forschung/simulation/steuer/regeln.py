@@ -133,7 +133,8 @@ class Paket:
 
 
 @lru_cache(120000)
-def sozial(a, k, sv, mini, kapital_sv_frei=-1, *, rente_frei=False, linke_kv=None):
+def sozial(a, k, sv, mini, kapital_sv_frei=-1, *, rente_frei=False, linke_kv=None,
+           ziel=True):
     """AN, Vorsorge, AG (ohne interne Transfers RV an KV), pauschalierter Minilohn."""
     rv, kv, gesund, frei_sv = 9660000, 6615000, 855, 0
     if sv == "bsw":
@@ -148,7 +149,8 @@ def sozial(a, k, sv, mini, kapital_sv_frei=-1, *, rente_frei=False, linke_kv=Non
         fordere(sv == "linke" and 0 < linke_kv < 1330, "Aufteilung der Krankenversicherung")
         gesund, ag_gesund = linke_kv, 1330-linke_kv
         selbst_gesund = gesund+ag_gesund
-    scale = 4000 if sv in ("union", "fdp") else 4190
+    # Marke von 40 % bei Union und FDP. ziel=False behält den bisherigen Satz.
+    scale = 4000 if ziel and sv in ("union", "fdp") else 4190
     pv = 180+(60 if not k and not a.rente and not a.ausbildung else -25*min(4, max(0, k-1)))
     grenze = 667200
     if mini == "spd" or mini == "gruene" and (a.rente or a.ausbildung):

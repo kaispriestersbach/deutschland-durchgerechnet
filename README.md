@@ -27,7 +27,7 @@ Eine Partei verspricht Entlastungen. Wer trägt die Kosten, wenn die im Programm
 | Was möchtest Du prüfen? | Hier findest Du es |
 |---|---|
 | Wer gewinnt oder verliert von 2026 bis 2029? | [Sieben Programmausschnitte, sechs Finanzierungswege, 30 Gruppen](forschung/simulation/gesamt/lauf6/README.md) · [Gruppentabelle](forschung/simulation/gesamt/lauf6/ergebnisse/gruppen.csv) |
-| Welche Annahmen ändern das Ergebnis? | [Gewichte, Versicherungsaufwand und Rücklagen](forschung/simulation/gesamt/lauf6/Methode.md) · [Gegenproben](forschung/simulation/gesamt/lauf6/ergebnisse/proben.csv) |
+| Welche Annahmen ändern das Ergebnis? | [Gewichte, Versicherungsaufwand und Rücklagen](forschung/simulation/gesamt/lauf6/Methode.md) · [Gegenproben](forschung/simulation/gesamt/lauf6/ergebnisse/proben.csv) · [Offene Annahmen und Kombinationen](forschung/simulation/gesamt/lauf6/README.md#welche-aussagen-halten-weiteren-gegenproben-stand) |
 | Wie hängen heutige Zahlungen mit späteren Ansprüchen zusammen? | [Gesonderte Langfristrechnung](forschung/simulation/alter/README.md) · [Lebenszeitkonten](forschung/simulation/alter/Lebenskonten.md) · [Investitionen](forschung/simulation/alter/Investitionen.md) |
 | Was wurde früher gerechnet? | [Eingefrorene Vergleichsfassung](forschung/simulation/gesamt/README.md) · [Welche Aussagen daraus nur eingeschränkt gelten](forschung/simulation/gesamt/Reproduktion.md#nachträgliche-einordnung-vom-28-dezember-2026) · [Damalige Druckfassung](forschung/simulation/gesamt/Gesamtbilanz.pdf) · [Reproduktion](forschung/simulation/gesamt/Reproduktion.md) |
 

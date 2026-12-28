@@ -17,6 +17,7 @@ class Regel:
     wechsel: bool = True
     kapital: str = "anteil"
     praemie: int = 100
+    ziel: bool = True       # Sozialbeiträge bei Union und FDP auf 40 % senken
 
     def __post_init__(self):
         fordere(self.rente in ("bestand", "regel", "ziel", "pflicht")
@@ -74,7 +75,7 @@ def pkv(a, p, regel, rv):
     grenze = {"linke": 19320000, "bsw": 12558000}.get(p, 9660000)
     lohn = min(a.lohn, grenze)
     basis = max(0, lohn-(667200 if p == "bsw" else 0))
-    scale = 4000 if p in ("union", "fdp") else 4190
+    scale = 4000 if regel.ziel and p in ("union", "fdp") else 4190
     def beitrag(satz, wert=basis):
         return cent(wert*satz*scale, 4190*10000)
     an = beitrag(1060)
@@ -92,7 +93,7 @@ def konto(a, k, p, mini, gruen_frei, linke_kv, regel):
     linke = p == "linke"
     bsw = p == "bsw"
     deckel = a.brutto if linke else 8599500 if bsw else GRENZE
-    scale = 4000 if p in ("union", "fdp") else 4190
+    scale = 4000 if regel.ziel and p in ("union", "fdp") else 4190
     # Pflegeanteil wie im bisherigen Modell, Kinderzahl einschließlich weiterer Berechtigter.
     pv = 180+(60 if not k and not a.rente and not a.ausbildung else -25*min(4, max(0, k-1)))
     voll = (1330 if linke else 1460 if bsw else 1710)+pv+180
@@ -116,7 +117,7 @@ def konto(a, k, p, mini, gruen_frei, linke_kv, regel):
     else:
         # Der bestehende Lohn-/Rentenrechner erhält keine Kapitalbasis.
         ohne = replace(a, kapital=0) if a.kapital and linke else a
-        eigen, abzug, ag, pauschal = sozial(ohne, k, p, mini, linke_kv=linke_kv)
+        eigen, abzug, ag, pauschal = sozial(ohne, k, p, mini, linke_kv=linke_kv, ziel=regel.ziel)
         kern = a.lohn-pauschal+a.rente
         gebraucht = min(deckel, max(minimum, kern))
         luecke = max(0, gebraucht-kern)
