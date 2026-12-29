@@ -20,11 +20,11 @@ Ich lege die Fragen fest und entscheide, welche Annahmen in die Rechnung eingehe
 
 ## Ein Beispiel aus der aktuellen Rechnung
 
-Eine Partei verspricht Entlastungen. Wer trägt die Kosten, wenn die im Programm bezifferten Mittel nicht reichen? Für die [Gesamtbilanz mit Steuerlauf 6](forschung/simulation/gesamt/lauf6/README.md) habe ich die erfassten Maßnahmen aller sieben Parteien auf dieselbe synthetische Bevölkerung angewandt. Die Verteilung ist an veröffentlichte Statistiken angepasst. Die einzelnen Familien sind Modellfälle.
+Eine Partei verspricht Entlastungen. Wer trägt die Kosten, wenn die im Programm bezifferten Mittel nicht reichen? Für [Lauf 7 der Gesamtbilanz](forschung/simulation/gesamt/lauf7/README.md) habe ich die erfassten Maßnahmen aller sieben Parteien auf dieselbe synthetische Bevölkerung angewandt. Die Verteilung ist an veröffentlichte Statistiken angepasst. Die einzelnen Familien sind Modellfälle.
 
-**Bei 35 von 70 Kombinationen aus Partei und Einkommenszehntel wechselt 2026 das Vorzeichen des durchschnittlichen Familieneffekts**, je nachdem, wie ich dieselbe Finanzierungslücke verteile. Der Mittelwert über alle Familien [eignet sich dagegen nicht als Rangfolge](forschung/simulation/gesamt/lauf6/README.md#was-sagt-der-mittelwert-nach-umlage-aus), weil Gewinne und Belastungen der Betriebe sowie der Nutzen vieler öffentlicher Leistungen darin fehlen. Ein Beispiel lässt sich [direkt auf der Projektseite ausprobieren](https://kaispriestersbach.github.io/deutschland-durchgerechnet/#simulation). Die zusätzlichen Finanzierungsregeln sind Annahmen des Experiments.
+**Im Kern wechselt 2026 bei 26 von 70 Kombinationen aus Partei und Einkommenszehntel das Vorzeichen des durchschnittlichen Familieneffekts**, je nachdem, wie ich dieselbe Finanzierungslücke verteile. Zum Kern zählt nur, was das Programm beziffert oder eindeutig festlegt. Mit Zielen und Annahmen sind es 34 von 70. Der Mittelwert über alle Familien [eignet sich dagegen nicht als Rangfolge](forschung/simulation/gesamt/lauf6/README.md#was-sagt-der-mittelwert-nach-umlage-aus), weil Gewinne und Belastungen der Betriebe sowie der Nutzen vieler öffentlicher Leistungen darin fehlen. Ein Beispiel lässt sich [direkt auf der Projektseite ausprobieren](https://kaispriestersbach.github.io/deutschland-durchgerechnet/#simulation). Die zusätzlichen Finanzierungsregeln sind Annahmen des Experiments.
 
-**Der neue [Lauf 7](forschung/simulation/gesamt/lauf7/README.md) trennt, was im Programm steht, von dem, was wir ergänzen.** Bei CDU/CSU, Grünen und SPD hängen viele Mehrheiten an Posten, für die das Programm keine Höhe nennt. Das interaktive Beispiel auf der Projektseite beruht noch auf Lauf 6.
+**Lauf 7 trennt, was im Programm steht, von dem, was wir ergänzen.** Bei CDU/CSU, Grünen und SPD hängen viele Mehrheiten an Posten, für die das Programm keine Höhe nennt.
 
 | Was möchtest Du prüfen? | Hier findest Du es |
 |---|---|
@@ -153,7 +153,7 @@ python3 konzept/werkzeuge/bauen.py
 node konzept/werkzeuge/druck.cjs
 ```
 
-Der Ausschnitt auf der Startseite lässt sich mit `python3 -B konzept/werkzeuge/vergleich.py` gegen die Jahreskonten prüfen. Mit `--schreiben` aktualisiert das Skript die eingebetteten Werte.
+Der Ausschnitt auf der Startseite lässt sich mit `python3 -B konzept/werkzeuge/vergleich.py` gegen die Jahreskonten von Lauf 7 prüfen. Mit `--schreiben` aktualisiert das Skript die eingebetteten Werte. `python3 -B -m unittest forschung.test_projektseite` vergleicht zusätzlich die genannten Zahlen mit den Ergebnistabellen.
 
 Die drei Open-Graph-Bilder für geteilte Links lassen sich mit `node konzept/werkzeuge/vorschau.cjs` aus den Seitenmotiven neu erzeugen. Das Skript nutzt dieselbe Playwright- und Chrome-Installation wie der PDF-Export.
 

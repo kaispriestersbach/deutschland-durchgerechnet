@@ -43,7 +43,7 @@
     <section class="hero" aria-labelledby="title">
       <div class="wrap">
         <div class="lead">
-          <div class="phase">Zwischenstand · 23. Dezember 2026</div>
+          <div class="phase">Zwischenstand · 29. Dezember 2026</div>
           <h1 id="title">Deutschland <span>durchgerechnet</span></h1>
           <p>Kann ich als Einzelner mit KI herausfinden, was von einem Wahlprogramm im Alltag ankommt? Ich lege meine Quellen, Annahmen und Rechenwege offen, damit Du das selbst prüfen kannst.</p>
           <div class="actions">
@@ -61,7 +61,12 @@
         <p class="label">Eigene Modellrechnung · 2026</p>
         <h2 id="wer">Wer trägt die Kosten?</h2>
         <p>Angenommen, nach einer Reform fehlt Geld im öffentlichen Haushalt. Verteilst Du diese Lücke anders, kann aus dem Plus einer Familie ein Minus werden.</p>
-        <p>Hier bleibt die Lücke je Partei gleich. Du wählst, wer sie schließt. Die drei Regeln habe ich für den Vergleich gewählt. Sie sind keine zusätzlichen Parteivorschläge.</p>
+        <p>Hier wählst Du, wer die Lücke schließt. Ihre Höhe bleibt dabei je Partei und Spalte gleich. Die drei Regeln habe ich für den Vergleich gewählt. Sie sind keine zusätzlichen Parteivorschläge.</p>
+        <p>Viele Programme nennen Ziele, aber keine Höhe. Deshalb rechne ich jedes zweimal.</p>
+        <ul class="spalten">
+          <li><strong>Kern.</strong> Nur Vorhaben, die das Programm beziffert oder eindeutig festlegt.</li>
+          <li><strong>Mit Zielen und Annahmen.</strong> Zusätzlich gelten Ziele als erreicht. Wo eine Höhe fehlt, setze ich eine Studie oder eine eigene Annahme ein.</li>
+        </ul>
         <fieldset class="finanzierung" disabled>
           <legend>Wie soll die Lücke verteilt werden?</legend>
           <div class="choices">
@@ -71,20 +76,25 @@
           </div>
           <div id="regel" aria-live="polite"></div>
         </fieldset>
-        <a class="more" href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/8f45a8f450c1c6baa7e6e37c3384574c80c31a7f/forschung/simulation/gesamt/lauf6/README.md">Alle sechs Finanzierungswege <span aria-hidden="true">↗</span></a>
+        <a class="more" href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/83c97a808a8f838824a0ebac867d4481dd3e441d/forschung/simulation/gesamt/lauf7/README.md">Bericht zu Lauf 7 <span aria-hidden="true">↗</span></a>
       </div>
       <div class="vergleich">
         <h3>Wie viele Familien gewinnen?</h3>
         <p id="modelltext">Anteil der Kernfamilien, die nach der Finanzierung mehr Geld zur Verfügung haben als im Ausgangsrecht. Alleinstehende zählen mit.</p>
-        <noscript><p>Die <a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/8f45a8f450c1c6baa7e6e37c3384574c80c31a7f/forschung/simulation/gesamt/lauf6/README.md">Ergebnistabelle</a> funktioniert auch ohne JavaScript.</p></noscript>
+        <noscript><p>Der Vergleich braucht JavaScript. Die <a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/83c97a808a8f838824a0ebac867d4481dd3e441d/forschung/simulation/gesamt/lauf7/README.md#wer-gewinnt">Ergebnistabelle mit beiden Spalten</a> funktioniert auch ohne.</p></noscript>
         <table aria-describedby="modelltext" hidden>
           <caption id="tabtitel"></caption>
-          <thead><tr><th scope="col">Partei</th><th scope="col" colspan="2">Mit Gewinn</th><th scope="col">Median</th></tr></thead>
+          <colgroup><col></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup>
+          <thead>
+            <tr><th scope="col" rowspan="2">Partei</th><th scope="colgroup" colspan="2">Kern</th><th scope="colgroup" colspan="2">Mit Zielen und Annahmen</th></tr>
+            <tr><th scope="col">Gewinn</th><th scope="col">Median</th><th scope="col">Gewinn</th><th scope="col">Median</th></tr>
+          </thead>
           <tbody id="vergleich"></tbody>
         </table>
+        <p class="hinweis"><strong>Keine Spalte ist die richtige.</strong> Der Kern unterschätzt Programme, die ihre Pläne offen lassen. Die zweite Spalte hängt stärker von meinen Annahmen ab. Ein niedriger Anteil bedeutet nicht, dass ein Programm schadet.</p>
         <p class="hinweis">Der Median teilt die Familien nach der jährlichen Budgetänderung in zwei Hälften. Beträge in Euro von 2025. Der Strich im Balken markiert 50 %.</p>
-        <p class="hinweis"><strong>Vorläufige Szenarien.</strong> Synthetische Bevölkerung, ausgewählte Maßnahmen und unverändertes Verhalten. Keine Prognose oder Wahlempfehlung.</p>
-        <div class="quellen"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/8f45a8f450c1c6baa7e6e37c3384574c80c31a7f/forschung/simulation/gesamt/lauf6/Methode.md">Annahmen und Grenzen</a> · <a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/8f45a8f450c1c6baa7e6e37c3384574c80c31a7f/forschung/simulation/gesamt/lauf6/ergebnisse/jahre.csv">Zahlen prüfen</a></div>
+        <p class="hinweis"><strong>Vorläufige Szenarien.</strong> Synthetische Bevölkerung, ausgewählte Maßnahmen und unverändertes Verhalten. Keine Prognose oder Wahlempfehlung. Die <a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/83c97a808a8f838824a0ebac867d4481dd3e441d/forschung/simulation/gesamt/lauf7/zuordnung.csv">Zuordnung zu den Spalten</a> stammt von KI, nur die Grenzfälle habe ich selbst entschieden. Eine unabhängige Fachprüfung steht aus.</p>
+        <div class="quellen"><a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/83c97a808a8f838824a0ebac867d4481dd3e441d/forschung/simulation/gesamt/lauf7/Methode.md">Annahmen und Grenzen</a> · <a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/83c97a808a8f838824a0ebac867d4481dd3e441d/forschung/simulation/gesamt/lauf7/ergebnisse/jahre.csv">Zahlen prüfen</a></div>
       </div>
     </section>
 
@@ -121,13 +131,17 @@
           <h2>Woran erkenne ich, ob die Rechnung trägt?</h2>
           <p>Ich bin <a href="https://github.com/kaispriestersbach">Kai Spriestersbach</a>. Die Fragen und die Verantwortung liegen bei mir. KI hilft mir, Programmstellen zu vergleichen, Regeln zu programmieren, Tests zu entwerfen und die Ergebnisse zu erklären.</p>
           <p>Eine KI kann denselben Denkfehler in die Rechnung und den Test einbauen. Deshalb vergleiche ich die Ergebnisse mit veröffentlichten Studien, dokumentiere Abweichungen und ändere gezielt einzelne Annahmen.</p>
-          <p>Ein Beispiel aus dem sechsten Steuerlauf und der anschließenden Gesamtbilanz zeigt, wie viel davon abhängt. Bei 35 von 70 Kombinationen aus Partei und Einkommenszehntel ändert sich 2026 das Vorzeichen des durchschnittlichen Familieneffekts, wenn ich die Finanzierung wechsle.</p>
+          <p>Ein Beispiel aus Lauf 7 zeigt, wie viel davon abhängt. Im Kern ändert sich 2026 bei 26 von 70 Kombinationen aus Partei und Einkommenszehntel das Vorzeichen des durchschnittlichen Familieneffekts, wenn ich die Finanzierung wechsle. Mit Zielen und Annahmen sind es 34 von 70.</p>
           <p>Über die Feiertage pausiere ich. Eine vollständige Abbildung der sieben Wahlprogramme und die unabhängige fachliche Prüfung stehen aus.</p>
         </div>
         <div class="paths">
-          <a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/8f45a8f450c1c6baa7e6e37c3384574c80c31a7f/forschung/simulation/gesamt/lauf6/README.md">
+          <a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/83c97a808a8f838824a0ebac867d4481dd3e441d/forschung/simulation/gesamt/lauf7/README.md">
             <h3>Die eigene Simulation</h3>
-            <p>Sieben Programmausschnitte, sechs Finanzierungswege und 30 Gruppen. Sieh Dir die Jahresergebnisse 2026 bis 2029 und die Gegenproben für 2026 an.</p>
+            <p>Lauf 7 zeigt sieben Programmausschnitte mit und ohne Ziele und Annahmen, drei volle Umlagen und Gegenproben für 2026 und 2029.</p>
+          </a>
+          <a href="https://github.com/kaispriestersbach/deutschland-durchgerechnet/blob/83c97a808a8f838824a0ebac867d4481dd3e441d/forschung/simulation/gesamt/lauf6/README.md">
+            <h3>Der Vorgänger mit sechs Finanzierungswegen</h3>
+            <p>Lauf 6 rechnet auch mit Kredit, Mischform und einem gleichen Betrag je Erwachsenem. Kern und Ziele trennt er noch nicht. Zwei Eingaben sind in Lauf 7 korrigiert.</p>
           </a>
           <a href="demo.html">
             <h3>Wahldemo mit ZEW-Daten</h3>
@@ -157,106 +171,232 @@
 {
   "AfD": {
     "netto": {
-      "gewinn": 16.35066,
-      "median": -852.817905
+      "kern": {
+        "gewinn": 16.456286,
+        "median": -838.531538
+      },
+      "ziele": {
+        "gewinn": 16.35066,
+        "median": -852.817905
+      }
     },
     "schutz": {
-      "gewinn": 49.210044,
-      "median": -41.186615
+      "kern": {
+        "gewinn": 49.317861,
+        "median": -25.290797
+      },
+      "ziele": {
+        "gewinn": 49.210044,
+        "median": -41.186615
+      }
     },
     "est": {
-      "gewinn": 67.82414,
-      "median": 305.376905
+      "kern": {
+        "gewinn": 67.834197,
+        "median": 305.376905
+      },
+      "ziele": {
+        "gewinn": 67.82414,
+        "median": 305.376905
+      }
     }
   },
   "BSW": {
     "netto": {
-      "gewinn": 67.581227,
-      "median": 958.460979
+      "kern": {
+        "gewinn": 66.04862,
+        "median": 114.655254
+      },
+      "ziele": {
+        "gewinn": 74.665532,
+        "median": 1171.30741
+      }
     },
     "schutz": {
-      "gewinn": 80.175974,
-      "median": 1549.667097
+      "kern": {
+        "gewinn": 70.412131,
+        "median": 266.477897
+      },
+      "ziele": {
+        "gewinn": 80.989797,
+        "median": 1901.198358
+      }
     },
     "est": {
-      "gewinn": 84.832638,
-      "median": 2207.267145
+      "kern": {
+        "gewinn": 71.646749,
+        "median": 338.328593
+      },
+      "ziele": {
+        "gewinn": 84.186498,
+        "median": 2159.167753
+      }
     }
   },
   "CDU/CSU": {
     "netto": {
-      "gewinn": 23.748706,
-      "median": -360.073726
+      "kern": {
+        "gewinn": 5.892713,
+        "median": -215.921357
+      },
+      "ziele": {
+        "gewinn": 22.804257,
+        "median": -369.340192
+      }
     },
     "schutz": {
-      "gewinn": 47.34054,
-      "median": -37.264634
+      "kern": {
+        "gewinn": 5.309804,
+        "median": -142.337629
+      },
+      "ziele": {
+        "gewinn": 46.849823,
+        "median": -44.933461
+      }
     },
     "est": {
-      "gewinn": 69.849887,
-      "median": 106.943865
+      "kern": {
+        "gewinn": 5.069308,
+        "median": -79.964191
+      },
+      "ziele": {
+        "gewinn": 69.520489,
+        "median": 103.336212
+      }
     }
   },
   "FDP": {
     "netto": {
-      "gewinn": 28.124443,
-      "median": -537.153181
+      "kern": {
+        "gewinn": 28.556758,
+        "median": -511.160755
+      },
+      "ziele": {
+        "gewinn": 24.05397,
+        "median": -650.829043
+      }
     },
     "schutz": {
-      "gewinn": 56.350507,
-      "median": 167.110877
+      "kern": {
+        "gewinn": 58.241064,
+        "median": 183.388636
+      },
+      "ziele": {
+        "gewinn": 52.872228,
+        "median": 69.833469
+      }
     },
     "est": {
-      "gewinn": 81.73527,
-      "median": 336.605175
+      "kern": {
+        "gewinn": 85.468813,
+        "median": 277.298375
+      },
+      "ziele": {
+        "gewinn": 79.195853,
+        "median": 298.19255
+      }
     }
   },
   "Grüne": {
     "netto": {
-      "gewinn": 62.642952,
-      "median": 115.376434
+      "kern": {
+        "gewinn": 1.885803,
+        "median": -519.48334
+      },
+      "ziele": {
+        "gewinn": 62.642952,
+        "median": 115.376434
+      }
     },
     "schutz": {
-      "gewinn": 64.964789,
-      "median": 224.25147
+      "kern": {
+        "gewinn": 30.103643,
+        "median": -368.189979
+      },
+      "ziele": {
+        "gewinn": 64.964789,
+        "median": 224.25147
+      }
     },
     "est": {
-      "gewinn": 69.025437,
-      "median": 310.787924
+      "kern": {
+        "gewinn": 41.992776,
+        "median": -164.879015
+      },
+      "ziele": {
+        "gewinn": 69.025437,
+        "median": 310.787924
+      }
     }
   },
   "Die Linke": {
     "netto": {
-      "gewinn": 83.499701,
-      "median": 2119.510054
+      "kern": {
+        "gewinn": 83.940661,
+        "median": 2242.513385
+      },
+      "ziele": {
+        "gewinn": 83.908945,
+        "median": 2239.207762
+      }
     },
     "schutz": {
-      "gewinn": 83.476865,
-      "median": 2185.861082
+      "kern": {
+        "gewinn": 83.862249,
+        "median": 2293.129653
+      },
+      "ziele": {
+        "gewinn": 83.856363,
+        "median": 2291.340597
+      }
     },
     "est": {
-      "gewinn": 83.467278,
-      "median": 2170.097079
+      "kern": {
+        "gewinn": 83.886925,
+        "median": 2278.290769
+      },
+      "ziele": {
+        "gewinn": 83.846011,
+        "median": 2275.616653
+      }
     }
   },
   "SPD": {
     "netto": {
-      "gewinn": 55.636418,
-      "median": 51.712073
+      "kern": {
+        "gewinn": 5.482898,
+        "median": -404.580423
+      },
+      "ziele": {
+        "gewinn": 55.636418,
+        "median": 51.712073
+      }
     },
     "schutz": {
-      "gewinn": 68.542475,
-      "median": 62.332868
+      "kern": {
+        "gewinn": 30.340737,
+        "median": -257.345184
+      },
+      "ziele": {
+        "gewinn": 68.542475,
+        "median": 62.332868
+      }
     },
     "est": {
-      "gewinn": 81.280372,
-      "median": 149.105657
+      "kern": {
+        "gewinn": 42.833514,
+        "median": -62.180639
+      },
+      "ziele": {
+        "gewinn": 81.280372,
+        "median": 149.105657
+      }
     }
   }
 }
   </script>
   <script>
-    // Eingebetteter Auszug aus Steuerlauf 6. Erzeugung und Prüfung mit konzept/werkzeuge/vergleich.py.
+    // Eingebetteter Auszug aus Lauf 7, Spalten kern und ziele. Erzeugung und Prüfung mit konzept/werkzeuge/vergleich.py.
     const jahresdaten = JSON.parse(document.getElementById('jahresdaten').textContent);
     const finanzierung = document.querySelector('.finanzierung');
     const tabelle = document.getElementById('vergleich');
@@ -271,27 +411,28 @@
       const auswahl = finanzierung.querySelector('input:checked');
       const weg = auswahl.value;
       const zeilen = document.createDocumentFragment();
-      let anzahl = 0;
+      const mehrheit = {kern: 0, ziele: 0};
       for (const [partei, daten] of Object.entries(jahresdaten)) {
-        const {gewinn, median} = daten[weg];
-        if (gewinn > 50) anzahl++;
         const zeile = document.createElement('tr');
         const name = document.createElement('th');
         name.scope = 'row';
         name.textContent = partei;
         zeile.append(name);
-        const balken = document.createElement('div');
-        balken.className = 'balken';
-        balken.style.setProperty('--anteil', gewinn + '%');
-        balken.setAttribute('aria-hidden', 'true');
-        zeile.insertCell().append(balken);
-        zeile.insertCell().textContent = prozent.format(gewinn) + ' %';
-        zeile.insertCell().textContent = euro.format(median).replace('-', '−') + ' €';
+        for (const spalte of ['kern', 'ziele']) {
+          const {gewinn, median} = daten[weg][spalte];
+          if (gewinn > 50) mehrheit[spalte]++;
+          const balken = document.createElement('div');
+          balken.className = 'balken';
+          balken.style.setProperty('--anteil', gewinn + '%');
+          balken.setAttribute('aria-hidden', 'true');
+          zeile.insertCell().append(prozent.format(gewinn) + ' %', balken);
+          zeile.insertCell().textContent = euro.format(median).replace('-', '−') + ' €';
+        }
         zeilen.append(zeile);
       }
       tabelle.replaceChildren(zeilen);
       document.getElementById('tabtitel').textContent = 'Modelljahr 2026 · ' + auswahl.nextElementSibling.textContent;
-      document.getElementById('regel').textContent = regeln[weg] + ' Bei ' + anzahl + ' von 7 Programmausschnitten gewinnt die Mehrheit der Familien.';
+      document.getElementById('regel').textContent = regeln[weg] + ' Eine Mehrheit der Familien gewinnt im Kern bei ' + mehrheit.kern + ' von 7 Programmausschnitten, mit Zielen und Annahmen bei ' + mehrheit.ziele + '.';
       tabelle.closest('table').hidden = false;
     }
     finanzierung.disabled = false;
