@@ -4,11 +4,11 @@
 
 Ich bin [Kai Spriestersbach](https://github.com/kaispriestersbach). Mit „Deutschland durchgerechnet“ probiere ich aus, wie weit ich als Einzelner mit KI bei einem solchen Projekt komme. Kann ich aus politischen Versprechen nachvollziehbare Rechenregeln machen? Kann ich prüfen, was sie für unterschiedliche Familien bedeuten? Und woran merke ich, dass eine plausibel klingende Antwort falsch ist?
 
-> **Öffentliches KI-Experiment · Stand 23. Dezember 2026 · Pause über die Feiertage**
+> **Öffentliches KI-Experiment · Stand 29. Dezember 2026 · Pause über die Feiertage**
 >
 > Die Zahlen sind vorläufige Modellrechnungen für ausgewählte Maßnahmen. Eine unabhängige fachliche Prüfung steht aus. Aus den Ergebnissen lässt sich keine Wahlempfehlung ableiten.
 
-[**Modellvergleich ausprobieren**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/#simulation) · [**Ergebnisse**](forschung/simulation/gesamt/lauf7/README.md) · [**Annahmen und Quellen**](forschung/simulation/gesamt/lauf7/Methode.md) · [**Stand und offene Fragen**](konzept/Projektentscheidung.md) · [**Aufgaben auf GitHub**](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/72)
+[**Modellvergleich ausprobieren**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/#simulation) · [**Ergebnisse**](forschung/simulation/gesamt/lauf7/README.md) · [**Annahmen und Quellen**](forschung/simulation/gesamt/lauf7/Methode.md) · [**Ziel und offene Fragen, Stand 23. Dezember**](konzept/Projektentscheidung.md) · [**Aufgaben auf GitHub**](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/72)
 
 ## Woran ich das Experiment messe
 
@@ -29,8 +29,9 @@ Eine Partei verspricht Entlastungen. Wer trägt die Kosten, wenn die im Programm
 | Was möchtest Du prüfen? | Hier findest Du es |
 |---|---|
 | Was folgt aus dem Programm selbst, was aus Annahmen? | [Kern und Ziele nebeneinander](forschung/simulation/gesamt/lauf7/README.md) · [Zuordnung aller Posten](forschung/simulation/gesamt/lauf7/zuordnung.csv) · [Beschlossene Regel](forschung/simulation/gesamt/Zielregel.md) |
-| Wer gewinnt oder verliert von 2026 bis 2029? | [Sieben Programmausschnitte, sechs Finanzierungswege, 30 Gruppen](forschung/simulation/gesamt/lauf6/README.md) · [Gruppentabelle](forschung/simulation/gesamt/lauf6/ergebnisse/gruppen.csv) |
-| Welche Annahmen ändern das Ergebnis? | [Gewichte, Versicherungsaufwand und Rücklagen](forschung/simulation/gesamt/lauf6/Methode.md) · [Gegenproben](forschung/simulation/gesamt/lauf6/ergebnisse/proben.csv) · [Offene Annahmen und Kombinationen](forschung/simulation/gesamt/lauf6/README.md#welche-aussagen-halten-weiteren-gegenproben-stand) |
+| Wer gewinnt oder verliert? | [Anteile für 2026 und 2029](forschung/simulation/gesamt/lauf7/README.md#wer-gewinnt) · [30 Gruppen für beide Jahre](forschung/simulation/gesamt/lauf7/ergebnisse/gruppen.csv) · [Jahreskonten 2026 bis 2029](forschung/simulation/gesamt/lauf7/ergebnisse/jahre.csv) |
+| Welche Annahmen ändern das Ergebnis? | [Was das Ergebnis noch kippen kann](forschung/simulation/gesamt/lauf7/README.md#was-kann-das-ergebnis-noch-kippen) · [Gegenproben](forschung/simulation/gesamt/lauf7/ergebnisse/proben.csv) · [Korrigierte Eingaben](forschung/simulation/gesamt/lauf7/Methode.md#welche-eingaben-sind-korrigiert) |
+| Was zeigt nur der Vorgänger, Lauf 6? | [Sechs Finanzierungswege, darunter Kredit und Mischform](forschung/simulation/gesamt/lauf6/README.md) · [Gewichte, Versicherungsaufwand und Rücklagen](forschung/simulation/gesamt/lauf6/Methode.md) · [Kombinationen offener Annahmen](forschung/simulation/gesamt/lauf6/README.md#welche-aussagen-halten-weiteren-gegenproben-stand) |
 | Wie hängen heutige Zahlungen mit späteren Ansprüchen zusammen? | [Gesonderte Langfristrechnung](forschung/simulation/alter/README.md) · [Lebenszeitkonten](forschung/simulation/alter/Lebenskonten.md) · [Investitionen](forschung/simulation/alter/Investitionen.md) |
 | Was wurde früher gerechnet? | [Eingefrorene Vergleichsfassung](forschung/simulation/gesamt/README.md) · [Welche Aussagen daraus nur eingeschränkt gelten](forschung/simulation/gesamt/Reproduktion.md#nachträgliche-einordnung-vom-28-dezember-2026) · [Damalige Druckfassung](forschung/simulation/gesamt/Gesamtbilanz.pdf) · [Reproduktion](forschung/simulation/gesamt/Reproduktion.md) |
 

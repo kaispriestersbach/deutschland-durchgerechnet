@@ -1,8 +1,8 @@
 # Was ändert sich für wen?
 
-**[Gesamtbilanz, Lauf 7](gesamt/lauf7/README.md)** · Zwei Spalten trennen, was das Programm festlegt, von Zielen und Annahmen. Zwei Eingaben sind korrigiert. [Methode](gesamt/lauf7/Methode.md) · [Zuordnung](gesamt/lauf7/zuordnung.csv) · [Regel](gesamt/Zielregel.md)
+**[Aktuelle Gesamtbilanz, Lauf 7](gesamt/lauf7/README.md)** · Stand 29. Dezember 2026. Zwei Spalten trennen, was das Programm festlegt, von Zielen und Annahmen. Zwei Eingaben sind korrigiert. [Methode](gesamt/lauf7/Methode.md) · [Zuordnung](gesamt/lauf7/zuordnung.csv) · [Regel](gesamt/Zielregel.md)
 
-**[Gesamtbilanz mit Steuerlauf 6](gesamt/lauf6/README.md)** · Die Fassung zeigt die Wirkung nach Gegenfinanzierung auf 26.061 Versicherungsprofilen. Drei Umlagen schließen die jeweilige Lücke vollständig. Hinzu kommen Mischung, Kopfpauschale und Kredit. [Konten, Quellen und Grenzen](gesamt/lauf6/Methode.md) · [Alle Gruppen](gesamt/lauf6/ergebnisse/gruppen.csv)
+**[Vorgänger, Gesamtbilanz mit Steuerlauf 6](gesamt/lauf6/README.md)** · Die Fassung trennt Kern und Ziele noch nicht. Sie zeigt die Wirkung nach Gegenfinanzierung auf 26.061 Versicherungsprofilen. Drei Umlagen schließen die jeweilige Lücke vollständig. Hinzu kommen Mischung, Kopfpauschale und Kredit. [Konten, Quellen und Grenzen](gesamt/lauf6/Methode.md) · [Alle Gruppen](gesamt/lauf6/ergebnisse/gruppen.csv)
 
 **#72 · [Eingefrorene Gesamtbilanz vom 23. Dezember 2026](gesamt/README.md)** · [PDF](gesamt/Gesamtbilanz.pdf) · [Reproduktion](gesamt/Reproduktion.md) · [Nachträgliche Einschränkungen](gesamt/Reproduktion.md#nachträgliche-einordnung-vom-28-dezember-2026). Der gemeinsame Lauf vergleicht beide Bevölkerungsstände unter vier Finanzierungen. Die Zusatzrechnungen zur [Einkommensspitze](steuer/ueberleitung/README.md) und zur [Finanzierung von Rente und Pflege](alter/Finanzierung.md) sind getrennt ausgewiesen. Die fünf Ergebnistabellen der Gesamtbilanz bleiben unverändert.
 
