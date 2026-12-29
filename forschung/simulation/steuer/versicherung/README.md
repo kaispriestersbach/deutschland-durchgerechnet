@@ -13,7 +13,7 @@
 
 Wir rechnen 71 Varianten und 27 zusätzliche Gegenproben auf einer gemeinsamen synthetischen Bevölkerung. Die Werte zeigen die **Veränderung des verfügbaren Einkommens in Euro je Kernfamilie und Jahr**, einschließlich Alleinstehender. Plus bedeutet mehr Geld, Minus weniger. Der Abstand ist unsere Veränderung minus [statischer ifo-Wert aus den Tabellen 3 bis 9](https://www.ifo.de/DocDL/sd-2025-digital-02-bloemer-etal-bundestagswahl-2025-wahlprogramme-ZEIT.pdf). Ein negativer Abstand bedeutet eine kleinere Entlastung oder eine größere Belastung als beim ifo. Die Spanne umfasst die Extremwerte der gerechneten Varianten ohne Gegenproben. Sie ist kein statistisches Vertrauensintervall. Alle Angaben sind einzeln gerundet.
 
-Die [anschließende Gesamtbilanz](../../gesamt/lauf6/README.md) verwendet die sieben Hauptvarianten für die Gegenfinanzierung 2026 bis 2029. Der ifo-Vergleich hier endet vor diesem Schritt.
+Die [anschließende Gesamtbilanz](../../gesamt/lauf6/README.md) verwendet die sieben Hauptvarianten für die Gegenfinanzierung 2026 bis 2029. Der ifo-Vergleich hier endet vor diesem Schritt. Die [aktuelle Gesamtbilanz, Lauf 7](../../gesamt/lauf7/README.md), übernimmt diese Steuerrechnung und trennt zusätzlich Programmkern und Ziele.
 
 ## Gesamtbevölkerung
 
