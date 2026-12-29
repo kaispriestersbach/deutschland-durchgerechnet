@@ -8,7 +8,7 @@ Ich bin [Kai Spriestersbach](https://github.com/kaispriestersbach). Mit „Deuts
 >
 > Die Zahlen sind vorläufige Modellrechnungen für ausgewählte Maßnahmen. Eine unabhängige fachliche Prüfung steht aus. Aus den Ergebnissen lässt sich keine Wahlempfehlung ableiten.
 
-[**Modellvergleich ausprobieren**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/#simulation) · [**Ergebnisse**](forschung/simulation/gesamt/lauf7/README.md) · [**Annahmen und Quellen**](forschung/simulation/gesamt/lauf7/Methode.md) · [**Ziel und offene Fragen, Stand 23. Dezember**](konzept/Projektentscheidung.md) · [**Aufgaben auf GitHub**](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/72)
+[**Modellvergleich ausprobieren**](https://kaispriestersbach.github.io/deutschland-durchgerechnet/#simulation) · [**Ergebnisse**](forschung/simulation/gesamt/lauf7/README.md) · [**Annahmen und Quellen**](forschung/simulation/gesamt/lauf7/Methode.md) · [**Stand und offene Fragen**](konzept/Projektentscheidung.md) · [**Aufgaben auf GitHub**](https://github.com/kaispriestersbach/deutschland-durchgerechnet/issues/72)
 
 ## Woran ich das Experiment messe
 
